@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T18:18:30+09:00",
- "total": 18,
+ "updated_at": "2026-12-11T18:20:22+09:00",
+ "total": 15,
  "deals": [
   {
    "id": "639e3536a6",
@@ -90,39 +90,6 @@
    "url": "https://link.coupang.com/a/jnLSmc4Vyu",
    "registered": "2026-12-11T14:45:01+09:00",
    "expires_at": "2026-12-12T14:45:01+09:00"
-  },
-  {
-   "id": "c84ffe6668",
-   "shop": "쿠팡",
-   "title": "홍영의 붉은대게 백간장 500ml 1개",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/13779973240795-2b82dcf3-28c0-4029-850b-62fc12f35a34.jpg",
-   "price": "8,480원",
-   "note": "국·찌개·나물 감칠맛 올리는 붉은대게 백간장",
-   "url": "https://link.coupang.com/a/jnLUgXYj6q",
-   "registered": "2026-12-11T14:45:01+09:00",
-   "expires_at": "2026-12-12T14:45:01+09:00"
-  },
-  {
-   "id": "058767ac38",
-   "shop": "쿠팡",
-   "title": "에브리봇 쓰리스핀 슬림 물걸레 로봇청소기",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/04/17/10/7/967675a5-697d-4a32-bfab-66b500643382.jpg",
-   "price": "419,000원",
-   "note": "3개 회전 물걸레로 꼼꼼한 바닥 청소",
-   "url": "https://link.coupang.com/a/jnLVId1MGG",
-   "registered": "2026-12-11T14:45:01+09:00",
-   "expires_at": "2026-12-12T14:45:01+09:00"
-  },
-  {
-   "id": "bf86f287c8",
-   "shop": "쿠팡",
-   "title": "위칙 소독 섬유유연제 리필 1.7L 2개",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/eeab/6796cda120ecb8f9648f8d09552d01d0c01d9739486b78edfd490171c83d.jpg",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/joayAor697",
-   "registered": "2026-12-11T14:26:00+09:00",
-   "expires_at": "2026-12-12T14:26:00+09:00"
   },
   {
    "id": "8785301515",
