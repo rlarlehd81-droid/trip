@@ -6,243 +6,135 @@
 <title>무료응모 모음 | 꿀팁드림</title>
 <meta name="description" content="참여비 0원. 공공기관·지자체·브랜드 공식 채널의 무료응모를 마감 임박순으로 모았어요.">
 <meta property="og:title" content="🎁 오늘의 무료응모 모음 | 꿀팁드림">
-<meta property="og:description" content="인스타 댓글·설문·선착순 무료 경품 이벤트를 마감 임박순으로 정리했습니다.">
+<meta property="og:description" content="참여비 0원 무료 경품 이벤트를 마감 임박순으로 정리했습니다.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎁</text></svg>">
 <style>
   *, *::before, *::after { box-sizing: border-box; }
   :root{
-    --ink:#16181d; --sub:#6b7280; --line:#e9ecf1;
-    --bg:#f6f7fb; --card:#fff;
-    --hot:#ff3b30; --warm:#ff8a00; --accent:#ff5a1f; --accent2:#ff8b3d;
-    --kakao:#fee500; --pickle:#6d5efc; --pickle2:#9a7bff;
-    --radius:16px;
+    --ink:#191f28; --body:#4e5968; --sub:#8b95a1; --line:#e5e8eb; --soft:#f2f4f6;
+    --point:#3182f6; --point-press:#1b64da; --red:#f04452; --orange:#ff7a00;
     --safe-b: env(safe-area-inset-bottom, 0px);
   }
   html, body { margin:0; padding:0; }
   body{
-    background:var(--bg); color:var(--ink);
+    background:var(--soft); color:var(--ink);
     font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
       "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
-    -webkit-text-size-adjust:100%;
-    line-height:1.45;
-    word-break:keep-all;
+    -webkit-text-size-adjust:100%; line-height:1.4; word-break:keep-all;
   }
   a { color:inherit; text-decoration:none; }
   button { font-family:inherit; }
-  .wrap{ max-width:680px; margin:0 auto; padding:0 14px; }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 14px; }
 
-  /* ---------- header ---------- */
-  header.hero{
-    background:
-      radial-gradient(120% 90% at 10% 0%, #ffe9d9 0%, rgba(255,233,217,0) 60%),
-      radial-gradient(120% 90% at 95% 5%, #e4e0ff 0%, rgba(228,224,255,0) 55%),
-      linear-gradient(180deg,#ffffff 0%, #f6f7fb 100%);
-    padding:22px 0 18px;
-    border-bottom:1px solid var(--line);
+  /* ---------- 상단 ---------- */
+  header{ background:#fff; padding:14px 0 12px; }
+  h1{ margin:0; font-size:20px; line-height:1.3; letter-spacing:-.6px; font-weight:800; }
+  .summary{ margin:5px 0 0; font-size:13px; color:var(--body); }
+  .summary b{ color:var(--point); font-weight:800; }
+  .summary b.red{ color:var(--red); }
+  .chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .chip{
+    display:inline-flex; align-items:center; gap:4px; min-height:34px; padding:0 11px;
+    border-radius:999px; font-size:12.5px; font-weight:800; white-space:nowrap;
   }
-  .brand{
-    display:inline-flex; align-items:center; gap:6px;
-    background:#fff; border:1px solid var(--line); border-radius:999px;
-    padding:5px 11px; font-size:12.5px; font-weight:700; color:#4b4560;
-    box-shadow:0 1px 2px rgba(16,24,40,.04);
-  }
-  h1{
-    margin:12px 0 6px; font-size:26px; line-height:1.25; letter-spacing:-.6px; font-weight:800;
-  }
-  h1 .em{ background:linear-gradient(180deg,transparent 62%, #ffd9c6 62%); padding:0 2px; }
-  .lead{ margin:0; color:var(--sub); font-size:13.5px; }
-  .lead b{ color:#3b3f47; font-weight:700; }
-  .stats{ display:flex; gap:8px; margin-top:14px; flex-wrap:wrap; }
-  .stat{
-    flex:1 1 0; min-width:96px; background:#fff; border:1px solid var(--line);
-    border-radius:12px; padding:9px 11px;
-  }
-  .stat .n{ font-size:19px; font-weight:800; letter-spacing:-.4px; }
-  .stat .k{ font-size:11.5px; color:var(--sub); }
-  .stat.hot .n{ color:var(--hot); }
+  .chip:active{ transform:scale(.97); }
+  .chip small{ font-size:10px; font-weight:700; opacity:.7; }
+  .chip.kakao{ background:#fee500; color:#191600; }
+  .chip.pickle{ background:#efecff; color:#4a3ec9; }
+  .chip.threads{ background:var(--ink); color:#fff; }
 
-  /* ---------- CTA ---------- */
-  .cta{ display:grid; gap:9px; margin:16px 0 0; }
-  .cta a{
-    display:flex; align-items:center; gap:11px;
-    border-radius:14px; padding:13px 14px; font-weight:800; font-size:14.5px;
-    letter-spacing:-.3px; box-shadow:0 2px 6px rgba(16,24,40,.06);
-    transition:transform .12s ease;
-  }
-  .cta a:active{ transform:scale(.985); }
-  .cta .ico{ font-size:20px; line-height:1; }
-  .cta .txt{ flex:1; display:flex; flex-direction:column; gap:1px; }
-  .cta .txt small{ font-weight:600; font-size:11.5px; opacity:.72; letter-spacing:0; }
-  .cta .arrow{ font-size:12.5px; font-weight:700; white-space:nowrap; opacity:.85; }
-  .cta-kakao{ background:var(--kakao); color:#191600; }
-  .cta-pickle{ background:linear-gradient(135deg,var(--pickle),var(--pickle2)); color:#fff; }
-
-
-  .hook{ margin:0 0 8px; font-size:13.5px; color:#3b3f47; }
-  .cta-follow{ background:#111; color:#fff; }
-  .invite{ margin:12px 0 0; background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:14px; }
-  .invite h2{ margin:0 0 3px; font-size:14.5px; letter-spacing:-.3px; }
-  .invite p{ margin:0 0 10px; font-size:12px; color:var(--sub); }
-  .invite p.small{ margin:10px 0 0; }
-  .igrid{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .igrid a{ display:flex; align-items:center; justify-content:center; min-height:42px; border-radius:11px;
-    background:#f7f6ff; border:1px solid #e3dfff; color:#4a3ec9; font-size:13px; font-weight:800; }
-
-  /* ---------- pickle guide ---------- */
-  .guide{
-    margin:12px 0 0; background:#fff; border:1px dashed #d9d4ff;
-    border-radius:var(--radius); padding:14px;
-  }
-  .guide h2{ margin:0 0 3px; font-size:14.5px; letter-spacing:-.3px; }
-  .guide p{ margin:0 0 10px; font-size:12.5px; color:var(--sub); }
-  .guide pre{
-    margin:0; padding:12px; border-radius:12px; background:#f7f6ff;
-    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size:12px; line-height:1.6; color:#2c2a3d; white-space:pre-wrap;
-    word-break:break-all; max-height:190px; overflow:auto;
-  }
-  .copy{
-    width:100%; margin-top:10px; min-height:42px; border:0; border-radius:11px;
-    background:#efedff; color:#4a3ec9; font-weight:800; font-size:13.5px; cursor:pointer;
-  }
-  .copy:active{ background:#e3dfff; }
-  .copy.done{ background:#e7f8ee; color:#127a45; }
-
-  /* ---------- filters ---------- */
-  .filterbar{
-    position:sticky; top:0; z-index:30;
-    background:rgba(246,247,251,.92);
-    -webkit-backdrop-filter:saturate(180%) blur(12px);
-    backdrop-filter:saturate(180%) blur(12px);
-    border-bottom:1px solid var(--line);
-    margin-top:16px;
-  }
-  .tabs{
-    display:flex; gap:7px; overflow-x:auto; padding:10px 14px 8px;
-    scrollbar-width:none; -webkit-overflow-scrolling:touch;
-    max-width:680px; margin:0 auto;
-  }
+  /* ---------- 필터 ---------- */
+  .filterbar{ position:sticky; top:0; z-index:30; background:#fff; border-bottom:1px solid var(--line); }
+  .filterrow{ display:flex; align-items:center; gap:6px; padding-top:2px; padding-bottom:9px; }
+  .tabs{ display:flex; flex:1; min-width:0; gap:6px; overflow-x:auto; scrollbar-width:none; }
   .tabs::-webkit-scrollbar{ display:none; }
   .tab{
-    flex:0 0 auto; border:1px solid var(--line); background:#fff; color:#4b5563;
-    border-radius:999px; padding:8px 12px; font-size:13px; font-weight:700;
-    cursor:pointer; white-space:nowrap; transition:all .12s ease;
+    flex:0 0 auto; min-height:34px; padding:0 11px; border:0; border-radius:999px;
+    background:var(--soft); color:var(--body); font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap;
   }
-  .tab .c{ font-size:11px; font-weight:700; opacity:.6; margin-left:2px; }
-  .tab[aria-pressed="true"]{
-    background:var(--ink); color:#fff; border-color:var(--ink);
+  .tab .c{ margin-left:3px; font-size:11px; opacity:.6; }
+  .tab[aria-pressed="true"]{ background:var(--ink); color:#fff; }
+  .find{ flex:0 0 auto; width:34px; height:34px; border:0; border-radius:50%; background:var(--soft); cursor:pointer; font-size:13px; }
+  .searchrow{ display:none; padding-bottom:9px; }
+  .filterbar.searching .searchrow{ display:block; }
+  .searchrow input{
+    width:100%; min-height:40px; padding:0 12px; border:0; border-radius:11px;
+    background:var(--soft); color:var(--ink); font-size:16px; font-family:inherit; outline:0;
   }
-  .tab[aria-pressed="true"] .c{ opacity:.75; }
-  .searchrow{ padding:0 14px 10px; max-width:680px; margin:0 auto; }
-  .search{
-    display:flex; align-items:center; gap:8px; background:#fff;
-    border:1px solid var(--line); border-radius:12px; padding:0 11px;
-  }
-  .search input{
-    flex:1; border:0; outline:0; background:transparent; min-height:42px;
-    font-size:14.5px; color:var(--ink); font-family:inherit;
-  }
-  .search input::placeholder{ color:#a3a8b3; }
-  .search .x{ border:0; background:#eef0f4; color:#5b6270; width:22px; height:22px;
-    border-radius:50%; font-size:12px; line-height:1; cursor:pointer; display:none; }
-  .search.has .x{ display:block; }
+  .searchrow input:focus{ box-shadow:0 0 0 2px var(--point); }
 
-  /* ---------- list ---------- */
-  main{ padding:14px 0 8px; }
-  .countline{
-    display:flex; justify-content:space-between; align-items:baseline;
-    font-size:12.5px; color:var(--sub); margin:0 0 10px; padding:0 2px;
-  }
-  .countline b{ color:#2b2f36; font-weight:800; }
-  .list{ display:grid; gap:10px; }
+  /* ---------- 카드 ---------- */
+  main{ padding:10px 0 4px; }
+  .countline{ display:flex; justify-content:space-between; margin:0 0 8px; padding:0 2px; font-size:12px; color:var(--sub); }
+  .countline b{ color:var(--body); }
+  .list{ display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+  @media (min-width:640px){ .list{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (min-width:960px){ .list{ grid-template-columns:repeat(3, minmax(0,1fr)); } }
   .card{
-    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-    padding:13px 13px 12px; box-shadow:0 1px 2px rgba(16,24,40,.04);
+    display:flex; flex-direction:column; min-width:0; background:#fff; border-radius:18px;
+    padding:14px; box-shadow:0 1px 3px rgba(0,0,0,.05);
   }
-  .ctop{ display:flex; align-items:center; gap:8px; }
-  .avatar{
-    flex:0 0 auto; width:28px; height:28px; border-radius:9px;
-    display:grid; place-items:center; font-size:12.5px; font-weight:800;
-    background:#eef1f7; color:#4b5563;
-  }
-  .org{
-    flex:1; min-width:0; font-size:12.5px; font-weight:700; color:#4b5563;
-    overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
-  }
-  .dday{
-    flex:0 0 auto; font-size:11.5px; font-weight:800; padding:4px 8px; border-radius:8px;
-    background:#f1f3f7; color:#5b6270; letter-spacing:-.2px;
-  }
-  .dday.today{ background:#ffeceb; color:var(--hot); }
-  .dday.soon{ background:#fff3e3; color:#c96a00; }
-  .benefit{
-    margin:8px 0 7px; font-size:16px; font-weight:800; letter-spacing:-.4px; line-height:1.35;
-  }
-  .metalist{ display:flex; flex-wrap:wrap; gap:5px; }
-  .badge{
-    display:inline-flex; align-items:center; gap:3px;
-    font-size:11.5px; font-weight:700; padding:4px 8px; border-radius:7px;
-    background:#f4f6fa; color:#5b6270;
-  }
-  .badge.entry{ background:#eef4ff; color:#2557c7; }
-  .badge.date{ background:#f6f2ff; color:#5b46c9; }
-  .reward{
-    margin:9px 0 0; font-size:12.5px; color:#6b7280; line-height:1.5;
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
-  }
-  details{ margin-top:9px; border-top:1px solid #f0f2f6; padding-top:8px; }
-  details summary{
-    font-size:12.5px; font-weight:700; color:#545b66; cursor:pointer;
-    list-style:none; display:flex; align-items:center; gap:4px;
-  }
-  details summary::-webkit-details-marker{ display:none; }
-  details summary::after{ content:"▾"; font-size:10px; color:#9aa1ad; }
-  details[open] summary::after{ content:"▴"; }
-  .steps{ margin:8px 0 0; padding-left:17px; font-size:12.5px; color:#4b5563; line-height:1.6; }
-  .steps li{ margin:2px 0; }
-  .elig{ margin:8px 0 0; font-size:12px; color:#8a909b; line-height:1.5; }
+  .top{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .org{ min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12.5px; font-weight:700; color:var(--sub); }
+  .dday{ flex:0 0 auto; padding:3px 8px; border-radius:7px; background:var(--soft); color:var(--body); font-size:11.5px; font-weight:800; }
+  .dday.today{ background:var(--red); color:#fff; }
+  .dday.soon{ background:var(--orange); color:#fff; }
+  .prize{ margin:6px 0 0; font-size:20px; line-height:1.3; font-weight:800; letter-spacing:-.6px; overflow-wrap:anywhere; }
+  .title{ margin:2px 0 0; font-size:13px; color:var(--body); }
+  .meta{ display:flex; flex-wrap:wrap; gap:3px 9px; margin:7px 0 0; font-size:11.5px; font-weight:700; color:var(--sub); }
+  .elig{ margin:3px 0 0; font-size:11.5px; color:var(--sub); }
+  details.how{ margin-top:5px; font-size:12px; }
+  details.how summary{ cursor:pointer; color:var(--sub); font-weight:700; list-style:none; }
+  details.how summary::-webkit-details-marker{ display:none; }
+  details.how summary::after{ content:" ▾"; }
+  details.how[open] summary::after{ content:" ▴"; }
+  details.how ol{ margin:6px 0 0; padding-left:17px; color:var(--body); line-height:1.6; }
+  .cta{ margin-top:auto; padding-top:10px; }
   .go{
-    display:flex; align-items:center; justify-content:center; gap:5px;
-    margin-top:11px; min-height:42px; border-radius:11px;
-    background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff;
-    font-size:14px; font-weight:800; letter-spacing:-.2px;
+    display:flex; align-items:center; justify-content:center; min-height:44px; border-radius:12px;
+    background:var(--point); color:#fff; font-size:15px; font-weight:800; letter-spacing:-.2px;
+    box-shadow:0 4px 12px rgba(49,130,246,.28); transition:transform .1s ease, background .1s ease;
   }
-  .go:active{ filter:brightness(.96); }
-  .empty{
-    background:#fff; border:1px dashed var(--line); border-radius:var(--radius);
-    padding:28px 16px; text-align:center; color:var(--sub); font-size:13.5px;
-  }
-  .empty .big{ display:block; font-size:26px; margin-bottom:8px; }
-  .more{
-    width:100%; margin:14px 0 0; min-height:46px; border-radius:12px;
-    border:1px solid var(--line); background:#fff; color:#333a45;
-    font-size:14px; font-weight:800; cursor:pointer;
-  }
+  .go:hover{ background:var(--point-press); }
+  .go:active{ transform:scale(.98); background:var(--point-press); }
+  .empty{ grid-column:1/-1; padding:28px 16px; border-radius:18px; background:#fff; text-align:center; font-size:13.5px; color:var(--sub); }
+  .more{ width:100%; min-height:44px; margin:12px 0 0; border:0; border-radius:12px; background:#fff; color:var(--body); font-weight:800; cursor:pointer; }
   .more[hidden]{ display:none; }
 
-  /* ---------- footer ---------- */
-  footer{ margin:22px 0 0; padding:18px 0 calc(26px + var(--safe-b)); border-top:1px solid var(--line); }
-  .follow{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:14px; }
-  .follow .t{ font-size:14px; font-weight:800; margin:0 0 3px; }
-  .follow .d{ margin:0 0 11px; font-size:12.5px; color:var(--sub); }
-  .fbtns{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .fbtn{
-    display:flex; align-items:center; justify-content:center; gap:5px;
-    min-height:42px; border-radius:11px; font-size:13px; font-weight:800;
-    border:1px solid var(--line); background:#fbfbfd;
+  /* ---------- 하단 ---------- */
+  footer{ max-width:680px; margin:18px auto 0; padding:0 14px calc(26px + var(--safe-b)); }
+  .box{ margin:0 0 10px; padding:14px; border-radius:18px; background:#fff; }
+  .box h2{ margin:0 0 3px; font-size:14.5px; letter-spacing:-.3px; }
+  .box p{ margin:0 0 10px; font-size:12px; color:var(--sub); }
+  .box p.small{ margin:9px 0 0; }
+  .igrid{ display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .igrid a{ display:flex; align-items:center; justify-content:center; min-height:40px; border-radius:11px; background:var(--soft); font-size:13px; font-weight:800; }
+  .igrid a:active{ transform:scale(.98); }
+  details.box summary{ cursor:pointer; font-size:14px; font-weight:800; list-style:none; display:flex; justify-content:space-between; }
+  details.box summary::-webkit-details-marker{ display:none; }
+  details.box summary::after{ content:"▾"; color:var(--sub); }
+  details.box[open] summary::after{ content:"▴"; }
+  details.box[open] summary{ margin-bottom:8px; }
+  pre{
+    margin:0; padding:12px; max-height:190px; overflow:auto; border-radius:12px; background:var(--soft);
+    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:12px; line-height:1.6;
+    white-space:pre-wrap; word-break:break-all;
   }
-  .fbtn.ig{ background:linear-gradient(135deg,#f9ce34,#ee2a7b 55%,#6228d7); color:#fff; border:0; }
-  .fbtn.th{ background:#111; color:#fff; border:0; }
-  .note{ margin:14px 2px 0; font-size:11.5px; color:#98a0ac; line-height:1.6; }
-  .note b{ color:#6b7280; }
+  .copy{ width:100%; min-height:42px; margin-top:9px; border:0; border-radius:11px; background:#e8f2ff; color:var(--point-press); font-size:13.5px; font-weight:800; cursor:pointer; }
+  .copy.done{ background:#e7f8ee; color:#127a45; }
+  .fbtns{ display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-top:9px; }
+  .fbtns a{ display:flex; align-items:center; justify-content:center; min-height:40px; border-radius:11px; color:#fff; font-size:13px; font-weight:800; }
+  .fbtns a.ig{ background:linear-gradient(135deg,#f9ce34,#ee2a7b 55%,#6228d7); }
+  .fbtns a.th{ background:#111; }
+  .note{ margin:12px 2px 0; font-size:11.5px; line-height:1.6; color:var(--sub); }
 
   .toast{
-    position:fixed; left:50%; bottom:calc(24px + var(--safe-b)); transform:translate(-50%, 14px);
-    background:#16181d; color:#fff; font-size:13px; font-weight:700;
-    padding:11px 16px; border-radius:999px; opacity:0; pointer-events:none;
-    transition:opacity .18s ease, transform .18s ease; z-index:60; max-width:88vw; text-align:center;
+    position:fixed; left:50%; bottom:calc(24px + var(--safe-b)); transform:translate(-50%,14px); z-index:60;
+    max-width:88vw; padding:11px 16px; border-radius:999px; background:var(--ink); color:#fff;
+    font-size:13px; font-weight:700; text-align:center; opacity:0; pointer-events:none;
+    transition:opacity .18s ease, transform .18s ease;
   }
   .toast.show{ opacity:1; transform:translate(-50%,0); }
   @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
@@ -250,72 +142,31 @@
 </head>
 <body>
 
-<header class="hero">
+<header>
   <div class="wrap">
-    <span class="brand">🍯 꿀팁드림</span>
-    <h1>돈 안 쓰고 받는 경품,<br><span class="em">공식 이벤트만</span> 모았어요</h1>
-    <p class="hook">참여비 0원, 당첨 확률은 그대로. 공공기관·지자체·브랜드 공식 채널에서 직접 확인한 무료응모만 매일 모아요.<br>
-    마감일 지난 이벤트는 빼고, 지금 바로 참여할 수 있는 것만 보여드려요.</p>
-    <p class="lead"><b id="updatedAt">불러오는 중…</b> 기준</p>
-    <div class="stats">
-      <div class="stat"><div class="n" id="statLive">–</div><div class="k">응모 가능</div></div>
-      <div class="stat hot"><div class="n" id="statToday">–</div><div class="k">오늘 마감</div></div>
-      <div class="stat"><div class="n" id="statWeek">–</div><div class="k">이번 주 마감</div></div>
-    </div>
-
-    <div class="cta">
-      <a class="cta-kakao" href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">
-        <span class="ico">🔥</span>
-        <span class="txt">마감 임박 알림은 카톡 핫딜방에서 받아요<small>카카오톡 오픈채팅</small></span>
-        <span class="arrow">→</span>
-      </a>
-      <a class="cta-pickle" href="https://pickle.com/i/RPZBTQPJNRW9" target="_blank" rel="noopener sponsored">
-        <span class="ico">🤖</span>
-        <span class="txt">친구 초대하고 함께 응모해요<small>피클 초대 · 추천 링크(양측 혜택)</small></span>
-        <span class="arrow">→</span>
-      </a>
-      <a class="cta-follow" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">
-        <span class="ico">🧵</span>
-        <span class="txt">팔로우하고 매일 새 경품 소식 받아요<small>스레드 @minamjadreamer</small></span>
-        <span class="arrow">→</span>
-      </a>
-    </div>
-
-    <section class="invite" aria-label="AI 비서 초대 링크">
-      <h2>🎟️ AI 비서 초대 링크</h2>
-      <p>※ 추천 링크로 가입 시 양측에 추가 이용권/토큰 혜택이 제공됩니다.</p>
-      <div class="igrid">
-        <a href="https://pickle.com/i/RPZBTQPJNRW9" target="_blank" rel="noopener sponsored">피클 (Pickle)</a>
-        <a href="https://link.vooy.com/invite?invite_code=VY-KN2Q-9EL4&amp;fallback_desktop=https%3A%2F%2Fapp.vooy.com%2Finvite%2FVY-KN2Q-9EL4" target="_blank" rel="noopener sponsored">부이 (Vooy)</a>
-        <a href="https://keyringapp.ai/invite?i=V4DHHS4F&amp;share_id=1efe12a4-849b-43e7-91df-4f7c1aaf398d&amp;share_channel=copy" target="_blank" rel="noopener sponsored">키링 (Keyring)</a>
-        <a href="https://muse.ai/join" target="_blank" rel="noopener sponsored">뮤즈 (Muse)</a>
-      </div>
-      <p class="small">뮤즈는 가입 후 48시간 이내에 설정에서 초대 코드 <b>D0RPSV</b>를 입력하면 양측에 10억 토큰이 지급됩니다. 혜택 조건은 각 서비스 안내를 따르며 바뀔 수 있어요.</p>
-    </section>
-
-    <div class="guide">
-      <h2>🤖 AI 비서한테 이렇게 시켜 보세요</h2>
-      <p>아래 문장을 붙여넣으면 마감 임박 이벤트를 골라 정리해 줍니다. 응모는 직접 해 주세요. 일부 이벤트는 AI·자동 응모를 당첨에서 제외합니다.</p>
-      <pre id="promptBox">불러오는 중…</pre>
-      <button class="copy" id="copyBtn" type="button">📋 문장 복사하기</button>
-    </div>
+    <h1>돈 안 쓰고 받는 경품, 공식 이벤트만 모았어요</h1>
+    <p class="summary">참여비 0원 · 응모 가능 <b id="statLive">–</b>건 · 오늘 마감 <b class="red" id="statToday">–</b>건</p>
+    <nav class="chips" aria-label="바로가기">
+      <a class="chip kakao" href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방</a>
+      <a class="chip pickle" href="https://pickle.com/i/RPZBTQPJNRW9" target="_blank" rel="noopener sponsored">🤖 피클 초대 <small>추천링크</small></a>
+      <a class="chip threads" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">🧵 팔로우</a>
+    </nav>
   </div>
 </header>
 
-<div class="filterbar">
-  <div class="tabs" id="tabs" role="group" aria-label="이벤트 필터">
-    <button class="tab" type="button" data-filter="all" aria-pressed="true">전체 <span class="c" data-count="all"></span></button>
-    <button class="tab" type="button" data-filter="today" aria-pressed="false">오늘 마감 🔥 <span class="c" data-count="today"></span></button>
-    <button class="tab" type="button" data-filter="instagram" aria-pressed="false">인스타 댓글 💬 <span class="c" data-count="instagram"></span></button>
-    <button class="tab" type="button" data-filter="form" aria-pressed="false">설문·웹폼 📝 <span class="c" data-count="form"></span></button>
-    <button class="tab" type="button" data-filter="instant" aria-pressed="false">100%·선착순 🎁 <span class="c" data-count="instant"></span></button>
-  </div>
-  <div class="searchrow">
-    <div class="search" id="searchWrap">
-      <span aria-hidden="true">🔍</span>
-      <input id="q" type="search" inputmode="search" autocomplete="off"
-             placeholder="주최·경품으로 검색 (예: 배민, 커피, 상품권)">
-      <button class="x" id="qClear" type="button" aria-label="검색어 지우기">✕</button>
+<div class="filterbar" id="filterbar">
+  <div class="wrap">
+    <div class="filterrow">
+      <div class="tabs" id="tabs" role="group" aria-label="이벤트 필터">
+        <button class="tab" type="button" data-filter="all" aria-pressed="true">전체<span class="c" data-count="all"></span></button>
+        <button class="tab" type="button" data-filter="today" aria-pressed="false">오늘 마감<span class="c" data-count="today"></span></button>
+        <button class="tab" type="button" data-filter="instagram" aria-pressed="false">인스타<span class="c" data-count="instagram"></span></button>
+        <button class="tab" type="button" data-filter="form" aria-pressed="false">설문<span class="c" data-count="form"></span></button>
+      </div>
+      <button class="find" id="findBtn" type="button" aria-label="검색" aria-expanded="false">🔍</button>
+    </div>
+    <div class="searchrow">
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="주최·경품 검색 (예: 배민, 커피)">
     </div>
   </div>
 </div>
@@ -324,7 +175,7 @@
   <div class="wrap">
     <div class="countline">
       <span id="resultLine">불러오는 중…</span>
-      <span id="sortLine">마감 임박순</span>
+      <span>마감 임박순 · <span id="updatedAt">–</span> 갱신</span>
     </div>
     <div class="list" id="list"></div>
     <button class="more" id="moreBtn" type="button" hidden>더 보기</button>
@@ -332,21 +183,38 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="follow">
-      <p class="t">매일 새벽, 새 응모가 올라옵니다</p>
-      <p class="d">@minamjadreamer 를 팔로우하면 오늘의 무료응모를 놓치지 않아요.</p>
-      <div class="fbtns">
-        <a class="fbtn ig" href="https://www.instagram.com/minamjadreamer" target="_blank" rel="noopener">📸 인스타 팔로우</a>
-        <a class="fbtn th" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">🧵 스레드 팔로우</a>
-      </div>
+  <section class="box" aria-label="AI 비서 초대 링크">
+    <h2>🎟️ AI 비서 초대 링크</h2>
+    <p>※ 추천 링크로 가입 시 양측에 추가 이용권/토큰 혜택이 제공됩니다.</p>
+    <div class="igrid">
+      <a href="https://pickle.com/i/RPZBTQPJNRW9" target="_blank" rel="noopener sponsored">피클 (Pickle)</a>
+      <a href="https://link.vooy.com/invite?invite_code=VY-KN2Q-9EL4&amp;fallback_desktop=https%3A%2F%2Fapp.vooy.com%2Finvite%2FVY-KN2Q-9EL4" target="_blank" rel="noopener sponsored">부이 (Vooy)</a>
+      <a href="https://keyringapp.ai/invite?i=V4DHHS4F&amp;share_id=1efe12a4-849b-43e7-91df-4f7c1aaf398d&amp;share_channel=copy" target="_blank" rel="noopener sponsored">키링 (Keyring)</a>
+      <a href="https://muse.ai/join" target="_blank" rel="noopener sponsored">뮤즈 (Muse)</a>
     </div>
-    <p class="note">
-      <b>안내</b> · 이 페이지는 공식 주최처가 공개한 이벤트를 모아 보여줍니다. 응모 자격·경품·마감일은 주최처 공지가 기준이며,
-      마감이 지난 이벤트는 자동으로 숨겨집니다. 응모 버튼은 각 주최처의 공식 페이지로 연결됩니다.
-      일부 이벤트는 AI 비서·자동 프로그램 응모를 당첨에서 제외하니 참여 전에 공지를 확인하세요.
-    </p>
+    <p class="small">뮤즈는 가입 후 48시간 이내에 설정에서 초대 코드 <b>D0RPSV</b>를 입력하면 양측에 10억 토큰이 지급됩니다. 혜택 조건은 각 서비스 안내를 따르며 바뀔 수 있어요.</p>
+  </section>
+
+  <details class="box">
+    <summary>🤖 AI 비서에게 시킬 문장 복사</summary>
+    <p>마감 임박 이벤트를 골라 정리해 달라고 시키는 문장이에요. 응모는 직접 해 주세요. 일부 이벤트는 AI·자동 응모를 당첨에서 제외합니다.</p>
+    <pre id="promptBox"></pre>
+    <button class="copy" id="copyBtn" type="button">📋 문장 복사하기</button>
+  </details>
+
+  <div class="box">
+    <h2>@minamjadreamer 팔로우하고 새 경품 소식 받기</h2>
+    <div class="fbtns">
+      <a class="ig" href="https://www.instagram.com/minamjadreamer" target="_blank" rel="noopener">📸 인스타 팔로우</a>
+      <a class="th" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">🧵 스레드 팔로우</a>
+    </div>
   </div>
+
+  <p class="note">
+    참여비 0원, 당첨 확률은 그대로. 공공기관·지자체·브랜드 공식 채널의 무료응모를 매일 모아요.<br>
+    응모 자격·경품·마감일은 주최처 공지가 기준이며, 마감이 지난 이벤트는 자동으로 숨겨집니다.
+    일부 이벤트는 AI 비서·자동 프로그램 응모를 당첨에서 제외하니 참여 전에 공지를 확인하세요.
+  </p>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -358,179 +226,124 @@
   var DATA_URL = "data/deals.json";
   var PAGE_SIZE = 40;
   var KST = "Asia/Seoul";
+  var state = { live: [], filter: "all", q: "", shown: 0 };
 
-  var state = { all: [], live: [], filter: "all", q: "", shown: 0 };
-
+  function $(id) { return document.getElementById(id); }
   var el = {
-    list: document.getElementById("list"),
-    more: document.getElementById("moreBtn"),
-    tabs: document.getElementById("tabs"),
-    q: document.getElementById("q"),
-    qWrap: document.getElementById("searchWrap"),
-    qClear: document.getElementById("qClear"),
-    resultLine: document.getElementById("resultLine"),
-    updatedAt: document.getElementById("updatedAt"),
-    statLive: document.getElementById("statLive"),
-    statToday: document.getElementById("statToday"),
-    statWeek: document.getElementById("statWeek"),
-    prompt: document.getElementById("promptBox"),
-    copy: document.getElementById("copyBtn"),
-    toast: document.getElementById("toast")
+    list: $("list"), more: $("moreBtn"), tabs: $("tabs"), bar: $("filterbar"), q: $("q"), find: $("findBtn"),
+    resultLine: $("resultLine"), updatedAt: $("updatedAt"), statLive: $("statLive"), statToday: $("statToday"),
+    prompt: $("promptBox"), copy: $("copyBtn"), toast: $("toast")
   };
 
-  /* ---------- 날짜 유틸 (모두 한국시간 기준) ---------- */
-  var fmtDate = new Intl.DateTimeFormat("en-CA", {
-    timeZone: KST, year: "numeric", month: "2-digit", day: "2-digit"
-  });
-  function kstDay(ms) { return fmtDate.format(new Date(ms)); }          // YYYY-MM-DD
-  function dayMs(str) { return Date.parse(str + "T00:00:00+09:00"); }
-  function todayDay() { return kstDay(Date.now()); }
-  function diffDays(a, b) { return Math.round((dayMs(a) - dayMs(b)) / 86400000); }
-
-  function ddayInfo(deal) {
-    var today = todayDay();
-    var d = diffDays(deal.deadline, today);
-    if (d < 0) return { text: "마감", cls: "" };
-    if (d === 0) return { text: "오늘 마감", cls: "today" };
-    if (d === 1) return { text: "내일 마감", cls: "soon" };
-    if (d <= 3) return { text: "D-" + d, cls: "soon" };
-    return { text: "D-" + d, cls: "" };
+  /* ---------- 날짜 (한국시간 기준) ---------- */
+  var fmtDate = new Intl.DateTimeFormat("en-CA", { timeZone: KST, year: "numeric", month: "2-digit", day: "2-digit" });
+  function todayDay() { return fmtDate.format(new Date()); }
+  function dayMs(s) { return Date.parse(s + "T00:00:00+09:00"); }
+  function daysLeft(deal) { return Math.round((dayMs(deal.deadline) - dayMs(todayDay())) / 86400000); }
+  function isLive(deal) { return Date.parse(deal.ends_at) > Date.now() && /^https?:\/\//i.test(deal.url || ""); }
+  function dday(deal) {
+    var d = daysLeft(deal);
+    if (d <= 0) return { text: "오늘 마감 🔥", cls: "today" };
+    return { text: "D-" + d, cls: d <= 3 ? "soon" : "" };
   }
 
-  function isLive(deal) {
-    return Date.parse(deal.ends_at) > Date.now() && /^https?:\/\//i.test(deal.url || "");
-  }
-
-  function shortDate(str) {
-    var p = str.split("-");
-    return Number(p[1]) + "월 " + Number(p[2]) + "일";
+  /* ---------- 경품을 크게: "활동 · 경품(N명)" 을 나눔 ---------- */
+  var PRIZE = /(\d[\d,]*\s*원|[천만]\s*원|쿠폰|상품권|기프티콘|예매권|교환권|금액권|아메리카노|케이크|치킨|다이어리|달력|네이버페이|경품)/;
+  var ACTIVITY = /(조사|설문|이벤트|퀴즈|투표|댓글|맞이|캠페인)$/;
+  function splitBenefit(text) {
+    var parts = String(text || "").split(/\s+·\s+/);
+    var title = [], prize = [];
+    parts.forEach(function (p) {
+      if (prize.length || (PRIZE.test(p) && !ACTIVITY.test(p))) prize.push(p); else title.push(p);
+    });
+    if (!prize.length) { prize = title; title = []; }
+    var main = prize.join(" · "), count = "";
+    var counts = main.match(/\(\d[\d,]*명\)/g);
+    if (counts && counts.length === 1) {
+      count = counts[0].slice(1, -1);
+      main = main.replace(counts[0], "").replace(/\s{2,}/g, " ").trim();
+    }
+    return { prize: main || "경품 이벤트", title: title.join(" · "), count: count };
   }
 
   /* ---------- 렌더 ---------- */
   function esc(s) {
-    return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
-  function cardHTML(deal, i) {
-    var dd = ddayInfo(deal);
-    var initial = (deal.organizer || "?").trim().charAt(0);
-    var reward = deal.reward_detail || "";
+  function cardHTML(deal) {
+    var d = dday(deal), b = splitBenefit(deal.benefit), md = deal.deadline.split("-");
     var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
-    var elig = deal.eligibility ? "<p class=\"elig\">" + esc(deal.eligibility) + "</p>" : "";
-    var detail = "";
-    if (steps || elig) {
-      detail = "<details><summary>참여 방법 보기</summary>" +
-        (steps ? "<ol class=\"steps\">" + steps + "</ol>" : "") + elig + "</details>";
-    }
-    return "<article class=\"card\">" +
-      "<div class=\"ctop\">" +
-        "<span class=\"avatar\" aria-hidden=\"true\">" + esc(initial) + "</span>" +
-        "<span class=\"org\">" + esc(deal.organizer) + "</span>" +
-        "<span class=\"dday " + dd.cls + "\">" + dd.text + "</span>" +
-      "</div>" +
-      "<h3 class=\"benefit\">" + esc(deal.benefit || "경품 이벤트") + "</h3>" +
-      "<div class=\"metalist\">" +
-        "<span class=\"badge entry\">" + esc(deal.entry_icon || "🎁") + " " + esc(deal.entry_label) + "</span>" +
-        "<span class=\"badge date\">📅 " + esc(shortDate(deal.deadline)) + " 마감</span>" +
-      "</div>" +
-      (reward ? "<p class=\"reward\">" + esc(reward) + "</p>" : "") +
-      detail +
-      "<a class=\"go\" href=\"" + esc(deal.url) + "\" target=\"_blank\" rel=\"noopener\">응모하러 가기 →</a>" +
-    "</article>";
+    return '<article class="card">' +
+      '<div class="top"><span class="org">' + esc(deal.organizer) + '</span><span class="dday ' + d.cls + '">' + d.text + '</span></div>' +
+      '<h3 class="prize">' + esc(b.prize) + '</h3>' +
+      (b.title ? '<p class="title">' + esc(b.title) + '</p>' : '') +
+      '<div class="meta"><span>' + esc(deal.entry_icon || "🎁") + " " + esc(deal.entry_label) + '</span>' +
+        '<span>~' + Number(md[1]) + "/" + Number(md[2]) + '</span>' +
+        (b.count ? '<span>👥 ' + esc(b.count) + '</span>' : '') + '</div>' +
+      (deal.eligibility ? '<p class="elig">' + esc(deal.eligibility) + '</p>' : '') +
+      (steps ? '<details class="how"><summary>참여 방법</summary><ol>' + steps + '</ol></details>' : '') +
+      '<div class="cta"><a class="go" href="' + esc(deal.url) + '" target="_blank" rel="noopener">응모하러 가기 →</a></div>' +
+      '</article>';
   }
 
-  function matches(deal) {
-    if (state.filter === "today") {
-      if (diffDays(deal.deadline, todayDay()) !== 0) return false;
-    } else if (state.filter === "all") {
-      // 전체
-    } else {
-      if ((deal.tags || []).indexOf(state.filter) === -1) return false;
-    }
-    if (state.q) {
-      var hay = [deal.organizer, deal.benefit, deal.reward_detail, deal.eligibility,
-        (deal.steps || []).join(" "), deal.entry_label].join(" ").toLowerCase();
-      var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-      for (var i = 0; i < terms.length; i++) {
-        if (hay.indexOf(terms[i]) === -1) return false;
-      }
-    }
-    return true;
+  function matchesFilter(deal, key) {
+    if (key === "all") return true;
+    if (key === "today") return daysLeft(deal) === 0;
+    return (deal.tags || []).indexOf(key) !== -1;
   }
 
-  function filtered() {
-    return state.live.filter(matches);
+  function matchesQuery(deal) {
+    if (!state.q) return true;
+    var hay = [deal.organizer, deal.benefit, deal.eligibility, deal.entry_label].join(" ").toLowerCase();
+    return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
   }
 
   function render(reset) {
-    var items = filtered();
+    var items = state.live.filter(function (d) { return matchesFilter(d, state.filter) && matchesQuery(d); });
     if (reset) { state.shown = 0; el.list.innerHTML = ""; }
-    var start = state.shown;
-    var end = Math.min(start + (reset ? PAGE_SIZE : PAGE_SIZE), items.length);
-    var html = "";
-    for (var i = start; i < end; i++) html += cardHTML(items[i], i);
-    if (html) el.list.insertAdjacentHTML("beforeend", html);
+    var end = Math.min(state.shown + PAGE_SIZE, items.length);
+    el.list.insertAdjacentHTML("beforeend", items.slice(state.shown, end).map(cardHTML).join(""));
     state.shown = end;
-
-    if (!items.length) {
-      el.list.innerHTML = "<div class=\"empty\"><span class=\"big\">🫧</span>" +
-        "조건에 맞는 이벤트가 없습니다.<br>검색어를 줄이거나 다른 탭을 눌러 보세요.</div>";
-    }
+    if (!items.length) el.list.innerHTML = '<div class="empty">조건에 맞는 이벤트가 없습니다.<br>다른 탭이나 검색어를 써 보세요.</div>';
     el.more.hidden = end >= items.length;
-    el.resultLine.innerHTML = "<b>" + items.length + "</b>건" +
-      (items.length > end ? " · " + end + "건 표시" : "");
-    document.querySelectorAll("[data-count]").forEach(function (n) {
+    el.resultLine.innerHTML = "<b>" + items.length + "</b>건";
+    el.tabs.querySelectorAll("[data-count]").forEach(function (n) {
       var key = n.getAttribute("data-count");
-      var c = key === "all" ? state.live.length
-        : key === "today" ? state.live.filter(function (d) { return diffDays(d.deadline, todayDay()) === 0; }).length
-        : state.live.filter(function (d) { return (d.tags || []).indexOf(key) !== -1; }).length;
-      n.textContent = c;
+      n.textContent = state.live.filter(function (d) { return matchesFilter(d, key); }).length;
     });
   }
 
-  /* ---------- 이벤트 ---------- */
-  function setFilter(f) {
-    state.filter = f;
-    el.tabs.querySelectorAll(".tab").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === f));
-    });
-    render(true);
-    window.scrollTo({ top: document.querySelector(".filterbar").offsetTop - 0, behavior: "smooth" });
-  }
-
+  /* ---------- 조작 ---------- */
   el.tabs.addEventListener("click", function (e) {
     var b = e.target.closest(".tab");
-    if (b) setFilter(b.getAttribute("data-filter"));
+    if (!b) return;
+    state.filter = b.getAttribute("data-filter");
+    el.tabs.querySelectorAll(".tab").forEach(function (t) { t.setAttribute("aria-pressed", String(t === b)); });
+    render(true);
+    if (window.scrollY > el.bar.offsetTop) window.scrollTo({ top: el.bar.offsetTop, behavior: "smooth" });
   });
 
-  var qTimer = null;
-  el.q.addEventListener("input", function () {
-    state.q = el.q.value.trim();
-    el.qWrap.classList.toggle("has", !!state.q);
-    clearTimeout(qTimer);
-    qTimer = setTimeout(function () { render(true); }, 120);
+  el.find.addEventListener("click", function () {
+    var open = el.bar.classList.toggle("searching");
+    el.find.setAttribute("aria-expanded", String(open));
+    if (open) { el.q.focus(); return; }
+    el.q.value = ""; state.q = ""; render(true);
   });
-  el.qClear.addEventListener("click", function () {
-    el.q.value = ""; state.q = ""; el.qWrap.classList.remove("has"); el.q.focus(); render(true);
-  });
+  el.q.addEventListener("input", function () { state.q = el.q.value.trim(); render(true); });
 
   el.more.addEventListener("click", function () { render(false); });
-
-  /* 남은 카드 자동 이어붙임 */
   if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
+    new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting && !el.more.hidden) render(false); });
-    }, { rootMargin: "300px 0px" });
-    io.observe(el.more);
+    }, { rootMargin: "300px 0px" }).observe(el.more);
   }
 
   /* ---------- 복사 ---------- */
   function buildPrompt() {
-    var url = location.origin + location.pathname;
     return [
-      "무료응모 모아둔 페이지야: " + url,
+      "무료응모 모아둔 페이지야: " + location.origin + location.pathname,
       "1) 이 페이지에서 오늘·내일 마감인 이벤트부터 5개만 골라서 주최·경품·마감일·응모 링크로 정리해 줘.",
       "2) 각 이벤트 공지에서 참여 조건(로그인·팔로우·AI 응모 제한 여부)을 확인해 알려 줘.",
       "3) 내가 직접 응모할 수 있게 순서대로 안내해 줘."
@@ -540,82 +353,48 @@
   function toast(msg) {
     el.toast.textContent = msg;
     el.toast.classList.add("show");
-    clearTimeout(toast._t);
-    toast._t = setTimeout(function () { el.toast.classList.remove("show"); }, 1800);
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(function () { el.toast.classList.remove("show"); }, 1800);
   }
 
-  function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () {
-        el.copy.classList.add("done");
-        el.copy.textContent = "✅ 복사됐어요 · AI 비서에 붙여넣기";
-        toast("복사 완료! AI 비서에게 붙여넣어 보세요");
-        setTimeout(function () {
-          el.copy.classList.remove("done");
-          el.copy.textContent = "📋 문장 복사하기";
-        }, 2400);
-      }).catch(function () { legacyCopy(text); });
-    } else { legacyCopy(text); }
+  function copied() {
+    el.copy.classList.add("done");
+    el.copy.textContent = "✅ 복사됐어요 · AI 비서에 붙여넣기";
+    toast("복사 완료!");
+    setTimeout(function () { el.copy.classList.remove("done"); el.copy.textContent = "📋 문장 복사하기"; }, 2400);
   }
 
   function legacyCopy(text) {
     var ta = document.createElement("textarea");
-    ta.value = text; ta.setAttribute("readonly", "");
-    ta.style.position = "fixed"; ta.style.top = "-9999px";
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.top = "-9999px";
     document.body.appendChild(ta); ta.select();
-    try {
-      document.execCommand("copy");
-      el.copy.textContent = "✅ 복사됐어요 · AI 비서에 붙여넣기";
-      toast("복사 완료! AI 비서에게 붙여넣어 보세요");
-    } catch (e) {
-      toast("길게 눌러 직접 복사해 주세요");
-    }
+    try { document.execCommand("copy"); copied(); } catch (e) { toast("길게 눌러 직접 복사해 주세요"); }
     document.body.removeChild(ta);
   }
 
-  el.copy.addEventListener("click", function () { copyText(el.prompt.textContent); });
+  el.copy.addEventListener("click", function () {
+    var text = el.prompt.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(copied).catch(function () { legacyCopy(text); });
+    } else { legacyCopy(text); }
+  });
+  el.prompt.textContent = buildPrompt();
 
-  /* ---------- 로드 ---------- */
-  function fmtUpdated(iso) {
-    var d = new Date(iso);
-    if (isNaN(d)) return "오늘";
-    var f = new Intl.DateTimeFormat("ko-KR", {
-      timeZone: KST, month: "long", day: "numeric", hour: "2-digit", minute: "2-digit", hour12: false
-    }).format(d);
-    return f;
-  }
-
+  /* ---------- 불러오기 ---------- */
   fetch(DATA_URL, { cache: "no-cache" })
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (data) {
-      state.all = (data.deals || []).slice().sort(function (a, b) {
-        return Date.parse(a.ends_at) - Date.parse(b.ends_at);
-      });
-      state.live = state.all.filter(isLive);
-      el.updatedAt.textContent = fmtUpdated(data.updated_at);
-      el.prompt.textContent = buildPrompt();
-
-      var today = todayDay();
-      el.statLive.textContent = state.live.length.toLocaleString();
-      el.statToday.textContent = state.live.filter(function (d) {
-        return diffDays(d.deadline, today) === 0;
-      }).length;
-      el.statWeek.textContent = state.live.filter(function (d) {
-        var n = diffDays(d.deadline, today);
-        return n >= 0 && n <= 7;
-      }).length;
-
+      state.live = (data.deals || []).filter(isLive).sort(function (a, b) { return Date.parse(a.ends_at) - Date.parse(b.ends_at); });
+      var at = new Date(data.updated_at);
+      el.updatedAt.textContent = isNaN(at) ? "오늘"
+        : new Intl.DateTimeFormat("ko-KR", { timeZone: KST, month: "long", day: "numeric" }).format(at);
+      el.statLive.textContent = state.live.length;
+      el.statToday.textContent = state.live.filter(function (d) { return daysLeft(d) === 0; }).length;
       render(true);
     })
     .catch(function (err) {
-      el.updatedAt.textContent = "업데이트 정보 없음";
-      el.prompt.textContent = buildPrompt();
       el.resultLine.textContent = "";
-      el.list.innerHTML = "<div class=\"empty\"><span class=\"big\">😥</span>" +
-        "목록을 불러오지 못했습니다.<br>잠시 후 새로고침해 주세요.</div>";
+      el.list.innerHTML = '<div class="empty">목록을 불러오지 못했습니다.<br>잠시 후 새로고침해 주세요.</div>';
       console.error(err);
     });
 })();
