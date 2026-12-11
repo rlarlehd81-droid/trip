@@ -100,7 +100,7 @@
 </header>
 
 <div class="stickybar">
-  <p class="disclosure"><span class="wrap" style="display:block">이 페이지의 쿠팡 파트너스 및 제휴 링크를 통한 구매 시 일정액의 수수료를 제공받습니다.</span></p>
+  <p class="disclosure"><span class="wrap" style="display:block">이 페이지의 쿠팡 파트너스 및 제휴 링크를 통한 구매 시 일정액의 수수료를 제공받습니다. 이 포스팅은 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다.</span></p>
   <div class="wrap">
     <div class="tabs" id="tabs" role="group" aria-label="쇼핑몰 필터"></div>
   </div>
@@ -132,7 +132,7 @@
   }
 
   // 등록 24시간이 지난 상품은 목록 파일에 남아 있어도 화면에 보이지 않습니다
-  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && /^https:\/\//i.test(d.url || ""); }
+  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && /^(https:\/\/|http:\/\/app\.ac\/)/i.test(d.url || ""); }
 
   function timeLeft(d) {
     var min = Math.max(1, Math.floor((Date.parse(d.expires_at) - Date.now()) / 60000));

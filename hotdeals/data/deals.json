@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-11T17:01:40+09:00",
- "total": 6,
+ "updated_at": "2026-12-11T18:14:00+09:00",
+ "total": 18,
  "deals": [
+  {
+   "id": "639e3536a6",
+   "shop": "11번가",
+   "title": "삼다수 무라벨 2L 12개",
+   "image": "",
+   "price": "9,080원",
+   "note": "병당 756원 꼴 무라벨 생수 쟁여템",
+   "url": "http://app.ac/1EwDoAS83",
+   "registered": "2026-12-11T16:38:00+09:00",
+   "expires_at": "2026-12-12T16:38:00+09:00"
+  },
+  {
+   "id": "a47ba8303e",
+   "shop": "토스",
+   "title": "믈레코비타 3.5% 멸균우유 1L 12개",
+   "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
+   "price": "15,696원",
+   "note": "1L당 1,308원 가성비 멸균우유 (6개 6,745원 옵션)",
+   "url": "https://toss.shopping/_m/NAj3plj5",
+   "registered": "2026-12-11T16:38:00+09:00",
+   "expires_at": "2026-12-12T16:38:00+09:00"
+  },
+  {
+   "id": "e4e33eacc6",
+   "shop": "G마켓",
+   "title": "트윅스 + 스니커즈 초코 간식 1.24kg 세트",
+   "image": "",
+   "price": "17,010원",
+   "note": "소비기한 임박(12.27~1.5) 대용량 초코 간식",
+   "url": "http://app.ac/T3Cn03J03",
+   "registered": "2026-12-11T16:38:00+09:00",
+   "expires_at": "2026-12-12T16:38:00+09:00"
+  },
   {
    "id": "27ac5bad7f",
    "shop": "네이버",
@@ -15,10 +48,32 @@
    "expires_at": "2026-12-12T15:36:00+09:00"
   },
   {
+   "id": "573c02db8d",
+   "shop": "11번가",
+   "title": "(임박) 피코크 한우 백프로 설렁탕 500g x 3팩",
+   "image": "",
+   "price": "10,910원",
+   "note": "팩당 3,630원대 (티멤버십+카카오페이)",
+   "url": "http://app.ac/t3Cn0jJ33",
+   "registered": "2026-12-11T15:36:00+09:00",
+   "expires_at": "2026-12-12T15:36:00+09:00"
+  },
+  {
+   "id": "f5e04c49da",
+   "shop": "G마켓",
+   "title": "농협안심한우 1++ 꽃등심 800g (400g+400g)",
+   "image": "",
+   "price": "71,900원",
+   "note": "1++ 등급 100g당 약 8,988원 (소분 2팩)",
+   "url": "http://app.ac/0jp27Ea73",
+   "registered": "2026-12-11T15:36:00+09:00",
+   "expires_at": "2026-12-12T15:36:00+09:00"
+  },
+  {
    "id": "db64660314",
    "shop": "쿠팡",
    "title": "농심 누룽지팝 142g 4개",
-   "image": "",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/21155190212412-fad7daf8-a077-4053-b26e-43fa7f5c9b96.jpg",
    "price": "8,760원",
    "note": "고소하고 바삭한 누룽지 스낵 4봉지 구성",
    "url": "https://link.coupang.com/a/jnLQOfQpWK",
@@ -29,7 +84,7 @@
    "id": "a9f5e914dc",
    "shop": "쿠팡",
    "title": "로지텍 MX 마스터 3S 무선마우스",
-   "image": "",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/2e52/f9ca5f6cf03ec74a473b02ae12bdd4fe4fb9b1ac44e0de0bbeafea0288f3.jpg",
    "price": "93,840원",
    "note": "무소음 클릭·멀티페어링 대표 사무용 마우스",
    "url": "https://link.coupang.com/a/jnLSmc4Vyu",
@@ -40,7 +95,7 @@
    "id": "c84ffe6668",
    "shop": "쿠팡",
    "title": "홍영의 붉은대게 백간장 500ml 1개",
-   "image": "",
+   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/13779973240795-2b82dcf3-28c0-4029-850b-62fc12f35a34.jpg",
    "price": "6,520원",
    "note": "국·찌개·나물 감칠맛 올리는 붉은대게 백간장",
    "url": "https://link.coupang.com/a/jnLUgXYj6q",
@@ -51,7 +106,7 @@
    "id": "058767ac38",
    "shop": "쿠팡",
    "title": "에브리봇 쓰리스핀 슬림 물걸레 로봇청소기",
-   "image": "",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/04/17/10/7/967675a5-697d-4a32-bfab-66b500643382.jpg",
    "price": "380,800원",
    "note": "3개 회전 물걸레로 꼼꼼한 바닥 청소",
    "url": "https://link.coupang.com/a/jnLVId1MGG",
@@ -62,12 +117,89 @@
    "id": "bf86f287c8",
    "shop": "쿠팡",
    "title": "위칙 소독 섬유유연제 리필 1.7L 2개",
-   "image": "",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/eeab/6796cda120ecb8f9648f8d09552d01d0c01d9739486b78edfd490171c83d.jpg",
    "price": "10,880원",
    "note": "",
    "url": "https://link.coupang.com/a/joayAor697",
    "registered": "2026-12-11T14:26:00+09:00",
    "expires_at": "2026-12-12T14:26:00+09:00"
+  },
+  {
+   "id": "8785301515",
+   "shop": "11번가",
+   "title": "삼립호빵 발효미종 4입 2봉",
+   "image": "",
+   "price": "10,900원",
+   "note": "무료배송 겨울 인기 간식 총 8입",
+   "url": "http://app.ac/CAVRYt503",
+   "registered": "2026-12-11T14:26:00+09:00",
+   "expires_at": "2026-12-12T14:26:00+09:00"
+  },
+  {
+   "id": "290df18b87",
+   "shop": "토스",
+   "title": "오리온 오징어땅콩 98g 16개",
+   "image": "https://shopping.toss.im/live/temp/2026-07-03/b64c2d03-336f-4e7f-8714-a23e13302017.jpeg",
+   "price": "10,090원",
+   "note": "무료배송 인기 간식 16봉 대용량",
+   "url": "https://toss.shopping/_m/DFkN0l5y",
+   "registered": "2026-12-11T11:37:00+09:00",
+   "expires_at": "2026-12-12T11:37:00+09:00"
+  },
+  {
+   "id": "8cde39136d",
+   "shop": "G마켓",
+   "title": "삼성 블루스카이 3100 공기청정기",
+   "image": "",
+   "price": "179,390원",
+   "note": "스마일캐시 적립 인기 공기청정기",
+   "url": "http://app.ac/HtnkUbM03",
+   "registered": "2026-12-11T11:37:00+09:00",
+   "expires_at": "2026-12-12T11:37:00+09:00"
+  },
+  {
+   "id": "4526c73532",
+   "shop": "G마켓",
+   "title": "두바이 쫀득 쿠키 45g 10개입",
+   "image": "",
+   "price": "19,690원",
+   "note": "유행하는 두바이 쫀득 쿠키 10개입 특가",
+   "url": "http://app.ac/ZqD9Ub243",
+   "registered": "2026-12-11T10:37:00+09:00",
+   "expires_at": "2026-12-12T10:37:00+09:00"
+  },
+  {
+   "id": "494fceb708",
+   "shop": "토스",
+   "title": "목우촌 주부9단 프랑크 소시지 500g 3개",
+   "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
+   "price": "8,600원",
+   "note": "가성비 좋은 대용량 프랑크 소시지",
+   "url": "https://toss.shopping/_m/TG30Kl64",
+   "registered": "2026-12-11T10:37:00+09:00",
+   "expires_at": "2026-12-12T10:37:00+09:00"
+  },
+  {
+   "id": "c5cdff9e23",
+   "shop": "토스",
+   "title": "아이리버 3in1 맥세이프 무선 충전기 ITC-MF100",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NDY4NTg3/QUpQbHdkTFpKcjR6Qm5rbjdHaEd1MmZTVXg3VzZkTFE0YmE1SUo0bi9rTUo.png",
+   "price": "16,590원",
+   "note": "아이폰·워치·에어팟 동시 충전",
+   "url": "https://toss.shopping/_m/1WFdLX2j",
+   "registered": "2026-12-11T10:37:00+09:00",
+   "expires_at": "2026-12-12T10:37:00+09:00"
+  },
+  {
+   "id": "89569818a0",
+   "shop": "토스",
+   "title": "깨끗한나라 순수 프리미엄 명가 3겹 30m 30롤",
+   "image": "https://shopping.toss.im/live/taca/ai/ODk0ZGQ2/Y0w1OHJvdEIwems4VkEvRzhSbXRHVXp2ZU9hempvZWJmREZKYWJ0RTk5UT0.png",
+   "price": "7,980원",
+   "note": "무료배송 가성비 두루마리 휴지",
+   "url": "https://toss.shopping/_m/hiAuM6iz",
+   "registered": "2026-12-11T09:28:00+09:00",
+   "expires_at": "2026-12-12T09:28:00+09:00"
   }
  ]
 }
