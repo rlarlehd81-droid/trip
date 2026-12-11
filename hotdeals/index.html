@@ -70,6 +70,10 @@
   .name{ margin:6px 0 0; font-size:15.5px; line-height:1.4; font-weight:700; overflow-wrap:anywhere; }
   .price{ margin:4px 0 0; font-size:23px; line-height:1.2; font-weight:800; letter-spacing:-.6px; color:var(--red); }
   .note{ margin:4px 0 0; font-size:12.5px; color:var(--body); }
+  /* 평소 120,000원 → 93,840원 (22%↓) */
+  .was{ margin:4px 0 0; font-size:12.5px; color:var(--sub); }
+  .was + .price{ margin-top:0; }
+  .off{ font-size:15px; letter-spacing:-.2px; white-space:nowrap; }
   .cta{ margin-top:auto; padding-top:10px; }
   .go{ display:flex; align-items:center; justify-content:center; min-height:44px; border-radius:12px; background:var(--point); color:#fff; font-size:15px; font-weight:800; letter-spacing:-.2px; box-shadow:0 4px 12px rgba(49,130,246,.28); }
   .go:hover{ background:var(--point-press); }
@@ -146,7 +150,8 @@
     return '<article class="card">' + photo +
       '<div class="top"><span class="shop">' + esc(d.shop) + '</span><span class="left ' + left.cls + '">' + left.text + '</span></div>' +
       '<h2 class="name">' + esc(d.title) + '</h2>' +
-      (d.price ? '<p class="price">' + esc(d.price) + '</p>' : '') +
+      (d.was && d.off ? '<p class="was">평소 <s>' + esc(d.was) + '</s> →</p>' : '') +
+      (d.price ? '<p class="price">' + esc(d.price) + (d.was && d.off ? ' <span class="off">(' + esc(d.off) + '%↓)</span>' : '') + '</p>' : '') +
       (d.note ? '<p class="note">' + esc(d.note) + '</p>' : '') +
       (d.noaff ? '<p class="noaff">제휴 없음 · 정보성 노출</p>' : '') +
       '<div class="cta"><a class="go" ' + link + '>구매하러 가기 →</a></div>' +
