@@ -96,8 +96,9 @@
   .row{ display:flex; gap:10px; margin-top:6px; }
   .info{ flex:1; min-width:0; }
   .info .prize{ margin-top:0; }
-  .thumb{ flex:0 0 84px; width:84px; height:84px; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:14px; background:var(--soft); font-size:38px; }
+  .thumb{ flex:0 0 96px; width:96px; height:96px; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:14px; background:var(--soft); font-size:38px; }
   .thumb img{ display:block; width:100%; height:100%; object-fit:contain; }
+  .thumb img.tall{ object-fit:cover; object-position:top; }   /* 세로 포스터는 제목 쪽을 채워서 */
   .meta{ display:flex; flex-wrap:wrap; gap:3px 9px; margin:7px 0 0; font-size:11.5px; font-weight:700; color:var(--sub); }
   .elig{ margin:3px 0 0; font-size:11.5px; color:var(--sub); }
   .conds{ display:flex; flex-wrap:wrap; gap:4px; margin:7px 0 0; padding:0; list-style:none; }
@@ -391,6 +392,11 @@
       n.textContent = state.live.filter(function (d) { return matchesFilter(d, key); }).length;
     });
   }
+
+  el.list.addEventListener("load", function (e) {
+    var img = e.target;
+    if (img.tagName === "IMG" && img.naturalHeight > img.naturalWidth * 1.15) img.classList.add("tall");
+  }, true);
 
   // 사진이 안 열리면 아이콘으로 바꿉니다
   el.list.addEventListener("error", function (e) {

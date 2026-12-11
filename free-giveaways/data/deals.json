@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:49:14+09:00",
+ "updated_at": "2026-12-11T16:59:31+09:00",
  "total": 27,
  "deals": [
   {
@@ -80,7 +80,8 @@
    "url": "https://ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://www.ltikorea.or.kr/upload/editor/images/000006/20261201205120256_JIWHNXU6.jpg"
   },
   {
    "id": "event-20261211-005",
@@ -255,7 +256,8 @@
    ],
    "eligibility": "",
    "url": "https://sople.me/event/354992",
-   "tags": []
+   "tags": [],
+   "image": "https://api.sople.me/image/34860"
   },
   {
    "id": "event-20261211-014",
@@ -316,8 +318,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
    "tags": [
     "form"
-   ],
-   "image": "https://lh5.googleusercontent.com/hFHJSRnlSRGhsXG7WIbh_4CQfwzA31OpTTIr4dfZeSlm9NaflpqAa7ATKzINiHSuBuZskAc2BJiSKas=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-017",
@@ -355,8 +356,7 @@
    "url": "https://forms.gle/PnEG989TZzKUqKRo6",
    "tags": [
     "form"
-   ],
-   "image": "https://lh3.googleusercontent.com/Hg3dLPAhZKBxa4bKN4oJjcvmKO1hGZa27TT--UHNfULlPh_KKLpK19BvRpbWHqusKz0Bj90r6Q1uo6Y=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-019",
@@ -376,8 +376,7 @@
    "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
    "tags": [
     "form"
-   ],
-   "image": "https://lh6.googleusercontent.com/TtomqNgLcn6YLJWRK2rpj5Ac8PejD1Y3HiyR7pp7zQUEeCuC6KX5IGmEimwoNPu36OPIHzP4JxO-bes=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-020",
@@ -397,8 +396,7 @@
    "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
    "tags": [
     "form"
-   ],
-   "image": "https://lh3.googleusercontent.com/I5olk2m6NtqsqIOObHCaJmSC-Ok4PXnI6Wcn1I4o6Ek0UaC_Y0vSHNQA9x7re9I0zawt1k1aF2z0k4M=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-021",
@@ -418,8 +416,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
    "tags": [
     "form"
-   ],
-   "image": "https://lh3.googleusercontent.com/TfyJYqh4uMaNluRFLtdx2JXKPg2mBniN4QCv0jY6eCmSFC8rcNJ89z76BU4C2Kv03DQcZ8sIAaokmlA=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-022",
@@ -439,7 +436,8 @@
    "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
    "id": "event-20261211-023",
@@ -459,8 +457,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
    "tags": [
     "form"
-   ],
-   "image": "https://lh6.googleusercontent.com/kTOOB5kJPe992LPdZ6c-OegNPMyl7qbP8s3l3BNhWjQjfyjYI5tqzz4zxFeLKpXoH3r1-pjFbAa9sJk=w1200-h630-p"
+   ]
   },
   {
    "id": "event-20261211-024",
@@ -517,7 +514,8 @@
    ],
    "eligibility": "1인 1회 · 휴대전화 번호 입력 필요",
    "url": "https://nhpay-action.kr/",
-   "tags": []
+   "tags": [],
+   "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
    "id": "event-20261211-027",
