@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘 핫딜 | 꿀팁드림</title>
+<meta name="description" content="등록 24시간 동안만 보여드리는 오늘의 특가 모음.">
+<meta property="og:title" content="🔥 오늘 핫딜 | 꿀팁드림">
+<meta property="og:description" content="24시간 지나면 사라지는 오늘의 특가. 구매 시 수수료를 제공받습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rlarlehd81-droid.github.io/trip/hotdeals/">
+<meta property="og:image" content="https://rlarlehd81-droid.github.io/trip/hotdeals/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root{
+    --ink:#191f28; --body:#4e5968; --sub:#8b95a1; --line:#e5e8eb; --soft:#f2f4f6;
+    --point:#3182f6; --point-press:#1b64da; --red:#f04452;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+  }
+  html, body { margin:0; padding:0; }
+  body{
+    background:var(--soft); color:var(--ink);
+    font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+      "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
+    -webkit-text-size-adjust:100%; line-height:1.4; word-break:keep-all;
+  }
+  a { color:inherit; text-decoration:none; }
+  button { font-family:inherit; }
+  .wrap{ max-width:1040px; margin:0 auto; padding:0 14px; }
+
+  header{ background:#fff; padding:14px 0 12px; }
+  h1{ margin:0; font-size:20px; line-height:1.3; letter-spacing:-.6px; font-weight:800; }
+  .summary{ margin:5px 0 0; font-size:13px; color:var(--body); }
+  .summary b{ color:var(--point); font-weight:800; }
+  .chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+  .chip{ display:inline-flex; align-items:center; gap:4px; min-height:34px; padding:0 11px; border-radius:999px; font-size:12.5px; font-weight:800; white-space:nowrap; }
+  .chip:active{ transform:scale(.97); }
+  .chip.free{ background:var(--soft); }
+  .chip.baemin{ background:#e0f7f4; color:#08756e; }
+  .chip.kakao{ background:#fee500; color:#191600; }
+  .chip.threads{ background:var(--ink); color:#fff; }
+
+  /* 대가성 문구와 필터는 화면 위에 고정됩니다 */
+  .stickybar{ position:sticky; top:0; z-index:30; background:#fff; border-bottom:1px solid var(--line); }
+  .disclosure{ margin:0; padding:8px 0; background:#fff7e0; color:#6b4a00; font-size:12px; font-weight:700; line-height:1.45; }
+  .tabs{ display:flex; gap:6px; padding-top:8px; padding-bottom:9px; overflow-x:auto; scrollbar-width:none; }
+  .tabs::-webkit-scrollbar{ display:none; }
+  .tab{ flex:0 0 auto; min-height:34px; padding:0 11px; border:0; border-radius:999px; background:var(--soft); color:var(--body); font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap; }
+  .tab .c{ margin-left:3px; font-size:11px; opacity:.6; }
+  .tab[aria-pressed="true"]{ background:var(--ink); color:#fff; }
+
+  main{ padding:10px 0 4px; }
+  .list{ display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+  @media (min-width:640px){ .list{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (min-width:960px){ .list{ grid-template-columns:repeat(3, minmax(0,1fr)); } }
+  .card{ display:flex; flex-direction:column; min-width:0; overflow:hidden; background:#fff; border-radius:18px; padding:14px; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+  /* 상품 사진: 원본을 자르거나 바꾸지 않고 통째로 보여 줍니다 */
+  .photo{ display:block; flex:0 0 auto; min-height:0; overflow:hidden; aspect-ratio:4/3; margin:-14px -14px 12px; background:#fff; border-bottom:1px solid var(--line); }
+  .photo img{ display:block; width:100%; height:100%; object-fit:contain; }
+  .top{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .shop{ font-size:12.5px; font-weight:700; color:var(--sub); }
+  .left{ flex:0 0 auto; padding:3px 8px; border-radius:7px; background:var(--soft); color:var(--body); font-size:11.5px; font-weight:800; }
+  .left.hot{ background:var(--red); color:#fff; }
+  .noaff{ align-self:flex-start; margin:6px 0 0; padding:3px 8px; border-radius:7px; background:var(--soft); color:var(--body); font-size:11.5px; font-weight:800; }
+  .name{ margin:6px 0 0; font-size:15.5px; line-height:1.4; font-weight:700; overflow-wrap:anywhere; }
+  .price{ margin:4px 0 0; font-size:23px; line-height:1.2; font-weight:800; letter-spacing:-.6px; color:var(--red); }
+  .note{ margin:4px 0 0; font-size:12.5px; color:var(--body); }
+  .cta{ margin-top:auto; padding-top:10px; }
+  .go{ display:flex; align-items:center; justify-content:center; min-height:44px; border-radius:12px; background:var(--point); color:#fff; font-size:15px; font-weight:800; letter-spacing:-.2px; box-shadow:0 4px 12px rgba(49,130,246,.28); }
+  .go:hover{ background:var(--point-press); }
+  .go:active{ transform:scale(.98); background:var(--point-press); }
+  .empty{ grid-column:1/-1; padding:28px 16px; border-radius:18px; background:#fff; text-align:center; font-size:13.5px; color:var(--sub); }
+  .empty a{ display:inline-flex; align-items:center; justify-content:center; min-height:42px; margin-top:12px; padding:0 18px; border-radius:11px; background:#fee500; color:#191600; font-weight:800; }
+
+  footer{ max-width:680px; margin:16px auto 0; padding:0 14px calc(26px + var(--safe-b)); font-size:11.5px; line-height:1.6; color:var(--sub); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>🔥 오늘의 핫딜, 24시간만 보여드려요</h1>
+    <p class="summary">지금 <b id="statLive">–</b>건 · 등록 24시간이 지나면 자동으로 사라져요</p>
+    <nav class="chips" aria-label="바로가기">
+      <a class="chip free" href="https://rlarlehd81-droid.github.io/trip/free-giveaways/">🎁 무료응모</a>
+      <a class="chip baemin" href="https://rlarlehd81-droid.github.io/trip/baemin/">🛵 배민추천</a>
+      <a class="chip kakao" href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방</a>
+      <a class="chip threads" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">🧵 팔로우</a>
+    </nav>
+  </div>
+</header>
+
+<div class="stickybar">
+  <p class="disclosure"><span class="wrap" style="display:block">이 페이지의 쿠팡 파트너스 및 제휴 링크를 통한 구매 시 일정액의 수수료를 제공받습니다.</span></p>
+  <div class="wrap">
+    <div class="tabs" id="tabs" role="group" aria-label="쇼핑몰 필터"></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="list" id="list"><div class="empty">불러오는 중…</div></div>
+  </div>
+</main>
+
+<footer>가격·재고·할인 조건은 바뀔 수 있어요. 결제하기 전에 판매 페이지에서 꼭 확인해 주세요.</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var all = [];
+  var shop = "";
+  var list = document.getElementById("list");
+  var tabs = document.getElementById("tabs");
+  var stat = document.getElementById("statLive");
+  var broken = {};    // 불러오지 못한 사진
+  var lastHtml = "";
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  // 등록 24시간이 지난 상품은 목록 파일에 남아 있어도 화면에 보이지 않습니다
+  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && /^https:\/\//i.test(d.url || ""); }
+
+  function timeLeft(d) {
+    var min = Math.max(1, Math.floor((Date.parse(d.expires_at) - Date.now()) / 60000));
+    if (min < 60) return { text: min + "분 남음 🔥", cls: "hot" };
+    var hours = Math.floor(min / 60);
+    return hours <= 3 ? { text: hours + "시간 남음 🔥", cls: "hot" } : { text: hours + "시간 남음", cls: "" };
+  }
+
+  function card(d) {
+    var left = timeLeft(d);
+    var link = 'href="' + esc(d.url) + '" target="_blank" rel="noopener ' + (d.noaff ? '' : 'sponsored ') + 'nofollow"';
+    var photo = /^https:\/\//i.test(d.image || "") && !broken[d.image]
+      ? '<a class="photo" ' + link + ' tabindex="-1"><img src="' + esc(d.image) + '" alt="' + esc(d.title) + '" loading="lazy"></a>'
+      : '';
+    return '<article class="card">' + photo +
+      '<div class="top"><span class="shop">' + esc(d.shop) + '</span><span class="left ' + left.cls + '">' + left.text + '</span></div>' +
+      '<h2 class="name">' + esc(d.title) + '</h2>' +
+      (d.price ? '<p class="price">' + esc(d.price) + '</p>' : '') +
+      (d.note ? '<p class="note">' + esc(d.note) + '</p>' : '') +
+      (d.noaff ? '<p class="noaff">제휴 없음 · 정보성 노출</p>' : '') +
+      '<div class="cta"><a class="go" ' + link + '>구매하러 가기 →</a></div>' +
+      '</article>';
+  }
+
+  function render() {
+    var live = all.filter(isLive);
+    var shops = [];
+    live.forEach(function (d) { if (shops.indexOf(d.shop) === -1) shops.push(d.shop); });
+    if (shops.indexOf(shop) === -1) shop = "";
+    stat.textContent = live.length;
+    tabs.innerHTML = [""].concat(shops).map(function (s) {
+      var n = s ? live.filter(function (d) { return d.shop === s; }).length : live.length;
+      return '<button class="tab" type="button" data-shop="' + esc(s) + '" aria-pressed="' + (s === shop) + '">' +
+        esc(s || "전체") + '<span class="c">' + n + '</span></button>';
+    }).join("");
+    var shown = live.filter(function (d) { return !shop || d.shop === shop; });
+    var html = shown.length ? shown.map(card).join("") :
+      '<div class="empty">지금 올라온 핫딜이 없어요.<br>새 특가는 카톡 핫딜방에서 알려드릴게요.<br>' +
+      '<a href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방 들어가기</a></div>';
+    if (html !== lastHtml) list.innerHTML = lastHtml = html;     // 바뀐 게 없으면 사진을 다시 그리지 않습니다
+  }
+
+  // 사진이 안 열리면 칸째로 숨깁니다
+  list.addEventListener("error", function (e) {
+    if (e.target.tagName !== "IMG") return;
+    broken[e.target.getAttribute("src")] = true;
+    e.target.parentNode.remove();
+  }, true);
+
+  tabs.addEventListener("click", function (e) {
+    var b = e.target.closest(".tab");
+    if (!b) return;
+    shop = b.getAttribute("data-shop");
+    render();
+  });
+
+  fetch("data/deals.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      all = data.deals || [];
+      render();
+      setInterval(render, 60000);
+    })
+    .catch(function (err) {
+      list.innerHTML = '<div class="empty">목록을 불러오지 못했습니다.<br>잠시 후 새로고침해 주세요.</div>';
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>

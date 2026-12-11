@@ -1,0 +1,73 @@
+{
+ "updated_at": "2026-12-11T16:00:21+09:00",
+ "total": 6,
+ "deals": [
+  {
+   "id": "27ac5bad7f",
+   "shop": "네이버",
+   "title": "덴마크 테이크 얼라이브 주스 아사이베리/망고 200ml 24+24개",
+   "image": "",
+   "price": "8,900원",
+   "note": "개당 185원 임박특가 (26.12.28~27.01.01)",
+   "url": "https://brand.naver.com/denmark/products/13941847978",
+   "noaff": true,
+   "registered": "2026-12-11T15:36:00+09:00",
+   "expires_at": "2026-12-12T15:36:00+09:00"
+  },
+  {
+   "id": "db64660314",
+   "shop": "쿠팡",
+   "title": "농심 누룽지팝 142g 4개",
+   "image": "",
+   "price": "8,760원",
+   "note": "고소하고 바삭한 누룽지 스낵 4봉지 구성",
+   "url": "https://link.coupang.com/a/jnLQOfQpWK",
+   "registered": "2026-12-11T14:45:01+09:00",
+   "expires_at": "2026-12-12T14:45:01+09:00"
+  },
+  {
+   "id": "a9f5e914dc",
+   "shop": "쿠팡",
+   "title": "로지텍 MX 마스터 3S 무선마우스",
+   "image": "",
+   "price": "93,840원",
+   "note": "무소음 클릭·멀티페어링 대표 사무용 마우스",
+   "url": "https://link.coupang.com/a/jnLSmc4Vyu",
+   "registered": "2026-12-11T14:45:01+09:00",
+   "expires_at": "2026-12-12T14:45:01+09:00"
+  },
+  {
+   "id": "c84ffe6668",
+   "shop": "쿠팡",
+   "title": "홍영의 붉은대게 백간장 500ml 1개",
+   "image": "",
+   "price": "6,520원",
+   "note": "국·찌개·나물 감칠맛 올리는 붉은대게 백간장",
+   "url": "https://link.coupang.com/a/jnLUgXYj6q",
+   "registered": "2026-12-11T14:45:01+09:00",
+   "expires_at": "2026-12-12T14:45:01+09:00"
+  },
+  {
+   "id": "058767ac38",
+   "shop": "쿠팡",
+   "title": "에브리봇 쓰리스핀 슬림 물걸레 로봇청소기",
+   "image": "",
+   "price": "특가",
+   "note": "3개 회전 물걸레로 꼼꼼한 바닥 청소",
+   "url": "https://link.coupang.com/a/jnLVId1MGG",
+   "registered": "2026-12-11T14:45:01+09:00",
+   "expires_at": "2026-12-12T14:45:01+09:00"
+  },
+  {
+   "id": "bf86f287c8",
+   "shop": "쿠팡",
+   "title": "위칙 소독 섬유유연제 리필 1.7L 2개",
+   "image": "",
+   "price": "10,880원",
+   "note": "",
+   "url": "https://link.coupang.com/a/joayAor697",
+   "registered": "2026-12-11T14:26:00+09:00",
+   "expires_at": "2026-12-12T14:26:00+09:00"
+  }
+ ]
+}
