@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:45:34+09:00",
+ "updated_at": "2026-12-11T21:05:02+09:00",
  "total": 24,
  "deals": [
   {
@@ -10,6 +10,7 @@
    "price": "2,840원",
    "note": "와우 무료배송",
    "url": "https://link.coupang.com/a/joxwWSUFno",
+   "cond": "와우 무료배송",
    "registered": "2026-12-11T20:38:00+09:00",
    "expires_at": "2026-12-12T20:38:00+09:00"
   },
@@ -21,6 +22,7 @@
    "price": "29,910원",
    "note": "무료배송",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2191515947",
+   "cond": "무료배송",
    "registered": "2026-12-11T20:38:00+09:00",
    "expires_at": "2026-12-12T20:38:00+09:00"
   },
@@ -32,6 +34,7 @@
    "price": "9,020원",
    "note": "와우 무료배송",
    "url": "https://link.coupang.com/a/jotcKSSI4i",
+   "cond": "와우 무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
   },
@@ -43,6 +46,7 @@
    "price": "14,610원",
    "note": "무료배송",
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9685274755",
+   "cond": "무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
   },
@@ -54,6 +58,7 @@
    "price": "16,650원",
    "note": "무료배송",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4680528955",
+   "cond": "무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
   },
@@ -65,6 +70,7 @@
    "price": "25,800원",
    "note": "무료배송·깜짝쿠폰 적용가",
    "url": "https://toss.shopping/_m/nYd9KDJx",
+   "cond": "무료배송·깜짝쿠폰 적용가",
    "registered": "2026-12-11T18:38:00+09:00",
    "expires_at": "2026-12-12T18:38:00+09:00"
   },
@@ -76,6 +82,7 @@
    "price": "20,770원",
    "note": "무료배송",
    "url": "http://app.ac/DAVRmZ503",
+   "cond": "무료배송",
    "registered": "2026-12-11T18:38:00+09:00",
    "expires_at": "2026-12-12T18:38:00+09:00"
   },
@@ -87,6 +94,7 @@
    "price": "8,300원",
    "note": "무료배송",
    "url": "https://link.coupang.com/a/jokHuN2YOi",
+   "cond": "무료배송",
    "registered": "2026-12-11T17:38:00+09:00",
    "expires_at": "2026-12-12T17:38:00+09:00"
   },
@@ -98,6 +106,7 @@
    "price": "33,440원",
    "note": "무료배송",
    "url": "http://app.ac/xqD9dB233",
+   "cond": "무료배송",
    "registered": "2026-12-11T17:38:00+09:00",
    "expires_at": "2026-12-12T17:38:00+09:00"
   },
@@ -109,6 +118,7 @@
    "price": "9,080원",
    "note": "병당 756원 꼴 무라벨 생수 쟁여템",
    "url": "http://app.ac/1EwDoAS83",
+   "cond": "티멤버십",
    "registered": "2026-12-11T16:38:00+09:00",
    "expires_at": "2026-12-12T16:38:00+09:00"
   },
@@ -220,6 +230,7 @@
    "price": "179,390원",
    "note": "스마일캐시 적립 인기 공기청정기",
    "url": "http://app.ac/HtnkUbM03",
+   "cond": "체감 16.4만원대",
    "registered": "2026-12-11T11:37:00+09:00",
    "expires_at": "2026-12-12T11:37:00+09:00"
   },
