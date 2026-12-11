@@ -177,7 +177,7 @@
       (d.price ? '<p class="price">' + esc(d.price) + (d.was && d.off ? ' <span class="off">(' + esc(d.off) + '%↓)</span>' : '') + '</p>' : '') +
       (d.note ? '<p class="note">' + esc(d.note) + '</p>' : '') +
       (d.noaff ? '<p class="noaff">제휴 없음 · 정보성 노출</p>' : '') +
-      '<div class="cta"><a class="go" ' + link + '>구매하러 가기 →</a></div>' +
+      '<div class="cta"><a class="go" ' + link + '>' + (d.noaff ? '원글 보기 →' : '구매하러 가기 →') + '</a></div>' +
       '</article>';
   }
 

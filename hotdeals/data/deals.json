@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-12T07:46:05+09:00",
- "total": 33,
+ "updated_at": "2026-12-12T08:10:50+09:00",
+ "total": 35,
  "deals": [
+  {
+   "id": "e8b1fe11bf",
+   "shop": "알리익스프레스",
+   "title": "레노버 헤드폰 TWS 무선 블루투스 6.0 HiFi 사운드 ENC 통화 소음 감소 이어폰 게임용 스포츠 헤드셋",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S73519dc7d02f4ba3913d256783589c3bh.jpg",
+   "price": "10,250원",
+   "note": "",
+   "url": "https://s.click.aliexpress.com/e/_c4k3Rh3b",
+   "registered": "2026-12-12T08:08:40+09:00",
+   "expires_at": "2026-12-13T08:08:40+09:00"
+  },
+  {
+   "id": "48226f0bfa",
+   "shop": "알리익스프레스",
+   "title": "Baseus LED 클립 테이블 램프 무선 책상 램프 USB 충전식 독서 등",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5bca21d4dd048c49b4b6bef1dbb2a342.jpg",
+   "price": "11,495원",
+   "note": "",
+   "url": "https://s.click.aliexpress.com/e/_c3UwbZSp",
+   "registered": "2026-12-12T08:08:39+09:00",
+   "expires_at": "2026-12-13T08:08:39+09:00"
+  },
   {
    "id": "f89f0d17d6",
    "shop": "쿠팡",
