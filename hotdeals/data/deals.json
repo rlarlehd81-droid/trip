@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T07:45:02+09:00",
- "total": 32,
+ "updated_at": "2026-12-12T07:46:05+09:00",
+ "total": 33,
  "deals": [
+  {
+   "id": "f89f0d17d6",
+   "shop": "쿠팡",
+   "title": "씨게이트 하드디스크 HDD 3.5인치 바라쿠다 500GB",
+   "image": "",
+   "price": "135,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jpjd9nVMVo",
+   "registered": "2026-12-12T07:45:03+09:00",
+   "expires_at": "2026-12-13T07:45:03+09:00"
+  },
   {
    "id": "e960c006fa",
    "shop": "쿠팡",
@@ -20,7 +31,7 @@
    "image": "https://gdimg.gmarket.co.kr/2320960728/still/600",
    "price": "10,680원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2320960728",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2320960728",
    "registered": "2026-12-12T01:35:17+09:00",
    "expires_at": "2026-12-13T01:35:17+09:00"
   },
@@ -64,7 +75,7 @@
    "image": "https://gdimg.gmarket.co.kr/4644875819/still/600",
    "price": "55,070원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4644875819",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4644875819",
    "registered": "2026-12-11T22:41:53+09:00",
    "expires_at": "2026-12-12T22:41:53+09:00"
   },
@@ -75,7 +86,7 @@
    "image": "https://gdimg.gmarket.co.kr/4884444742/still/600",
    "price": "13,710원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4884444742",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4884444742",
    "registered": "2026-12-11T22:41:44+09:00",
    "expires_at": "2026-12-12T22:41:44+09:00"
   },
@@ -86,7 +97,7 @@
    "image": "https://gdimg.gmarket.co.kr/4823233229/still/600",
    "price": "13,790원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4823233229",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4823233229",
    "registered": "2026-12-11T22:41:40+09:00",
    "expires_at": "2026-12-12T22:41:40+09:00"
   },
@@ -109,7 +120,7 @@
    "image": "https://gdimg.gmarket.co.kr/2191515947/still/600",
    "price": "29,910원",
    "note": "무료배송",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2191515947",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2191515947",
    "cond": "무료배송",
    "registered": "2026-12-11T20:38:00+09:00",
    "expires_at": "2026-12-12T20:38:00+09:00"
@@ -133,7 +144,7 @@
    "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9685274755/B.webp",
    "price": "14,610원",
    "note": "무료배송",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9685274755",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9685274755",
    "cond": "무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
@@ -145,7 +156,7 @@
    "image": "https://gdimg.gmarket.co.kr/4680528955/still/600",
    "price": "16,650원",
    "note": "무료배송",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4680528955",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4680528955",
    "cond": "무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
