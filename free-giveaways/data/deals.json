@@ -1,110 +1,9 @@
 {
- "updated_at": "2026-12-11T18:20:28+09:00",
- "total": 27,
+ "updated_at": "2026-12-12T06:00:01+09:00",
+ "total": 22,
  "deals": [
   {
-   "id": "event-20261211-001",
-   "deadline_label": "12월 11일 마감",
-   "ends_at": "2026-12-12T00:00:00+09:00",
-   "organizer": "대한민국 해병대",
-   "benefit": "2027 신년맞이 · 달력+다이어리(70명)",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-11",
-   "steps": [
-    "공식 게시물 열기",
-    "게시물 안내대로 팔로우·좋아요·댓글 참여"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/DgoR4q_oTmR",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261211-002",
-   "deadline_label": "12월 11일 마감",
-   "ends_at": "2026-12-12T00:00:00+09:00",
-   "organizer": "보타닉가든 화성",
-   "benefit": "네이밍 선호도 조사 · 배민 2만원권(50명)",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-11",
-   "steps": [
-    "공식 게시물 열기",
-    "게시물 안내대로 팔로우·좋아요·댓글 참여"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/Dgomap_Egoy",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261211-003",
-   "deadline_label": "12월 11일 마감",
-   "ends_at": "2026-12-12T00:00:00+09:00",
-   "organizer": "지혜학교",
-   "benefit": "응원 댓글 · 투썸 아메리카노+케이크(30명)",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-11",
-   "steps": [
-    "공식 게시물 열기",
-    "게시물 안내대로 팔로우·좋아요·댓글 참여"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/DgoYIVbEvbm",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261211-004",
-   "deadline_label": "12월 11일 마감",
-   "ends_at": "2026-12-12T00:00:00+09:00",
-   "organizer": "한국문학번역원",
-   "benefit": "홈페이지 만족도 조사 · 배달의민족 상품권(50명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-11",
-   "steps": [
-    "공지에서 설문 링크 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "구글 로그인 필요 · 당첨 발표 12월 22일",
-   "url": "https://ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057",
-   "tags": [
-    "form"
-   ],
-   "image": "https://www.ltikorea.or.kr/upload/editor/images/000006/20261201205120256_JIWHNXU6.jpg"
-  },
-  {
-   "id": "event-20261211-005",
-   "deadline_label": "12월 11일 마감",
-   "ends_at": "2026-12-12T00:00:00+09:00",
-   "organizer": "해양수산부 바다온",
-   "benefit": "사용편의성 설문 · 커피 모바일 쿠폰 추첨",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-11",
-   "steps": [
-    "공식 설문 페이지 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "",
-   "url": "https://naver.me/xAf0T4w3",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261211-006",
+   "id": "event-20261212-001",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "JB",
@@ -124,7 +23,7 @@
    ]
   },
   {
-   "id": "event-20261211-007",
+   "id": "event-20261212-002",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국립청주해양과학관",
@@ -144,7 +43,7 @@
    ]
   },
   {
-   "id": "event-20261211-008",
+   "id": "event-20261212-003",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국무총리실",
@@ -164,7 +63,7 @@
    ]
   },
   {
-   "id": "event-20261211-009",
+   "id": "event-20261212-004",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "대구오페라하우스",
@@ -184,7 +83,7 @@
    ]
   },
   {
-   "id": "event-20261211-010",
+   "id": "event-20261212-005",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "재한유엔기념공원",
@@ -204,7 +103,7 @@
    ]
   },
   {
-   "id": "event-20261211-011",
+   "id": "event-20261212-006",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "전남광주통합특별시 북구",
@@ -222,7 +121,7 @@
    "tags": []
   },
   {
-   "id": "event-20261211-012",
+   "id": "event-20261212-007",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "티켓링크",
@@ -241,7 +140,7 @@
    "image": "https://image.toast.com/aaaaab/ticketlink/TKL_8/MO_썸네일(337x167).jpg"
   },
   {
-   "id": "event-20261211-013",
+   "id": "event-20261212-008",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "대한상공회의소 소플",
@@ -260,7 +159,7 @@
    "image": "https://api.sople.me/image/34860"
   },
   {
-   "id": "event-20261211-014",
+   "id": "event-20261212-009",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "한국장애인개발원",
@@ -280,7 +179,7 @@
    ]
   },
   {
-   "id": "event-20261211-015",
+   "id": "event-20261212-010",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "TIME 액티브 ETF",
@@ -301,7 +200,7 @@
    "image": "https://timeetf.co.kr/images/common/timeetf-og.png"
   },
   {
-   "id": "event-20261211-016",
+   "id": "event-20261212-011",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "김포문화재단",
@@ -321,7 +220,7 @@
    ]
   },
   {
-   "id": "event-20261211-017",
+   "id": "event-20261212-012",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "EBS AI이솦",
@@ -339,7 +238,7 @@
    "image": "https://www.ebsai.co.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000197731&fileSn=0&type=imgView"
   },
   {
-   "id": "event-20261211-018",
+   "id": "event-20261212-013",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "대통령직속 농어업·농어촌특별위원회",
@@ -359,7 +258,7 @@
    ]
   },
   {
-   "id": "event-20261211-019",
+   "id": "event-20261212-014",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "지역N문화",
@@ -379,7 +278,7 @@
    ]
   },
   {
-   "id": "event-20261211-020",
+   "id": "event-20261212-015",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "행정안전부 착한가격업소",
@@ -399,7 +298,7 @@
    ]
   },
   {
-   "id": "event-20261211-021",
+   "id": "event-20261212-016",
    "deadline_label": "12월 18일 마감",
    "ends_at": "2026-12-19T00:00:00+09:00",
    "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
@@ -419,7 +318,7 @@
    ]
   },
   {
-   "id": "event-20261211-022",
+   "id": "event-20261212-017",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "성평등가족부",
@@ -440,7 +339,7 @@
    "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
-   "id": "event-20261211-023",
+   "id": "event-20261212-018",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "소곳소곳 김포",
@@ -460,7 +359,7 @@
    ]
   },
   {
-   "id": "event-20261211-024",
+   "id": "event-20261212-019",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -479,7 +378,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261211-025",
+   "id": "event-20261212-020",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -499,7 +398,7 @@
    ]
   },
   {
-   "id": "event-20261211-026",
+   "id": "event-20261212-021",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -518,7 +417,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261211-027",
+   "id": "event-20261212-022",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
