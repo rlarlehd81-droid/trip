@@ -1,0 +1,531 @@
+{
+ "updated_at": "2026-12-11T12:54:49+09:00",
+ "total": 27,
+ "deals": [
+  {
+   "id": "event-20261211-001",
+   "deadline_label": "12월 11일 마감",
+   "ends_at": "2026-12-12T00:00:00+09:00",
+   "organizer": "대한민국 해병대",
+   "benefit": "2027 신년맞이 · 달력+다이어리(70명)",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-11",
+   "steps": [
+    "공식 게시물 열기",
+    "게시물 안내대로 팔로우·좋아요·댓글 참여"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgoR4q_oTmR",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261211-002",
+   "deadline_label": "12월 11일 마감",
+   "ends_at": "2026-12-12T00:00:00+09:00",
+   "organizer": "보타닉가든 화성",
+   "benefit": "네이밍 선호도 조사 · 배민 2만원권(50명)",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-11",
+   "steps": [
+    "공식 게시물 열기",
+    "게시물 안내대로 팔로우·좋아요·댓글 참여"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/Dgomap_Egoy",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261211-003",
+   "deadline_label": "12월 11일 마감",
+   "ends_at": "2026-12-12T00:00:00+09:00",
+   "organizer": "지혜학교",
+   "benefit": "응원 댓글 · 투썸 아메리카노+케이크(30명)",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-11",
+   "steps": [
+    "공식 게시물 열기",
+    "게시물 안내대로 팔로우·좋아요·댓글 참여"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgoYIVbEvbm",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261211-004",
+   "deadline_label": "12월 11일 마감",
+   "ends_at": "2026-12-12T00:00:00+09:00",
+   "organizer": "한국문학번역원",
+   "benefit": "홈페이지 만족도 조사 · 배달의민족 상품권(50명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-11",
+   "steps": [
+    "공지에서 설문 링크 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "구글 로그인 필요 · 당첨 발표 12월 22일",
+   "url": "https://ltikorea.or.kr/kr/board/notice/boardView.do?bbsIdx=16057",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-005",
+   "deadline_label": "12월 11일 마감",
+   "ends_at": "2026-12-12T00:00:00+09:00",
+   "organizer": "해양수산부 바다온",
+   "benefit": "사용편의성 설문 · 커피 모바일 쿠폰 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-11",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://naver.me/xAf0T4w3",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-006",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "JB",
+   "benefit": "소비자중심경영 초성퀴즈 · 치킨(30명)",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 게시물 열기",
+    "게시물 안내대로 팔로우·좋아요·댓글 참여"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgYjMueCsGT",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261211-007",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "국립청주해양과학관",
+   "benefit": "슬로건 선호도 투표 · 모바일 쿠폰(24명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 투표 페이지 열기",
+    "투표 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://naver.me/xhPbhoDM",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-008",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "국무총리실",
+   "benefit": "소통채널 만족도 조사 · 네이버페이 1만원(550명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "연락처 입력",
+   "url": "https://form.naver.com/response/AOMyFsxvyFC",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-009",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "대구오페라하우스",
+   "benefit": "SNS 만족도 조사 · 배민 1만원권·커피 기프티콘(40명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://form.naver.com/response/FJiuGBYjWI0",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-010",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "재한유엔기념공원",
+   "benefit": "헌화 이벤트 · 배스킨라빈스 3만원권(28명)",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 게시물 열기",
+    "게시물 안내대로 팔로우·좋아요·댓글 참여"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgYzf4SI6e4",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261211-011",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "전남광주통합특별시 북구",
+   "benefit": "정책퀴즈 · 5천원 상품권",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-13",
+   "steps": [
+    "퀴즈 페이지 열기",
+    "정답 고르고 제출"
+   ],
+   "eligibility": "이름·휴대폰 번호 입력",
+   "url": "https://bukgu.gwangju.kr/policyQuizForm.es?mid=a10202140100&pq_seq=289",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-012",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "티켓링크",
+   "benefit": "영화 〈어벤져스: 둠스데이〉 예매권",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-13",
+   "steps": [
+    "이벤트 페이지 열기",
+    "댓글 작성"
+   ],
+   "eligibility": "로그인이 필요할 수 있어요",
+   "url": "https://www.ticketlink.co.kr/event/detail/1274",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-013",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "대한상공회의소 소플",
+   "benefit": "우수댓글 이벤트 · 네이버페이",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-14",
+   "steps": [
+    "이벤트 페이지 열기",
+    "댓글 작성"
+   ],
+   "eligibility": "",
+   "url": "https://sople.me/event/354992",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-014",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "한국장애인개발원",
+   "benefit": "인지도 설문 · 배달의민족 1만원권(50명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-14",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://naver.me/FyArQCoP",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-015",
+   "deadline_label": "12월 15일 마감",
+   "ends_at": "2026-12-16T00:00:00+09:00",
+   "organizer": "TIME 액티브 ETF",
+   "benefit": "연금 질문 이벤트 · 투썸플레이스 아메리카노",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-15",
+   "steps": [
+    "이벤트 글에서 질문 이벤트 참여 폼 열기",
+    "연금 투자 질문 남기기"
+   ],
+   "eligibility": "당첨 발표 12월 28일 · 함께 있는 매수 인증 이벤트는 구매가 필요해 별개예요",
+   "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-016",
+   "deadline_label": "12월 15일 마감",
+   "ends_at": "2026-12-16T00:00:00+09:00",
+   "organizer": "김포문화재단",
+   "benefit": "문화G기 만족도 조사 · 커피 쿠폰(40명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-15",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-017",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "EBS AI이솦",
+   "benefit": "퀴즈쇼 CU 5천원권+NFC 키링 100명",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 페이지 열고 안내대로 참여"
+   ],
+   "eligibility": "로그인 필요",
+   "url": "https://ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-018",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "대통령직속 농어업·농어촌특별위원회",
+   "benefit": "SNS 활동 만족도 조사 · 커피 1만원(50명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://forms.gle/PnEG989TZzKUqKRo6",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-019",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "지역N문화",
+   "benefit": "이디야 아메리카노(100명) · 카카오톡 선물 3만원권(10명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "당첨 발표 12월 18일 · 이름·연락처 입력",
+   "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-020",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "행정안전부 착한가격업소",
+   "benefit": "홈페이지 만족도 설문 추첨 경품",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 설문 열기",
+    "약 5분 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-021",
+   "deadline_label": "12월 18일 마감",
+   "ends_at": "2026-12-19T00:00:00+09:00",
+   "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
+   "benefit": "배민 1만원권(5명) · 투썸 5천원권(10명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-18",
+   "steps": [
+    "KOFICE NOW 뉴스레터 구독",
+    "12월호 읽고 퀴즈 정답 제출"
+   ],
+   "eligibility": "뉴스레터 구독자 대상",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-022",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "성평등가족부",
+   "benefit": "누리집 만족도 조사 · 커피·제과상품권 1만원권 상당(300명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "당첨 발표 12월 24일",
+   "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-023",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "소곳소곳 김포",
+   "benefit": "1만원 상당 모바일 교환권(10명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "'소곳소곳 김포' 플랫폼 이용자 대상 · 당첨 발표 12월 22일",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-024",
+   "deadline_label": "12월 27일 마감",
+   "ends_at": "2026-12-28T00:00:00+09:00",
+   "organizer": "교육부 × Daum 공익캠페인",
+   "benefit": "청년 캠페인 참여 추첨 모바일 기프티콘",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-27",
+   "steps": [
+    "캠페인 페이지 열기",
+    "안내에 따라 참여"
+   ],
+   "eligibility": "당첨 발표 12월 31일 · 개인정보 수집 동의 필요",
+   "url": "https://campaign.daum-kg.net/shineyouth/",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-025",
+   "deadline_label": "12월 28일 마감",
+   "ends_at": "2026-12-29T00:00:00+09:00",
+   "organizer": "EBS",
+   "benefit": "시청자 만족도 조사 · 네이버페이 5,000원(400명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-28",
+   "steps": [
+    "공식 설문 페이지 열기",
+    "설문 작성 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261211-026",
+   "deadline_label": "12월 31일 마감",
+   "ends_at": "2027-01-01T00:00:00+09:00",
+   "organizer": "NH농협카드",
+   "benefit": "NH pay 광고 퀴즈 · 1천만원 상당 경품 추첨",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-31",
+   "steps": [
+    "응모하기 누르기",
+    "퀴즈 풀고 연락처 입력"
+   ],
+   "eligibility": "1인 1회 · 휴대전화 번호 입력 필요",
+   "url": "https://nhpay-action.kr/",
+   "tags": []
+  },
+  {
+   "id": "event-20261211-027",
+   "deadline_label": "12월 31일 마감",
+   "ends_at": "2027-01-01T00:00:00+09:00",
+   "organizer": "인천광역시 × Daum 공익캠페인",
+   "benefit": "신세계·이마트 상품권 3만원권(20명) · 메가커피(200명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-31",
+   "steps": [
+    "캠페인 페이지 열기",
+    "응원 메시지 작성하고 서명"
+   ],
+   "eligibility": "당첨 발표 2027년 1월 8일",
+   "url": "https://campaign.daum-kg.net/2028g20incheon/index_new.html",
+   "tags": []
+  }
+ ]
+}
