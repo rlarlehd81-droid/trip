@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T08:10:50+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T08:15:02+09:00",
+ "total": 61,
  "deals": [
   {
    "id": "e8b1fe11bf",
@@ -45,6 +45,18 @@
    "url": "https://link.coupang.com/a/jpjbfZOiOG",
    "registered": "2026-12-12T07:44:27+09:00",
    "expires_at": "2026-12-13T07:44:27+09:00"
+  },
+  {
+   "id": "8654e61502",
+   "shop": "네이버",
+   "title": "롯데시네마 어벤져스 : 둠스데이 2D 1인 영화관람권 (네이버멤버십)",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6245651/opengraph-image?v=20260702-tagline",
+   "price": "9,290원",
+   "note": "가격·조건은 원글에서 확인 · 네이버 멤버십 회원 가격",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6245651",
+   "noaff": true,
+   "registered": "2026-12-12T02:30:00+09:00",
+   "expires_at": "2026-12-13T02:30:00+09:00"
   },
   {
    "id": "346b41e047",
@@ -124,6 +136,54 @@
    "expires_at": "2026-12-12T22:41:40+09:00"
   },
   {
+   "id": "7182c2c7bb",
+   "shop": "네이버",
+   "title": "귀무자 웨이 오브 더 소드 Onimusha Way of the Sword",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6244061/opengraph-image?v=20260702-tagline",
+   "price": "55,800원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6244061",
+   "noaff": true,
+   "registered": "2026-12-11T22:05:00+09:00",
+   "expires_at": "2026-12-12T22:05:00+09:00"
+  },
+  {
+   "id": "cfef9cd0c4",
+   "shop": "네이버",
+   "title": "바이오하자드 레퀴엠 Resident Evil Requiem",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243991/opengraph-image?v=20260702-tagline",
+   "price": "39,800원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243991",
+   "noaff": true,
+   "registered": "2026-12-11T21:50:00+09:00",
+   "expires_at": "2026-12-12T21:50:00+09:00"
+  },
+  {
+   "id": "bd305b39be",
+   "shop": "네이버",
+   "title": "파렌하이트 세미오버핏 캐주얼 셋업 정장세트",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243971/opengraph-image?v=20260702-tagline",
+   "price": "97,740원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243971",
+   "noaff": true,
+   "registered": "2026-12-11T21:50:00+09:00",
+   "expires_at": "2026-12-12T21:50:00+09:00"
+  },
+  {
+   "id": "71f23cf029",
+   "shop": "네이버",
+   "title": "바쏘 엑스트라버진 올리브유 500ml 2병 1리터 유리병타입",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243801/opengraph-image?v=20260702-tagline",
+   "price": "13,900원",
+   "note": "가격·조건은 원글에서 확인 · 네이버 멤버십 회원 가격",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6243801",
+   "noaff": true,
+   "registered": "2026-12-11T21:20:00+09:00",
+   "expires_at": "2026-12-12T21:20:00+09:00"
+  },
+  {
    "id": "5f7144cc2a",
    "shop": "쿠팡",
    "title": "팔도 아리 모던누들 봉골레 125g 4개",
@@ -184,6 +244,30 @@
    "expires_at": "2026-12-12T19:38:00+09:00"
   },
   {
+   "id": "10729eaff4",
+   "shop": "네이버",
+   "title": "부사 사과 2kg",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6242991/opengraph-image?v=20260702-tagline",
+   "price": "4,800원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6242991",
+   "noaff": true,
+   "registered": "2026-12-11T19:35:00+09:00",
+   "expires_at": "2026-12-12T19:35:00+09:00"
+  },
+  {
+   "id": "1b66c17acb",
+   "shop": "네이버",
+   "title": "왕십리 매운돼지갈비찜 800g x 2팩",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6242681/opengraph-image?v=20260702-tagline",
+   "price": "14,930원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6242681",
+   "noaff": true,
+   "registered": "2026-12-11T18:46:00+09:00",
+   "expires_at": "2026-12-12T18:46:00+09:00"
+  },
+  {
    "id": "4b2d83613d",
    "shop": "토스",
    "title": "슈페리얼 S급 생연어 1kg 1팩",
@@ -230,6 +314,42 @@
    "cond": "무료배송",
    "registered": "2026-12-11T17:38:00+09:00",
    "expires_at": "2026-12-12T17:38:00+09:00"
+  },
+  {
+   "id": "90bc11dc1e",
+   "shop": "네이버",
+   "title": "원플러스 패드 4 태블릿 글로벌버전 12+256GB",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6241981/opengraph-image?v=20260702-tagline",
+   "price": "730,550원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6241981",
+   "noaff": true,
+   "registered": "2026-12-11T17:35:00+09:00",
+   "expires_at": "2026-12-12T17:35:00+09:00"
+  },
+  {
+   "id": "59d5afd291",
+   "shop": "네이버",
+   "title": "후룻바이더풋 버라이어티팩 382g 18개입",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6241481/opengraph-image?v=20260702-tagline",
+   "price": "5,900원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6241481",
+   "noaff": true,
+   "registered": "2026-12-11T16:50:00+09:00",
+   "expires_at": "2026-12-12T16:50:00+09:00"
+  },
+  {
+   "id": "439ef30ea3",
+   "shop": "네이버",
+   "title": "SAMSUNG 삼성 갤럭시 버즈4 프로 SM-R640 블루투스 이어폰",
+   "image": "https://cdn.jirum-alarm.com/community/arca/191876529.webp",
+   "price": "174,930원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42927460",
+   "noaff": true,
+   "registered": "2026-12-11T16:45:00+09:00",
+   "expires_at": "2026-12-12T16:45:00+09:00"
   },
   {
    "id": "639e3536a6",
@@ -322,6 +442,18 @@
    "expires_at": "2026-12-12T14:45:01+09:00"
   },
   {
+   "id": "ee0df77e6e",
+   "shop": "네이버",
+   "title": "호주산 통마카다미아 로스티드 200g",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6240251/opengraph-image?v=20260702-tagline",
+   "price": "6,980원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6240251",
+   "noaff": true,
+   "registered": "2026-12-11T14:45:00+09:00",
+   "expires_at": "2026-12-12T14:45:00+09:00"
+  },
+  {
    "id": "8785301515",
    "shop": "11번가",
    "title": "삼립호빵 발효미종 4입 2봉",
@@ -331,6 +463,150 @@
    "url": "http://app.ac/CAVRYt503",
    "registered": "2026-12-11T14:26:00+09:00",
    "expires_at": "2026-12-12T14:26:00+09:00"
+  },
+  {
+   "id": "38c7300ac4",
+   "shop": "네이버",
+   "title": "스위스윙거 주방용 전자저울 1kg,5kg",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239811/opengraph-image?v=20260702-tagline",
+   "price": "3,950원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239811",
+   "noaff": true,
+   "registered": "2026-12-11T14:15:00+09:00",
+   "expires_at": "2026-12-12T14:15:00+09:00"
+  },
+  {
+   "id": "e67fdefc04",
+   "shop": "네이버",
+   "title": "폴햄 남성 컴포트 와이드핏 데님 팬츠",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239671/opengraph-image?v=20260702-tagline",
+   "price": "18,280원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239671",
+   "noaff": true,
+   "registered": "2026-12-11T13:45:00+09:00",
+   "expires_at": "2026-12-12T13:45:00+09:00"
+  },
+  {
+   "id": "96861a7181",
+   "shop": "네이버",
+   "title": "독거미 AULA 쿤룬 무선 게이밍 마우스 Kunlun X5",
+   "image": "https://cdn.jirum-alarm.com/community/arca/191859599-c1796962545.webp",
+   "price": "48,910원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42889189",
+   "noaff": true,
+   "registered": "2026-12-11T13:35:00+09:00",
+   "expires_at": "2026-12-12T13:35:00+09:00"
+  },
+  {
+   "id": "9b4834675c",
+   "shop": "네이버",
+   "title": "LEADJOY XENO Pro 게임패드 본체단품",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239471/opengraph-image?v=20260702-tagline",
+   "price": "22,410원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239471",
+   "noaff": true,
+   "registered": "2026-12-11T12:50:00+09:00",
+   "expires_at": "2026-12-12T12:50:00+09:00"
+  },
+  {
+   "id": "bdfa484e9b",
+   "shop": "네이버",
+   "title": "삼겹살 1kg 구이용",
+   "image": "https://cdn.jirum-alarm.com/community/ppomppu/755760.webp",
+   "price": "9,980원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42888797",
+   "noaff": true,
+   "registered": "2026-12-11T12:45:00+09:00",
+   "expires_at": "2026-12-12T12:45:00+09:00"
+  },
+  {
+   "id": "9649c76e23",
+   "shop": "네이버",
+   "title": "웍스 충전 스크류 드라이버 전동 4V WX242 네이버멤버십",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239411/opengraph-image?v=20260702-tagline",
+   "price": "24,230원",
+   "note": "가격·조건은 원글에서 확인 · 네이버 멤버십 회원 가격",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239411",
+   "noaff": true,
+   "registered": "2026-12-11T12:45:00+09:00",
+   "expires_at": "2026-12-12T12:45:00+09:00"
+  },
+  {
+   "id": "22672e85dc",
+   "shop": "네이버",
+   "title": "샤오미 미지아 구강세정기 2세대 2종노즐포함 워터 물치실",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239231/opengraph-image?v=20260702-tagline",
+   "price": "21,510원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239231",
+   "noaff": true,
+   "registered": "2026-12-11T12:30:00+09:00",
+   "expires_at": "2026-12-12T12:30:00+09:00"
+  },
+  {
+   "id": "024f5060fa",
+   "shop": "네이버",
+   "title": "자이스 렌즈와이프 일회용 안경닦이 200매 + 6매",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238921/opengraph-image?v=20260702-tagline",
+   "price": "12,150원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238921",
+   "noaff": true,
+   "registered": "2026-12-11T12:30:00+09:00",
+   "expires_at": "2026-12-12T12:30:00+09:00"
+  },
+  {
+   "id": "4bbe0a8fc2",
+   "shop": "네이버",
+   "title": "쟌슨빌 소시지 김치 볶음밥 250g 14팩",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239381/opengraph-image?v=20260702-tagline",
+   "price": "26,810원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6239381",
+   "noaff": true,
+   "registered": "2026-12-11T12:25:00+09:00",
+   "expires_at": "2026-12-12T12:25:00+09:00"
+  },
+  {
+   "id": "8acdbd11de",
+   "shop": "네이버",
+   "title": "레이저 게이밍기어 4종 홀리데이행사",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238951/opengraph-image?v=20260702-tagline",
+   "price": "99,900원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238951",
+   "noaff": true,
+   "registered": "2026-12-11T12:25:00+09:00",
+   "expires_at": "2026-12-12T12:25:00+09:00"
+  },
+  {
+   "id": "357c99453b",
+   "shop": "네이버",
+   "title": "구글플레이 기프트카드",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238871/opengraph-image?v=20260702-tagline",
+   "price": "92,620원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6238871",
+   "noaff": true,
+   "registered": "2026-12-11T11:51:00+09:00",
+   "expires_at": "2026-12-12T11:51:00+09:00"
+  },
+  {
+   "id": "b5fcd2bb87",
+   "shop": "네이버",
+   "title": "큐씨와이 QCY C50I 무선 블루투스 이어폰 AI 오픈형 이어클립",
+   "image": "https://cdn.jirum-alarm.com/community/fmkorea/10646623065.webp",
+   "price": "15,210원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42885858",
+   "noaff": true,
+   "registered": "2026-12-11T11:45:00+09:00",
+   "expires_at": "2026-12-12T11:45:00+09:00"
   },
   {
    "id": "290df18b87",
@@ -354,6 +630,18 @@
    "cond": "체감 16.4만원대",
    "registered": "2026-12-11T11:37:00+09:00",
    "expires_at": "2026-12-12T11:37:00+09:00"
+  },
+  {
+   "id": "7ceae4bd11",
+   "shop": "네이버",
+   "title": "에디파이어 MW6T 서브우퍼 스피커",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6237591/opengraph-image?v=20260702-tagline",
+   "price": "296,000원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6237591",
+   "noaff": true,
+   "registered": "2026-12-11T10:45:00+09:00",
+   "expires_at": "2026-12-12T10:45:00+09:00"
   },
   {
    "id": "4526c73532",
@@ -387,6 +675,30 @@
    "url": "https://toss.shopping/_m/1WFdLX2j",
    "registered": "2026-12-11T10:37:00+09:00",
    "expires_at": "2026-12-12T10:37:00+09:00"
+  },
+  {
+   "id": "57e038e1f5",
+   "shop": "네이버",
+   "title": "익일출고 Bear 전기 발난로 발히터",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6237401/opengraph-image?v=20260702-tagline",
+   "price": "19,710원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6237401",
+   "noaff": true,
+   "registered": "2026-12-11T10:25:00+09:00",
+   "expires_at": "2026-12-12T10:25:00+09:00"
+  },
+  {
+   "id": "d644e754f6",
+   "shop": "네이버",
+   "title": "LEADJOY XENO Pro 무선 게임패드 컨트롤러 리드조이 제노 프로 충전독세트",
+   "image": "https://cdn.jirum-alarm.com/community/arca/191843983.webp",
+   "price": "30,330원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42884837",
+   "noaff": true,
+   "registered": "2026-12-11T10:20:00+09:00",
+   "expires_at": "2026-12-12T10:20:00+09:00"
   },
   {
    "id": "89569818a0",
