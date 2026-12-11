@@ -1,7 +1,51 @@
 {
- "updated_at": "2026-12-11T18:20:22+09:00",
- "total": 15,
+ "updated_at": "2026-12-11T19:13:55+09:00",
+ "total": 19,
  "deals": [
+  {
+   "id": "4b2d83613d",
+   "shop": "토스",
+   "title": "슈페리얼 S급 생연어 1kg 1팩",
+   "image": "https://shopping.toss.im/live/taca/ai/NTFjYzFj/YWFpVVRmbzFLb1ZhcUMxVStyVXIvZFNxS1ZYUzZNS2xyVXBXbFIxQXRYbz0.png",
+   "price": "25,800원",
+   "note": "무료배송·깜짝쿠폰 적용가",
+   "url": "https://toss.shopping/_m/nYd9KDJx",
+   "registered": "2026-12-11T18:38:00+09:00",
+   "expires_at": "2026-12-12T18:38:00+09:00"
+  },
+  {
+   "id": "9cad1d50aa",
+   "shop": "G마켓",
+   "title": "본죽 부산식 돼지국밥 6팩",
+   "image": "",
+   "price": "20,770원",
+   "note": "무료배송",
+   "url": "http://app.ac/DAVRmZ503",
+   "registered": "2026-12-11T18:38:00+09:00",
+   "expires_at": "2026-12-12T18:38:00+09:00"
+  },
+  {
+   "id": "0c29b2349b",
+   "shop": "쿠팡",
+   "title": "롯데웰푸드 쌀로별 고소한맛 78g 10개",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/40025784947932-7317c59d-59ab-4c9f-80c0-9a58ef80276e.png",
+   "price": "8,300원",
+   "note": "무료배송",
+   "url": "https://link.coupang.com/a/jokHuN2YOi",
+   "registered": "2026-12-11T17:38:00+09:00",
+   "expires_at": "2026-12-12T17:38:00+09:00"
+  },
+  {
+   "id": "1e41934b0c",
+   "shop": "G마켓",
+   "title": "2026년 햅쌀 수향미 상등급 10kg",
+   "image": "",
+   "price": "33,440원",
+   "note": "무료배송",
+   "url": "http://app.ac/xqD9dB233",
+   "registered": "2026-12-11T17:38:00+09:00",
+   "expires_at": "2026-12-12T17:38:00+09:00"
+  },
   {
    "id": "639e3536a6",
    "shop": "11번가",
