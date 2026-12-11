@@ -94,6 +94,13 @@
   .title{ margin:2px 0 0; font-size:13px; color:var(--body); }
   .meta{ display:flex; flex-wrap:wrap; gap:3px 9px; margin:7px 0 0; font-size:11.5px; font-weight:700; color:var(--sub); }
   .elig{ margin:3px 0 0; font-size:11.5px; color:var(--sub); }
+  .conds{ display:flex; flex-wrap:wrap; gap:4px; margin:7px 0 0; padding:0; list-style:none; }
+  .conds li{ padding:3px 8px; border-radius:7px; font-size:11.5px; font-weight:800; background:var(--soft); color:var(--body); }
+  .conds li.ok{ background:#e7f8ee; color:#127a45; }
+  .conds li.need{ background:#fff1e3; color:#b35300; }
+  .dday.rice{ background:#127a45; color:#fff; }
+  .tabnote{ margin:0 0 8px; padding:9px 12px; border-radius:11px; background:#fff7e0; color:#6b4a00; font-size:12px; font-weight:700; }
+  .tabnote[hidden]{ display:none; }
   details.how{ margin-top:5px; font-size:12px; }
   details.how summary{ cursor:pointer; color:var(--sub); font-weight:700; list-style:none; }
   details.how summary::-webkit-details-marker{ display:none; }
@@ -170,6 +177,7 @@
     <div class="filterrow">
       <div class="tabs" id="tabs" role="group" aria-label="이벤트 필터">
         <button class="tab" type="button" data-filter="all" aria-pressed="true">전체<span class="c" data-count="all"></span></button>
+        <button class="tab" type="button" data-filter="ssalmuk" aria-pressed="false">🍚 쌀먹(100% 확정)<span class="c" data-count="ssalmuk"></span></button>
         <button class="tab" type="button" data-filter="today" aria-pressed="false">오늘 마감<span class="c" data-count="today"></span></button>
         <button class="tab" type="button" data-filter="instagram" aria-pressed="false">인스타<span class="c" data-count="instagram"></span></button>
         <button class="tab" type="button" data-filter="form" aria-pressed="false">설문<span class="c" data-count="form"></span></button>
@@ -188,6 +196,7 @@
       <span id="resultLine">불러오는 중…</span>
       <span>마감 임박순 · <span id="updatedAt">–</span> 갱신</span>
     </div>
+    <p class="tabnote" id="riceNote" hidden>추첨 없이 지급이 확정된 이벤트만 모았어요. 선착순은 인원이 차면 마감일 전에도 끝나요.</p>
     <div class="list" id="list"></div>
     <button class="more" id="moreBtn" type="button" hidden>더 보기</button>
   </div>
@@ -265,6 +274,7 @@
   function daysLeft(deal) { return Math.round((dayMs(deal.deadline) - dayMs(todayDay())) / 86400000); }
   function isLive(deal) { return Date.parse(deal.ends_at) > Date.now() && /^https?:\/\//i.test(deal.url || ""); }
   function dday(deal) {
+    if (!deal.deadline) return { text: "선착순", cls: "rice" };   // 마감일 없이 인원이 차면 끝나는 이벤트
     var d = daysLeft(deal);
     if (d <= 0) return { text: "오늘 마감 🔥", cls: "today" };
     return { text: "D-" + d, cls: d <= 3 ? "soon" : "" };
@@ -295,7 +305,24 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  // 쌀먹 카드: 보상을 크게, 참여 조건을 눈에 띄게
+  function riceHTML(deal) {
+    var d = dday(deal), md = (deal.deadline || "").split("-");
+    var conds = (deal.conditions || []).map(function (c) { return '<li class="' + esc(c.kind) + '">' + esc(c.label) + '</li>'; }).join("");
+    var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+    return '<article class="card">' +
+      '<div class="top"><span class="org">🍚 ' + esc(deal.first_come) + '</span><span class="dday ' + d.cls + '">' + d.text + '</span></div>' +
+      '<h3 class="prize">' + esc(deal.reward) + '</h3>' +
+      '<p class="title">' + esc(deal.name) + '</p>' +
+      (deal.deadline ? '<div class="meta"><span>~' + Number(md[1]) + "/" + Number(md[2]) + '</span></div>' : '') +
+      '<ul class="conds" aria-label="참여 조건">' + conds + '</ul>' +
+      (steps ? '<details class="how"><summary>참여 방법</summary><ol>' + steps + '</ol></details>' : '') +
+      '<div class="cta"><a class="go" href="' + esc(deal.url) + '" target="_blank" rel="noopener">받으러 가기 →</a></div>' +
+      '</article>';
+  }
+
   function cardHTML(deal) {
+    if (deal.category === "ssalmuk") return riceHTML(deal);
     var d = dday(deal), b = splitBenefit(deal.benefit), md = deal.deadline.split("-");
     var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
     return '<article class="card">' +
@@ -329,7 +356,10 @@
     var end = Math.min(state.shown + PAGE_SIZE, items.length);
     el.list.insertAdjacentHTML("beforeend", items.slice(state.shown, end).map(cardHTML).join(""));
     state.shown = end;
-    if (!items.length) el.list.innerHTML = '<div class="empty">조건에 맞는 이벤트가 없습니다.<br>다른 탭이나 검색어를 써 보세요.</div>';
+    document.getElementById("riceNote").hidden = state.filter !== "ssalmuk";
+    if (!items.length) el.list.innerHTML = state.filter === "ssalmuk" && !state.q
+      ? '<div class="empty">지금 열려 있는 100% 지급·선착순 이벤트가 없어요.<br>매일 아침 6시에 새로 확인해서 채워요.</div>'
+      : '<div class="empty">조건에 맞는 이벤트가 없습니다.<br>다른 탭이나 검색어를 써 보세요.</div>';
     el.more.hidden = end >= items.length;
     el.resultLine.innerHTML = "<b>" + items.length + "</b>건";
     el.tabs.querySelectorAll("[data-count]").forEach(function (n) {
