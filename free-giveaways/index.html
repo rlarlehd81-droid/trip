@@ -98,6 +98,8 @@
   .info .prize{ margin-top:0; }
   .thumb{ flex:0 0 96px; width:96px; height:96px; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:14px; background:var(--soft); font-size:38px; }
   .thumb img{ display:block; width:100%; height:100%; object-fit:contain; }
+  .thumb{ position:relative; }
+  .thumb i{ position:absolute; left:5px; bottom:5px; padding:1px 6px; border-radius:6px; background:rgba(0,0,0,.55); color:#fff; font-size:10px; font-style:normal; font-weight:800; line-height:1.5; }
   .thumb img.tall{ object-fit:cover; object-position:top; }   /* 세로 포스터는 제목 쪽을 채워서 */
   .meta{ display:flex; flex-wrap:wrap; gap:3px 9px; margin:7px 0 0; font-size:11.5px; font-weight:700; color:var(--sub); }
   .elig{ margin:3px 0 0; font-size:11.5px; color:var(--sub); }
@@ -240,7 +242,8 @@
   <p class="note">
     참여비 0원, 당첨 확률은 그대로. 공공기관·지자체·브랜드 공식 채널의 무료응모를 매일 모아요.<br>
     응모 자격·경품·마감일은 주최처 공지가 기준이며, 마감이 지난 이벤트는 자동으로 숨겨집니다.
-    일부 이벤트는 AI 비서·자동 프로그램 응모를 당첨에서 제외하니 참여 전에 공지를 확인하세요.
+    일부 이벤트는 AI 비서·자동 프로그램 응모를 당첨에서 제외하니 참여 전에 공지를 확인하세요.<br>
+    <b>예시</b> 표시가 붙은 사진은 실제 경품이 아닌 참고용 사진(Unsplash)입니다.
   </p>
 </footer>
 
@@ -307,7 +310,7 @@
   }
 
   /* ---------- 사진 칸 ---------- */
-  var ICONS = [[/치킨/, "🍗"], [/버거|맥도날드/, "🍔"], [/커피|아메리카노|라떼|스타벅스|투썸|메가/, "☕"], [/케이크/, "🍰"],
+  var ICONS = [[/배스킨|아이스크림/, "🍦"], [/케이크/, "🍰"], [/치킨/, "🍗"], [/버거|맥도날드/, "🍔"], [/커피|아메리카노|라떼|스타벅스|투썸|메가/, "☕"],
     [/배민|배달/, "🛵"], [/편의점|GS25|CU\b|세븐일레븐/, "🏪"], [/다이어리|달력|수첩|노트/, "📒"], [/예매권|관람|티켓|영화/, "🎟️"],
     [/이어폰|이어버드|헤드셋|에어팟/, "🎧"], [/도서|문화상품권|서적/, "📚"], [/페이(?!지)|포인트|현금|적립/, "💰"], [/상품권|금액권|원권|교환권|쿠폰|기프티콘/, "🎫"]];
   var broken = {};    // 불러오지 못한 사진
@@ -318,10 +321,34 @@
     return "🎁";
   }
 
+  // 공식 사진이 없으면 경품 종류에 맞는 무료 실사 사진(Unsplash)을 "예시" 표시와 함께 보여 줍니다
+  var STOCK = {
+    "🍗": ["1586793783658-261cddf883ef", "1569058242253-92a9c755a0ec"],
+    "🍔": ["1593759608142-e9b18c0dbe86"],
+    "☕": ["1680327284937-1e1cb66c3ac7", "1680327281640-66526a1db4e7"],
+    "🍰": ["1598022186152-1b66e6c38245", "1761102912927-aad1776fcc2d"],
+    "🍦": ["1534706936160-d5ee67737249", "1780444122216-dad92e90090f"],
+    "🛵": ["1652862730784-bb2a6e862514", "1652862729869-2f4e80c1849d"],
+    "📒": ["1435527173128-983b87201f4d", "1601342630314-8427c38bf5e6"],
+    "💰": ["1760532142980-6974d8f4ea67", "1571867424488-4565932edb41"],
+    "🎁": ["1513201099705-a9746e1e201f", "1707944145479-12755f0434d8", "1774451853657-a45138796465"]
+  };
+
+  function stock(deal) {
+    var list = STOCK[icon(deal)] || STOCK["🎁"];
+    var key = String(deal.id || deal.benefit || deal.name || ""), n = 0;
+    for (var i = 0; i < key.length; i++) n += key.charCodeAt(i);
+    return "https://images.unsplash.com/photo-" + list[n % list.length] + "?w=300&h=300&fit=crop&q=70";
+  }
+
+  function sample(src) { return '<img src="' + esc(src) + '" alt="" loading="lazy"><i>예시</i>'; }
+
   function thumb(deal) {
-    var ok = /^https:\/\//i.test(deal.image || "") && !broken[deal.image];
-    return '<div class="thumb" data-icon="' + icon(deal) + '">' +
-      (ok ? '<img src="' + esc(deal.image) + '" alt="" loading="lazy">' : '<span aria-hidden="true">' + icon(deal) + '</span>') + '</div>';
+    var own = /^https:\/\//i.test(deal.image || "") && !broken[deal.image];
+    var alt = stock(deal);
+    return '<div class="thumb" data-icon="' + icon(deal) + '" data-stock="' + esc(alt) + '">' +
+      (own ? '<img src="' + esc(deal.image) + '" alt="" loading="lazy">'
+        : broken[alt] ? '<span aria-hidden="true">' + icon(deal) + '</span>' : sample(alt)) + '</div>';
   }
 
   /* ---------- 렌더 ---------- */
@@ -398,12 +425,13 @@
     if (img.tagName === "IMG" && img.naturalHeight > img.naturalWidth * 1.15) img.classList.add("tall");
   }, true);
 
-  // 사진이 안 열리면 아이콘으로 바꿉니다
+  // 사진이 안 열리면 예시 사진으로, 그것도 안 열리면 아이콘으로 바꿉니다
   el.list.addEventListener("error", function (e) {
     if (e.target.tagName !== "IMG") return;
     broken[e.target.getAttribute("src")] = true;
     var box = e.target.parentNode;
-    box.innerHTML = '<span aria-hidden="true">' + box.getAttribute("data-icon") + '</span>';
+    var alt = box.getAttribute("data-stock");
+    box.innerHTML = broken[alt] ? '<span aria-hidden="true">' + box.getAttribute("data-icon") + '</span>' : sample(alt);
   }, true);
 
   /* ---------- 조작 ---------- */
