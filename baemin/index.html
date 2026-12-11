@@ -83,7 +83,16 @@
   nav.links .free{ background:#fff; border:1px solid var(--line); }
   nav.links .kakao{ background:#fee500; color:#191600; }
   nav.links .threads{ background:var(--ink); color:#fff; }
-  @media (min-width:640px){ nav.links{ grid-template-columns:repeat(3, 1fr); } }
+  nav.links .hotdeal{ background:#ffe9eb; color:#d22030; }
+  @media (min-width:640px){ nav.links{ grid-template-columns:repeat(2, 1fr); } }
+
+  .topnav{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .topnav a{ display:inline-flex; align-items:center; gap:4px; min-height:34px; padding:0 12px; border-radius:999px; font-size:12.5px; font-weight:800; }
+  .topnav .free{ background:var(--soft); }
+  .topnav .hotdeal{ background:#ffe9eb; color:#d22030; }
+  a.soon small{ margin-left:3px; font-size:10px; }
+  a.soon{ opacity:.55; cursor:default; }
+  nav.links a.soon:active{ transform:none; }
 
   .toast{
     position:fixed; left:50%; bottom:calc(24px + var(--safe-b)); transform:translate(-50%,14px); z-index:60;
@@ -99,6 +108,10 @@
 
 <header>
   <div class="wrap">
+    <nav class="topnav" aria-label="바로가기">
+      <a class="free" href="https://rlarlehd81-droid.github.io/trip/free-giveaways/">🎁 무료응모</a>
+      <a class="hotdeal soon" data-hot aria-disabled="true">🔥 오늘 핫딜 <small>준비 중</small></a>
+    </nav>
     <span class="tag">🛵 배민커넥트 추천인</span>
     <h1>배민커넥트 시작하고<br><em>최대 19만 원</em> 보너스 받기</h1>
     <p class="period">이벤트 기간: ~2026.12.31 · 처음 가입하는 분만</p>
@@ -149,6 +162,7 @@
 
   <nav class="links" aria-label="다른 페이지">
     <a class="free" href="https://rlarlehd81-droid.github.io/trip/free-giveaways/">🎁 무료응모 모음</a>
+    <a class="hotdeal soon" data-hot aria-disabled="true">🔥 오늘 핫딜 <small>준비 중</small></a>
     <a class="kakao" href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방</a>
     <a class="threads" href="https://www.threads.com/@minamjadreamer" target="_blank" rel="noopener">🧵 스레드</a>
   </nav>
@@ -165,6 +179,18 @@
   var timer;
 
   if (Date.now() >= Date.parse("2027-01-01T00:00:00+09:00")) document.getElementById("ended").classList.add("show");
+
+  // 오늘 핫딜 페이지가 올라와 있을 때만 버튼을 켭니다 (없으면 '준비 중' 그대로)
+  fetch("../hotdeals/", { method: "HEAD", cache: "no-store" }).then(function (r) {
+    if (!r.ok) return;
+    document.querySelectorAll("[data-hot]").forEach(function (a) {
+      a.href = "https://rlarlehd81-droid.github.io/trip/hotdeals/";
+      a.classList.remove("soon");
+      a.removeAttribute("aria-disabled");
+      var s = a.querySelector("small");
+      if (s) s.remove();
+    });
+  }).catch(function () {});
 
   function toast(msg) {
     toastEl.textContent = msg;
