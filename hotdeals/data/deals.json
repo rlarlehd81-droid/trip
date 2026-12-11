@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-11T19:13:55+09:00",
- "total": 19,
+ "updated_at": "2026-12-11T20:45:34+09:00",
+ "total": 24,
  "deals": [
+  {
+   "id": "5f7144cc2a",
+   "shop": "쿠팡",
+   "title": "팔도 아리 모던누들 봉골레 125g 4개",
+   "image": "",
+   "price": "2,840원",
+   "note": "와우 무료배송",
+   "url": "https://link.coupang.com/a/joxwWSUFno",
+   "registered": "2026-12-11T20:38:00+09:00",
+   "expires_at": "2026-12-12T20:38:00+09:00"
+  },
+  {
+   "id": "5159390a43",
+   "shop": "G마켓",
+   "title": "크록스 바야밴드 클로그",
+   "image": "",
+   "price": "29,910원",
+   "note": "무료배송",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2191515947",
+   "registered": "2026-12-11T20:38:00+09:00",
+   "expires_at": "2026-12-12T20:38:00+09:00"
+  },
+  {
+   "id": "7de678bad2",
+   "shop": "쿠팡",
+   "title": "롯데웰푸드 크런키볼 76g 6개",
+   "image": "",
+   "price": "9,020원",
+   "note": "와우 무료배송",
+   "url": "https://link.coupang.com/a/jotcKSSI4i",
+   "registered": "2026-12-11T19:38:00+09:00",
+   "expires_at": "2026-12-12T19:38:00+09:00"
+  },
+  {
+   "id": "cf01603165",
+   "shop": "11번가",
+   "title": "한돈 1+등급 구이용 삼겹살 1kg",
+   "image": "",
+   "price": "14,610원",
+   "note": "무료배송",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9685274755",
+   "registered": "2026-12-11T19:38:00+09:00",
+   "expires_at": "2026-12-12T19:38:00+09:00"
+  },
+  {
+   "id": "b6ea74dba2",
+   "shop": "G마켓",
+   "title": "한돈 목살 500g + 500g",
+   "image": "",
+   "price": "16,650원",
+   "note": "무료배송",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4680528955",
+   "registered": "2026-12-11T19:38:00+09:00",
+   "expires_at": "2026-12-12T19:38:00+09:00"
+  },
   {
    "id": "4b2d83613d",
    "shop": "토스",
