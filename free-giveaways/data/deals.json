@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T15:10:59+09:00",
+ "updated_at": "2026-12-11T16:49:14+09:00",
  "total": 27,
  "deals": [
   {
@@ -236,7 +236,8 @@
    ],
    "eligibility": "로그인이 필요할 수 있어요",
    "url": "https://www.ticketlink.co.kr/event/detail/1274",
-   "tags": []
+   "tags": [],
+   "image": "https://image.toast.com/aaaaab/ticketlink/TKL_8/MO_썸네일(337x167).jpg"
   },
   {
    "id": "event-20261211-013",
@@ -294,7 +295,8 @@
    "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://timeetf.co.kr/images/common/timeetf-og.png"
   },
   {
    "id": "event-20261211-016",
@@ -314,7 +316,8 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh5.googleusercontent.com/hFHJSRnlSRGhsXG7WIbh_4CQfwzA31OpTTIr4dfZeSlm9NaflpqAa7ATKzINiHSuBuZskAc2BJiSKas=w1200-h630-p"
   },
   {
    "id": "event-20261211-017",
@@ -331,7 +334,8 @@
    ],
    "eligibility": "로그인 필요",
    "url": "https://ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
-   "tags": []
+   "tags": [],
+   "image": "https://www.ebsai.co.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000197731&fileSn=0&type=imgView"
   },
   {
    "id": "event-20261211-018",
@@ -351,7 +355,8 @@
    "url": "https://forms.gle/PnEG989TZzKUqKRo6",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh3.googleusercontent.com/Hg3dLPAhZKBxa4bKN4oJjcvmKO1hGZa27TT--UHNfULlPh_KKLpK19BvRpbWHqusKz0Bj90r6Q1uo6Y=w1200-h630-p"
   },
   {
    "id": "event-20261211-019",
@@ -371,7 +376,8 @@
    "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh6.googleusercontent.com/TtomqNgLcn6YLJWRK2rpj5Ac8PejD1Y3HiyR7pp7zQUEeCuC6KX5IGmEimwoNPu36OPIHzP4JxO-bes=w1200-h630-p"
   },
   {
    "id": "event-20261211-020",
@@ -391,7 +397,8 @@
    "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh3.googleusercontent.com/I5olk2m6NtqsqIOObHCaJmSC-Ok4PXnI6Wcn1I4o6Ek0UaC_Y0vSHNQA9x7re9I0zawt1k1aF2z0k4M=w1200-h630-p"
   },
   {
    "id": "event-20261211-021",
@@ -411,7 +418,8 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh3.googleusercontent.com/TfyJYqh4uMaNluRFLtdx2JXKPg2mBniN4QCv0jY6eCmSFC8rcNJ89z76BU4C2Kv03DQcZ8sIAaokmlA=w1200-h630-p"
   },
   {
    "id": "event-20261211-022",
@@ -451,7 +459,8 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
    "tags": [
     "form"
-   ]
+   ],
+   "image": "https://lh6.googleusercontent.com/kTOOB5kJPe992LPdZ6c-OegNPMyl7qbP8s3l3BNhWjQjfyjYI5tqzz4zxFeLKpXoH3r1-pjFbAa9sJk=w1200-h630-p"
   },
   {
    "id": "event-20261211-024",
@@ -469,7 +478,8 @@
    ],
    "eligibility": "당첨 발표 12월 31일 · 개인정보 수집 동의 필요",
    "url": "https://campaign.daum-kg.net/shineyouth/",
-   "tags": []
+   "tags": [],
+   "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
    "id": "event-20261211-025",
@@ -525,7 +535,8 @@
    ],
    "eligibility": "당첨 발표 2027년 1월 8일",
    "url": "https://campaign.daum-kg.net/2028g20incheon/index_new.html",
-   "tags": []
+   "tags": [],
+   "image": "https://campaign.daum-kg.net/2028g20incheon/img/og-image.jpg"
   }
  ]
 }

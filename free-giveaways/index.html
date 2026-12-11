@@ -92,6 +92,12 @@
   .dday.soon{ background:var(--orange); color:#fff; }
   .prize{ margin:6px 0 0; font-size:20px; line-height:1.3; font-weight:800; letter-spacing:-.6px; overflow-wrap:anywhere; }
   .title{ margin:2px 0 0; font-size:13px; color:var(--body); }
+  /* 경품 글 오른쪽의 사진 칸. 공식 사진이 없으면 경품 아이콘 */
+  .row{ display:flex; gap:10px; margin-top:6px; }
+  .info{ flex:1; min-width:0; }
+  .info .prize{ margin-top:0; }
+  .thumb{ flex:0 0 84px; width:84px; height:84px; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:14px; background:var(--soft); font-size:38px; }
+  .thumb img{ display:block; width:100%; height:100%; object-fit:contain; }
   .meta{ display:flex; flex-wrap:wrap; gap:3px 9px; margin:7px 0 0; font-size:11.5px; font-weight:700; color:var(--sub); }
   .elig{ margin:3px 0 0; font-size:11.5px; color:var(--sub); }
   .conds{ display:flex; flex-wrap:wrap; gap:4px; margin:7px 0 0; padding:0; list-style:none; }
@@ -299,6 +305,24 @@
     return { prize: main || "경품 이벤트", title: title.join(" · "), count: count };
   }
 
+  /* ---------- 사진 칸 ---------- */
+  var ICONS = [[/치킨/, "🍗"], [/버거|맥도날드/, "🍔"], [/커피|아메리카노|라떼|스타벅스|투썸|메가/, "☕"], [/케이크/, "🍰"],
+    [/배민|배달/, "🛵"], [/편의점|GS25|CU\b|세븐일레븐/, "🏪"], [/다이어리|달력|수첩|노트/, "📒"], [/예매권|관람|티켓|영화/, "🎟️"],
+    [/이어폰|이어버드|헤드셋|에어팟/, "🎧"], [/도서|문화상품권|서적/, "📚"], [/페이(?!지)|포인트|현금|적립/, "💰"], [/상품권|금액권|원권|교환권|쿠폰|기프티콘/, "🎫"]];
+  var broken = {};    // 불러오지 못한 사진
+
+  function icon(deal) {
+    var text = deal.reward || splitBenefit(deal.benefit).prize;    // 경품 부분만 봅니다
+    for (var i = 0; i < ICONS.length; i++) if (ICONS[i][0].test(text)) return ICONS[i][1];
+    return "🎁";
+  }
+
+  function thumb(deal) {
+    var ok = /^https:\/\//i.test(deal.image || "") && !broken[deal.image];
+    return '<div class="thumb" data-icon="' + icon(deal) + '">' +
+      (ok ? '<img src="' + esc(deal.image) + '" alt="" loading="lazy">' : '<span aria-hidden="true">' + icon(deal) + '</span>') + '</div>';
+  }
+
   /* ---------- 렌더 ---------- */
   function esc(s) {
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -312,8 +336,8 @@
     var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
     return '<article class="card">' +
       '<div class="top"><span class="org">🍚 ' + esc(deal.first_come) + '</span><span class="dday ' + d.cls + '">' + d.text + '</span></div>' +
-      '<h3 class="prize">' + esc(deal.reward) + '</h3>' +
-      '<p class="title">' + esc(deal.name) + '</p>' +
+      '<div class="row"><div class="info"><h3 class="prize">' + esc(deal.reward) + '</h3>' +
+      '<p class="title">' + esc(deal.name) + '</p></div>' + thumb(deal) + '</div>' +
       (deal.deadline ? '<div class="meta"><span>~' + Number(md[1]) + "/" + Number(md[2]) + '</span></div>' : '') +
       '<ul class="conds" aria-label="참여 조건">' + conds + '</ul>' +
       (steps ? '<details class="how"><summary>참여 방법</summary><ol>' + steps + '</ol></details>' : '') +
@@ -327,8 +351,8 @@
     var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
     return '<article class="card">' +
       '<div class="top"><span class="org">' + esc(deal.organizer) + '</span><span class="dday ' + d.cls + '">' + d.text + '</span></div>' +
-      '<h3 class="prize">' + esc(b.prize) + '</h3>' +
-      (b.title ? '<p class="title">' + esc(b.title) + '</p>' : '') +
+      '<div class="row"><div class="info"><h3 class="prize">' + esc(b.prize) + '</h3>' +
+      (b.title ? '<p class="title">' + esc(b.title) + '</p>' : '') + '</div>' + thumb(deal) + '</div>' +
       '<div class="meta"><span>' + esc(deal.entry_icon || "🎁") + " " + esc(deal.entry_label) + '</span>' +
         '<span>~' + Number(md[1]) + "/" + Number(md[2]) + '</span>' +
         (b.count ? '<span>👥 ' + esc(b.count) + '</span>' : '') + '</div>' +
@@ -367,6 +391,14 @@
       n.textContent = state.live.filter(function (d) { return matchesFilter(d, key); }).length;
     });
   }
+
+  // 사진이 안 열리면 아이콘으로 바꿉니다
+  el.list.addEventListener("error", function (e) {
+    if (e.target.tagName !== "IMG") return;
+    broken[e.target.getAttribute("src")] = true;
+    var box = e.target.parentNode;
+    box.innerHTML = '<span aria-hidden="true">' + box.getAttribute("data-icon") + '</span>';
+  }, true);
 
   /* ---------- 조작 ---------- */
   el.tabs.addEventListener("click", function (e) {
