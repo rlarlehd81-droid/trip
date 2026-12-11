@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-12T08:19:28+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T08:55:02+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "c666b61bda",
+   "shop": "토스",
+   "title": "메디힐 마데카소사이드 에센셜 마스크 11매",
+   "image": "https://shopping.toss.im/live/temp/2026-10-26/39b57237-78c4-42d3-8456-cf7dd8e20369.jpeg",
+   "price": "11,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/hmd3f15D",
+   "registered": "2026-12-12T08:50:28+09:00",
+   "expires_at": "2026-12-13T08:50:28+09:00"
+  },
+  {
+   "id": "64b1a062c2",
+   "shop": "토스",
+   "title": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
+   "image": "https://shopping.toss.im/live/temp/2026-10-20/75373638-25e8-49a0-aa3f-298f2943b040.png",
+   "price": "8,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/jbKiLfEv",
+   "registered": "2026-12-12T08:50:21+09:00",
+   "expires_at": "2026-12-13T08:50:21+09:00"
+  },
   {
    "id": "e8b1fe11bf",
    "shop": "알리익스프레스",
