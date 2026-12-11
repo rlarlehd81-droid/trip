@@ -12,90 +12,84 @@
 <meta property="og:url" content="https://rlarlehd81-droid.github.io/trip/pink/">
 <meta property="og:image" content="https://rlarlehd81-droid.github.io/trip/pink/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffd6e7">
+<meta name="theme-color" content="#FF1E7A">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎀</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   *, *::before, *::after { box-sizing: border-box; }
   :root{
-    --ink:#4a2b38; --sub:#a9788c; --line:#ffdce9; --bg:#fff4f8; --soft:#ffe8f1;
-    --pink:#ff7eb0; --deep:#d6336c; --deeper:#b82a5c;
-    --cute:"Jua", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --hot:#FF1E7A; --hot-dark:#E01468; --vivid:#FF5CA1; --tint:#FFF0F6;
+    --ink:#18181B; --sub:#71717A; --line:#F1F1F4; --bg:#FAFAFC;
+    --font:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Malgun Gothic", sans-serif;
     --safe-b: env(safe-area-inset-bottom, 0px);
   }
   html, body { margin:0; padding:0; }
   body{
-    background:var(--bg) radial-gradient(circle at 1px 1px, #ffd0e2 1px, transparent 0) 0 0 / 22px 22px;
-    color:var(--ink);
-    font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
-      "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
-    -webkit-text-size-adjust:100%; line-height:1.45; word-break:keep-all;
+    background:var(--bg); color:var(--ink); font-family:var(--font);
+    -webkit-text-size-adjust:100%; -webkit-font-smoothing:antialiased; line-height:1.45; word-break:keep-all;
   }
   a { color:inherit; text-decoration:none; }
+  a:focus-visible{ outline:2px solid var(--vivid); outline-offset:2px; }
+  ::selection{ background:var(--vivid); color:#fff; }
   [hidden]{ display:none !important; }
   .wrap{ max-width:960px; margin:0 auto; padding:0 12px; }
 
-  header{ position:relative; overflow:hidden; text-align:center; padding:30px 0 34px;
-    background:linear-gradient(165deg, #ffc9df 0%, #ffdcea 45%, #fff0f6 100%);
-    border-radius:0 0 34px 34px; box-shadow:0 8px 24px rgba(214,51,108,.12); }
-  header span.deco{ position:absolute; pointer-events:none; opacity:.55; }
-  .d1{ top:14px; left:8%; font-size:22px; transform:rotate(-14deg); }
-  .d2{ top:42px; right:9%; font-size:26px; transform:rotate(12deg); }
-  .d3{ bottom:7px; left:11%; font-size:15px; }
-  .d4{ bottom:6px; right:12%; font-size:15px; transform:rotate(-8deg); }
-  .ribbon{ font-size:40px; line-height:1; filter:drop-shadow(0 4px 8px rgba(214,51,108,.25)); }
-  h1{ margin:8px 0 0; font-family:var(--cute); font-size:31px; font-weight:400; line-height:1.25; color:var(--deep);
-    text-shadow:0 2px 0 #fff; }
-  .tag{ margin:6px 0 0; font-size:13.5px; font-weight:700; color:var(--sub); }
-  .pills{ display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  header{ text-align:center; padding:38px 0 28px; color:#fff;
+    background:linear-gradient(135deg, #FF1E7A 0%, #FF4D94 55%, #FF75B5 100%);
+    border-radius:0 0 24px 24px; }
+  h1{ margin:0; font-size:34px; font-weight:800; line-height:1.2; letter-spacing:-.035em;
+    text-shadow:0 1px 10px rgba(140,0,60,.18); }
+  .tag{ margin:8px 0 0; font-size:13.5px; font-weight:600; text-shadow:0 1px 6px rgba(140,0,60,.22); }
+  .pills{ display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin-top:18px; }
   .pill{ display:inline-flex; align-items:center; gap:5px; min-height:38px; padding:0 16px; border-radius:999px;
-    background:#fff; font-size:13px; font-weight:800; color:var(--deep); box-shadow:0 3px 10px rgba(214,51,108,.14); }
-  .pill.follow{ background:var(--deep); color:#fff; }
+    background:rgba(255,255,255,.2); border:1px solid rgba(255,255,255,.35); color:#fff; font-size:13px; font-weight:700; }
+  .pill b{ font-weight:800; }
+  .pill.follow{ background:#fff; border-color:#fff; color:var(--hot); font-weight:800;
+    box-shadow:0 4px 14px rgba(140,0,60,.18); transition:transform .15s ease; }
   .pill.follow:active{ transform:scale(.97); }
 
   /* 대가성 문구는 화면 위에 고정됩니다 */
-  .notice{ position:sticky; top:0; z-index:30; margin:14px 0 0; padding:9px 14px; text-align:center;
-    background:rgba(255,232,241,.96); border-top:1px solid #ffcfe0; border-bottom:1px solid #ffcfe0;
-    font-size:11.5px; font-weight:700; color:#8c2b52; }
+  .notice{ position:sticky; top:0; z-index:30; margin:10px 0 0; padding:10px 14px; text-align:center;
+    background:rgba(255,255,255,.95); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+    border-bottom:1px solid #F4F4F5; font-size:11.5px; font-weight:600; color:#52525B; }
 
   main{ padding:14px 0 8px; }
   .list{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
   @media (min-width:640px){ .list{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; } }
   @media (min-width:900px){ .list{ grid-template-columns:repeat(4, minmax(0,1fr)); } }
   .card{ display:flex; flex-direction:column; min-width:0; overflow:hidden; background:#fff; border:1px solid var(--line);
-    border-radius:22px; box-shadow:0 6px 18px rgba(214,51,108,.10); }
+    border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,.05); transition:transform .2s ease, box-shadow .2s ease; }
+  @media (hover:hover){ .card:hover{ transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,.10); } }
   /* 상품 사진: 원본을 자르거나 바꾸지 않고 통째로 보여 줍니다 */
   .thumb{ position:relative; display:flex; align-items:center; justify-content:center; aspect-ratio:1/1; background:#fff; }
   .thumb img{ width:100%; height:100%; object-fit:contain; padding:8px; }
-  .thumb.none{ background:linear-gradient(150deg, #ffe3ee, #fff3f8); font-size:44px; }
-  .left{ position:absolute; top:8px; left:8px; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:800;
-    background:var(--soft); color:var(--deeper); }
-  .left.hot{ background:var(--deep); color:#fff; }
-  .body{ display:flex; flex-direction:column; flex:1; padding:10px 11px 12px; border-top:1px dashed var(--line); }
-  .name{ margin:0; font-size:13px; line-height:1.45; font-weight:700; overflow:hidden; overflow-wrap:anywhere;
-    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; min-height:3.9em; }
-  .price{ margin:6px 0 9px; font-family:var(--cute); font-size:22px; line-height:1.2; color:var(--deep); }
-  .go{ display:flex; align-items:center; justify-content:center; gap:4px; min-height:40px; margin-top:auto;
-    border-radius:999px; background:var(--deep); color:#fff; font-size:13.5px; font-weight:800;
-    box-shadow:0 5px 12px rgba(214,51,108,.30); }
-  .go:hover{ background:var(--deeper); }
-  .go:active{ transform:scale(.97); }
-  .empty{ grid-column:1/-1; padding:36px 18px; background:#fff; border:1px solid var(--line); border-radius:24px;
-    text-align:center; font-size:14px; font-weight:700; color:var(--sub); }
-  .empty b{ display:block; margin-bottom:6px; font-family:var(--cute); font-weight:400; font-size:38px; }
+  .thumb.none{ background:var(--tint); font-size:44px; }
+  .left{ position:absolute; top:8px; left:8px; padding:4px 9px; border-radius:999px; font-size:11px; font-weight:700;
+    background:rgba(24,24,27,.78); color:#fff; }
+  .left.hot{ background:var(--hot); color:#fff; font-weight:800; }
+  .body{ display:flex; flex-direction:column; flex:1; padding:10px 12px 12px; }
+  .name{ margin:0; font-size:13px; line-height:1.45; font-weight:600; letter-spacing:-.01em; overflow:hidden;
+    overflow-wrap:anywhere; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; min-height:3.9em; }
+  .price{ margin:6px 0 10px; font-size:21px; font-weight:800; line-height:1.2; letter-spacing:-.02em; color:var(--ink); }
+  .go{ display:flex; align-items:center; justify-content:center; gap:4px; min-height:42px; margin-top:auto;
+    border-radius:12px; background:var(--hot); color:#fff; font-size:13.5px; font-weight:800;
+    box-shadow:0 4px 12px rgba(255,30,122,.24); transition:background-color .15s ease, transform .15s ease; }
+  .go:hover{ background:var(--hot-dark); }
+  .go:active{ transform:scale(.97); background:var(--hot-dark); }
+  .empty{ grid-column:1/-1; padding:36px 18px; background:#fff; border:1px solid var(--line); border-radius:16px;
+    text-align:center; font-size:14px; font-weight:600; color:var(--sub); }
+  .empty b{ display:block; margin-bottom:6px; font-weight:400; font-size:38px; }
 
   footer{ margin-top:18px; padding:0 18px calc(30px + var(--safe-b)); text-align:center; font-size:11.5px; line-height:1.7; color:var(--sub); }
+  @media (prefers-reduced-motion:reduce){ .card, .go, .pill.follow{ transition:none; } }
 </style>
 </head>
 <body>
 
 <header>
-  <span class="deco d1" aria-hidden="true">💗</span><span class="deco d2" aria-hidden="true">🌸</span>
-  <span class="deco d3" aria-hidden="true">✨</span><span class="deco d4" aria-hidden="true">💕</span>
   <div class="wrap">
-    <div class="ribbon" aria-hidden="true">🎀</div>
     <h1>핑크핫딜</h1>
     <p class="tag">오늘의 쿠팡 핫딜, 24시간만 보여드려요 💗</p>
     <div class="pills">
