@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-11T22:42:30+09:00",
- "total": 30,
+ "updated_at": "2026-12-12T01:45:02+09:00",
+ "total": 31,
  "deals": [
+  {
+   "id": "346b41e047",
+   "shop": "G마켓",
+   "title": "마니커 리얼통살 치킨너겟 300g x 4팩",
+   "image": "https://gdimg.gmarket.co.kr/2320960728/still/600",
+   "price": "10,680원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2320960728",
+   "registered": "2026-12-12T01:35:17+09:00",
+   "expires_at": "2026-12-13T01:35:17+09:00"
+  },
   {
    "id": "78c377b049",
    "shop": "토스",
