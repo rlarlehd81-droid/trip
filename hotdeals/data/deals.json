@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T01:45:02+09:00",
- "total": 31,
+ "updated_at": "2026-12-12T07:45:02+09:00",
+ "total": 32,
  "deals": [
+  {
+   "id": "e960c006fa",
+   "shop": "쿠팡",
+   "title": "삼성전자 공식인증 정품 마이크로SD카드 PRO PLUS 1TB MB-MD1T0SA/KR",
+   "image": "",
+   "price": "239,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jpjbfZOiOG",
+   "registered": "2026-12-12T07:44:27+09:00",
+   "expires_at": "2026-12-13T07:44:27+09:00"
+  },
   {
    "id": "346b41e047",
    "shop": "G마켓",
