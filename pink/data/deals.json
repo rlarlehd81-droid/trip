@@ -1,0 +1,50 @@
+{
+ "updated_at": "2026-12-11T23:24:11+09:00",
+ "total": 4,
+ "deals": [
+  {
+   "id": "606f9100a8",
+   "shop": "쿠팡",
+   "title": "농심 사리곰탕면 110g, 10개",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2116085482016142-9ff5963a-14ac-463d-a5fb-3b98b700c329.jpg",
+   "price": "9,200원",
+   "note": "",
+   "url": "https://link.coupang.com/a/joI7MKhwgS",
+   "registered": "2026-12-11T20:10:00+09:00",
+   "expires_at": "2026-12-12T20:10:00+09:00"
+  },
+  {
+   "id": "776298542f",
+   "shop": "쿠팡",
+   "title": "롯데웰푸드 쌀로별 고소한맛 78g 10개",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/40025784947932-7317c59d-59ab-4c9f-80c0-9a58ef80276e.png",
+   "price": "8,300원",
+   "note": "",
+   "url": "https://link.coupang.com/a/joJiKja9VA",
+   "registered": "2026-12-11T16:35:00+09:00",
+   "expires_at": "2026-12-12T16:35:00+09:00"
+  },
+  {
+   "id": "96e32aafd4",
+   "shop": "쿠팡",
+   "title": "하인즈 토마토 바질 파스타 소스 350g 4개",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/46b80857-634b-4a55-a570-f156cb2ae80f9079010810494441495.png",
+   "price": "7,360원",
+   "note": "",
+   "url": "https://link.coupang.com/a/joJlRg1G5A",
+   "registered": "2026-12-11T12:30:00+09:00",
+   "expires_at": "2026-12-12T12:30:00+09:00"
+  },
+  {
+   "id": "a0ed7d14d0",
+   "shop": "쿠팡",
+   "title": "농심 누룽지팝, 142g, 4개",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/21155190212412-fad7daf8-a077-4053-b26e-43fa7f5c9b96.jpg",
+   "price": "8,760원",
+   "note": "",
+   "url": "https://link.coupang.com/a/joJgjuGBVs",
+   "registered": "2026-12-11T07:35:00+09:00",
+   "expires_at": "2026-12-12T07:35:00+09:00"
+  }
+ ]
+}

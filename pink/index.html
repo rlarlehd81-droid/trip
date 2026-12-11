@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- wife-page -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>핑크핫딜</title>
+<meta name="description" content="24시간 동안만 보여드리는 오늘의 쿠팡 핫딜">
+<meta property="og:title" content="🎀 핑크핫딜">
+<meta property="og:description" content="24시간 지나면 사라지는 오늘의 특가. 구매 시 수수료를 제공받습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rlarlehd81-droid.github.io/trip/pink/">
+<meta property="og:image" content="https://rlarlehd81-droid.github.io/trip/pink/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd6e7">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root{
+    --ink:#4a2b38; --sub:#a9788c; --line:#ffdce9; --bg:#fff4f8; --soft:#ffe8f1;
+    --pink:#ff7eb0; --deep:#d6336c; --deeper:#b82a5c;
+    --cute:"Jua", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+  }
+  html, body { margin:0; padding:0; }
+  body{
+    background:var(--bg) radial-gradient(circle at 1px 1px, #ffd0e2 1px, transparent 0) 0 0 / 22px 22px;
+    color:var(--ink);
+    font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+      "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
+    -webkit-text-size-adjust:100%; line-height:1.45; word-break:keep-all;
+  }
+  a { color:inherit; text-decoration:none; }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 12px; }
+
+  header{ position:relative; overflow:hidden; text-align:center; padding:30px 0 34px;
+    background:linear-gradient(165deg, #ffc9df 0%, #ffdcea 45%, #fff0f6 100%);
+    border-radius:0 0 34px 34px; box-shadow:0 8px 24px rgba(214,51,108,.12); }
+  header span.deco{ position:absolute; pointer-events:none; opacity:.55; }
+  .d1{ top:14px; left:8%; font-size:22px; transform:rotate(-14deg); }
+  .d2{ top:42px; right:9%; font-size:26px; transform:rotate(12deg); }
+  .d3{ bottom:7px; left:11%; font-size:15px; }
+  .d4{ bottom:6px; right:12%; font-size:15px; transform:rotate(-8deg); }
+  .ribbon{ font-size:40px; line-height:1; filter:drop-shadow(0 4px 8px rgba(214,51,108,.25)); }
+  h1{ margin:8px 0 0; font-family:var(--cute); font-size:31px; font-weight:400; line-height:1.25; color:var(--deep);
+    text-shadow:0 2px 0 #fff; }
+  .tag{ margin:6px 0 0; font-size:13.5px; font-weight:700; color:var(--sub); }
+  .pills{ display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .pill{ display:inline-flex; align-items:center; gap:5px; min-height:38px; padding:0 16px; border-radius:999px;
+    background:#fff; font-size:13px; font-weight:800; color:var(--deep); box-shadow:0 3px 10px rgba(214,51,108,.14); }
+  .pill.follow{ background:var(--deep); color:#fff; }
+  .pill.follow:active{ transform:scale(.97); }
+
+  /* 대가성 문구는 화면 위에 고정됩니다 */
+  .notice{ position:sticky; top:0; z-index:30; margin:14px 0 0; padding:9px 14px; text-align:center;
+    background:rgba(255,232,241,.96); border-top:1px solid #ffcfe0; border-bottom:1px solid #ffcfe0;
+    font-size:11.5px; font-weight:700; color:#8c2b52; }
+
+  main{ padding:14px 0 8px; }
+  .list{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+  @media (min-width:640px){ .list{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; } }
+  @media (min-width:900px){ .list{ grid-template-columns:repeat(4, minmax(0,1fr)); } }
+  .card{ display:flex; flex-direction:column; min-width:0; overflow:hidden; background:#fff; border:1px solid var(--line);
+    border-radius:22px; box-shadow:0 6px 18px rgba(214,51,108,.10); }
+  /* 상품 사진: 원본을 자르거나 바꾸지 않고 통째로 보여 줍니다 */
+  .thumb{ position:relative; display:flex; align-items:center; justify-content:center; aspect-ratio:1/1; background:#fff; }
+  .thumb img{ width:100%; height:100%; object-fit:contain; padding:8px; }
+  .thumb.none{ background:linear-gradient(150deg, #ffe3ee, #fff3f8); font-size:44px; }
+  .left{ position:absolute; top:8px; left:8px; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:800;
+    background:var(--soft); color:var(--deeper); }
+  .left.hot{ background:var(--deep); color:#fff; }
+  .body{ display:flex; flex-direction:column; flex:1; padding:10px 11px 12px; border-top:1px dashed var(--line); }
+  .name{ margin:0; font-size:13px; line-height:1.45; font-weight:700; overflow:hidden; overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; min-height:3.9em; }
+  .price{ margin:6px 0 9px; font-family:var(--cute); font-size:22px; line-height:1.2; color:var(--deep); }
+  .go{ display:flex; align-items:center; justify-content:center; gap:4px; min-height:40px; margin-top:auto;
+    border-radius:999px; background:var(--deep); color:#fff; font-size:13.5px; font-weight:800;
+    box-shadow:0 5px 12px rgba(214,51,108,.30); }
+  .go:hover{ background:var(--deeper); }
+  .go:active{ transform:scale(.97); }
+  .empty{ grid-column:1/-1; padding:36px 18px; background:#fff; border:1px solid var(--line); border-radius:24px;
+    text-align:center; font-size:14px; font-weight:700; color:var(--sub); }
+  .empty b{ display:block; margin-bottom:6px; font-family:var(--cute); font-weight:400; font-size:38px; }
+
+  footer{ margin-top:18px; padding:0 18px calc(30px + var(--safe-b)); text-align:center; font-size:11.5px; line-height:1.7; color:var(--sub); }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="deco d1" aria-hidden="true">💗</span><span class="deco d2" aria-hidden="true">🌸</span>
+  <span class="deco d3" aria-hidden="true">✨</span><span class="deco d4" aria-hidden="true">💕</span>
+  <div class="wrap">
+    <div class="ribbon" aria-hidden="true">🎀</div>
+    <h1>핑크핫딜</h1>
+    <p class="tag">오늘의 쿠팡 핫딜, 24시간만 보여드려요 💗</p>
+    <div class="pills">
+      <span class="pill">🛍️ 지금 <b id="statLive">–</b>개</span>
+      <a class="pill follow" id="follow" data-account="" target="_blank" rel="noopener" hidden>🧵 스레드 팔로우</a>
+    </div>
+  </div>
+</header>
+
+<p class="notice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+<main>
+  <div class="wrap">
+    <div class="list" id="list"><div class="empty"><b>🎀</b>불러오는 중…</div></div>
+  </div>
+</main>
+
+<footer>
+  가격·재고는 바뀔 수 있어요.<br>결제하기 전에 쿠팡 화면에서 꼭 확인해 주세요 💕
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var all = [];
+  var list = document.getElementById("list");
+  var stat = document.getElementById("statLive");
+  var follow = document.getElementById("follow");
+  var broken = {};    // 불러오지 못한 사진
+  var lastHtml = "";
+
+  var account = follow.getAttribute("data-account");
+  if (/^[a-z0-9._]+$/i.test(account)) {
+    follow.href = "https://www.threads.com/@" + account;
+    follow.hidden = false;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  // 등록 24시간이 지난 상품은 목록 파일에 남아 있어도 화면에 보이지 않습니다
+  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && /^https:\/\/link\.coupang\.com\//i.test(d.url || ""); }
+
+  function timeLeft(d) {
+    var min = Math.max(1, Math.floor((Date.parse(d.expires_at) - Date.now()) / 60000));
+    if (min < 60) return { text: "⏰ " + min + "분 남음", cls: "hot" };
+    var hours = Math.floor(min / 60);
+    return { text: "⏰ " + hours + "시간 남음", cls: hours <= 3 ? "hot" : "" };
+  }
+
+  function card(d) {
+    var left = timeLeft(d);
+    var link = 'href="' + esc(d.url) + '" target="_blank" rel="noopener sponsored nofollow"';
+    var photo = /^https:\/\//i.test(d.image || "") && !broken[d.image];
+    return '<article class="card">' +
+      '<a class="thumb' + (photo ? '' : ' none') + '" ' + link + ' tabindex="-1">' +
+      (photo ? '<img src="' + esc(d.image) + '" alt="' + esc(d.title) + '" loading="lazy">' : '🎁') +
+      '<span class="left ' + left.cls + '">' + left.text + '</span></a>' +
+      '<div class="body"><h2 class="name">' + esc(d.title) + '</h2>' +
+      '<p class="price">' + esc(d.price) + '</p>' +
+      '<a class="go" ' + link + '>구매하러 가기 💗</a></div></article>';
+  }
+
+  function render() {
+    var live = all.filter(isLive);
+    stat.textContent = live.length;
+    var html = live.length ? live.map(card).join("") :
+      '<div class="empty"><b>🎀</b>지금은 새 특가를 고르는 중이에요.<br>조금 뒤에 다시 놀러 와 주세요 💕</div>';
+    if (html !== lastHtml) list.innerHTML = lastHtml = html;     // 바뀐 게 없으면 사진을 다시 그리지 않습니다
+  }
+
+  // 사진이 안 열리면 선물 그림으로 바꿉니다
+  list.addEventListener("error", function (e) {
+    if (e.target.tagName !== "IMG") return;
+    broken[e.target.getAttribute("src")] = true;
+    lastHtml = "";
+    render();
+  }, true);
+
+  fetch("data/deals.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      all = data.deals || [];
+      render();
+      setInterval(render, 60000);
+    })
+    .catch(function (err) {
+      list.innerHTML = '<div class="empty"><b>🎀</b>목록을 불러오지 못했어요.<br>잠시 후 새로고침해 주세요.</div>';
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>
