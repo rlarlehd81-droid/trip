@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T08:15:02+09:00",
- "total": 61,
+ "updated_at": "2026-12-12T08:18:38+09:00",
+ "total": 62,
  "deals": [
   {
    "id": "e8b1fe11bf",
@@ -595,6 +595,18 @@
    "noaff": true,
    "registered": "2026-12-11T11:51:00+09:00",
    "expires_at": "2026-12-12T11:51:00+09:00"
+  },
+  {
+   "id": "de6c891943",
+   "shop": "네이버",
+   "title": "대관령곱창본가 낙곱새 밀키트",
+   "image": "https://cdn.jirum-alarm.com/community/fmkorea/10646596160-c1796956272.webp",
+   "price": "13,520원",
+   "note": "가격·조건은 원글에서 확인",
+   "url": "https://jirum-alarm.com/hotdeal/42885852",
+   "noaff": true,
+   "registered": "2026-12-11T11:45:00+09:00",
+   "expires_at": "2026-12-12T11:45:00+09:00"
   },
   {
    "id": "b5fcd2bb87",
