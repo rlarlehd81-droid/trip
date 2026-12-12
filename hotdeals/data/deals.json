@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T17:45:02+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T18:45:02+09:00",
+ "total": 34,
  "deals": [
+  {
+   "id": "b8ec2a06ea",
+   "shop": "G마켓",
+   "title": "레이저 바실리스크 V3 PRO + 충전독 세트",
+   "image": "https://gdimg.gmarket.co.kr/4780347541/still/600",
+   "price": "169,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4780347541",
+   "registered": "2026-12-12T18:36:09+09:00",
+   "expires_at": "2026-12-13T18:36:09+09:00"
+  },
   {
    "id": "92db4b2258",
    "shop": "G마켓",
@@ -369,30 +380,6 @@
    "cond": "무료배송",
    "registered": "2026-12-11T19:38:00+09:00",
    "expires_at": "2026-12-12T19:38:00+09:00"
-  },
-  {
-   "id": "4b2d83613d",
-   "shop": "토스",
-   "title": "슈페리얼 S급 생연어 1kg 1팩",
-   "image": "https://shopping.toss.im/live/taca/ai/NTFjYzFj/YWFpVVRmbzFLb1ZhcUMxVStyVXIvZFNxS1ZYUzZNS2xyVXBXbFIxQXRYbz0.png",
-   "price": "25,800원",
-   "note": "무료배송·깜짝쿠폰 적용가",
-   "url": "https://toss.shopping/_m/nYd9KDJx",
-   "cond": "무료배송·깜짝쿠폰 적용가",
-   "registered": "2026-12-11T18:38:00+09:00",
-   "expires_at": "2026-12-12T18:38:00+09:00"
-  },
-  {
-   "id": "9cad1d50aa",
-   "shop": "G마켓",
-   "title": "본죽 부산식 돼지국밥 6팩",
-   "image": "https://gdimg.gmarket.co.kr/4857278778/still/600",
-   "price": "20,770원",
-   "note": "무료배송",
-   "url": "http://app.ac/DAVRmZ503",
-   "cond": "무료배송",
-   "registered": "2026-12-11T18:38:00+09:00",
-   "expires_at": "2026-12-12T18:38:00+09:00"
   }
  ]
 }
