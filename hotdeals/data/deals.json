@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T11:45:01+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T12:15:01+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "7cb848322d",
+   "shop": "토스",
+   "title": "깜짝쿠폰 대상 오랄비 글라이드 컴포트 플러스 민트 치실, 40m, 8개",
+   "image": "https://shopping.toss.im/live/temp/2026-08-08/b7ef374f-1dcc-44a2-861c-0ab1838e9e9f.jpeg",
+   "price": "10,495원",
+   "note": "",
+   "url": "https://toss.shopping/_m/vds1737t",
+   "registered": "2026-12-12T12:11:06+09:00",
+   "expires_at": "2026-12-13T12:11:06+09:00"
+  },
   {
    "id": "d4564fd5a2",
    "shop": "쿠팡",
