@@ -56,6 +56,21 @@
   .tab .c{ margin-left:3px; font-size:11px; opacity:.6; }
   .tab[aria-pressed="true"]{ background:var(--ink); color:#fff; }
 
+  /* 검색창 */
+  [hidden]{ display:none !important; }
+  .search{ position:relative; display:flex; align-items:center; margin:8px 0 0; }
+  .search .ico{ position:absolute; left:12px; font-size:15px; pointer-events:none; }
+  .search input{ width:100%; height:44px; padding:0 40px 0 37px; border:1.5px solid var(--line); border-radius:12px; background:var(--soft); color:var(--ink); font:inherit; font-size:16px; font-weight:600; -webkit-appearance:none; appearance:none; }
+  .search input:focus{ outline:none; border-color:var(--point); background:#fff; }
+  .search input::placeholder{ color:var(--sub); font-weight:500; }
+  .search input::-webkit-search-cancel-button{ display:none; }
+  .search .clear{ position:absolute; right:5px; width:34px; height:34px; border:0; border-radius:50%; background:transparent; color:var(--sub); font-size:15px; cursor:pointer; }
+  .hints{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }
+  .hint{ min-height:32px; padding:0 12px; border:0; border-radius:999px; background:#fff; color:var(--body); font-size:12.5px; font-weight:700; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+  .hint:active{ transform:scale(.97); }
+  .found{ margin:0 0 8px; font-size:12.5px; font-weight:700; color:var(--body); }
+  .empty button{ display:inline-flex; align-items:center; justify-content:center; min-height:42px; margin:12px 4px 0; padding:0 18px; border:0; border-radius:11px; background:var(--soft); color:var(--ink); font-size:14px; font-weight:800; cursor:pointer; }
+
   main{ padding:10px 0 4px; }
   .list{ display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
   @media (min-width:640px){ .list{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
@@ -112,12 +127,19 @@
 <div class="stickybar">
   <p class="disclosure"><span class="wrap" style="display:block">이 페이지의 쿠팡 파트너스 및 제휴 링크를 통한 구매 시 일정액의 수수료를 제공받습니다. 이 포스팅은 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다.</span></p>
   <div class="wrap">
+    <form class="search" role="search" id="searchForm">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="필요한 걸 검색해 보세요" aria-label="핫딜 검색">
+      <button class="clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </form>
     <div class="tabs" id="tabs" role="group" aria-label="쇼핑몰 필터"></div>
   </div>
 </div>
 
 <main>
   <div class="wrap">
+    <div class="hints" id="hints" aria-label="추천 검색어"></div>
+    <p class="found" id="found" aria-live="polite" hidden></p>
     <div class="list" id="list"><div class="empty">불러오는 중…</div></div>
   </div>
 </main>
@@ -147,6 +169,12 @@
   var tabs = document.getElementById("tabs");
   var stat = document.getElementById("statLive");
   var broken = {};    // 불러오지 못한 사진
+  var query = "";     // 검색어
+  var box = document.getElementById("q");
+  var clearBtn = document.getElementById("qClear");
+  var hints = document.getElementById("hints");
+  var found = document.getElementById("found");
+  var SUGGEST = ["라면", "생수", "휴지", "물티슈", "세제", "샴푸", "커피", "우유", "쌀", "고기", "과자", "음료", "마스크팩", "영양제", "치킨", "김치"];
   var lastHtml = "";
 
   function esc(s) {
@@ -181,23 +209,67 @@
       '</article>';
   }
 
+  // 검색어를 띄어 쓴 낱말이 모두 상품명·쇼핑몰·메모 안에 있으면 찾은 것입니다 (띄어쓰기 없이 붙여 써도 찾습니다)
+  function words() { return query.toLowerCase().split(/\s+/).filter(Boolean); }
+  function matches(d, ws) {
+    if (!ws.length) return true;
+    var hay = (String(d.title || "") + " " + String(d.shop || "") + " " + String(d.note || "")).toLowerCase();
+    var flat = hay.replace(/\s+/g, "");
+    return ws.every(function (w) { return hay.indexOf(w) !== -1 || flat.indexOf(w) !== -1; });
+  }
+
   function render() {
     var live = all.filter(isLive);
+    var ws = words();
+    var hits = live.filter(function (d) { return matches(d, ws); });
     var shops = [];
     live.forEach(function (d) { if (shops.indexOf(d.shop) === -1) shops.push(d.shop); });
     if (shops.indexOf(shop) === -1) shop = "";
     stat.textContent = live.length;
     tabs.innerHTML = [""].concat(shops).map(function (s) {
-      var n = s ? live.filter(function (d) { return d.shop === s; }).length : live.length;
+      var n = s ? hits.filter(function (d) { return d.shop === s; }).length : hits.length;
       return '<button class="tab" type="button" data-shop="' + esc(s) + '" aria-pressed="' + (s === shop) + '">' +
         esc(s || "전체") + '<span class="c">' + n + '</span></button>';
     }).join("");
-    var shown = live.filter(function (d) { return !shop || d.shop === shop; });
-    var html = shown.length ? shown.map(card).join("") :
-      '<div class="empty">지금 올라온 핫딜이 없어요.<br>새 특가는 카톡 핫딜방에서 알려드릴게요.<br>' +
+    var shown = hits.filter(function (d) { return !shop || d.shop === shop; });
+    // 지금 걸리는 상품이 있는 추천 검색어만 보여 줍니다
+    var tips = query ? [] : SUGGEST.filter(function (w) { return live.some(function (d) { return matches(d, [w]); }); }).slice(0, 8);
+    hints.innerHTML = tips.map(function (w) { return '<button class="hint" type="button" data-q="' + esc(w) + '">' + esc(w) + '</button>'; }).join("");
+    hints.hidden = !tips.length;
+    found.hidden = !query;
+    found.textContent = query ? "‘" + query + "’ 검색 결과 " + shown.length + "건" : "";
+    var html;
+    if (shown.length) html = shown.map(card).join("");
+    else if (query) html = '<div class="empty">‘' + esc(query) + '’ 로 찾은 핫딜이 아직 없어요.<br>다른 말로 검색하거나 새 특가는 카톡 핫딜방에서 받아 보세요.<br>' +
+      '<button type="button" data-clear="1">검색어 지우기</button>' +
+      '<a href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방 들어가기</a></div>';
+    else html = '<div class="empty">지금 올라온 핫딜이 없어요.<br>새 특가는 카톡 핫딜방에서 알려드릴게요.<br>' +
       '<a href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">🔥 카톡 핫딜방 들어가기</a></div>';
     if (html !== lastHtml) list.innerHTML = lastHtml = html;     // 바뀐 게 없으면 사진을 다시 그리지 않습니다
   }
+
+  function setQuery(text, focus) {
+    query = String(text || "").replace(/\s+/g, " ").trim().slice(0, 40);
+    box.value = text;
+    clearBtn.hidden = !text;
+    try { history.replaceState(null, "", query ? "?q=" + encodeURIComponent(query) : location.pathname); } catch (e) {}
+    render();
+    if (focus) box.focus();
+  }
+
+  box.addEventListener("input", function () {
+    query = box.value.replace(/\s+/g, " ").trim().slice(0, 40);
+    clearBtn.hidden = !box.value;
+    try { history.replaceState(null, "", query ? "?q=" + encodeURIComponent(query) : location.pathname); } catch (e) {}
+    render();
+  });
+  document.getElementById("searchForm").addEventListener("submit", function (e) { e.preventDefault(); box.blur(); });
+  clearBtn.addEventListener("click", function () { setQuery("", true); });
+  hints.addEventListener("click", function (e) {
+    var b = e.target.closest(".hint");
+    if (b) setQuery(b.getAttribute("data-q"), false);
+  });
+  list.addEventListener("click", function (e) { if (e.target.closest("[data-clear]")) setQuery("", true); });
 
   // 사진이 안 열리면 칸째로 숨깁니다
   list.addEventListener("error", function (e) {
@@ -217,7 +289,9 @@
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (data) {
       all = data.deals || [];
-      render();
+      var first = "";
+      try { first = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+      if (first) setQuery(first, false); else render();
       setInterval(render, 60000);
     })
     .catch(function (err) {
