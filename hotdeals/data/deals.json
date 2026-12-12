@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T20:45:03+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T21:25:02+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "630a5b35f6",
+   "shop": "G마켓",
+   "title": "신세계푸드 치아바타 3개입 3팩 (총9개입) 골라담기",
+   "image": "https://gdimg.gmarket.co.kr/2388764121/still/600",
+   "price": "22,180원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2388764121",
+   "registered": "2026-12-12T21:20:34+09:00",
+   "expires_at": "2026-12-13T21:20:34+09:00"
+  },
   {
    "id": "138ca43468",
    "shop": "쿠팡",
