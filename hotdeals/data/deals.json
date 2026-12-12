@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T23:05:02+09:00",
- "total": 34,
+ "updated_at": "2026-12-12T23:15:04+09:00",
+ "total": 35,
  "deals": [
+  {
+   "id": "90e6994f8c",
+   "shop": "토스",
+   "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
+   "image": "https://shopping.toss.im/live/taca/ai/MDAyOTEz/Y2h0MjNQSndtV3NOanZHMDlNdUdTdzQwT1R1YnpzYUVaUXM1ZTVwMDVwUT0.png",
+   "price": "9,860원",
+   "note": "",
+   "url": "https://toss.shopping/_m/RipWPtXB",
+   "registered": "2026-12-12T23:05:39+09:00",
+   "expires_at": "2026-12-13T23:05:39+09:00"
+  },
   {
    "id": "9932559d2b",
    "shop": "11번가",
