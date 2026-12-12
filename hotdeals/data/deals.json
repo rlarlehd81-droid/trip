@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-12T19:55:02+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T20:37:09+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "138ca43468",
+   "shop": "쿠팡",
+   "title": "WD BLUE 3.5인치 내장 HDD 8TB",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/09/20/10/7/6241eb9e-cae0-427f-8c44-4ea567fa9c6a.jpg",
+   "price": "399,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jqcjQhbFeK",
+   "registered": "2026-12-12T20:35:58+09:00",
+   "expires_at": "2026-12-13T20:35:58+09:00"
+  },
+  {
+   "id": "9c49169c99",
+   "shop": "쿠팡",
+   "title": "웰라쥬 리얼 히알루로닉 블루 앰플 마스크팩, 1개입, 10개",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/29205403223638-23799796-6ae9-4df8-90df-e3ef9b56c8aa.jpg",
+   "price": "8,690원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jqchpzTbK8",
+   "registered": "2026-12-12T20:35:28+09:00",
+   "expires_at": "2026-12-13T20:35:28+09:00"
+  },
   {
    "id": "3d33c2bf13",
    "shop": "토스",
