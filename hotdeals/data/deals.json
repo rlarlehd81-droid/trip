@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-12T12:15:01+09:00",
- "total": 36,
+ "updated_at": "2026-12-12T13:35:25+09:00",
+ "total": 38,
  "deals": [
+  {
+   "id": "e673710ae8",
+   "shop": "G마켓",
+   "title": "연육 85% 국대 모듬어묵탕 230g x 5팩",
+   "image": "https://gdimg.gmarket.co.kr/4695668574/still/600",
+   "price": "11,920원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4695668574",
+   "registered": "2026-12-12T13:35:15+09:00",
+   "expires_at": "2026-12-13T13:35:15+09:00"
+  },
+  {
+   "id": "f22b6c40a8",
+   "shop": "G마켓",
+   "title": "할리스 캡슐커피 10캡슐X10종 골라담기",
+   "image": "https://gdimg.gmarket.co.kr/4519503820/still/600",
+   "price": "39,160원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519503820",
+   "registered": "2026-12-12T13:35:04+09:00",
+   "expires_at": "2026-12-13T13:35:04+09:00"
+  },
   {
    "id": "7cb848322d",
    "shop": "토스",
