@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-12T21:25:02+09:00",
- "total": 36,
+ "updated_at": "2026-12-12T21:45:02+09:00",
+ "total": 38,
  "deals": [
+  {
+   "id": "12e6f75735",
+   "shop": "G마켓",
+   "title": "에디션 센서빌리티 프리미엄 캐시미어 카라넥 니트",
+   "image": "https://gdimg.gmarket.co.kr/4619659186/still/600",
+   "price": "20,400원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4619659186",
+   "registered": "2026-12-12T21:40:31+09:00",
+   "expires_at": "2026-12-13T21:40:31+09:00"
+  },
+  {
+   "id": "2bf5a11877",
+   "shop": "G마켓",
+   "title": "크리넥스 마이비데 클린케어 카카오 40매 16팩",
+   "image": "https://gdimg.gmarket.co.kr/2716601229/still/600",
+   "price": "17,400원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2716601229",
+   "registered": "2026-12-12T21:35:36+09:00",
+   "expires_at": "2026-12-13T21:35:36+09:00"
+  },
   {
    "id": "630a5b35f6",
    "shop": "G마켓",
