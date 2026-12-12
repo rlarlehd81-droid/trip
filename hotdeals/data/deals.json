@@ -1,7 +1,51 @@
 {
- "updated_at": "2026-12-12T17:15:02+09:00",
- "total": 33,
+ "updated_at": "2026-12-12T17:37:56+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "92db4b2258",
+   "shop": "G마켓",
+   "title": "올반 찰핫도그 80g x 30봉",
+   "image": "https://gdimg.gmarket.co.kr/2237053510/still/600",
+   "price": "23,040원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2237053510",
+   "registered": "2026-12-12T17:37:54+09:00",
+   "expires_at": "2026-12-13T17:37:54+09:00"
+  },
+  {
+   "id": "19b4aadf8b",
+   "shop": "G마켓",
+   "title": "레고테크닉 42154 2022포드 gt.",
+   "image": "https://gdimg.gmarket.co.kr/2815782746/still/600",
+   "price": "113,540원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2815782746",
+   "registered": "2026-12-12T17:37:30+09:00",
+   "expires_at": "2026-12-13T17:37:30+09:00"
+  },
+  {
+   "id": "656290351b",
+   "shop": "G마켓",
+   "title": "카스테라 꽈배기 50g 10개입",
+   "image": "https://gdimg.gmarket.co.kr/4719954640/still/600",
+   "price": "9,990원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4719954640",
+   "registered": "2026-12-12T17:37:16+09:00",
+   "expires_at": "2026-12-13T17:37:16+09:00"
+  },
+  {
+   "id": "3929496a3b",
+   "shop": "쿠팡",
+   "title": "하늘보리 에코 무라벨, 1.5L, 12개",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/94906645455938-22d605d1-d494-4736-b83c-f2633f95420c.jpg",
+   "price": "11,950원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jpZoR9XP3I",
+   "registered": "2026-12-12T17:35:14+09:00",
+   "expires_at": "2026-12-13T17:35:14+09:00"
+  },
   {
    "id": "a49ee5fff0",
    "shop": "옥션",
