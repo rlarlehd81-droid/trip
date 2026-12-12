@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T14:45:02+09:00",
- "total": 35,
+ "updated_at": "2026-12-12T15:45:02+09:00",
+ "total": 32,
  "deals": [
   {
    "id": "e673710ae8",
@@ -363,40 +363,6 @@
    "url": "http://app.ac/T3Cn03J03",
    "registered": "2026-12-11T16:38:00+09:00",
    "expires_at": "2026-12-12T16:38:00+09:00"
-  },
-  {
-   "id": "27ac5bad7f",
-   "shop": "네이버",
-   "title": "덴마크 테이크 얼라이브 주스 아사이베리/망고 200ml 24+24개",
-   "image": "",
-   "price": "8,900원",
-   "note": "개당 185원 임박특가 (26.12.28~27.01.01)",
-   "url": "https://brand.naver.com/denmark/products/13941847978",
-   "noaff": true,
-   "registered": "2026-12-11T15:36:00+09:00",
-   "expires_at": "2026-12-12T15:36:00+09:00"
-  },
-  {
-   "id": "573c02db8d",
-   "shop": "11번가",
-   "title": "(임박) 피코크 한우 백프로 설렁탕 500g x 3팩",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9701828627/B.webp",
-   "price": "10,910원",
-   "note": "팩당 3,630원대 (티멤버십+카카오페이)",
-   "url": "http://app.ac/t3Cn0jJ33",
-   "registered": "2026-12-11T15:36:00+09:00",
-   "expires_at": "2026-12-12T15:36:00+09:00"
-  },
-  {
-   "id": "f5e04c49da",
-   "shop": "G마켓",
-   "title": "농협안심한우 1++ 꽃등심 800g (400g+400g)",
-   "image": "https://gdimg.gmarket.co.kr/2707100504/still/600",
-   "price": "71,900원",
-   "note": "1++ 등급 100g당 약 8,988원 (소분 2팩)",
-   "url": "http://app.ac/0jp27Ea73",
-   "registered": "2026-12-11T15:36:00+09:00",
-   "expires_at": "2026-12-12T15:36:00+09:00"
   }
  ]
 }
