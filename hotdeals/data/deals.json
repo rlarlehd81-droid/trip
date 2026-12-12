@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T15:45:02+09:00",
- "total": 32,
+ "updated_at": "2026-12-12T15:54:44+09:00",
+ "total": 33,
  "deals": [
+  {
+   "id": "1c427947af",
+   "shop": "G마켓",
+   "title": "할리스 시그니처 페트커피 12+12입",
+   "image": "https://gdimg.gmarket.co.kr/4435721147/still/600",
+   "price": "23,940원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4435721147",
+   "registered": "2026-12-12T15:50:33+09:00",
+   "expires_at": "2026-12-13T15:50:33+09:00"
+  },
   {
    "id": "e673710ae8",
    "shop": "G마켓",
