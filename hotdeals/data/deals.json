@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T20:37:09+09:00",
- "total": 37,
+ "updated_at": "2026-12-12T20:45:03+09:00",
+ "total": 35,
  "deals": [
   {
    "id": "138ca43468",
@@ -386,30 +386,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4823233229",
    "registered": "2026-12-11T22:41:40+09:00",
    "expires_at": "2026-12-12T22:41:40+09:00"
-  },
-  {
-   "id": "5f7144cc2a",
-   "shop": "쿠팡",
-   "title": "팔도 아리 모던누들 봉골레 125g 4개",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/06/01/11/1/9d69f6ba-89d0-42c1-b71f-0c3983c673ed.png",
-   "price": "2,840원",
-   "note": "와우 무료배송",
-   "url": "https://link.coupang.com/a/joxwWSUFno",
-   "cond": "와우 무료배송",
-   "registered": "2026-12-11T20:38:00+09:00",
-   "expires_at": "2026-12-12T20:38:00+09:00"
-  },
-  {
-   "id": "5159390a43",
-   "shop": "G마켓",
-   "title": "크록스 바야밴드 클로그",
-   "image": "https://gdimg.gmarket.co.kr/2191515947/still/600",
-   "price": "29,910원",
-   "note": "무료배송",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2191515947",
-   "cond": "무료배송",
-   "registered": "2026-12-11T20:38:00+09:00",
-   "expires_at": "2026-12-12T20:38:00+09:00"
   }
  ]
 }
