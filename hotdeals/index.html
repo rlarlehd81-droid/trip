@@ -174,7 +174,7 @@
   var clearBtn = document.getElementById("qClear");
   var hints = document.getElementById("hints");
   var found = document.getElementById("found");
-  var SUGGEST = ["라면", "생수", "휴지", "물티슈", "세제", "샴푸", "커피", "우유", "쌀", "고기", "과자", "음료", "마스크팩", "영양제", "치킨", "김치"];
+  var SUGGEST = ["라면", "생수", "휴지", "물티슈", "세제", "샴푸", "화장품", "커피", "우유", "쌀", "고기", "과자", "음료", "마스크팩", "영양제", "치킨", "김치"];
   var lastHtml = "";
 
   function esc(s) {
@@ -238,20 +238,33 @@
     "욕실": ["샴푸", "린스", "컨디셔너", "바디워시", "비누", "치약", "칫솔", "샤워"],
     "생필품": ["휴지", "티슈", "물티슈", "세제", "샴푸", "치약", "칫솔", "기저귀", "건전지"],
     "쌀": ["백미", "현미", "햅쌀", "잡곡", "찹쌀", "흑미"],
-    "라면": ["짜파게티", "너구리", "불닭", "비빔면", "육개장", "짬뽕", "우동", "쫄면"]
+    "라면": ["짜파게티", "너구리", "불닭", "비빔면", "육개장", "짬뽕", "우동", "쫄면"],
+    "화장품": ["스킨케어", "스킨로션", "스킨토너", "토너", "로션", "에센스", "세럼", "앰플", "수분크림", "아이크림", "선크림", "선스틱", "선케어", "선쿠션",
+             "선세럼", "선블록", "비비크림", "핸드크림", "바디크림", "영양크림", "보습크림", "시카크림", "나이트크림", "넥크림", "페이스크림",
+             "마스크팩", "시트마스크", "클렌징", "클렌저", "폼클렌징", "립밤", "립스틱", "립틴트", "틴트", "립글로스", "쿠션팩트", "파운데이션",
+             "톤업", "메이크업", "색조", "기초화장", "아이섀도", "마스카라", "아이라이너", "블러셔", "컨실러",
+             "메디힐", "이니스프리", "라네즈", "아이소이", "에스트라", "아누아", "토리든", "닥터지", "코스알엑스", "미샤", "마녀공장", "달바",
+             "닥터자르트", "설화수", "헤라", "클리오", "롬앤", "에뛰드", "스킨푸드", "바닐라코", "라로슈포제", "세라베", "일리윤", "센카", "케어네이처"]
   };
+  // 큰 말로 찾을 때, 이런 낱말이 같이 들어 있는 상품은 다른 물건이라 뺍니다 (예: 화장품 '토너' ≠ 프린터 토너)
+  var BROAD_NOT = {
+    "화장품": ["프린터", "복합기", "잉크젯", "레이저", "호환토너", "정품토너", "아이스크림", "배스킨", "에어캡", "양말", "요리에센스", "바닐라코튼"]
+  };
+  BROAD["뷰티"] = BROAD["코스메틱"] = BROAD["화장품"];        // 같은 뜻의 큰 말
+  BROAD_NOT["뷰티"] = BROAD_NOT["코스메틱"] = BROAD_NOT["화장품"];
 
   // 검색 낱말 하나가 찾아볼 말들: 그 말 자체 + 비슷한 말 + (큰 말이면) 세부 상품
   function expand(w) {
-    var out = [{ t: w, skip: null }];
+    var out = [{ t: w, skip: null, not: null }];
     SAME.forEach(function (g) {
       if (g.w.indexOf(w) === -1) return;
-      g.w.forEach(function (x) { if (x !== w) out.push({ t: x, skip: g.skip || null }); });
+      g.w.forEach(function (x) { if (x !== w) out.push({ t: x, skip: g.skip || null, not: null }); });
     });
-    (BROAD[w] || []).forEach(function (x) { out.push({ t: x, skip: null }); });
+    (BROAD[w] || []).forEach(function (x) { out.push({ t: x, skip: null, not: BROAD_NOT[w] || null }); });
     return out;
   }
-  function has(hay, t, skip) {
+  function has(hay, t, skip, not) {
+    if (not && not.some(function (x) { return hay.indexOf(x) !== -1; })) return false;
     var h = hay;
     if (skip) skip.forEach(function (x) { h = h.split(x).join(""); });
     return h.indexOf(t) !== -1 || h.replace(/\s+/g, "").indexOf(t) !== -1;
@@ -263,7 +276,7 @@
     if (!ws.length) return true;
     var hay = (String(d.title || "") + " " + String(d.shop || "") + " " + String(d.note || "")).toLowerCase();
     return ws.every(function (w) {
-      return expand(w).some(function (a) { return has(hay, a.t, a.skip); });
+      return expand(w).some(function (a) { return has(hay, a.t, a.skip, a.not); });
     });
   }
 
