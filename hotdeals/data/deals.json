@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T08:55:02+09:00",
- "total": 37,
+ "updated_at": "2026-12-12T09:35:02+09:00",
+ "total": 36,
  "deals": [
   {
    "id": "c666b61bda",
@@ -409,17 +409,6 @@
    "url": "https://toss.shopping/_m/1WFdLX2j",
    "registered": "2026-12-11T10:37:00+09:00",
    "expires_at": "2026-12-12T10:37:00+09:00"
-  },
-  {
-   "id": "89569818a0",
-   "shop": "토스",
-   "title": "깨끗한나라 순수 프리미엄 명가 3겹 30m 30롤",
-   "image": "https://shopping.toss.im/live/taca/ai/ODk0ZGQ2/Y0w1OHJvdEIwems4VkEvRzhSbXRHVXp2ZU9hempvZWJmREZKYWJ0RTk5UT0.png",
-   "price": "7,980원",
-   "note": "무료배송 가성비 두루마리 휴지",
-   "url": "https://toss.shopping/_m/hiAuM6iz",
-   "registered": "2026-12-11T09:28:00+09:00",
-   "expires_at": "2026-12-12T09:28:00+09:00"
   }
  ]
 }
