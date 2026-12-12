@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T16:45:02+09:00",
- "total": 32,
+ "updated_at": "2026-12-12T17:15:02+09:00",
+ "total": 33,
  "deals": [
+  {
+   "id": "a49ee5fff0",
+   "shop": "옥션",
+   "title": "밀크앤허니 호두파이 750g",
+   "image": "",
+   "price": "14,310원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB795404371",
+   "registered": "2026-12-12T17:05:54+09:00",
+   "expires_at": "2026-12-13T17:05:54+09:00"
+  },
   {
    "id": "a805468b02",
    "shop": "토스",
