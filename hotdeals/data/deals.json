@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T21:45:02+09:00",
- "total": 38,
+ "updated_at": "2026-12-12T22:15:02+09:00",
+ "total": 39,
  "deals": [
+  {
+   "id": "574f5a8065",
+   "shop": "G마켓",
+   "title": "AMD 9800X3D RX9070XT 16GB +32GB +1TB 조립PC 게이밍컴퓨터 조립 본체",
+   "image": "https://gdimg.gmarket.co.kr/4463680822/still/600",
+   "price": "2,934,370원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4463680822",
+   "registered": "2026-12-12T22:05:29+09:00",
+   "expires_at": "2026-12-13T22:05:29+09:00"
+  },
   {
    "id": "12e6f75735",
    "shop": "G마켓",
