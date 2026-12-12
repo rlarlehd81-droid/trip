@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T17:37:56+09:00",
- "total": 37,
+ "updated_at": "2026-12-12T17:45:02+09:00",
+ "total": 35,
  "deals": [
   {
    "id": "92db4b2258",
@@ -393,30 +393,6 @@
    "cond": "무료배송",
    "registered": "2026-12-11T18:38:00+09:00",
    "expires_at": "2026-12-12T18:38:00+09:00"
-  },
-  {
-   "id": "0c29b2349b",
-   "shop": "쿠팡",
-   "title": "롯데웰푸드 쌀로별 고소한맛 78g 10개",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/40025784947932-7317c59d-59ab-4c9f-80c0-9a58ef80276e.png",
-   "price": "8,300원",
-   "note": "무료배송",
-   "url": "https://link.coupang.com/a/jokHuN2YOi",
-   "cond": "무료배송",
-   "registered": "2026-12-11T17:38:00+09:00",
-   "expires_at": "2026-12-12T17:38:00+09:00"
-  },
-  {
-   "id": "1e41934b0c",
-   "shop": "G마켓",
-   "title": "2026년 햅쌀 수향미 상등급 10kg",
-   "image": "https://gdimg.gmarket.co.kr/2395092504/still/600",
-   "price": "33,440원",
-   "note": "무료배송",
-   "url": "http://app.ac/xqD9dB233",
-   "cond": "무료배송",
-   "registered": "2026-12-11T17:38:00+09:00",
-   "expires_at": "2026-12-12T17:38:00+09:00"
   }
  ]
 }
