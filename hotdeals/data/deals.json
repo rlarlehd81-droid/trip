@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T16:25:02+09:00",
- "total": 34,
+ "updated_at": "2026-12-12T16:45:02+09:00",
+ "total": 32,
  "deals": [
+  {
+   "id": "a805468b02",
+   "shop": "토스",
+   "title": "교동 사골곰탕 500g x 18개",
+   "image": "https://shopping.toss.im/live/taca/ai/YTYwZmFj/QUtrN2N2RTVLVWJaOGVuNDJUTWtnOUZrcEoyWmpKUVRhMzVVYmlXNVVwSHk.png",
+   "price": "10,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/H1hivcgq",
+   "registered": "2026-12-12T16:35:45+09:00",
+   "expires_at": "2026-12-13T16:35:45+09:00"
+  },
   {
    "id": "be0162db9f",
    "shop": "11번가",
@@ -351,40 +362,6 @@
    "cond": "무료배송",
    "registered": "2026-12-11T17:38:00+09:00",
    "expires_at": "2026-12-12T17:38:00+09:00"
-  },
-  {
-   "id": "639e3536a6",
-   "shop": "11번가",
-   "title": "삼다수 무라벨 2L 12개",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9222277381/B.webp",
-   "price": "9,080원",
-   "note": "병당 756원 꼴 무라벨 생수 쟁여템",
-   "url": "http://app.ac/1EwDoAS83",
-   "cond": "티멤버십",
-   "registered": "2026-12-11T16:38:00+09:00",
-   "expires_at": "2026-12-12T16:38:00+09:00"
-  },
-  {
-   "id": "a47ba8303e",
-   "shop": "토스",
-   "title": "믈레코비타 3.5% 멸균우유 1L 12개",
-   "image": "https://shopping.toss.im/live/temp/2025-08-29/dc11c172-4cb2-4934-9e16-cd13ce84054c.jpeg",
-   "price": "15,696원",
-   "note": "1L당 1,308원 가성비 멸균우유 (6개 6,745원 옵션)",
-   "url": "https://toss.shopping/_m/NAj3plj5",
-   "registered": "2026-12-11T16:38:00+09:00",
-   "expires_at": "2026-12-12T16:38:00+09:00"
-  },
-  {
-   "id": "e4e33eacc6",
-   "shop": "G마켓",
-   "title": "트윅스 + 스니커즈 초코 간식 1.24kg 세트",
-   "image": "https://gdimg.gmarket.co.kr/4910642444/still/600",
-   "price": "17,010원",
-   "note": "소비기한 임박(12.27~1.5) 대용량 초코 간식",
-   "url": "http://app.ac/T3Cn03J03",
-   "registered": "2026-12-11T16:38:00+09:00",
-   "expires_at": "2026-12-12T16:38:00+09:00"
   }
  ]
 }
