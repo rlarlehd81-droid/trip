@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T14:35:01+09:00",
- "total": 37,
+ "updated_at": "2026-12-12T14:45:02+09:00",
+ "total": 35,
  "deals": [
   {
    "id": "e673710ae8",
@@ -397,28 +397,6 @@
    "url": "http://app.ac/0jp27Ea73",
    "registered": "2026-12-11T15:36:00+09:00",
    "expires_at": "2026-12-12T15:36:00+09:00"
-  },
-  {
-   "id": "db64660314",
-   "shop": "쿠팡",
-   "title": "농심 누룽지팝 142g 4개",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/21155190212412-fad7daf8-a077-4053-b26e-43fa7f5c9b96.jpg",
-   "price": "8,760원",
-   "note": "고소하고 바삭한 누룽지 스낵 4봉지 구성",
-   "url": "https://link.coupang.com/a/jnLQOfQpWK",
-   "registered": "2026-12-11T14:45:01+09:00",
-   "expires_at": "2026-12-12T14:45:01+09:00"
-  },
-  {
-   "id": "a9f5e914dc",
-   "shop": "쿠팡",
-   "title": "로지텍 MX 마스터 3S 무선마우스",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/2e52/f9ca5f6cf03ec74a473b02ae12bdd4fe4fb9b1ac44e0de0bbeafea0288f3.jpg",
-   "price": "93,840원",
-   "note": "무소음 클릭·멀티페어링 대표 사무용 마우스",
-   "url": "https://link.coupang.com/a/jnLSmc4Vyu",
-   "registered": "2026-12-11T14:45:01+09:00",
-   "expires_at": "2026-12-12T14:45:01+09:00"
   }
  ]
 }
