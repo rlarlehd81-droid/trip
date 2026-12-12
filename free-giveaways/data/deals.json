@@ -1,9 +1,229 @@
 {
- "updated_at": "2026-12-12T06:00:01+09:00",
- "total": 22,
+ "updated_at": "2026-12-12T09:30:28+09:00",
+ "total": 50,
  "deals": [
   {
    "id": "event-20261212-001",
+   "deadline_label": "12월 30일 마감",
+   "ends_at": "2026-12-31T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "웰컴쿠폰 국내주식 매수쿠폰 10,000원 즉시 지급(500만원 이상 순입금 시 30,000원 추가, 최대 40,000원) · 하나증권",
+   "entry": "direct",
+   "entry_label": "전원 지급",
+   "entry_icon": "🍚",
+   "deadline": "2026-12-30",
+   "steps": [
+    "하나증권 이벤트 페이지에서 웰컴쿠폰 받기 신청(100%)"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://www.hanaw.com/corebbs5/press/view/view.cmd?bbsSeq=542",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "하나증권",
+   "reward": "웰컴쿠폰 국내주식 매수쿠폰 10,000원 즉시 지급(500만원 이상 순입금 시 30,000원 추가, 최대 40,000원)",
+   "first_come": "전원 지급",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ]
+  },
+  {
+   "id": "event-20261212-002",
+   "deadline_label": "12월 31일 마감",
+   "ends_at": "2027-01-01T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "종합매매 신규 개설 시 국내주식 매수쿠폰 30,000원 + 한화갤러리아 주식 1주(중개형ISA 추가 개설 시 매수쿠폰 20,000원 추가) · 하나증권",
+   "entry": "direct",
+   "entry_label": "전원 지급",
+   "entry_icon": "🍚",
+   "deadline": "2026-12-31",
+   "steps": [
+    "하나증권 이벤트 페이지에서 신규 계좌개설(100%)"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://www.hanaw.com/corebbs5/press/view/view.cmd?bbsSeq=540",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "하나증권",
+   "reward": "종합매매 신규 개설 시 국내주식 매수쿠폰 30,000원 + 한화갤러리아 주식 1주(중개형ISA 추가 개설 시 매수쿠폰 20,000원 추가)",
+   "first_come": "전원 지급",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ]
+  },
+  {
+   "id": "event-20261212-003",
+   "deadline_label": "2월 28일 마감",
+   "ends_at": "2027-03-01T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "신규 첫 계좌개설 국내주식쿠폰 60,000원 + 이벤트 신청 시 커피쿠폰 100% 당첨 · KB증권",
+   "entry": "direct",
+   "entry_label": "전원 지급",
+   "entry_icon": "🍚",
+   "deadline": "2027-02-28",
+   "steps": [
+    "신규 계좌개설 후 웰컴쿠폰 받기 클릭(100%)"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://welcomemable.kbsec.com/?section=sec-a-2",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "KB증권",
+   "reward": "신규 첫 계좌개설 국내주식쿠폰 60,000원 + 이벤트 신청 시 커피쿠폰 100% 당첨",
+   "first_come": "전원 지급",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ]
+  },
+  {
+   "id": "event-20261212-004",
+   "deadline_label": "3월 31일 마감",
+   "ends_at": "2027-04-01T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "스탁뷰 미션 매일 50P, 월 20일 달성 시 국내주식쿠폰 10,000원 · KB증권",
+   "entry": "direct",
+   "entry_label": "전원 지급",
+   "entry_icon": "🍚",
+   "deadline": "2027-03-31",
+   "steps": [
+    "스탁뷰에서 7종목 확인(100%, 조건 충족 시)"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://welcomemable.kbsec.com/?section=sec-a-2",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "KB증권",
+   "reward": "스탁뷰 미션 매일 50P, 월 20일 달성 시 국내주식쿠폰 10,000원",
+   "first_come": "전원 지급",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ]
+  },
+  {
+   "id": "event-20261212-005",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "[메가커피 ICE 아메리카노] 선착순 1,000명, 설문 참여자 전원·ID당 1회·12월 23일 발송; 별도로 [NEW 그린티 PDRN 탄력크림] 20명 추첨 · 이니스프리",
+   "entry": "direct",
+   "entry_label": "선착순 1,000명",
+   "entry_icon": "🍚",
+   "deadline": "2026-12-14",
+   "steps": [
+    "신청하기 클릭해 선착순 1,000명 신청, 광고성정보 수신 동의(선택) 안내, 12월 15일 설문 링크 문자 발송 후 설문 참여 시 확정 지급 공식 이벤트 페이지"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://www.innisfree.com/kr/ko/ca/event/106998",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "이니스프리",
+   "reward": "[메가커피 ICE 아메리카노] 선착순 1,000명, 설문 참여자 전원·ID당 1회·12월 23일 발송; 별도로 [NEW 그린티 PDRN 탄력크림] 20명 추첨",
+   "first_come": "선착순 1,000명",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ],
+   "image": "https://inm-cdn.innisfree.com/origin-image/event/20261210/9c971839-6e17-4bca-ac1d-10f32455a6f3.png"
+  },
+  {
+   "id": "event-20261212-006",
+   "deadline_label": "12월 31일 마감",
+   "ends_at": "2027-01-01T00:00:00+09:00",
+   "organizer": "",
+   "benefit": "네이버페이 머니·포인트 QR결제 8,000원 이상 시 네이버페이 포인트 20% 즉시 적립(기간 내 1인 1회, 최대 2,000원) + 제조 음료 20% 할인 쿠폰(네이버페이 APP 쿠폰함에서 기간 내 1인 1회 다운로드, 포인트 적립과 동시 이용 가능); 조건 충족 시 즉시 적립·다운로드로 확정 지급 · 스타벅스 코리아 × 네이버페이",
+   "entry": "direct",
+   "entry_label": "확정 지급",
+   "entry_icon": "🍚",
+   "deadline": "2026-12-31",
+   "steps": [
+    "스타벅스 매장(일부 매장 제외)에서 네이버페이 머니·포인트로 QR결제 공식 이벤트 페이지"
+   ],
+   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
+   "url": "https://www.starbucks.co.kr/whats_new/campaign_view.do?pro_seq=3663&menu_cd=",
+   "tags": [
+    "ssalmuk"
+   ],
+   "category": "ssalmuk",
+   "name": "스타벅스 코리아 × 네이버페이",
+   "reward": "네이버페이 머니·포인트 QR결제 8,000원 이상 시 네이버페이 포인트 20% 즉시 적립(기간 내 1인 1회, 최대 2,000원) + 제조 음료 20% 할인 쿠폰(네이버페이 APP 쿠폰함에서 기간 내 1인 1회 다운로드, 포인트 적립과 동시 이용 가능); 조건 충족 시 즉시 적립·다운로드로 확정 지급",
+   "first_come": "확정 지급",
+   "conditions": [
+    {
+     "label": "본인인증 확인 필요",
+     "kind": "ask"
+    },
+    {
+     "label": "앱 설치 확인 필요",
+     "kind": "ask"
+    }
+   ],
+   "image": "https://image.istarbucks.co.kr/common/img/kakaotalk.png"
+  },
+  {
+   "id": "event-20261212-007",
+   "deadline_label": "12월 12일 마감",
+   "ends_at": "2026-12-13T00:00:00+09:00",
+   "organizer": "공정거래위원회",
+   "benefit": "투썸플레이스 커피 쿠폰 100명 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-12",
+   "steps": [
+    "공식 페이지 열기",
+    "설문 폼 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-008",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "JB",
@@ -23,7 +243,7 @@
    ]
   },
   {
-   "id": "event-20261212-002",
+   "id": "event-20261212-009",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국립청주해양과학관",
@@ -43,7 +263,7 @@
    ]
   },
   {
-   "id": "event-20261212-003",
+   "id": "event-20261212-010",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국무총리실",
@@ -63,7 +283,26 @@
    ]
   },
   {
-   "id": "event-20261212-004",
+   "id": "event-20261212-011",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "금호타이어 공식 블로그",
+   "benefit": "백화점상품권 10만원권 3명, 투썸플레이스 아메리카노 R 50명, 추첨",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 페이지 열기",
+    "카카오톡에서 금호타이어 채널 추가(필수) 후 함께하고 싶은 제품명과 드라이브 장소 댓글"
+   ],
+   "eligibility": "",
+   "url": "https://blog.kumhotire.co.kr/1643",
+   "tags": [],
+   "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FHFFrP%2FdJMcadki1yE%2FAAAAAAAAAAAAAAAAAAAAAA-7_wy19x6oGbvKOf6KZLX72MxP6ETCZPLDFC6zjQh5%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dcg%252BvjA4oUCpSUYFwo%252BqB4mM2jn0%253D"
+  },
+  {
+   "id": "event-20261212-012",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "대구오페라하우스",
@@ -83,7 +322,47 @@
    ]
   },
   {
-   "id": "event-20261212-005",
+   "id": "event-20261212-013",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "사이언스올",
+   "benefit": "네이버페이 20,000원권 10명(성실응답자)·네이버페이 5,000원권 200명 (총 210명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 페이지 열기",
+    "사이언스올 둘러본 뒤 공식 구글폼(성인용) 설문 제출"
+   ],
+   "eligibility": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-014",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "소방청",
+   "benefit": "메가커피 아메리카노 500명·GS25 상품권 3,000원 64명·올리브영 상품권 5,000원 26명 (총 590명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 페이지 열기",
+    "공식 SNS 콘텐츠 확인 후 QR 스캔해 설문 응답"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/Dgd-t64gCj7/",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-015",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "재한유엔기념공원",
@@ -103,7 +382,7 @@
    ]
   },
   {
-   "id": "event-20261212-006",
+   "id": "event-20261212-016",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "전남광주통합특별시 북구",
@@ -121,7 +400,28 @@
    "tags": []
   },
   {
-   "id": "event-20261212-007",
+   "id": "event-20261212-017",
+   "deadline_label": "12월 13일 마감",
+   "ends_at": "2026-12-14T00:00:00+09:00",
+   "organizer": "충남문화관광재단",
+   "benefit": "투썸플레이스 아메리카노(R) 모바일 기프티콘 460명 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-13",
+   "steps": [
+    "공식 페이지 열기",
+    "웹폼(충남문화포털 만족도 조사 설문) 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.cacf.or.kr/site/board/index.php?fn=view&no=2026113017254245004&table_nm=tbl_notice",
+   "tags": [
+    "form"
+   ],
+   "image": "https://www.cacf.or.kr/site/setting/images/common/sns-title.jpg"
+  },
+  {
+   "id": "event-20261212-018",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "티켓링크",
@@ -140,7 +440,47 @@
    "image": "https://image.toast.com/aaaaab/ticketlink/TKL_8/MO_썸네일(337x167).jpg"
   },
   {
-   "id": "event-20261212-008",
+   "id": "event-20261212-019",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "경상남도(경남통합복지플랫폼)",
+   "benefit": "피자세트·BHC콤보·투썸 아메리카노 등 총 30명 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-14",
+   "steps": [
+    "공식 페이지 열기",
+    "개인 SNS 홍보 게시글 등록 후 네이버폼 제출"
+   ],
+   "eligibility": "",
+   "url": "http://welfare.gyeongnam.go.kr/index.gsnd?menuId=0000000026&cmd=view&post=372",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-020",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "노마데이즈",
+   "benefit": "스타벅스 e-기프트카드 1만원권",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-14",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·댓글"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/reel/Dgqz_oTodrm/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-021",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "대한상공회의소 소플",
@@ -159,7 +499,47 @@
    "image": "https://api.sople.me/image/34860"
   },
   {
-   "id": "event-20261212-009",
+   "id": "event-20261212-022",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "르그랑코리아",
+   "benefit": "배달의민족 모바일상품권 5만원권 1명·뚜레쥬르 기프티콘 10명·스타벅스 기프티콘 30명",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-14",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·브랜드 광고 영상 시청·응원 댓글·신청폼 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.facebook.com/LegrandKorea/posts/pfbid0dsnQdRWxKpx6859gyPcbcQDJC9Pcj2Xka4mpwYB3B3AjAJ8DkS5aSYCbi6yQpKxal",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-023",
+   "deadline_label": "12월 14일 마감",
+   "ends_at": "2026-12-15T00:00:00+09:00",
+   "organizer": "팔간(palgan)",
+   "benefit": "히알루로닉 엑토인 앰플 밤 5명",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-14",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·좋아요·공유·[참여 완료] 댓글"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgZpUSnGhHD/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-024",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "한국장애인개발원",
@@ -179,7 +559,7 @@
    ]
   },
   {
-   "id": "event-20261212-010",
+   "id": "event-20261212-025",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "TIME 액티브 ETF",
@@ -200,7 +580,7 @@
    "image": "https://timeetf.co.kr/images/common/timeetf-og.png"
   },
   {
-   "id": "event-20261212-011",
+   "id": "event-20261212-026",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "김포문화재단",
@@ -220,7 +600,7 @@
    ]
   },
   {
-   "id": "event-20261212-012",
+   "id": "event-20261212-027",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "EBS AI이솦",
@@ -238,7 +618,27 @@
    "image": "https://www.ebsai.co.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000197731&fileSn=0&type=imgView"
   },
   {
-   "id": "event-20261212-013",
+   "id": "event-20261212-028",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "누하스",
+   "benefit": "스타벅스 커피+슬라이스 케이크 세트 5명",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·좋아요·칭찬 댓글"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgwhTW8kgWf/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-029",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "대통령직속 농어업·농어촌특별위원회",
@@ -258,7 +658,7 @@
    ]
   },
   {
-   "id": "event-20261212-014",
+   "id": "event-20261212-030",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "지역N문화",
@@ -278,7 +678,27 @@
    ]
   },
   {
-   "id": "event-20261212-015",
+   "id": "event-20261212-031",
+   "deadline_label": "12월 16일 마감",
+   "ends_at": "2026-12-17T00:00:00+09:00",
+   "organizer": "한국순환자원유통지원센터(KORA)",
+   "benefit": "투썸플레이스 1만원권 10명 추첨",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-16",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·퍼즐 정답 댓글·친구 태그"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgbUw5vk9bi/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-032",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "행정안전부 착한가격업소",
@@ -298,7 +718,45 @@
    ]
   },
   {
-   "id": "event-20261212-016",
+   "id": "event-20261212-033",
+   "deadline_label": "12월 17일 마감",
+   "ends_at": "2026-12-18T00:00:00+09:00",
+   "organizer": "데임(DAME)",
+   "benefit": "F&P ARC TBK 베이스기타",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-17",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·응원 댓글"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgwIsd8BCfn/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-034",
+   "deadline_label": "12월 17일 마감",
+   "ends_at": "2026-12-18T00:00:00+09:00",
+   "organizer": "일룸",
+   "benefit": "현재 3회차 경품: 닛 데이베드 + 등쿠션, 수량 표기 없음, 회차별 추첨",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-17",
+   "steps": [
+    "공식 페이지 열기",
+    "공식몰 위클리 래플, 회차마다 1회 응모, 당첨자 발표 12월 18일; 마케팅 동의 필요 여부 유의사항에서 직접 명시 문구 미확인"
+   ],
+   "eligibility": "참여 조건은 공식 페이지에서 확인",
+   "url": "https://www.iloom.com/study-festa/main.do",
+   "tags": []
+  },
+  {
+   "id": "event-20261212-035",
    "deadline_label": "12월 18일 마감",
    "ends_at": "2026-12-19T00:00:00+09:00",
    "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
@@ -318,7 +776,47 @@
    ]
   },
   {
-   "id": "event-20261212-017",
+   "id": "event-20261212-036",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "구리시",
+   "benefit": "모바일 커피 쿠폰 1만원권 60명 추첨",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 구독+이벤트 게시물 댓글+신청폼 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/Dgg3ODkB0NP/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-037",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "기획예산처",
+   "benefit": "마샬 헤드셋 1명·블루보틀 텀블러 2명·네이버페이 3만원권 3명·편의점 5천원권 20명 추첨",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우+2027년 예산 기대 댓글+구글폼 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgzI7D-HT6Y/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-038",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "성평등가족부",
@@ -339,7 +837,27 @@
    "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
-   "id": "event-20261212-018",
+   "id": "event-20261212-039",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "셰플러코리아 공식 블로그",
+   "benefit": "총 200명: 신세계백화점 상품권 5만원 5명, GS칼텍스 주유권 3만원 10명, 네이버페이 포인트 5천원 55명, 컴포즈커피 아메리카노(HOT) 130명, 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "셰플러 모션 시리즈 한 줄 빙고 정답 댓글 작성 후 구글폼에 참여 정보 입력"
+   ],
+   "eligibility": "",
+   "url": "https://blog.naver.com/schaeffler_korea/224506837197",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-040",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "소곳소곳 김포",
@@ -359,7 +877,105 @@
    ]
   },
   {
-   "id": "event-20261212-019",
+   "id": "event-20261212-041",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "전북특별자치도문화관광재단",
+   "benefit": "맥도날드 1955버거 세트 50명·투썸플레이스 아메리카노 100명 추첨",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "웹폼(QR 링크 온라인매체 만족도 조사 설문) 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgWLMg-D3L2/",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20261212-042",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "한국교통안전공단",
+   "benefit": "컴포즈커피 아메리카노 기프티콘 200명",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "공단 SNS 팔로우 → QR/프로필 링크 설문 응답 → 팔로우 인증 스크린샷 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgbN4vihy8p/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-043",
+   "deadline_label": "12월 20일 마감",
+   "ends_at": "2026-12-21T00:00:00+09:00",
+   "organizer": "한국은행",
+   "benefit": "컴포즈커피 아이스 아메리카노 기프티콘 100명",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-20",
+   "steps": [
+    "공식 페이지 열기",
+    "한국은행 SNS 팔로우 → 정답 댓글 → 스크린샷 네이버폼 제출(QR 코드 경유)"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/DgtRPiruwiL/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-044",
+   "deadline_label": "12월 21일 마감",
+   "ends_at": "2026-12-22T00:00:00+09:00",
+   "organizer": "싸이번",
+   "benefit": "TCOMAS 게이밍 장패드 5명",
+   "entry": "instagram",
+   "entry_label": "인스타 댓글",
+   "entry_icon": "💬",
+   "deadline": "2026-12-21",
+   "steps": [
+    "공식 페이지 열기",
+    "인스타 팔로우·좋아요·데스크 셋업 취향 댓글"
+   ],
+   "eligibility": "",
+   "url": "https://www.instagram.com/p/Dgo903xk05m/",
+   "tags": [
+    "instagram"
+   ]
+  },
+  {
+   "id": "event-20261212-045",
+   "deadline_label": "12월 21일 마감",
+   "ends_at": "2026-12-22T00:00:00+09:00",
+   "organizer": "현대자동차",
+   "benefit": "에어팟 5 3명, 배달의민족 기프티콘 100명, 커피 기프티콘 300명",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-21",
+   "steps": [
+    "공식 페이지 열기",
+    "모든회원 대상, 차차 알아보기 확인 후 퀴즈 풀기·체험 택1 완료 후 캡처본 업로드해 룰렛 응모; 선착순으로 경품 소진 시 조기 종료 가능"
+   ],
+   "eligibility": "",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
+   "tags": []
+  },
+  {
+   "id": "event-20261212-046",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -378,7 +994,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261212-020",
+   "id": "event-20261212-047",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -398,7 +1014,26 @@
    ]
   },
   {
-   "id": "event-20261212-021",
+   "id": "event-20261212-048",
+   "deadline_label": "12월 31일 마감",
+   "ends_at": "2027-01-01T00:00:00+09:00",
+   "organizer": "DB손해보험 프로미",
+   "benefit": "EVENT 3 즉석당첨 선물: 배달의민족 모바일 상품권 1만원 100명, GS25 모바일 상품권 1천원권 3,000명",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2026-12-31",
+   "steps": [
+    "공식 페이지 열기",
+    "프로미 우체통 이벤트 공유 참여, 즉석당첨 결과 현장 확인·하루 최대 1회 당첨, 휴대폰 번호로 문자 발송; 로그인 필요 여부 직접 명시 문구 미확인"
+   ],
+   "eligibility": "참여 조건은 공식 페이지에서 확인",
+   "url": "https://dbins-promy.com/event202611",
+   "tags": [],
+   "image": "https://dbins-promy.com/wp-content/themes/dbins/event202611/assets/img/thumb_facebook.jpg"
+  },
+  {
+   "id": "event-20261212-049",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -417,7 +1052,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261212-022",
+   "id": "event-20261212-050",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
