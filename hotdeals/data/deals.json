@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-12T09:35:02+09:00",
- "total": 36,
+ "updated_at": "2026-12-12T09:55:01+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "1f41422f6f",
+   "shop": "토스",
+   "title": "나랑드사이다 제로",
+   "image": "https://shopping.toss.im/live/taca/ai/YmE3ZGYx/SlkvWVJuT3pOYW0rZW1LV1RNU05Tek03T3J6cXMzWGVuVXlPWTJYQWRadz0.png",
+   "price": "9,390원",
+   "note": "",
+   "url": "https://toss.shopping/_m/95vIZZhl",
+   "registered": "2026-12-12T09:50:33+09:00",
+   "expires_at": "2026-12-13T09:50:33+09:00"
+  },
   {
    "id": "c666b61bda",
    "shop": "토스",
