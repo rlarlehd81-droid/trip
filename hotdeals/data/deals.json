@@ -1,7 +1,45 @@
 {
- "updated_at": "2026-12-13T20:25:02+09:00",
- "total": 48,
+ "updated_at": "2026-12-13T20:37:08+09:00",
+ "total": 49,
  "deals": [
+  {
+   "id": "c93ae93f28",
+   "shop": "쿠팡",
+   "title": "마르튜브 치이카와 야간 무드등",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/af33/0c440c2d64013c99fe0f3a2ebdb9facdb5a6acbd71b509137b2d3a411a6c.jpg",
+   "price": "26,690원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrRiUseQ8q",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-13T20:37:06+09:00",
+   "expires_at": "2026-12-14T20:37:06+09:00"
+  },
+  {
+   "id": "de698a27bf",
+   "shop": "G마켓",
+   "title": "1+1 기모 오버핏 데일리 맨투맨",
+   "image": "https://gdimg.gmarket.co.kr/4844781973/still/600",
+   "price": "18,400원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4844781973",
+   "heat": 2,
+   "registered": "2026-12-13T20:36:21+09:00",
+   "expires_at": "2026-12-14T20:36:21+09:00"
+  },
+  {
+   "id": "1aba385c56",
+   "shop": "쿠팡",
+   "title": "애플워치 시리즈 12 42mm",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/09/10/6/2/b7b0b55a-2564-4eb8-bb35-d49eae3c2d75.jpg",
+   "price": "519,900원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrReYbLBIW",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-13T20:36:12+09:00",
+   "expires_at": "2026-12-14T20:36:12+09:00"
+  },
   {
    "id": "bd7167e483",
    "shop": "G마켓",
@@ -534,28 +572,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2388764121",
    "registered": "2026-12-12T21:20:34+09:00",
    "expires_at": "2026-12-13T21:20:34+09:00"
-  },
-  {
-   "id": "138ca43468",
-   "shop": "쿠팡",
-   "title": "WD BLUE 3.5인치 내장 HDD 8TB",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/09/20/10/7/6241eb9e-cae0-427f-8c44-4ea567fa9c6a.jpg",
-   "price": "399,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jqcjQhbFeK",
-   "registered": "2026-12-12T20:35:58+09:00",
-   "expires_at": "2026-12-13T20:35:58+09:00"
-  },
-  {
-   "id": "9c49169c99",
-   "shop": "쿠팡",
-   "title": "웰라쥬 리얼 히알루로닉 블루 앰플 마스크팩, 1개입, 10개",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/29205403223638-23799796-6ae9-4df8-90df-e3ef9b56c8aa.jpg",
-   "price": "8,690원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jqchpzTbK8",
-   "registered": "2026-12-12T20:35:28+09:00",
-   "expires_at": "2026-12-13T20:35:28+09:00"
   }
  ]
 }
