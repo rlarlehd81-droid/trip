@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-13T17:15:02+09:00",
- "total": 35,
+ "updated_at": "2026-12-13T17:35:01+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "04514c81b6",
+   "shop": "쿠팡",
+   "title": "조지아 블랙 무라벨 커피, 370ml, 20개",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
+   "price": "15,060원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrEhqWKpeS",
+   "registered": "2026-12-13T17:34:55+09:00",
+   "expires_at": "2026-12-14T17:34:55+09:00"
+  },
   {
    "id": "d53a19c295",
    "shop": "G마켓",
