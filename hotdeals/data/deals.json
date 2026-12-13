@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-13T21:45:02+09:00",
- "total": 47,
+ "updated_at": "2026-12-13T21:55:02+09:00",
+ "total": 48,
  "deals": [
+  {
+   "id": "bca69534e7",
+   "shop": "G마켓",
+   "title": "노르웨이 생연어 슈페리얼등급 1kg 50명선착순",
+   "image": "https://gdimg.gmarket.co.kr/4930630992/still/600",
+   "price": "27,990원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930630992",
+   "heat": 2,
+   "registered": "2026-12-13T21:46:42+09:00",
+   "expires_at": "2026-12-14T21:46:42+09:00"
+  },
   {
    "id": "22f29c2179",
    "shop": "G마켓",
