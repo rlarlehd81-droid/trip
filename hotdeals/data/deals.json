@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-13T19:35:02+09:00",
- "total": 49,
+ "updated_at": "2026-12-13T19:45:02+09:00",
+ "total": 50,
  "deals": [
+  {
+   "id": "f06ec13c24",
+   "shop": "G마켓",
+   "title": "소고기 한판 세트 1kg",
+   "image": "https://gdimg.gmarket.co.kr/4930797505/still/600",
+   "price": "27,230원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930797505",
+   "heat": 2,
+   "registered": "2026-12-13T19:37:02+09:00",
+   "expires_at": "2026-12-14T19:37:02+09:00"
+  },
+  {
+   "id": "43c78836dd",
+   "shop": "G마켓",
+   "title": "탑텐키즈 맨투맨 라글란티셔츠",
+   "image": "https://gdimg.gmarket.co.kr/4912844148/still/600",
+   "price": "7,380원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4912844148",
+   "heat": 2,
+   "registered": "2026-12-13T19:36:57+09:00",
+   "expires_at": "2026-12-14T19:36:57+09:00"
+  },
   {
    "id": "cd4fe95f92",
    "shop": "카카오",
@@ -553,17 +577,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4874261760",
    "registered": "2026-12-12T19:50:21+09:00",
    "expires_at": "2026-12-13T19:50:21+09:00"
-  },
-  {
-   "id": "16a7707b13",
-   "shop": "G마켓",
-   "title": "와퍼주니어+롱치킨버거+콜라R+콜라R+프렌치프라이R",
-   "image": "https://gdimg.gmarket.co.kr/4927921010/still/600",
-   "price": "8,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4927921010",
-   "registered": "2026-12-12T19:35:07+09:00",
-   "expires_at": "2026-12-13T19:35:07+09:00"
   }
  ]
 }
