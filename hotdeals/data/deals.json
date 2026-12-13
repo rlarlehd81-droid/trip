@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-13T12:15:02+09:00",
- "total": 30,
+ "updated_at": "2026-12-13T12:45:02+09:00",
+ "total": 32,
  "deals": [
+  {
+   "id": "c125672e6a",
+   "shop": "토스",
+   "title": "펩시 제로 슈거 라임향 355ml 24개",
+   "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
+   "price": "8,790원",
+   "note": "",
+   "url": "https://toss.shopping/_m/pv6E8YOq",
+   "registered": "2026-12-13T12:41:20+09:00",
+   "expires_at": "2026-12-14T12:41:20+09:00"
+  },
+  {
+   "id": "62dc8aa01d",
+   "shop": "G마켓",
+   "title": "시크릿데이 입는 오버나이트 생리대 6개입 10팩+본품증정",
+   "image": "https://gdimg.gmarket.co.kr/1917673345/still/600",
+   "price": "31,530원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1917673345",
+   "registered": "2026-12-13T12:41:10+09:00",
+   "expires_at": "2026-12-14T12:41:10+09:00"
+  },
   {
    "id": "301052fe14",
    "shop": "G마켓",
