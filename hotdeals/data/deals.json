@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-13T17:35:01+09:00",
- "total": 36,
+ "updated_at": "2026-12-13T17:36:48+09:00",
+ "total": 38,
  "deals": [
+  {
+   "id": "6111202095",
+   "shop": "G마켓",
+   "title": "라이젠7 9800X3D RAM_32GB SSD_1TB 조립PC 반본체",
+   "image": "https://gdimg.gmarket.co.kr/1809020905/still/600",
+   "price": "1,740,050원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1809020905",
+   "registered": "2026-12-13T17:36:46+09:00",
+   "expires_at": "2026-12-14T17:36:46+09:00"
+  },
+  {
+   "id": "7e6f97eb06",
+   "shop": "쿠팡",
+   "title": "카프 PTC 공기순환난방 미니 온풍기",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/10/15/14/0/771dbf8b-0dec-4ac8-8414-9b8158e113ed.jpg",
+   "price": "10,400원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrElvkUpga",
+   "registered": "2026-12-13T17:35:45+09:00",
+   "expires_at": "2026-12-14T17:35:45+09:00"
+  },
+  {
+   "id": "402e016085",
+   "shop": "쿠팡",
+   "title": "티즐 스파클링 레몬말차, 350ml, 20개",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/04/17/9/0/8cdf362c-c68c-41ae-979c-506ebdee232f.png",
+   "price": "9,060원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrEjFvJhUO",
+   "registered": "2026-12-13T17:35:20+09:00",
+   "expires_at": "2026-12-14T17:35:20+09:00"
+  },
   {
    "id": "04514c81b6",
    "shop": "쿠팡",
@@ -386,17 +419,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4719954640",
    "registered": "2026-12-12T17:37:16+09:00",
    "expires_at": "2026-12-13T17:37:16+09:00"
-  },
-  {
-   "id": "3929496a3b",
-   "shop": "쿠팡",
-   "title": "하늘보리 에코 무라벨, 1.5L, 12개",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/94906645455938-22d605d1-d494-4736-b83c-f2633f95420c.jpg",
-   "price": "11,950원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jpZoR9XP3I",
-   "registered": "2026-12-12T17:35:14+09:00",
-   "expires_at": "2026-12-13T17:35:14+09:00"
   }
  ]
 }
