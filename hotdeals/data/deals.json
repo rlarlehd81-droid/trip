@@ -1,17 +1,28 @@
 {
- "updated_at": "2026-12-13T14:25:01+09:00",
- "total": 37,
+ "updated_at": "2026-12-13T14:45:01+09:00",
+ "total": 38,
  "deals": [
   {
    "id": "cbc597f372",
    "shop": "G마켓",
-   "title": "프로스펙스 겨울 운동복 경량패딩 모음",
+   "title": "프로스펙스 경량 구스다운 외 겨울 아우터 모음",
    "image": "https://gdimg.gmarket.co.kr/3433743200/still/600",
    "price": "20,210원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3433743200",
-   "registered": "2026-12-13T14:20:09+09:00",
-   "expires_at": "2026-12-14T14:20:09+09:00"
+   "registered": "2026-12-13T14:35:22+09:00",
+   "expires_at": "2026-12-14T14:35:22+09:00"
+  },
+  {
+   "id": "b748bb915d",
+   "shop": "G마켓",
+   "title": "오리온 초코파이 48P 1872g",
+   "image": "https://gdimg.gmarket.co.kr/2242561796/still/600",
+   "price": "13,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2242561796",
+   "registered": "2026-12-13T14:35:17+09:00",
+   "expires_at": "2026-12-14T14:35:17+09:00"
   },
   {
    "id": "b34308b6f7",
