@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-13T16:45:01+09:00",
- "total": 35,
+ "updated_at": "2026-12-13T16:55:01+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "d53a19c295",
+   "shop": "G마켓",
+   "title": "한돈 삼겹살 큐브 1kg+1kg",
+   "image": "https://gdimg.gmarket.co.kr/4744113452/still/600",
+   "price": "17,200원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4744113452",
+   "registered": "2026-12-13T16:45:29+09:00",
+   "expires_at": "2026-12-14T16:45:29+09:00"
+  },
   {
    "id": "9932559d2b",
    "shop": "11번가",
