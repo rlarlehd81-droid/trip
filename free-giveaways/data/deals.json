@@ -1,42 +1,9 @@
 {
- "updated_at": "2026-12-13T09:05:05+09:00",
- "total": 52,
+ "updated_at": "2026-12-13T09:53:50+09:00",
+ "total": 51,
  "deals": [
   {
    "id": "event-20261213-001",
-   "deadline_label": "선착순 마감",
-   "ends_at": "2026-12-16T00:00:00+09:00",
-   "organizer": "",
-   "benefit": "보상 · - [쌀먹] 이벤트명",
-   "entry": "direct",
-   "entry_label": "선착순",
-   "entry_icon": "🍚",
-   "deadline": "",
-   "steps": [
-    "YYYY-MM-DD"
-   ],
-   "eligibility": "본인인증 확인 필요 · 앱 설치 확인 필요",
-   "url": "https://공식주소",
-   "tags": [
-    "ssalmuk"
-   ],
-   "category": "ssalmuk",
-   "name": "- [쌀먹] 이벤트명",
-   "reward": "보상",
-   "first_come": "선착순",
-   "conditions": [
-    {
-     "label": "본인인증 확인 필요",
-     "kind": "ask"
-    },
-    {
-     "label": "앱 설치 확인 필요",
-     "kind": "ask"
-    }
-   ]
-  },
-  {
-   "id": "event-20261213-002",
    "deadline_label": "12월 30일 마감",
    "ends_at": "2026-12-31T00:00:00+09:00",
    "organizer": "",
@@ -69,7 +36,7 @@
    ]
   },
   {
-   "id": "event-20261213-003",
+   "id": "event-20261213-002",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -102,7 +69,7 @@
    ]
   },
   {
-   "id": "event-20261213-004",
+   "id": "event-20261213-003",
    "deadline_label": "2월 28일 마감",
    "ends_at": "2027-03-01T00:00:00+09:00",
    "organizer": "",
@@ -135,7 +102,7 @@
    ]
   },
   {
-   "id": "event-20261213-005",
+   "id": "event-20261213-004",
    "deadline_label": "3월 31일 마감",
    "ends_at": "2027-04-01T00:00:00+09:00",
    "organizer": "",
@@ -168,7 +135,7 @@
    ]
   },
   {
-   "id": "event-20261213-006",
+   "id": "event-20261213-005",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "",
@@ -202,7 +169,7 @@
    "image": "https://inm-cdn.innisfree.com/origin-image/event/20261210/9c971839-6e17-4bca-ac1d-10f32455a6f3.png"
   },
   {
-   "id": "event-20261213-007",
+   "id": "event-20261213-006",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -236,7 +203,7 @@
    "image": "https://image.istarbucks.co.kr/common/img/kakaotalk.png"
   },
   {
-   "id": "event-20261213-008",
+   "id": "event-20261213-007",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "JB",
@@ -256,7 +223,7 @@
    ]
   },
   {
-   "id": "event-20261213-009",
+   "id": "event-20261213-008",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국립청주해양과학관",
@@ -276,7 +243,7 @@
    ]
   },
   {
-   "id": "event-20261213-010",
+   "id": "event-20261213-009",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "국무총리실",
@@ -296,7 +263,7 @@
    ]
   },
   {
-   "id": "event-20261213-011",
+   "id": "event-20261213-010",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "금호타이어 공식 블로그",
@@ -315,7 +282,7 @@
    "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FHFFrP%2FdJMcadki1yE%2FAAAAAAAAAAAAAAAAAAAAAA-7_wy19x6oGbvKOf6KZLX72MxP6ETCZPLDFC6zjQh5%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dcg%252BvjA4oUCpSUYFwo%252BqB4mM2jn0%253D"
   },
   {
-   "id": "event-20261213-012",
+   "id": "event-20261213-011",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "대구오페라하우스",
@@ -335,7 +302,7 @@
    ]
   },
   {
-   "id": "event-20261213-013",
+   "id": "event-20261213-012",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "사이언스올",
@@ -355,7 +322,7 @@
    ]
   },
   {
-   "id": "event-20261213-014",
+   "id": "event-20261213-013",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "소방청",
@@ -375,7 +342,7 @@
    ]
   },
   {
-   "id": "event-20261213-015",
+   "id": "event-20261213-014",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "재한유엔기념공원",
@@ -395,7 +362,7 @@
    ]
   },
   {
-   "id": "event-20261213-016",
+   "id": "event-20261213-015",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "전남광주통합특별시 북구",
@@ -413,7 +380,7 @@
    "tags": []
   },
   {
-   "id": "event-20261213-017",
+   "id": "event-20261213-016",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "충남문화관광재단",
@@ -434,7 +401,7 @@
    "image": "https://www.cacf.or.kr/site/setting/images/common/sns-title.jpg"
   },
   {
-   "id": "event-20261213-018",
+   "id": "event-20261213-017",
    "deadline_label": "12월 13일 마감",
    "ends_at": "2026-12-14T00:00:00+09:00",
    "organizer": "티켓링크",
@@ -453,7 +420,7 @@
    "image": "https://image.toast.com/aaaaab/ticketlink/TKL_8/MO_썸네일(337x167).jpg"
   },
   {
-   "id": "event-20261213-019",
+   "id": "event-20261213-018",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "경상남도(경남통합복지플랫폼)",
@@ -473,7 +440,7 @@
    ]
   },
   {
-   "id": "event-20261213-020",
+   "id": "event-20261213-019",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "노마데이즈",
@@ -493,7 +460,7 @@
    ]
   },
   {
-   "id": "event-20261213-021",
+   "id": "event-20261213-020",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "대한상공회의소 소플",
@@ -512,7 +479,7 @@
    "image": "https://api.sople.me/image/34860"
   },
   {
-   "id": "event-20261213-022",
+   "id": "event-20261213-021",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "르그랑코리아",
@@ -532,7 +499,7 @@
    ]
   },
   {
-   "id": "event-20261213-023",
+   "id": "event-20261213-022",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "식품안전정보원 식품이력퀴즈 이벤트 ‘이력제품 찾아보자!’",
@@ -552,7 +519,7 @@
    ]
   },
   {
-   "id": "event-20261213-024",
+   "id": "event-20261213-023",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "팔간(palgan)",
@@ -572,7 +539,7 @@
    ]
   },
   {
-   "id": "event-20261213-025",
+   "id": "event-20261213-024",
    "deadline_label": "12월 14일 마감",
    "ends_at": "2026-12-15T00:00:00+09:00",
    "organizer": "한국장애인개발원",
@@ -592,7 +559,7 @@
    ]
   },
   {
-   "id": "event-20261213-026",
+   "id": "event-20261213-025",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "TIME 액티브 ETF",
@@ -613,7 +580,7 @@
    "image": "https://timeetf.co.kr/images/common/timeetf-og.png"
   },
   {
-   "id": "event-20261213-027",
+   "id": "event-20261213-026",
    "deadline_label": "12월 15일 마감",
    "ends_at": "2026-12-16T00:00:00+09:00",
    "organizer": "김포문화재단",
@@ -633,7 +600,7 @@
    ]
   },
   {
-   "id": "event-20261213-028",
+   "id": "event-20261213-027",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "EBS AI이솦",
@@ -651,7 +618,7 @@
    "image": "https://www.ebsai.co.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000197731&fileSn=0&type=imgView"
   },
   {
-   "id": "event-20261213-029",
+   "id": "event-20261213-028",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "누하스",
@@ -671,7 +638,7 @@
    ]
   },
   {
-   "id": "event-20261213-030",
+   "id": "event-20261213-029",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "대통령직속 농어업·농어촌특별위원회",
@@ -691,7 +658,7 @@
    ]
   },
   {
-   "id": "event-20261213-031",
+   "id": "event-20261213-030",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "지역N문화",
@@ -711,7 +678,7 @@
    ]
   },
   {
-   "id": "event-20261213-032",
+   "id": "event-20261213-031",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "한국순환자원유통지원센터(KORA)",
@@ -731,7 +698,7 @@
    ]
   },
   {
-   "id": "event-20261213-033",
+   "id": "event-20261213-032",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "행정안전부 착한가격업소",
@@ -751,7 +718,7 @@
    ]
   },
   {
-   "id": "event-20261213-034",
+   "id": "event-20261213-033",
    "deadline_label": "12월 16일 마감",
    "ends_at": "2026-12-17T00:00:00+09:00",
    "organizer": "행정안전부 착한가격업소 이용자 만족도 설문",
@@ -772,7 +739,7 @@
    "image": "https://www.goodprice.go.kr/images/public/common/og_image.png"
   },
   {
-   "id": "event-20261213-035",
+   "id": "event-20261213-034",
    "deadline_label": "12월 17일 마감",
    "ends_at": "2026-12-18T00:00:00+09:00",
    "organizer": "데임(DAME)",
@@ -792,7 +759,7 @@
    ]
   },
   {
-   "id": "event-20261213-036",
+   "id": "event-20261213-035",
    "deadline_label": "12월 17일 마감",
    "ends_at": "2026-12-18T00:00:00+09:00",
    "organizer": "일룸",
@@ -810,7 +777,7 @@
    "tags": []
   },
   {
-   "id": "event-20261213-037",
+   "id": "event-20261213-036",
    "deadline_label": "12월 18일 마감",
    "ends_at": "2026-12-19T00:00:00+09:00",
    "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
@@ -830,7 +797,7 @@
    ]
   },
   {
-   "id": "event-20261213-038",
+   "id": "event-20261213-037",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "구리시",
@@ -850,7 +817,7 @@
    ]
   },
   {
-   "id": "event-20261213-039",
+   "id": "event-20261213-038",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "기획예산처",
@@ -870,7 +837,7 @@
    ]
   },
   {
-   "id": "event-20261213-040",
+   "id": "event-20261213-039",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "성평등가족부",
@@ -891,7 +858,7 @@
    "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
-   "id": "event-20261213-041",
+   "id": "event-20261213-040",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "셰플러코리아 공식 블로그",
@@ -911,7 +878,7 @@
    ]
   },
   {
-   "id": "event-20261213-042",
+   "id": "event-20261213-041",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "소곳소곳 김포",
@@ -931,7 +898,7 @@
    ]
   },
   {
-   "id": "event-20261213-043",
+   "id": "event-20261213-042",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "전북특별자치도문화관광재단",
@@ -951,7 +918,7 @@
    ]
   },
   {
-   "id": "event-20261213-044",
+   "id": "event-20261213-043",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국교통안전공단",
@@ -971,7 +938,7 @@
    ]
   },
   {
-   "id": "event-20261213-045",
+   "id": "event-20261213-044",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국은행",
@@ -991,7 +958,7 @@
    ]
   },
   {
-   "id": "event-20261213-046",
+   "id": "event-20261213-045",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "싸이번",
@@ -1011,7 +978,7 @@
    ]
   },
   {
-   "id": "event-20261213-047",
+   "id": "event-20261213-046",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "현대자동차",
@@ -1029,7 +996,7 @@
    "tags": []
   },
   {
-   "id": "event-20261213-048",
+   "id": "event-20261213-047",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -1048,7 +1015,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261213-049",
+   "id": "event-20261213-048",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -1068,7 +1035,7 @@
    ]
   },
   {
-   "id": "event-20261213-050",
+   "id": "event-20261213-049",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "DB손해보험 프로미",
@@ -1087,7 +1054,7 @@
    "image": "https://dbins-promy.com/wp-content/themes/dbins/event202611/assets/img/thumb_facebook.jpg"
   },
   {
-   "id": "event-20261213-051",
+   "id": "event-20261213-050",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -1106,7 +1073,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261213-052",
+   "id": "event-20261213-051",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
