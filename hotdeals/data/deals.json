@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T23:15:04+09:00",
- "total": 35,
+ "updated_at": "2026-12-13T09:01:40+09:00",
+ "total": 28,
  "deals": [
   {
    "id": "90e6994f8c",
@@ -309,83 +309,6 @@
    "url": "https://toss.shopping/_m/95vIZZhl",
    "registered": "2026-12-12T09:50:33+09:00",
    "expires_at": "2026-12-13T09:50:33+09:00"
-  },
-  {
-   "id": "c666b61bda",
-   "shop": "토스",
-   "title": "메디힐 마데카소사이드 에센셜 마스크 11매",
-   "image": "https://shopping.toss.im/live/temp/2026-10-26/39b57237-78c4-42d3-8456-cf7dd8e20369.jpeg",
-   "price": "11,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/hmd3f15D",
-   "registered": "2026-12-12T08:50:28+09:00",
-   "expires_at": "2026-12-13T08:50:28+09:00"
-  },
-  {
-   "id": "64b1a062c2",
-   "shop": "토스",
-   "title": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
-   "image": "https://shopping.toss.im/live/temp/2026-10-20/75373638-25e8-49a0-aa3f-298f2943b040.png",
-   "price": "8,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jbKiLfEv",
-   "registered": "2026-12-12T08:50:21+09:00",
-   "expires_at": "2026-12-13T08:50:21+09:00"
-  },
-  {
-   "id": "e8b1fe11bf",
-   "shop": "알리익스프레스",
-   "title": "레노버 헤드폰 TWS 무선 블루투스 6.0 HiFi 사운드 ENC 통화 소음 감소 이어폰 게임용 스포츠 헤드셋",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S73519dc7d02f4ba3913d256783589c3bh.jpg",
-   "price": "10,250원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c4k3Rh3b",
-   "registered": "2026-12-12T08:08:40+09:00",
-   "expires_at": "2026-12-13T08:08:40+09:00"
-  },
-  {
-   "id": "48226f0bfa",
-   "shop": "알리익스프레스",
-   "title": "Baseus LED 클립 테이블 램프 무선 책상 램프 USB 충전식 독서 등",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5bca21d4dd048c49b4b6bef1dbb2a342.jpg",
-   "price": "11,495원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c3UwbZSp",
-   "registered": "2026-12-12T08:08:39+09:00",
-   "expires_at": "2026-12-13T08:08:39+09:00"
-  },
-  {
-   "id": "f89f0d17d6",
-   "shop": "쿠팡",
-   "title": "씨게이트 하드디스크 HDD 3.5인치 바라쿠다 500GB",
-   "image": "",
-   "price": "135,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jpjd9nVMVo",
-   "registered": "2026-12-12T07:45:03+09:00",
-   "expires_at": "2026-12-13T07:45:03+09:00"
-  },
-  {
-   "id": "e960c006fa",
-   "shop": "쿠팡",
-   "title": "삼성전자 공식인증 정품 마이크로SD카드 PRO PLUS 1TB MB-MD1T0SA/KR",
-   "image": "",
-   "price": "239,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jpjbfZOiOG",
-   "registered": "2026-12-12T07:44:27+09:00",
-   "expires_at": "2026-12-13T07:44:27+09:00"
-  },
-  {
-   "id": "346b41e047",
-   "shop": "G마켓",
-   "title": "마니커 리얼통살 치킨너겟 300g x 4팩",
-   "image": "https://gdimg.gmarket.co.kr/2320960728/still/600",
-   "price": "10,680원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2320960728",
-   "registered": "2026-12-12T01:35:17+09:00",
-   "expires_at": "2026-12-13T01:35:17+09:00"
   }
  ]
 }
