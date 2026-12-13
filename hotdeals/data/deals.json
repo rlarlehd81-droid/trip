@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-13T13:15:01+09:00",
+ "updated_at": "2026-12-13T13:36:01+09:00",
  "total": 34,
  "deals": [
+  {
+   "id": "bce6fd2cc1",
+   "shop": "쿠팡",
+   "title": "WD BLACK SN7100 직구 2TB 40만 / 1TB 25만",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/3b64/67c65d725e11dacd6c7a49eb117a8d659131aab92cf643ac55647ef68d64.png",
+   "price": "399,600원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrnbRLeijI",
+   "registered": "2026-12-13T13:35:42+09:00",
+   "expires_at": "2026-12-14T13:35:42+09:00"
+  },
+  {
+   "id": "c2d5c667b6",
+   "shop": "쿠팡",
+   "title": "필립스 소닉케어 3100 시리즈(HX4039/23) 더블핸들 전동칫솔 2종 세트",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/253465838537648-90090605-2a06-4002-b10d-0b20bc99b007.jpg",
+   "price": "75,800원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrm9qzAZvE",
+   "registered": "2026-12-13T13:35:12+09:00",
+   "expires_at": "2026-12-14T13:35:12+09:00"
+  },
   {
    "id": "2f1d387bec",
    "shop": "G마켓",
@@ -353,28 +375,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4435721147",
    "registered": "2026-12-12T15:50:33+09:00",
    "expires_at": "2026-12-13T15:50:33+09:00"
-  },
-  {
-   "id": "e673710ae8",
-   "shop": "G마켓",
-   "title": "연육 85% 국대 모듬어묵탕 230g x 5팩",
-   "image": "https://gdimg.gmarket.co.kr/4695668574/still/600",
-   "price": "11,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4695668574",
-   "registered": "2026-12-12T13:35:15+09:00",
-   "expires_at": "2026-12-13T13:35:15+09:00"
-  },
-  {
-   "id": "f22b6c40a8",
-   "shop": "G마켓",
-   "title": "할리스 캡슐커피 10캡슐X10종 골라담기",
-   "image": "https://gdimg.gmarket.co.kr/4519503820/still/600",
-   "price": "39,160원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519503820",
-   "registered": "2026-12-12T13:35:04+09:00",
-   "expires_at": "2026-12-13T13:35:04+09:00"
   }
  ]
 }
