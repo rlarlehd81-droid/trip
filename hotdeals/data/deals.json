@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-13T10:25:02+09:00",
- "total": 27,
+ "updated_at": "2026-12-13T10:37:24+09:00",
+ "total": 29,
  "deals": [
+  {
+   "id": "3bb15c8120",
+   "shop": "쿠팡",
+   "title": "샥즈 오픈핏 2+ T921 오픈형 블루투스 이어폰",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/cb674128-805b-4ef8-9fce-763e426d64c6_fixing_v2.png",
+   "price": "133,560원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrarSjjNwi",
+   "registered": "2026-12-13T10:37:23+09:00",
+   "expires_at": "2026-12-14T10:37:23+09:00"
+  },
+  {
+   "id": "52360b2d74",
+   "shop": "쿠팡",
+   "title": "파워에이드 제로 600ml 20개",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5393230486688-34423626-75ea-47f7-b83c-bd0f3ca24d99.jpg",
+   "price": "14,990원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jrapzLQvPE",
+   "registered": "2026-12-13T10:36:51+09:00",
+   "expires_at": "2026-12-14T10:36:51+09:00"
+  },
+  {
+   "id": "cb1094f25d",
+   "shop": "쿠팡",
+   "title": "나랑드사이다 제로 파인애플 245ml 30개",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/114987458150827-8083bb1e-fe8f-4872-9211-05523085061e.jpg",
+   "price": "10,630원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jramQ2e6vc",
+   "registered": "2026-12-13T10:36:22+09:00",
+   "expires_at": "2026-12-14T10:36:22+09:00"
+  },
   {
    "id": "015a4f5692",
    "shop": "토스",
@@ -287,17 +320,6 @@
    "url": "https://toss.shopping/_m/vds1737t",
    "registered": "2026-12-12T12:11:06+09:00",
    "expires_at": "2026-12-13T12:11:06+09:00"
-  },
-  {
-   "id": "d4564fd5a2",
-   "shop": "쿠팡",
-   "title": "환타 제로 오렌지 탄산음료, 350ml, 24개",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/300294034525489-427d40bb-6c0a-4d07-a5d0-f6410a6a9c47.jpg",
-   "price": "11,890원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jpvnUi3wOW",
-   "registered": "2026-12-12T10:35:08+09:00",
-   "expires_at": "2026-12-13T10:35:08+09:00"
   }
  ]
 }
