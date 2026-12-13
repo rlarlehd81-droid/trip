@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T17:36:48+09:00",
- "total": 38,
+ "updated_at": "2026-12-13T17:45:01+09:00",
+ "total": 35,
  "deals": [
   {
    "id": "6111202095",
@@ -386,39 +386,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4780347541",
    "registered": "2026-12-12T18:36:09+09:00",
    "expires_at": "2026-12-13T18:36:09+09:00"
-  },
-  {
-   "id": "92db4b2258",
-   "shop": "G마켓",
-   "title": "올반 찰핫도그 80g x 30봉",
-   "image": "https://gdimg.gmarket.co.kr/2237053510/still/600",
-   "price": "23,040원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2237053510",
-   "registered": "2026-12-12T17:37:54+09:00",
-   "expires_at": "2026-12-13T17:37:54+09:00"
-  },
-  {
-   "id": "19b4aadf8b",
-   "shop": "G마켓",
-   "title": "레고테크닉 42154 2022포드 gt.",
-   "image": "https://gdimg.gmarket.co.kr/2815782746/still/600",
-   "price": "113,540원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2815782746",
-   "registered": "2026-12-12T17:37:30+09:00",
-   "expires_at": "2026-12-13T17:37:30+09:00"
-  },
-  {
-   "id": "656290351b",
-   "shop": "G마켓",
-   "title": "카스테라 꽈배기 50g 10개입",
-   "image": "https://gdimg.gmarket.co.kr/4719954640/still/600",
-   "price": "9,990원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4719954640",
-   "registered": "2026-12-12T17:37:16+09:00",
-   "expires_at": "2026-12-13T17:37:16+09:00"
   }
  ]
 }
