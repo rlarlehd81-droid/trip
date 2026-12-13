@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-13T17:45:01+09:00",
- "total": 35,
+ "updated_at": "2026-12-13T18:25:02+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "b4091944bc",
+   "shop": "G마켓",
+   "title": "5L 대용량 가열식 가습기 자동세척 리모컨형",
+   "image": "https://gdimg.gmarket.co.kr/2618300292/still/600",
+   "price": "51,970원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2618300292",
+   "registered": "2026-12-13T18:15:46+09:00",
+   "expires_at": "2026-12-14T18:15:46+09:00"
+  },
   {
    "id": "6111202095",
    "shop": "G마켓",
