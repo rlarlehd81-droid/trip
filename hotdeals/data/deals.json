@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-13T19:55:02+09:00",
- "total": 47,
+ "updated_at": "2026-12-13T20:25:02+09:00",
+ "total": 48,
  "deals": [
+  {
+   "id": "bd7167e483",
+   "shop": "G마켓",
+   "title": "한돈 1+등급 구이용 삼겹살",
+   "image": "https://gdimg.gmarket.co.kr/4932267717/still/600",
+   "price": "13,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4932267717",
+   "heat": 2,
+   "registered": "2026-12-13T20:20:51+09:00",
+   "expires_at": "2026-12-14T20:20:51+09:00"
+  },
   {
    "id": "f06ec13c24",
    "shop": "G마켓",
