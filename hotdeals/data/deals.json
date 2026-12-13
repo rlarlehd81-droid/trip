@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T12:05:03+09:00",
- "total": 31,
+ "updated_at": "2026-12-13T12:15:02+09:00",
+ "total": 30,
  "deals": [
   {
    "id": "301052fe14",
@@ -331,17 +331,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519503820",
    "registered": "2026-12-12T13:35:04+09:00",
    "expires_at": "2026-12-13T13:35:04+09:00"
-  },
-  {
-   "id": "7cb848322d",
-   "shop": "토스",
-   "title": "깜짝쿠폰 대상 오랄비 글라이드 컴포트 플러스 민트 치실, 40m, 8개",
-   "image": "https://shopping.toss.im/live/temp/2026-08-08/b7ef374f-1dcc-44a2-861c-0ab1838e9e9f.jpeg",
-   "price": "10,495원",
-   "note": "",
-   "url": "https://toss.shopping/_m/vds1737t",
-   "registered": "2026-12-12T12:11:06+09:00",
-   "expires_at": "2026-12-13T12:11:06+09:00"
   }
  ]
 }
