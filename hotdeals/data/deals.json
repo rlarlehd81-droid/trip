@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T10:05:02+09:00",
- "total": 28,
+ "updated_at": "2026-12-13T10:15:02+09:00",
+ "total": 26,
  "deals": [
   {
    "id": "387c2897c6",
@@ -287,28 +287,6 @@
    "url": "https://link.coupang.com/a/jpvnUi3wOW",
    "registered": "2026-12-12T10:35:08+09:00",
    "expires_at": "2026-12-13T10:35:08+09:00"
-  },
-  {
-   "id": "2312534149",
-   "shop": "토스",
-   "title": "햇반 찰기가득쌀밥 200g 12개",
-   "image": "https://shopping.toss.im/live/temp/2026-02-20/0105c51b-6d8f-42d7-80e9-36432e58e13f.jpeg",
-   "price": "7,545원",
-   "note": "",
-   "url": "https://toss.shopping/_m/FAF7FtcD",
-   "registered": "2026-12-12T10:10:49+09:00",
-   "expires_at": "2026-12-13T10:10:49+09:00"
-  },
-  {
-   "id": "6a760a6ddf",
-   "shop": "토스",
-   "title": "삼양식품 삼양라면 120g 20개",
-   "image": "https://shopping.toss.im/live/taca/ai/YzUyNGFh/T01uM2podHlQZHNiUG1adjNIQXpteXpoeTUyWGRFV0c1eG11Unp6Y1ZYdz0.png",
-   "price": "6,745원",
-   "note": "",
-   "url": "https://toss.shopping/_m/RkL81Esp",
-   "registered": "2026-12-12T10:10:44+09:00",
-   "expires_at": "2026-12-13T10:10:44+09:00"
   }
  ]
 }
