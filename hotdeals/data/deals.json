@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-13T18:40:27+09:00",
- "total": 35,
+ "updated_at": "2026-12-13T18:55:01+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "8f998a0a21",
+   "shop": "토스",
+   "title": "정담 임성근의 특 토종순대국, 600g, 7팩",
+   "image": "https://shopping.toss.im/422/live/product/622923719/4225ca5c-ec76-49b2-a6d9-b31a850e2532.jpg",
+   "price": "9,910원",
+   "note": "",
+   "url": "https://toss.shopping/_m/vqGKaBv",
+   "heat": 2,
+   "registered": "2026-12-13T18:50:40+09:00",
+   "expires_at": "2026-12-14T18:50:40+09:00"
+  },
+  {
+   "id": "5d8a431473",
+   "shop": "G마켓",
+   "title": "농심 누룽지팝 오리지널 5개 + 매콤한맛 5개",
+   "image": "https://gdimg.gmarket.co.kr/4751588934/still/600",
+   "price": "20,250원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4751588934",
+   "heat": 2,
+   "registered": "2026-12-13T18:50:34+09:00",
+   "expires_at": "2026-12-14T18:50:34+09:00"
+  },
   {
    "id": "b4091944bc",
    "shop": "G마켓",
