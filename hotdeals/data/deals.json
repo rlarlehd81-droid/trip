@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-13T18:55:01+09:00",
- "total": 37,
+ "updated_at": "2026-12-13T19:01:23+09:00",
+ "total": 43,
  "deals": [
+  {
+   "id": "0c606a7e94",
+   "shop": "11번가",
+   "title": "쉐이크쉑 SS쉑버거+쉑버거 +프라이+소다S+소다S",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9787611684/B.webp",
+   "price": "17,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9787611684",
+   "heat": 2,
+   "registered": "2026-12-13T19:00:36+09:00",
+   "expires_at": "2026-12-14T19:00:36+09:00"
+  },
   {
    "id": "8f998a0a21",
    "shop": "토스",
@@ -104,6 +116,19 @@
    "expires_at": "2026-12-14T16:05:40+09:00"
   },
   {
+   "id": "c0fb688531",
+   "shop": "카카오",
+   "title": "샹달프 인기 과일잼 스프레드 284g 7종 골라담기",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6255271/opengraph-image?v=20260702-tagline",
+   "price": "17,900원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6255271",
+   "noaff": true,
+   "heat": 1,
+   "registered": "2026-12-13T15:05:00+09:00",
+   "expires_at": "2026-12-14T15:05:00+09:00"
+  },
+  {
    "id": "cbc597f372",
    "shop": "G마켓",
    "title": "프로스펙스 경량 구스다운 외 겨울 아우터 모음",
@@ -181,6 +206,19 @@
    "expires_at": "2026-12-14T13:11:12+09:00"
   },
   {
+   "id": "52e33f71d7",
+   "shop": "카카오",
+   "title": "5초산책준비끝! 강아지 벨크로 패딩 하네스 조끼 4종 균일가",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6254641/opengraph-image?v=20260702-tagline",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6254641",
+   "noaff": true,
+   "heat": 1,
+   "registered": "2026-12-13T13:05:00+09:00",
+   "expires_at": "2026-12-14T13:05:00+09:00"
+  },
+  {
    "id": "ee640023cc",
    "shop": "토스",
    "title": "생선숙편 김말이어묵 240g 2팩",
@@ -214,6 +252,19 @@
    "expires_at": "2026-12-14T12:41:10+09:00"
   },
   {
+   "id": "6d4ee0b45c",
+   "shop": "카카오",
+   "title": "농협안심한우 1++등급 국거리 800g (200g*4팩/기타 옵션",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6254481/opengraph-image?v=20260702-tagline",
+   "price": "29,520원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6254481",
+   "noaff": true,
+   "heat": 1,
+   "registered": "2026-12-13T12:35:00+09:00",
+   "expires_at": "2026-12-14T12:35:00+09:00"
+  },
+  {
    "id": "301052fe14",
    "shop": "G마켓",
    "title": "스마트폰 에어캡슐 범퍼 젤리케이스 3개",
@@ -234,6 +285,19 @@
    "url": "https://bestmore.net/click.php?m=auction&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF735916897",
    "registered": "2026-12-13T11:30:52+09:00",
    "expires_at": "2026-12-14T11:30:52+09:00"
+  },
+  {
+   "id": "f8bcfc9994",
+   "shop": "카카오",
+   "title": "톡딜특가 후레쉬베리 6P 168g + 촉촉한초코칩 8P 160g + 브라우니 6P 120g",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6253841/opengraph-image?v=20260702-tagline",
+   "price": "5,900원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6253841",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-13T10:50:00+09:00",
+   "expires_at": "2026-12-14T10:50:00+09:00"
   },
   {
    "id": "3bb15c8120",
@@ -289,6 +353,19 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4919784678",
    "registered": "2026-12-13T09:10:22+09:00",
    "expires_at": "2026-12-14T09:10:22+09:00"
+  },
+  {
+   "id": "c06dbb7ea8",
+   "shop": "카카오",
+   "title": "천연사이다제로/맥콜제로+제로탄산 250ml 60캔",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6253191/opengraph-image?v=20260702-tagline",
+   "price": "21,750원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6253191",
+   "noaff": true,
+   "heat": 1,
+   "registered": "2026-12-13T09:00:00+09:00",
+   "expires_at": "2026-12-14T09:00:00+09:00"
   },
   {
    "id": "90e6994f8c",
