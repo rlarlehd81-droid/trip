@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T18:25:02+09:00",
- "total": 36,
+ "updated_at": "2026-12-13T18:40:27+09:00",
+ "total": 35,
  "deals": [
   {
    "id": "b4091944bc",
@@ -386,17 +386,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4927921010",
    "registered": "2026-12-12T19:35:07+09:00",
    "expires_at": "2026-12-13T19:35:07+09:00"
-  },
-  {
-   "id": "b8ec2a06ea",
-   "shop": "G마켓",
-   "title": "레이저 바실리스크 V3 PRO + 충전독 세트",
-   "image": "https://gdimg.gmarket.co.kr/4780347541/still/600",
-   "price": "169,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4780347541",
-   "registered": "2026-12-12T18:36:09+09:00",
-   "expires_at": "2026-12-13T18:36:09+09:00"
   }
  ]
 }

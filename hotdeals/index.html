@@ -87,6 +87,7 @@
   .name{ margin:6px 0 0; font-size:15.5px; line-height:1.4; font-weight:700; overflow-wrap:anywhere; }
   .price{ margin:4px 0 0; font-size:23px; line-height:1.2; font-weight:800; letter-spacing:-.6px; color:var(--red); }
   .note{ margin:4px 0 0; font-size:12.5px; color:var(--body); }
+  .seen{ margin:6px 0 0; font-size:11.5px; color:var(--body); opacity:.75; }
   /* 평소 120,000원 → 93,840원 (22%↓) */
   .was{ margin:4px 0 0; font-size:12.5px; color:var(--sub); }
   .was + .price{ margin-top:0; }
@@ -192,6 +193,12 @@
     return hours <= 3 ? { text: hours + "시간 남음 🔥", cls: "hot" } : { text: hours + "시간 남음", cls: "" };
   }
 
+  // 가격을 언제 본 것인지: 판매처에서 확인한 것은 '판매가 확인', 그 밖은 올린 시각 (한국 시간 문자열 그대로)
+  function seenAt(d) {
+    var m = /^\d{4}-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(d.registered || "");
+    return m ? Number(m[1]) + "/" + Number(m[2]) + " " + m[3] + (d.checked ? " 판매가 확인" : " 등록 가격") : "";
+  }
+
   function card(d) {
     var left = timeLeft(d);
     var link = 'href="' + esc(d.url) + '" target="_blank" rel="noopener ' + (d.noaff ? '' : 'sponsored ') + 'nofollow"';
@@ -204,6 +211,7 @@
       (d.was && d.off ? '<p class="was">평소 <s>' + esc(d.was) + '</s> →</p>' : '') +
       (d.price ? '<p class="price">' + esc(d.price) + (d.was && d.off ? ' <span class="off">(' + esc(d.off) + '%↓)</span>' : '') + '</p>' : '') +
       (d.note ? '<p class="note">' + esc(d.note) + '</p>' : '') +
+      (seenAt(d) ? '<p class="seen">' + esc(seenAt(d)) + '</p>' : '') +
       (d.noaff ? '<p class="noaff">제휴 없음 · 정보성 노출</p>' : '') +
       '<div class="cta"><a class="go" ' + link + '>' + (d.noaff ? '원글 보기 →' : '구매하러 가기 →') + '</a></div>' +
       '</article>';
