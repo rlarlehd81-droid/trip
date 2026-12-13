@@ -184,7 +184,8 @@
   }
 
   // 등록 24시간이 지난 상품은 목록 파일에 남아 있어도 화면에 보이지 않습니다
-  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && /^(https:\/\/|http:\/\/app\.ac\/)/i.test(d.url || ""); }
+  // '제휴 없음'(noaff)은 원글 주소 그대로라 http 인 곳(뽐뿌)도 보여 줍니다
+  function isLive(d) { return Date.parse(d.expires_at) > Date.now() && (d.noaff ? /^https?:\/\//i : /^(https:\/\/|http:\/\/app\.ac\/)/i).test(d.url || ""); }
 
   function timeLeft(d) {
     var min = Math.max(1, Math.floor((Date.parse(d.expires_at) - Date.now()) / 60000));
