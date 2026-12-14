@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T19:35:02+09:00",
- "total": 74,
+ "updated_at": "2026-12-14T19:45:02+09:00",
+ "total": 73,
  "deals": [
+  {
+   "id": "22d8d4c8be",
+   "shop": "G마켓",
+   "title": "아이더 남성 데님 카고 팬츠",
+   "image": "https://gdimg.gmarket.co.kr/4901601118/still/600",
+   "price": "23,500원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4901601118",
+   "heat": 2,
+   "registered": "2026-12-14T19:40:19+09:00",
+   "expires_at": "2026-12-15T19:40:19+09:00"
+  },
   {
    "id": "46fcb506b2",
    "shop": "G마켓",
@@ -900,30 +912,6 @@
    "heat": 2,
    "registered": "2026-12-13T20:20:51+09:00",
    "expires_at": "2026-12-14T20:20:51+09:00"
-  },
-  {
-   "id": "f06ec13c24",
-   "shop": "G마켓",
-   "title": "소고기 한판 세트 1kg",
-   "image": "https://gdimg.gmarket.co.kr/4930797505/still/600",
-   "price": "27,230원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930797505",
-   "heat": 2,
-   "registered": "2026-12-13T19:37:02+09:00",
-   "expires_at": "2026-12-14T19:37:02+09:00"
-  },
-  {
-   "id": "43c78836dd",
-   "shop": "G마켓",
-   "title": "탑텐키즈 맨투맨 라글란티셔츠",
-   "image": "https://gdimg.gmarket.co.kr/4912844148/still/600",
-   "price": "7,380원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4912844148",
-   "heat": 2,
-   "registered": "2026-12-13T19:36:57+09:00",
-   "expires_at": "2026-12-14T19:36:57+09:00"
   }
  ]
 }
