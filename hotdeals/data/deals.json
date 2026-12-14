@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T18:55:03+09:00",
+ "updated_at": "2026-12-14T19:05:02+09:00",
  "total": 72,
  "deals": [
+  {
+   "id": "bb2bc1b6e1",
+   "shop": "토스",
+   "title": "신라면 10개 + 너구리 5개 + 안성탕면 5개 총 20개",
+   "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
+   "price": "7,419원",
+   "note": "",
+   "url": "https://toss.shopping/_m/PA49J4ie",
+   "heat": 1,
+   "registered": "2026-12-14T19:00:17+09:00",
+   "expires_at": "2026-12-15T19:00:17+09:00"
+  },
   {
    "id": "e4fa2b156b",
    "shop": "카카오",
@@ -889,18 +901,6 @@
    "heat": 2,
    "registered": "2026-12-13T19:20:44+09:00",
    "expires_at": "2026-12-14T19:20:44+09:00"
-  },
-  {
-   "id": "0c606a7e94",
-   "shop": "11번가",
-   "title": "쉐이크쉑 SS쉑버거+쉑버거 +프라이+소다S+소다S",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9787611684/B.webp",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9787611684",
-   "heat": 2,
-   "registered": "2026-12-13T19:00:36+09:00",
-   "expires_at": "2026-12-14T19:00:36+09:00"
   }
  ]
 }
