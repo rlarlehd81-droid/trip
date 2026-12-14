@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T21:45:02+09:00",
+ "updated_at": "2026-12-14T21:55:02+09:00",
  "total": 83,
  "deals": [
+  {
+   "id": "6be83698cb",
+   "shop": "G마켓",
+   "title": "에디션 브러시드 스트레치 치노팬츠",
+   "image": "https://gdimg.gmarket.co.kr/4849959009/still/600",
+   "price": "21,390원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4849959009",
+   "heat": 2,
+   "registered": "2026-12-14T21:50:45+09:00",
+   "expires_at": "2026-12-15T21:50:45+09:00"
+  },
   {
    "id": "57c15a4ff5",
    "shop": "G마켓",
@@ -1035,18 +1047,6 @@
    "heat": 2,
    "registered": "2026-12-13T22:06:41+09:00",
    "expires_at": "2026-12-14T22:06:41+09:00"
-  },
-  {
-   "id": "bca69534e7",
-   "shop": "G마켓",
-   "title": "노르웨이 생연어 슈페리얼등급 1kg 50명선착순",
-   "image": "https://gdimg.gmarket.co.kr/4930630992/still/600",
-   "price": "27,990원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930630992",
-   "heat": 2,
-   "registered": "2026-12-13T21:46:42+09:00",
-   "expires_at": "2026-12-14T21:46:42+09:00"
   }
  ]
 }
