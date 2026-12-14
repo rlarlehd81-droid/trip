@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T16:54:14+09:00",
+ "updated_at": "2026-12-14T16:57:18+09:00",
  "total": 63,
  "deals": [
   {
@@ -10,6 +10,8 @@
    "price": "21,600원",
    "note": "",
    "url": "https://link.coupang.com/a/jtf5zpGQpM",
+   "list_off": 28,
+   "list_price": "30,000원",
    "heat": 2,
    "checked": true,
    "registered": "2026-12-14T16:54:13+09:00",
