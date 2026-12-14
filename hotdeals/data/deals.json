@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T16:25:02+09:00",
- "total": 60,
+ "updated_at": "2026-12-14T16:45:02+09:00",
+ "total": 61,
  "deals": [
+  {
+   "id": "297e1a873d",
+   "shop": "G마켓",
+   "title": "크라운 참쌀 설병/선과 등 4개 골라담기",
+   "image": "https://gdimg.gmarket.co.kr/1928105558/still/600",
+   "price": "11,780원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1928105558",
+   "heat": 2,
+   "registered": "2026-12-14T16:36:34+09:00",
+   "expires_at": "2026-12-15T16:36:34+09:00"
+  },
   {
    "id": "05eb2b78f1",
    "shop": "G마켓",
