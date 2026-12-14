@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T22:25:02+09:00",
- "total": 84,
+ "updated_at": "2026-12-14T22:35:02+09:00",
+ "total": 85,
  "deals": [
+  {
+   "id": "f0ff076ac8",
+   "shop": "G마켓",
+   "title": "삼성전자 갤럭시탭 S10 플러스 WiFi전용 256GB 문스톤그레이",
+   "image": "https://gdimg.gmarket.co.kr/4686012279/still/600",
+   "price": "926,380원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4686012279",
+   "heat": 2,
+   "registered": "2026-12-14T22:30:55+09:00",
+   "expires_at": "2026-12-15T22:30:55+09:00"
+  },
   {
    "id": "c575877634",
    "shop": "G마켓",
