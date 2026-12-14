@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T11:26:01+09:00",
- "total": 52,
+ "updated_at": "2026-12-14T11:35:01+09:00",
+ "total": 51,
  "deals": [
   {
    "id": "ef178d1a6a",
@@ -609,17 +609,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4021698368",
    "registered": "2026-12-13T12:01:23+09:00",
    "expires_at": "2026-12-14T12:01:23+09:00"
-  },
-  {
-   "id": "ec34243ef2",
-   "shop": "옥션",
-   "title": "제주 고당도 노지감귤 혼합과 10kg",
-   "image": "",
-   "price": "7,990원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF735916897",
-   "registered": "2026-12-13T11:30:52+09:00",
-   "expires_at": "2026-12-14T11:30:52+09:00"
   }
  ]
 }
