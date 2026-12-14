@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T21:05:02+09:00",
- "total": 82,
+ "updated_at": "2026-12-14T21:45:02+09:00",
+ "total": 83,
  "deals": [
+  {
+   "id": "57c15a4ff5",
+   "shop": "G마켓",
+   "title": "네파키즈 27SS 시그니처 고학년 책가방",
+   "image": "https://gdimg.gmarket.co.kr/4918327541/still/600",
+   "price": "51,200원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4918327541",
+   "heat": 2,
+   "registered": "2026-12-14T21:40:43+09:00",
+   "expires_at": "2026-12-15T21:40:43+09:00"
+  },
   {
    "id": "3ef8210880",
    "shop": "G마켓",
