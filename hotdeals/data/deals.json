@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T07:37:58+09:00",
+ "updated_at": "2026-12-15T07:38:24+09:00",
  "total": 92,
  "deals": [
   {
@@ -10,6 +10,7 @@
    "price": "10,960원",
    "note": "",
    "url": "https://link.coupang.com/a/juhlMobLX2",
+   "list_off": 26,
    "heat": 1,
    "drop": true,
    "checked": true,
