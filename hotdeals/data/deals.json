@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T19:25:03+09:00",
- "total": 75,
+ "updated_at": "2026-12-14T19:35:02+09:00",
+ "total": 74,
  "deals": [
   {
    "id": "46fcb506b2",
@@ -924,19 +924,6 @@
    "heat": 2,
    "registered": "2026-12-13T19:36:57+09:00",
    "expires_at": "2026-12-14T19:36:57+09:00"
-  },
-  {
-   "id": "cd4fe95f92",
-   "shop": "카카오",
-   "title": "허글리 KF94 새부리형마스크 100매",
-   "image": "",
-   "price": "6,900원",
-   "note": "",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756180",
-   "noaff": true,
-   "heat": 2,
-   "registered": "2026-12-13T19:26:10+09:00",
-   "expires_at": "2026-12-14T19:26:10+09:00"
   }
  ]
 }
