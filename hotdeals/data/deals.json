@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-14T17:25:02+09:00",
+ "updated_at": "2026-12-14T17:35:02+09:00",
  "total": 62,
  "deals": [
+  {
+   "id": "1fa1ccd64b",
+   "shop": "카카오",
+   "title": "마이크로닉스 POCO ITX 본체 케이스",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265431/opengraph-image?v=20260702-tagline",
+   "price": "19,900원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265431",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-14T17:26:40+09:00",
+   "expires_at": "2026-12-15T17:26:40+09:00"
+  },
   {
    "id": "ca4305737b",
    "shop": "쿠팡",
@@ -755,17 +768,6 @@
    "url": "https://link.coupang.com/a/jrEjFvJhUO",
    "registered": "2026-12-13T17:35:20+09:00",
    "expires_at": "2026-12-14T17:35:20+09:00"
-  },
-  {
-   "id": "04514c81b6",
-   "shop": "쿠팡",
-   "title": "조지아 블랙 무라벨 커피, 370ml, 20개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
-   "price": "15,060원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jrEhqWKpeS",
-   "registered": "2026-12-13T17:34:55+09:00",
-   "expires_at": "2026-12-14T17:34:55+09:00"
   }
  ]
 }
