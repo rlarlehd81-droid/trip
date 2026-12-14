@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T09:05:01+09:00",
- "total": 47,
+ "updated_at": "2026-12-14T09:15:01+09:00",
+ "total": 46,
  "deals": [
   {
    "id": "619181c453",
@@ -541,17 +541,6 @@
    "url": "https://toss.shopping/_m/pj7Gnnn1",
    "registered": "2026-12-13T10:20:35+09:00",
    "expires_at": "2026-12-14T10:20:35+09:00"
-  },
-  {
-   "id": "387c2897c6",
-   "shop": "G마켓",
-   "title": "제주 고당도 효돈감귤 10kg",
-   "image": "https://gdimg.gmarket.co.kr/4919784678/still/600",
-   "price": "8,860원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4919784678",
-   "registered": "2026-12-13T09:10:22+09:00",
-   "expires_at": "2026-12-14T09:10:22+09:00"
   }
  ]
 }
