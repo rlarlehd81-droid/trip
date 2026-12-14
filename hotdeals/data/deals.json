@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T08:15:02+09:00",
- "total": 92,
+ "updated_at": "2026-12-15T08:25:02+09:00",
+ "total": 93,
  "deals": [
+  {
+   "id": "da1c5fea70",
+   "shop": "11번가",
+   "title": "오리온 비쵸비 125g 6개",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6307815341/B.webp",
+   "price": "11,080원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6307815341",
+   "heat": 2,
+   "registered": "2026-12-15T08:21:13+09:00",
+   "expires_at": "2026-12-16T08:21:13+09:00"
+  },
   {
    "id": "d9b74dd94c",
    "shop": "11번가",
