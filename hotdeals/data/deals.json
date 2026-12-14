@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T13:55:01+09:00",
- "total": 53,
+ "updated_at": "2026-12-14T14:05:03+09:00",
+ "total": 52,
  "deals": [
   {
    "id": "89d888a921",
@@ -633,17 +633,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2242561796",
    "registered": "2026-12-13T14:35:17+09:00",
    "expires_at": "2026-12-14T14:35:17+09:00"
-  },
-  {
-   "id": "b34308b6f7",
-   "shop": "G마켓",
-   "title": "브리타 마렐라XL 3.5L 화이트 + 기본필터 1입",
-   "image": "https://gdimg.gmarket.co.kr/4179352747/still/600",
-   "price": "19,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4179352747",
-   "registered": "2026-12-13T14:00:10+09:00",
-   "expires_at": "2026-12-14T14:00:10+09:00"
   }
  ]
 }
