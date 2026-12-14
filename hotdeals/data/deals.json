@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T14:45:02+09:00",
- "total": 52,
+ "updated_at": "2026-12-14T15:05:02+09:00",
+ "total": 51,
  "deals": [
   {
    "id": "5fd7386faa",
@@ -622,19 +622,6 @@
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9796441742",
    "registered": "2026-12-13T16:05:40+09:00",
    "expires_at": "2026-12-14T16:05:40+09:00"
-  },
-  {
-   "id": "c0fb688531",
-   "shop": "카카오",
-   "title": "샹달프 인기 과일잼 스프레드 284g 7종 골라담기",
-   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6255271/opengraph-image?v=20260702-tagline",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6255271",
-   "noaff": true,
-   "heat": 1,
-   "registered": "2026-12-13T15:05:00+09:00",
-   "expires_at": "2026-12-14T15:05:00+09:00"
   }
  ]
 }
