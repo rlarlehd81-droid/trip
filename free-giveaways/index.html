@@ -385,18 +385,29 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  // 보상 글이 길면 경품만 크게 보이고, 전체 글은 '참여 방법' 안에 둡니다 (threads.rice_label 과 같은 방식)
+  function shortReward(text) {
+    var s = String(text || "");
+    var boxed = s.match(/^\s*\[([^\]]+)\]/);
+    if (boxed) return boxed[1];
+    var plain = s.replace(/\((?![\d,]+\s*명\))[^()]*\)/g, " ");
+    return plain.split(/\s*(?:;|\+|,(?!\d{3}))\s*|\s+·\s+/)[0].replace(/\s+/g, " ").trim() || s;
+  }
+
   // 쌀먹 카드: 보상을 크게, 참여 조건을 눈에 띄게
   function riceHTML(deal) {
+    var brief = shortReward(deal.reward);
+    var full = brief !== String(deal.reward || "") ? '<p style="margin:6px 0 0;color:var(--body);line-height:1.6">' + esc(deal.reward) + '</p>' : '';
     var d = dday(deal), md = (deal.deadline || "").split("-");
     var conds = (deal.conditions || []).map(function (c) { return '<li class="' + esc(c.kind) + '">' + esc(c.label) + '</li>'; }).join("");
     var steps = (deal.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
     return '<article class="card">' +
       '<div class="top"><span class="org">🍚 ' + esc(deal.first_come) + '</span><span class="dday ' + d.cls + '">' + d.text + '</span></div>' +
-      '<div class="row"><div class="info"><h3 class="prize">' + esc(deal.reward) + '</h3>' +
+      '<div class="row"><div class="info"><h3 class="prize">' + esc(brief) + '</h3>' +
       '<p class="title">' + esc(deal.name) + '</p></div>' + thumb(deal) + '</div>' +
       (deal.deadline ? '<div class="meta"><span>~' + Number(md[1]) + "/" + Number(md[2]) + '</span></div>' : '') +
       '<ul class="conds" aria-label="참여 조건">' + conds + '</ul>' +
-      (steps ? '<details class="how"><summary>참여 방법</summary><ol>' + steps + '</ol></details>' : '') +
+      (steps || full ? '<details class="how"><summary>' + (full ? '혜택 전체 · 참여 방법' : '참여 방법') + '</summary>' + full + (steps ? '<ol>' + steps + '</ol>' : '') + '</details>' : '') +
       '<div class="cta"><a class="go" href="' + esc(deal.url) + '" target="_blank" rel="noopener">받으러 가기 →</a></div>' +
       '</article>';
   }
