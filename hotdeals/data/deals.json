@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-14T13:25:02+09:00",
- "total": 50,
+ "updated_at": "2026-12-14T13:35:03+09:00",
+ "total": 52,
  "deals": [
+  {
+   "id": "526e7d97f7",
+   "shop": "11번가",
+   "title": "스파오 외 니트/후드/티셔츠/바지/자켓 외",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/5172070576/B.webp",
+   "price": "7,630원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5172070576",
+   "heat": 2,
+   "registered": "2026-12-14T13:25:43+09:00",
+   "expires_at": "2026-12-15T13:25:43+09:00"
+  },
+  {
+   "id": "969531f896",
+   "shop": "G마켓",
+   "title": "불스원 그래핀 코팅와이퍼 2개입 SET",
+   "image": "https://gdimg.gmarket.co.kr/2304662940/still/600",
+   "price": "8,910원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2304662940",
+   "heat": 2,
+   "registered": "2026-12-14T13:25:38+09:00",
+   "expires_at": "2026-12-15T13:25:38+09:00"
+  },
   {
    "id": "ee8a7a58d7",
    "shop": "토스",
