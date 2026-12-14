@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-14T17:35:02+09:00",
- "total": 62,
+ "updated_at": "2026-12-14T17:40:34+09:00",
+ "total": 67,
  "deals": [
+  {
+   "id": "daa65a235a",
+   "shop": "G마켓",
+   "title": "삼립호빵 개별포장 호빵 24입 + 단팥호빵 1입",
+   "image": "https://gdimg.gmarket.co.kr/3267983596/still/600",
+   "price": "19,980원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3267983596",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-14T17:40:30+09:00",
+   "expires_at": "2026-12-15T17:40:30+09:00"
+  },
+  {
+   "id": "854032659b",
+   "shop": "G마켓",
+   "title": "대건명가 돼지국밥 630g 5팩",
+   "image": "https://gdimg.gmarket.co.kr/4492514952/still/600",
+   "price": "19,410원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4492514952",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-14T17:40:27+09:00",
+   "expires_at": "2026-12-15T17:40:27+09:00"
+  },
+  {
+   "id": "bd12a40eb7",
+   "shop": "G마켓",
+   "title": "오엘라 퓨어덴트 WF01 휴대용 구강세정기",
+   "image": "https://gdimg.gmarket.co.kr/4764383143/still/600",
+   "price": "24,340원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4764383143",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-14T17:39:54+09:00",
+   "expires_at": "2026-12-15T17:39:54+09:00"
+  },
+  {
+   "id": "6863e5c98d",
+   "shop": "쿠팡",
+   "title": "에어팟 프로3(최종가 255,236)",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
+   "price": "293,730원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jtjvNfbOns",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-14T17:39:28+09:00",
+   "expires_at": "2026-12-15T17:39:28+09:00"
+  },
+  {
+   "id": "88b8a8f02d",
+   "shop": "쿠팡",
+   "title": "맥널티커피 오르조 제로 보리차 500ml 20페트",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/11/30/14/6/640b7fa2-1b8c-485c-bf0d-4b6f09594d3e.jpg",
+   "price": "11,760원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jtjsmLIC04",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-14T17:38:41+09:00",
+   "expires_at": "2026-12-15T17:38:41+09:00"
+  },
+  {
+   "id": "56c98c4ee4",
+   "shop": "토스",
+   "title": "스파클 생수 무라벨, 500ml, 40병",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+   "price": "6,160원",
+   "note": "",
+   "url": "https://toss.shopping/_m/Vq5mOyX8",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-14T17:36:46+09:00",
+   "expires_at": "2026-12-15T17:36:46+09:00"
+  },
+  {
+   "id": "1ed8acbf72",
+   "shop": "쿠팡",
+   "title": "리큐 진한겔 하이브리드 드럼세탁기용 액상세제 플로럴 부케향 리필 2.1L 4개",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2001621211774469-c52250ad-b1f2-4a3b-a6ba-0c60c40cdd52.png",
+   "price": "11,520원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jtjjNCfSua",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-14T17:36:45+09:00",
+   "expires_at": "2026-12-15T17:36:45+09:00"
+  },
+  {
+   "id": "4b2fb0dffe",
+   "shop": "쿠팡",
+   "title": "불닭 소스 오리지널 200g 1개",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/141651870859773-7490487f-7e5b-4fc7-b86a-c30a54dbd646.jpg",
+   "price": "2,930원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jtjedBWDUz",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-14T17:35:29+09:00",
+   "expires_at": "2026-12-15T17:35:29+09:00"
+  },
   {
    "id": "1fa1ccd64b",
    "shop": "카카오",
@@ -735,39 +839,6 @@
    "list_price": "59,900원",
    "registered": "2026-12-13T18:15:46+09:00",
    "expires_at": "2026-12-14T18:15:46+09:00"
-  },
-  {
-   "id": "6111202095",
-   "shop": "G마켓",
-   "title": "라이젠7 9800X3D RAM_32GB SSD_1TB 조립PC 반본체",
-   "image": "https://gdimg.gmarket.co.kr/1809020905/still/600",
-   "price": "1,740,050원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1809020905",
-   "registered": "2026-12-13T17:36:46+09:00",
-   "expires_at": "2026-12-14T17:36:46+09:00"
-  },
-  {
-   "id": "7e6f97eb06",
-   "shop": "쿠팡",
-   "title": "카프 PTC 공기순환난방 미니 온풍기",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/10/15/14/0/771dbf8b-0dec-4ac8-8414-9b8158e113ed.jpg",
-   "price": "10,400원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jrElvkUpga",
-   "registered": "2026-12-13T17:35:45+09:00",
-   "expires_at": "2026-12-14T17:35:45+09:00"
-  },
-  {
-   "id": "402e016085",
-   "shop": "쿠팡",
-   "title": "티즐 스파클링 레몬말차, 350ml, 20개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/04/17/9/0/8cdf362c-c68c-41ae-979c-506ebdee232f.png",
-   "price": "9,060원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jrEjFvJhUO",
-   "registered": "2026-12-13T17:35:20+09:00",
-   "expires_at": "2026-12-14T17:35:20+09:00"
   }
  ]
 }
