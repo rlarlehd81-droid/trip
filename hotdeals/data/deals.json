@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T20:55:02+09:00",
- "total": 81,
+ "updated_at": "2026-12-14T21:05:02+09:00",
+ "total": 82,
  "deals": [
+  {
+   "id": "3ef8210880",
+   "shop": "G마켓",
+   "title": "에디션 고급소재 기계세탁가능 베이직 스웨터",
+   "image": "https://gdimg.gmarket.co.kr/4924227884/still/600",
+   "price": "13,380원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4924227884",
+   "heat": 2,
+   "registered": "2026-12-14T21:00:38+09:00",
+   "expires_at": "2026-12-15T21:00:38+09:00"
+  },
   {
    "id": "5e6261d897",
    "shop": "토스",
