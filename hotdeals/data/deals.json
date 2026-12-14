@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-14T21:55:02+09:00",
+ "updated_at": "2026-12-14T22:15:02+09:00",
  "total": 83,
  "deals": [
+  {
+   "id": "20ff31b06a",
+   "shop": "카카오",
+   "title": "천연사이다제로 망고 250ml 30캔",
+   "image": "https://cdn.jirum-alarm.com/community/city/43653750.webp",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://jirum-alarm.com/hotdeal/43496246",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-14T22:10:44+09:00",
+   "expires_at": "2026-12-15T22:10:44+09:00"
+  },
   {
    "id": "6be83698cb",
    "shop": "G마켓",
@@ -1035,18 +1048,6 @@
    "heat": 2,
    "registered": "2026-12-14T08:05:33+09:00",
    "expires_at": "2026-12-15T08:05:33+09:00"
-  },
-  {
-   "id": "dad4993fc1",
-   "shop": "옥션",
-   "title": "프로젝트엠 기모 맨투맨 트레이닝팬츠",
-   "image": "",
-   "price": "15,700원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF734501479",
-   "heat": 2,
-   "registered": "2026-12-13T22:06:41+09:00",
-   "expires_at": "2026-12-14T22:06:41+09:00"
   }
  ]
 }
