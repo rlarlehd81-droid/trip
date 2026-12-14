@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-14T10:55:01+09:00",
- "total": 44,
+ "updated_at": "2026-12-14T11:15:02+09:00",
+ "total": 47,
  "deals": [
+  {
+   "id": "eb289b0e5c",
+   "shop": "G마켓",
+   "title": "슈바인학센 독일식 통족발 700g + 소스 2종",
+   "image": "https://gdimg.gmarket.co.kr/2624863050/still/600",
+   "price": "8,730원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2624863050",
+   "heat": 2,
+   "registered": "2026-12-14T11:11:35+09:00",
+   "expires_at": "2026-12-15T11:11:35+09:00"
+  },
+  {
+   "id": "a730c6054f",
+   "shop": "토스",
+   "title": "월남관 감자채전 1kg 1봉",
+   "image": "https://shopping.toss.im/live/taca/ai/NzBkMTZj/TlJnNnhzWmg1aEk4Snc1bU1POWFucUhXYXZ3bmRHaGkxeGcvY0U2b3RiZz0.png",
+   "price": "5,990원",
+   "note": "",
+   "url": "https://toss.shopping/_m/5hafRhZy",
+   "heat": 2,
+   "registered": "2026-12-14T11:11:30+09:00",
+   "expires_at": "2026-12-15T11:11:30+09:00"
+  },
+  {
+   "id": "e83dcb8649",
+   "shop": "옥션",
+   "title": "피코크 떡갈비 450g 6팩",
+   "image": "",
+   "price": "25,670원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC445972182",
+   "heat": 2,
+   "registered": "2026-12-14T11:06:20+09:00",
+   "expires_at": "2026-12-15T11:06:20+09:00"
+  },
   {
    "id": "3c369e913b",
    "shop": "G마켓",
