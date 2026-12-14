@@ -1,7 +1,32 @@
 {
- "updated_at": "2026-12-14T16:15:02+09:00",
- "total": 58,
+ "updated_at": "2026-12-14T16:25:02+09:00",
+ "total": 60,
  "deals": [
+  {
+   "id": "05eb2b78f1",
+   "shop": "G마켓",
+   "title": "비비고 사골곰탕 500g 18개",
+   "image": "https://gdimg.gmarket.co.kr/1649311897/still/600",
+   "price": "15,500원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1649311897",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-14T16:20:56+09:00",
+   "expires_at": "2026-12-15T16:20:56+09:00"
+  },
+  {
+   "id": "cc11d74aff",
+   "shop": "11번가",
+   "title": "18~19시 타임딜 치이키와 휴대용 손난로 먼작귀 굿즈",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9693572346/B.webp",
+   "price": "32,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9693572346",
+   "heat": 2,
+   "registered": "2026-12-14T16:15:53+09:00",
+   "expires_at": "2026-12-15T16:15:53+09:00"
+  },
   {
    "id": "6943c61d5d",
    "shop": "G마켓",
