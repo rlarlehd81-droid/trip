@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T09:45:16+09:00",
- "total": 47,
+ "updated_at": "2026-12-14T10:25:01+09:00",
+ "total": 46,
  "deals": [
   {
    "id": "7f469ccaf7",
@@ -542,17 +542,6 @@
    "url": "https://link.coupang.com/a/jramQ2e6vc",
    "registered": "2026-12-13T10:36:22+09:00",
    "expires_at": "2026-12-14T10:36:22+09:00"
-  },
-  {
-   "id": "015a4f5692",
-   "shop": "토스",
-   "title": "동아 나랑드사이다 제로 파인애플, 245ml, 30캔 다양",
-   "image": "https://shopping.toss.im/a6c/live/product/772122991/a6c90687-9ce7-47ee-b4bd-9baaa222cc62.jpg",
-   "price": "7,200원",
-   "note": "",
-   "url": "https://toss.shopping/_m/pj7Gnnn1",
-   "registered": "2026-12-13T10:20:35+09:00",
-   "expires_at": "2026-12-14T10:20:35+09:00"
   }
  ]
 }
