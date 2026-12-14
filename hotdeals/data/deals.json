@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T22:35:02+09:00",
- "total": 85,
+ "updated_at": "2026-12-15T07:05:21+09:00",
+ "total": 86,
  "deals": [
+  {
+   "id": "b748bb915d",
+   "shop": "G마켓",
+   "title": "오리온 초코파이 48P 1872g(1박스)",
+   "image": "https://gdimg.gmarket.co.kr/2242561796/still/600",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2242561796",
+   "heat": 2,
+   "registered": "2026-12-14T22:35:51+09:00",
+   "expires_at": "2026-12-15T22:35:51+09:00"
+  },
   {
    "id": "f0ff076ac8",
    "shop": "G마켓",
