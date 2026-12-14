@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T17:40:34+09:00",
- "total": 67,
+ "updated_at": "2026-12-14T17:55:02+09:00",
+ "total": 68,
  "deals": [
+  {
+   "id": "4980d73e5b",
+   "shop": "토스",
+   "title": "화덕 파누오쪼 바질 치즈 샌드위치 450g 3개입",
+   "image": "https://shopping.toss.im/live/temp/2026-08-14/b74b043c-0c97-474b-ac69-4934e8c37d54.png",
+   "price": "6,700원",
+   "note": "",
+   "url": "https://toss.shopping/_m/1YYlukYt",
+   "heat": 1,
+   "registered": "2026-12-14T17:51:07+09:00",
+   "expires_at": "2026-12-15T17:51:07+09:00"
+  },
   {
    "id": "daa65a235a",
    "shop": "G마켓",
