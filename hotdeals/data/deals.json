@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-14T15:45:02+09:00",
- "total": 57,
+ "updated_at": "2026-12-14T15:51:09+09:00",
+ "total": 59,
  "deals": [
+  {
+   "id": "6943c61d5d",
+   "shop": "G마켓",
+   "title": "오리온 포카칩 황치즈맛 60g x 12개",
+   "image": "https://gdimg.gmarket.co.kr/4855443952/still/600",
+   "price": "15,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4855443952",
+   "heat": 2,
+   "registered": "2026-12-14T15:50:39+09:00",
+   "expires_at": "2026-12-15T15:50:39+09:00"
+  },
+  {
+   "id": "e3373d24f3",
+   "shop": "G마켓",
+   "title": "겉바속촉 숯불 그릴드 로스트 윙봉 400g x 2팩",
+   "image": "https://gdimg.gmarket.co.kr/4921649013/still/600",
+   "price": "14,750원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921649013",
+   "heat": 2,
+   "registered": "2026-12-14T15:46:24+09:00",
+   "expires_at": "2026-12-15T15:46:24+09:00"
+  },
   {
    "id": "d4ba5015d6",
    "shop": "토스",
@@ -295,6 +319,7 @@
    "price": "13,900원",
    "note": "",
    "url": "https://link.coupang.com/a/jsSJ8xmAfs",
+   "list_off": 71,
    "heat": 2,
    "checked": true,
    "registered": "2026-12-14T11:24:52+09:00",
@@ -455,6 +480,8 @@
    "price": "3,210,000원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2979672691",
+   "list_off": 12,
+   "list_price": "3,652,170원",
    "heat": 2,
    "registered": "2026-12-13T20:40:55+09:00",
    "expires_at": "2026-12-14T20:40:55+09:00"
@@ -615,6 +642,8 @@
    "price": "51,970원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2618300292",
+   "list_off": 13,
+   "list_price": "59,900원",
    "registered": "2026-12-13T18:15:46+09:00",
    "expires_at": "2026-12-14T18:15:46+09:00"
   },
