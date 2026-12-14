@@ -1,7 +1,45 @@
 {
- "updated_at": "2026-12-14T18:45:02+09:00",
- "total": 71,
+ "updated_at": "2026-12-14T18:55:03+09:00",
+ "total": 72,
  "deals": [
+  {
+   "id": "e4fa2b156b",
+   "shop": "카카오",
+   "title": "국내산 생 삼겹살1kg",
+   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6266101/opengraph-image?v=20260702-tagline",
+   "price": "17,521원",
+   "note": "",
+   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6266101",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-14T18:50:35+09:00",
+   "expires_at": "2026-12-15T18:50:35+09:00"
+  },
+  {
+   "id": "a82b551e67",
+   "shop": "G마켓",
+   "title": "사파이어 AMD 라데온 RX9070 GRE 펄스",
+   "image": "https://gdimg.gmarket.co.kr/4822040447/still/600",
+   "price": "794,680원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4822040447",
+   "heat": 2,
+   "registered": "2026-12-14T18:50:34+09:00",
+   "expires_at": "2026-12-15T18:50:34+09:00"
+  },
+  {
+   "id": "76e99af4e4",
+   "shop": "카카오",
+   "title": "더미식 밥알이 살아있는 백미밥 200g 24개",
+   "image": "https://cdn.jirum-alarm.com/community/arca/192179318.webp",
+   "price": "18,960원",
+   "note": "",
+   "url": "https://jirum-alarm.com/hotdeal/43492829",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-14T18:50:28+09:00",
+   "expires_at": "2026-12-15T18:50:28+09:00"
+  },
   {
    "id": "e90b46b572",
    "shop": "토스",
@@ -863,30 +901,6 @@
    "heat": 2,
    "registered": "2026-12-13T19:00:36+09:00",
    "expires_at": "2026-12-14T19:00:36+09:00"
-  },
-  {
-   "id": "8f998a0a21",
-   "shop": "토스",
-   "title": "정담 임성근의 특 토종순대국, 600g, 7팩",
-   "image": "https://shopping.toss.im/422/live/product/622923719/4225ca5c-ec76-49b2-a6d9-b31a850e2532.jpg",
-   "price": "9,910원",
-   "note": "",
-   "url": "https://toss.shopping/_m/vqGKaBv",
-   "heat": 2,
-   "registered": "2026-12-13T18:50:40+09:00",
-   "expires_at": "2026-12-14T18:50:40+09:00"
-  },
-  {
-   "id": "5d8a431473",
-   "shop": "G마켓",
-   "title": "농심 누룽지팝 오리지널 5개 + 매콤한맛 5개",
-   "image": "https://gdimg.gmarket.co.kr/4751588934/still/600",
-   "price": "20,250원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4751588934",
-   "heat": 2,
-   "registered": "2026-12-13T18:50:34+09:00",
-   "expires_at": "2026-12-14T18:50:34+09:00"
   }
  ]
 }
