@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-14T18:25:02+09:00",
+ "updated_at": "2026-12-14T18:35:02+09:00",
  "total": 70,
  "deals": [
+  {
+   "id": "32aac857fc",
+   "shop": "카카오",
+   "title": "하림 냉동실쟁여템 용가리치킨 1kg 2봉 (용가리키링 증정)",
+   "image": "https://cdn.jirum-alarm.com/community/arca/192174804.webp",
+   "price": "25,900원",
+   "note": "",
+   "url": "https://jirum-alarm.com/hotdeal/43491150",
+   "noaff": true,
+   "heat": 2,
+   "registered": "2026-12-14T18:26:15+09:00",
+   "expires_at": "2026-12-15T18:26:15+09:00"
+  },
   {
    "id": "8058825228",
    "shop": "카카오",
@@ -862,19 +875,6 @@
    "heat": 2,
    "registered": "2026-12-13T18:50:34+09:00",
    "expires_at": "2026-12-14T18:50:34+09:00"
-  },
-  {
-   "id": "613f00e141",
-   "shop": "카카오",
-   "title": "추억의 옛날통닭 550gx3마리",
-   "image": "",
-   "price": "15,900원",
-   "note": "",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756177",
-   "noaff": true,
-   "heat": 1,
-   "registered": "2026-12-13T18:35:00+09:00",
-   "expires_at": "2026-12-14T18:35:00+09:00"
   }
  ]
 }
