@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T22:15:02+09:00",
- "total": 83,
+ "updated_at": "2026-12-14T22:25:02+09:00",
+ "total": 84,
  "deals": [
+  {
+   "id": "c575877634",
+   "shop": "G마켓",
+   "title": "농협 햇 조생감귤 4.5kg 로얄과",
+   "image": "https://gdimg.gmarket.co.kr/4650545364/still/600",
+   "price": "8,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4650545364",
+   "heat": 2,
+   "registered": "2026-12-14T22:20:56+09:00",
+   "expires_at": "2026-12-15T22:20:56+09:00"
+  },
   {
    "id": "20ff31b06a",
    "shop": "카카오",
