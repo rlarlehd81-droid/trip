@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T19:15:03+09:00",
+ "updated_at": "2026-12-14T19:25:03+09:00",
  "total": 75,
  "deals": [
+  {
+   "id": "46fcb506b2",
+   "shop": "G마켓",
+   "title": "칙촉 168g x 4곽 + 마가렛트 오리지널 352g x 2곽",
+   "image": "https://gdimg.gmarket.co.kr/3881916958/still/600",
+   "price": "15,980원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3881916958",
+   "heat": 2,
+   "registered": "2026-12-14T19:20:22+09:00",
+   "expires_at": "2026-12-15T19:20:22+09:00"
+  },
   {
    "id": "0d21c5b1cd",
    "shop": "G마켓",
@@ -925,18 +937,6 @@
    "heat": 2,
    "registered": "2026-12-13T19:26:10+09:00",
    "expires_at": "2026-12-14T19:26:10+09:00"
-  },
-  {
-   "id": "ca282e3578",
-   "shop": "G마켓",
-   "title": "컬럼비아 남성 그레이트 하트 마운틴 하프집 티셔츠 AE1534",
-   "image": "https://gdimg.gmarket.co.kr/4848193793/still/600",
-   "price": "29,840원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4848193793",
-   "heat": 2,
-   "registered": "2026-12-13T19:20:44+09:00",
-   "expires_at": "2026-12-14T19:20:44+09:00"
   }
  ]
 }
