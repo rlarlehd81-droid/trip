@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T10:25:01+09:00",
- "total": 46,
+ "updated_at": "2026-12-14T10:45:01+09:00",
+ "total": 43,
  "deals": [
   {
    "id": "7f469ccaf7",
@@ -509,39 +509,6 @@
    "heat": 2,
    "registered": "2026-12-13T10:50:00+09:00",
    "expires_at": "2026-12-14T10:50:00+09:00"
-  },
-  {
-   "id": "3bb15c8120",
-   "shop": "쿠팡",
-   "title": "샥즈 오픈핏 2+ T921 오픈형 블루투스 이어폰",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/cb674128-805b-4ef8-9fce-763e426d64c6_fixing_v2.png",
-   "price": "133,560원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jrarSjjNwi",
-   "registered": "2026-12-13T10:37:23+09:00",
-   "expires_at": "2026-12-14T10:37:23+09:00"
-  },
-  {
-   "id": "52360b2d74",
-   "shop": "쿠팡",
-   "title": "파워에이드 제로 600ml 20개",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5393230486688-34423626-75ea-47f7-b83c-bd0f3ca24d99.jpg",
-   "price": "14,990원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jrapzLQvPE",
-   "registered": "2026-12-13T10:36:51+09:00",
-   "expires_at": "2026-12-14T10:36:51+09:00"
-  },
-  {
-   "id": "cb1094f25d",
-   "shop": "쿠팡",
-   "title": "나랑드사이다 제로 파인애플 245ml 30개",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/114987458150827-8083bb1e-fe8f-4872-9211-05523085061e.jpg",
-   "price": "10,630원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jramQ2e6vc",
-   "registered": "2026-12-13T10:36:22+09:00",
-   "expires_at": "2026-12-14T10:36:22+09:00"
   }
  ]
 }
