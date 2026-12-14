@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T15:25:02+09:00",
- "total": 56,
+ "updated_at": "2026-12-14T15:45:02+09:00",
+ "total": 57,
  "deals": [
+  {
+   "id": "d4ba5015d6",
+   "shop": "토스",
+   "title": "수뜰리에 고체 탈취제 데이지향 2개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-30/0dec2294-6712-4c7b-b8d2-1af4c6703e4e.png",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/pba3szDw",
+   "heat": 1,
+   "registered": "2026-12-14T15:36:42+09:00",
+   "expires_at": "2026-12-15T15:36:42+09:00"
+  },
   {
    "id": "0f9da4588f",
    "shop": "토스",
