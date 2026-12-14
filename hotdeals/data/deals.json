@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T07:55:02+09:00",
- "total": 93,
+ "updated_at": "2026-12-15T08:15:02+09:00",
+ "total": 92,
  "deals": [
   {
    "id": "d9b74dd94c",
@@ -1163,18 +1163,6 @@
    "heat": 2,
    "registered": "2026-12-14T09:42:44+09:00",
    "expires_at": "2026-12-15T09:42:44+09:00"
-  },
-  {
-   "id": "619181c453",
-   "shop": "옥션",
-   "title": "두메산골 냉장 닭다리살 2kg",
-   "image": "",
-   "price": "15,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC410612370",
-   "heat": 2,
-   "registered": "2026-12-14T08:05:33+09:00",
-   "expires_at": "2026-12-15T08:05:33+09:00"
   }
  ]
 }
