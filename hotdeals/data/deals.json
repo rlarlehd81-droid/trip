@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-14T18:35:02+09:00",
- "total": 70,
+ "updated_at": "2026-12-14T18:45:02+09:00",
+ "total": 71,
  "deals": [
+  {
+   "id": "e90b46b572",
+   "shop": "토스",
+   "title": "미개통 단순개봉, 삼성전자 갤럭시 S25 FE, 256GB, 색상랜덤, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-30/e9bd7c10-aec3-45a2-83c2-580c94e9cad5.jpeg",
+   "price": "799,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/fllRVKd5",
+   "heat": 2,
+   "registered": "2026-12-14T18:40:19+09:00",
+   "expires_at": "2026-12-15T18:40:19+09:00"
+  },
   {
    "id": "32aac857fc",
    "shop": "카카오",
