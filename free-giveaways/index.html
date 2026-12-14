@@ -162,6 +162,26 @@
     transition:opacity .18s ease, transform .18s ease;
   }
   .toast.show{ opacity:1; transform:translate(-50%,0); }
+
+  /* ---------- 오늘 핫딜 · 카톡방 (응모 보러 온 사람에게 보여 주는 칸) ---------- */
+  .hotbox{ grid-column:1/-1; padding:14px; border-radius:18px; background:#fff; border:2px solid #ffc9cf; }
+  .hotbox h2{ margin:0; font-size:15.5px; letter-spacing:-.3px; }
+  .hotbox ul{ margin:8px 0 0; padding:0; list-style:none; }
+  .hotbox li a{ display:flex; align-items:center; gap:8px; min-height:42px; border-top:1px solid var(--line); font-size:13px; }
+  .hotbox .shop{ flex:0 0 auto; font-size:11.5px; font-weight:800; color:var(--sub); }
+  .hotbox .name{ flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .hotbox b{ flex:0 0 auto; color:var(--red); font-weight:800; }
+  .hotbox .two{ display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-top:9px; }
+  .hotbox p{ margin:8px 0 0; font-size:11px; color:var(--sub); }
+  .hotbox .two a, .dock a{ display:flex; align-items:center; justify-content:center; min-height:44px; border-radius:12px; font-size:14px; font-weight:800; }
+  .to-hot{ background:var(--red); color:#fff; }
+  .to-kakao{ background:#fee500; color:#191600; }
+  body{ padding-bottom:calc(62px + var(--safe-b)); }
+  .dock{
+    position:fixed; left:0; right:0; bottom:0; z-index:50; display:grid; grid-template-columns:1fr 1fr; gap:8px;
+    padding:9px max(14px, calc(50% - 250px)) calc(9px + var(--safe-b)); background:#fff; border-top:1px solid var(--line);
+  }
+  .toast{ bottom:calc(80px + var(--safe-b)); }
   @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
 </style>
 </head>
@@ -247,6 +267,11 @@
   </p>
 </footer>
 
+<nav class="dock" aria-label="핫딜 바로가기">
+  <a class="to-hot" href="https://rlarlehd81-droid.github.io/trip/hotdeals/">🔥 오늘 핫딜 보기</a>
+  <a class="to-kakao" href="https://open.kakao.com/o/gW9BSD0i" target="_blank" rel="noopener">💬 카톡 핫딜방</a>
+</nav>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -268,7 +293,10 @@
   var DATA_URL = "data/deals.json";
   var PAGE_SIZE = 40;
   var KST = "Asia/Seoul";
-  var state = { live: [], filter: "all", q: "", shown: 0 };
+  var state = { live: [], filter: "all", q: "", shown: 0, hot: [] };
+  var HOT_URL = "https://rlarlehd81-droid.github.io/trip/hotdeals/";
+  var KAKAO_URL = "https://open.kakao.com/o/gW9BSD0i";
+  var HOT_AFTER = 3;    // 응모 카드 몇 개 뒤에 핫딜 칸을 넣을지
 
   function $(id) { return document.getElementById(id); }
   var el = {
@@ -402,6 +430,39 @@
     return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
   }
 
+  /* ---------- 오늘 핫딜 칸 ---------- */
+  function hotHTML() {
+    var rows = state.hot.map(function (d) {
+      return '<li><a href="' + HOT_URL + '"><span class="shop">' + esc(d.shop) + '</span><span class="name">' + esc(d.title) +
+        '</span><b>' + esc(d.price) + '</b></a></li>';
+    }).join("");
+    return '<section class="hotbox" aria-label="오늘 핫딜"><h2>🔥 응모 넣고 오늘 핫딜도 보고 가세요</h2>' +
+      (rows ? '<ul>' + rows + '</ul>' : '') +
+      '<div class="two"><a class="to-hot" href="' + HOT_URL + '">핫딜 전체 보기 →</a>' +
+      '<a class="to-kakao" href="' + KAKAO_URL + '" target="_blank" rel="noopener">💬 카톡 핫딜방</a></div>' +
+      '<p>광고 · 핫딜 페이지의 구매 링크는 제휴 링크라 수수료를 받을 수 있어요. 가격은 실시간이라 바뀔 수 있어요.</p></section>';
+  }
+
+  // 응모 카드 HOT_AFTER 개 뒤(카드가 적으면 맨 아래)에 둡니다
+  function placeHot() {
+    var old = el.list.querySelector(".hotbox");
+    if (old) old.remove();
+    var cards = el.list.querySelectorAll(".card");
+    var last = cards[Math.min(HOT_AFTER, cards.length) - 1] || el.list.lastElementChild;
+    if (last) last.insertAdjacentHTML("afterend", hotHTML());
+    else el.list.insertAdjacentHTML("beforeend", hotHTML());
+  }
+
+  fetch("../hotdeals/data/deals.json", { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      state.hot = (data.deals || []).filter(function (d) {
+        return !d.noaff && /^\d[\d,]*원$/.test(d.price || "") && Date.parse(d.expires_at) > Date.now();
+      }).sort(function (a, b) { return Date.parse(b.registered) - Date.parse(a.registered); }).slice(0, 3);
+      if (el.list.children.length) placeHot();
+    })
+    .catch(function () {});    // 못 읽으면 상품 줄 없이 버튼만 보입니다
+
   function render(reset) {
     var items = state.live.filter(function (d) { return matchesFilter(d, state.filter) && matchesQuery(d); });
     if (reset) { state.shown = 0; el.list.innerHTML = ""; }
@@ -412,6 +473,7 @@
     if (!items.length) el.list.innerHTML = state.filter === "ssalmuk" && !state.q
       ? '<div class="empty">지금 열려 있는 100% 지급·선착순 이벤트가 없어요.<br>매일 아침 6시에 새로 확인해서 채워요.</div>'
       : '<div class="empty">조건에 맞는 이벤트가 없습니다.<br>다른 탭이나 검색어를 써 보세요.</div>';
+    if (reset) placeHot();
     el.more.hidden = end >= items.length;
     el.resultLine.innerHTML = "<b>" + items.length + "</b>건";
     el.tabs.querySelectorAll("[data-count]").forEach(function (n) {
