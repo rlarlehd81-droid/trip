@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T15:51:09+09:00",
- "total": 59,
+ "updated_at": "2026-12-14T16:15:02+09:00",
+ "total": 58,
  "deals": [
   {
    "id": "6943c61d5d",
@@ -714,17 +714,6 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4744113452",
    "registered": "2026-12-13T16:45:29+09:00",
    "expires_at": "2026-12-14T16:45:29+09:00"
-  },
-  {
-   "id": "9932559d2b",
-   "shop": "11번가",
-   "title": "노르웨이 생연어회 부위 순살 필렛 1kg",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9796441742/B.webp",
-   "price": "27,210원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9796441742",
-   "registered": "2026-12-13T16:05:40+09:00",
-   "expires_at": "2026-12-14T16:05:40+09:00"
   }
  ]
 }
