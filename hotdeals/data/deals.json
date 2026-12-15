@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T18:55:02+09:00",
- "total": 93,
+ "updated_at": "2026-12-15T19:05:02+09:00",
+ "total": 92,
  "deals": [
   {
    "id": "af2984b3ee",
@@ -1158,18 +1158,6 @@
    "heat": 1,
    "registered": "2026-12-14T19:05:16+09:00",
    "expires_at": "2026-12-15T19:05:16+09:00"
-  },
-  {
-   "id": "bb2bc1b6e1",
-   "shop": "토스",
-   "title": "신라면 10개 + 너구리 5개 + 안성탕면 5개 총 20개",
-   "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
-   "price": "7,419원",
-   "note": "",
-   "url": "https://toss.shopping/_m/PA49J4ie",
-   "heat": 1,
-   "registered": "2026-12-14T19:00:17+09:00",
-   "expires_at": "2026-12-15T19:00:17+09:00"
   }
  ]
 }
