@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T07:36:40+09:00",
- "total": 81,
+ "updated_at": "2026-12-16T07:45:02+09:00",
+ "total": 80,
  "deals": [
   {
    "id": "b3ee59b6fa",
@@ -998,21 +998,6 @@
    "heat": 2,
    "registered": "2026-12-15T07:50:45+09:00",
    "expires_at": "2026-12-16T07:50:45+09:00"
-  },
-  {
-   "id": "3e3d6189d4",
-   "shop": "쿠팡",
-   "title": "나랑드사이다 제로 245ml 30개",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/80870368036782-dc973a90-7102-44fc-9689-b902862ddd29.jpg",
-   "price": "10,960원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juhlMobLX2",
-   "list_off": 26,
-   "heat": 1,
-   "drop": true,
-   "checked": true,
-   "registered": "2026-12-15T07:36:47+09:00",
-   "expires_at": "2026-12-16T07:36:47+09:00"
   }
  ]
 }
