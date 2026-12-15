@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T12:25:02+09:00",
- "total": 99,
+ "updated_at": "2026-12-15T12:35:02+09:00",
+ "total": 100,
  "deals": [
+  {
+   "id": "e08e34524b",
+   "shop": "G마켓",
+   "title": "소노정 뚝배기불고기 500g 3팩",
+   "image": "https://gdimg.gmarket.co.kr/4638110694/still/600",
+   "price": "12,910원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4638110694",
+   "heat": 2,
+   "registered": "2026-12-15T12:30:46+09:00",
+   "expires_at": "2026-12-16T12:30:46+09:00"
+  },
   {
    "id": "1c79d37702",
    "shop": "토스",
