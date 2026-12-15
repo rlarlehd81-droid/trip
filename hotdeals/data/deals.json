@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T20:45:01+09:00",
- "total": 80,
+ "updated_at": "2026-12-15T20:55:01+09:00",
+ "total": 79,
  "deals": [
   {
    "id": "f3323e4633",
@@ -989,19 +989,6 @@
    "heat": 2,
    "registered": "2026-12-14T21:00:38+09:00",
    "expires_at": "2026-12-15T21:00:38+09:00"
-  },
-  {
-   "id": "5e6261d897",
-   "shop": "토스",
-   "title": "소소락 우리쌀 일반미 쌀떡국떡, 1kg, 3개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-14/80982e90-0995-4885-9ae8-b6c6c43c1066.jpeg",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jc4KbSN6",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-14T20:50:35+09:00",
-   "expires_at": "2026-12-15T20:50:35+09:00"
   }
  ]
 }
