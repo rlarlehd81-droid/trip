@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T11:55:02+09:00",
- "total": 96,
+ "updated_at": "2026-12-15T12:15:02+09:00",
+ "total": 98,
  "deals": [
+  {
+   "id": "99a1677af6",
+   "shop": "토스",
+   "title": "롯데칠성음료 펩시 제로슈거 라임 업소용 245ml 30개",
+   "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
+   "price": "15,600원",
+   "note": "",
+   "url": "https://toss.shopping/_m/TpdHRSK8",
+   "heat": 2,
+   "registered": "2026-12-15T12:10:44+09:00",
+   "expires_at": "2026-12-16T12:10:44+09:00"
+  },
+  {
+   "id": "ddf8a595de",
+   "shop": "토스",
+   "title": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/N2FmZWQ1/SkpZaGpqN0NwSER6WFZNT1ljNjRaWVptY3lQVWtlYTNpeG9IRURzL00vQT0.png",
+   "price": "6,450원",
+   "note": "",
+   "url": "https://toss.shopping/_m/b8kYYczv",
+   "heat": 1,
+   "registered": "2026-12-15T12:05:30+09:00",
+   "expires_at": "2026-12-16T12:05:30+09:00"
+  },
   {
    "id": "6b3cc5a146",
    "shop": "G마켓",
