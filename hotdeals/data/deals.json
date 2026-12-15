@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T10:41:07+09:00",
+ "updated_at": "2026-12-15T10:41:46+09:00",
  "total": 103,
  "deals": [
   {
@@ -62,6 +62,8 @@
    "price": "49,810원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4784159420",
+   "list_off": 29,
+   "list_price": "69,900원",
    "heat": 2,
    "drop": true,
    "registered": "2026-12-15T10:30:17+09:00",
