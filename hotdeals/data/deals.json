@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T16:55:01+09:00",
- "total": 101,
+ "updated_at": "2026-12-15T17:05:06+09:00",
+ "total": 102,
  "deals": [
+  {
+   "id": "20b7f9d9db",
+   "shop": "11번가",
+   "title": "시골집 청국장찌개 450g 6개",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8190870157/B.webp",
+   "price": "17,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8190870157",
+   "heat": 2,
+   "registered": "2026-12-15T16:55:16+09:00",
+   "expires_at": "2026-12-16T16:55:16+09:00"
+  },
   {
    "id": "b96be1afa3",
    "shop": "G마켓",
