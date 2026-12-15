@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T11:25:02+09:00",
- "total": 97,
+ "updated_at": "2026-12-15T11:35:02+09:00",
+ "total": 94,
  "deals": [
   {
    "id": "265f0068d2",
@@ -1187,44 +1187,6 @@
    "heat": 2,
    "registered": "2026-12-14T12:35:41+09:00",
    "expires_at": "2026-12-15T12:35:41+09:00"
-  },
-  {
-   "id": "ef178d1a6a",
-   "shop": "G마켓",
-   "title": "명장 김치찌개김치찜 (250g) 10개입",
-   "image": "https://gdimg.gmarket.co.kr/3912444095/still/600",
-   "price": "20,970원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3912444095",
-   "heat": 2,
-   "drop": true,
-   "checked": true,
-   "registered": "2026-12-14T11:25:53+09:00",
-   "expires_at": "2026-12-15T11:25:53+09:00"
-  },
-  {
-   "id": "495a16558e",
-   "shop": "G마켓",
-   "title": "삼겹살 2kg 구이용/보쌈용/통삼겹",
-   "image": "https://gdimg.gmarket.co.kr/4732384559/still/600",
-   "price": "15,880원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4732384559",
-   "heat": 2,
-   "registered": "2026-12-14T11:25:44+09:00",
-   "expires_at": "2026-12-15T11:25:44+09:00"
-  },
-  {
-   "id": "db749811dc",
-   "shop": "토스",
-   "title": "칠성시장궁중떡집 사색 꿀떡 1kg x 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/YjIyZTAx/QUlja01lWkxhZkdUTExQSE04Unc1OHNjNUQya1lzMVhHQ3JtbkxhVkNrZis.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/nY5X5da5",
-   "heat": 2,
-   "registered": "2026-12-14T11:25:39+09:00",
-   "expires_at": "2026-12-15T11:25:39+09:00"
   }
  ]
 }
