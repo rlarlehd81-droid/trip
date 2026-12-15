@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-15T10:35:02+09:00",
- "total": 99,
+ "updated_at": "2026-12-15T10:41:07+09:00",
+ "total": 103,
  "deals": [
+  {
+   "id": "cc6a0bc795",
+   "shop": "쿠팡",
+   "title": "영양제과 감자알칩, 42g, 20개",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2020/11/26/17/5/caafbb3c-a9ec-4dd8-acb7-d7d31493e38b.jpg",
+   "price": "9,030원",
+   "note": "",
+   "url": "https://link.coupang.com/a/juusgy2DC0",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-15T10:40:12+09:00",
+   "expires_at": "2026-12-16T10:40:12+09:00"
+  },
+  {
+   "id": "cbb8b5f69b",
+   "shop": "쿠팡",
+   "title": "웅진빅토리아 더빅토리아 자두 탄산음료, 500ml, 20개",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/25b5/5bfee366a13134a346518589e43a1530068f7a15e4e8887673fd3a05dc18.jpg",
+   "price": "8,930원",
+   "note": "",
+   "url": "https://link.coupang.com/a/juupYWcBrg",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-15T10:39:42+09:00",
+   "expires_at": "2026-12-16T10:39:42+09:00"
+  },
+  {
+   "id": "73037e10cd",
+   "shop": "쿠팡",
+   "title": "육개장 사발면 86g 12개",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1002276733156353-6c2430b4-0bfe-4053-8544-d0f5b013ad03.jpg",
+   "price": "10,190원",
+   "note": "",
+   "url": "https://link.coupang.com/a/juunw7D0dU",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-15T10:39:10+09:00",
+   "expires_at": "2026-12-16T10:39:10+09:00"
+  },
+  {
+   "id": "d7dc3069f7",
+   "shop": "쿠팡",
+   "title": "유한락스 멀티액션 세정제 곰팡이 제거제 510ml 3개",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/f42b/01be20961602c5fb0d86ba7d942badebaac4a76519af0723ec4fddf70bb7.jpg",
+   "price": "7,440원",
+   "note": "",
+   "url": "https://link.coupang.com/a/juulddBT4e",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-15T10:38:38+09:00",
+   "expires_at": "2026-12-16T10:38:38+09:00"
+  },
   {
    "id": "ed22be11ec",
    "shop": "G마켓",
