@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T08:25:02+09:00",
- "total": 79,
+ "updated_at": "2026-12-16T08:45:02+09:00",
+ "total": 81,
  "deals": [
+  {
+   "id": "867310979b",
+   "shop": "토스",
+   "title": "게이타이너 올스텐 인덕션 케틀팟, 2L, 1개",
+   "image": "https://shopping.toss.im/live/taca/ai/ZWQwYWQx/ZUl0cTNJZncycFB3Y3FmVWp4ZTFIejMxVlhzQks4RnFhTXdRQ2hJSFdxRT0.png",
+   "price": "22,610원",
+   "note": "",
+   "url": "https://toss.shopping/_m/DEtNheRC",
+   "heat": 1,
+   "registered": "2026-12-16T08:35:27+09:00",
+   "expires_at": "2026-12-17T08:35:27+09:00"
+  },
+  {
+   "id": "aa31b82458",
+   "shop": "토스",
+   "title": "다온햄 조각 닭가슴살, 블랙페퍼 오리지널, 100g, 20개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-23/155a1e8e-45d0-4b1f-b6cd-8fc3654c1438.jpeg",
+   "price": "22,240원",
+   "note": "",
+   "url": "https://toss.shopping/_m/dpshGJ6z",
+   "heat": 1,
+   "registered": "2026-12-16T08:35:21+09:00",
+   "expires_at": "2026-12-17T08:35:21+09:00"
+  },
   {
    "id": "373de74ea3",
    "shop": "G마켓",
