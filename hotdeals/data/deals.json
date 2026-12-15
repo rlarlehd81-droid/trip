@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T09:45:02+09:00",
- "total": 95,
+ "updated_at": "2026-12-15T09:55:02+09:00",
+ "total": 97,
  "deals": [
+  {
+   "id": "5cf3981f37",
+   "shop": "토스",
+   "title": "펩시 제로슈거 라임향 210ml 60개",
+   "image": "https://shopping.toss.im/live/temp/2024-07-11/a862861c-f62a-456e-8ec3-cca5490bdc4e.png",
+   "price": "20,880원",
+   "note": "",
+   "url": "https://toss.shopping/_m/TGQ3u3Kd",
+   "heat": 1,
+   "registered": "2026-12-15T09:51:21+09:00",
+   "expires_at": "2026-12-16T09:51:21+09:00"
+  },
+  {
+   "id": "bba6a3e699",
+   "shop": "G마켓",
+   "title": "고메 CJ제일제당 함박 스테이크 152g X 10봉",
+   "image": "https://gdimg.gmarket.co.kr/4502326993/still/600",
+   "price": "16,390원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4502326993",
+   "heat": 2,
+   "registered": "2026-12-15T09:51:15+09:00",
+   "expires_at": "2026-12-16T09:51:15+09:00"
+  },
   {
    "id": "765e7976ea",
    "shop": "토스",
