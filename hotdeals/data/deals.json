@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T11:15:02+09:00",
- "total": 100,
+ "updated_at": "2026-12-15T11:25:02+09:00",
+ "total": 97,
  "deals": [
+  {
+   "id": "265f0068d2",
+   "shop": "토스",
+   "title": "한입 큐브 삼겹살, 500g, 4개",
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/bde07868-cdbb-472a-9143-84180de50c38.png",
+   "price": "13,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/bYYFCAFB",
+   "heat": 1,
+   "registered": "2026-12-15T11:20:33+09:00",
+   "expires_at": "2026-12-16T11:20:33+09:00"
+  },
   {
    "id": "b8430364a9",
    "shop": "G마켓",
@@ -1213,59 +1225,6 @@
    "heat": 2,
    "registered": "2026-12-14T11:25:39+09:00",
    "expires_at": "2026-12-15T11:25:39+09:00"
-  },
-  {
-   "id": "11dfe41fb4",
-   "shop": "쿠팡",
-   "title": "QCY 에일리 버즈 프로 세미 인이어 ANC 블루투스 이어폰",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/69f9/0d909e90d7618e4b8d45bcb3eb0f0f667a9571f80af06d2f75202978578a.jpg",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jsSJ8xmAfs",
-   "list_off": 71,
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T11:24:52+09:00",
-   "expires_at": "2026-12-15T11:24:52+09:00"
-  },
-  {
-   "id": "db13339e9d",
-   "shop": "쿠팡",
-   "title": "정발 레노버 리전 Y700 5세대 RAM 12GB 화이트",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/334978051918418-eec17672-8627-414b-a5af-4ab0c4a78ee6.jpg",
-   "price": "877,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jsSIh5nE4W",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T11:24:28+09:00",
-   "expires_at": "2026-12-15T11:24:28+09:00"
-  },
-  {
-   "id": "79dcbfbd54",
-   "shop": "쿠팡",
-   "title": "쿡테크 15 파워뱅크 150W 20000mAh",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/53bfa02c-8ad2-4990-a3ed-588034c52bf8_fixing_v2.png",
-   "price": "39,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jsSGbQkWLA",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T11:23:58+09:00",
-   "expires_at": "2026-12-15T11:23:58+09:00"
-  },
-  {
-   "id": "49e72edb79",
-   "shop": "쿠팡",
-   "title": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
-   "price": "293,730원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jsSAJUUQx2",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T11:22:50+09:00",
-   "expires_at": "2026-12-15T11:22:50+09:00"
   }
  ]
 }
