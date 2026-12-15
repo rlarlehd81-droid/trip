@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T19:55:02+09:00",
- "total": 89,
+ "updated_at": "2026-12-15T20:05:02+09:00",
+ "total": 88,
  "deals": [
   {
    "id": "63db8e3f84",
@@ -1108,18 +1108,6 @@
    "heat": 2,
    "registered": "2026-12-14T20:05:17+09:00",
    "expires_at": "2026-12-15T20:05:17+09:00"
-  },
-  {
-   "id": "4ab31c964f",
-   "shop": "G마켓",
-   "title": "아디다스 스니커즈 VL코트",
-   "image": "https://gdimg.gmarket.co.kr/3951378533/still/600",
-   "price": "37,440원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3951378533",
-   "heat": 2,
-   "registered": "2026-12-14T20:00:23+09:00",
-   "expires_at": "2026-12-15T20:00:23+09:00"
   }
  ]
 }
