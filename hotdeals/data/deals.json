@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T22:55:02+09:00",
- "total": 83,
+ "updated_at": "2026-12-15T23:15:02+09:00",
+ "total": 84,
  "deals": [
+  {
+   "id": "8ce02763c4",
+   "shop": "G마켓",
+   "title": "자연산 대방어 필렛 500g",
+   "image": "https://gdimg.gmarket.co.kr/4879053233/still/600",
+   "price": "16,990원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4879053233",
+   "heat": 2,
+   "registered": "2026-12-15T23:10:19+09:00",
+   "expires_at": "2026-12-16T23:10:19+09:00"
+  },
   {
    "id": "06a254e579",
    "shop": "옥션",
