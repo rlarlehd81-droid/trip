@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T09:55:02+09:00",
- "total": 97,
+ "updated_at": "2026-12-15T10:25:02+09:00",
+ "total": 98,
  "deals": [
+  {
+   "id": "ca813c260f",
+   "shop": "G마켓",
+   "title": "브라이튼 벤트너 20인치 PC 기내용 캐리어",
+   "image": "https://gdimg.gmarket.co.kr/1631634684/still/600",
+   "price": "29,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1631634684",
+   "heat": 2,
+   "registered": "2026-12-15T10:15:11+09:00",
+   "expires_at": "2026-12-16T10:15:11+09:00"
+  },
   {
    "id": "5cf3981f37",
    "shop": "토스",
