@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T17:25:01+09:00",
- "total": 103,
+ "updated_at": "2026-12-15T17:35:01+09:00",
+ "total": 102,
  "deals": [
   {
    "id": "0d7d38c8e4",
@@ -1283,19 +1283,6 @@
    "checked": true,
    "registered": "2026-12-14T17:35:29+09:00",
    "expires_at": "2026-12-15T17:35:29+09:00"
-  },
-  {
-   "id": "1fa1ccd64b",
-   "shop": "카카오",
-   "title": "마이크로닉스 POCO ITX 본체 케이스",
-   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265431/opengraph-image?v=20260702-tagline",
-   "price": "19,900원",
-   "note": "",
-   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265431",
-   "noaff": true,
-   "heat": 2,
-   "registered": "2026-12-14T17:26:40+09:00",
-   "expires_at": "2026-12-15T17:26:40+09:00"
   }
  ]
 }
