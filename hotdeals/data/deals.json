@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T12:35:02+09:00",
- "total": 100,
+ "updated_at": "2026-12-15T12:45:02+09:00",
+ "total": 99,
  "deals": [
   {
    "id": "e08e34524b",
@@ -1247,18 +1247,6 @@
    "heat": 1,
    "registered": "2026-12-14T13:15:47+09:00",
    "expires_at": "2026-12-15T13:15:47+09:00"
-  },
-  {
-   "id": "33ed03059e",
-   "shop": "G마켓",
-   "title": "빈츠 204g 2곽 +칙촉 168g 4곽",
-   "image": "https://gdimg.gmarket.co.kr/3881784162/still/600",
-   "price": "15,340원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3881784162",
-   "heat": 2,
-   "registered": "2026-12-14T12:35:41+09:00",
-   "expires_at": "2026-12-15T12:35:41+09:00"
   }
  ]
 }
