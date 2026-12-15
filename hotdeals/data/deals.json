@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T17:39:51+09:00",
- "total": 102,
+ "updated_at": "2026-12-15T17:40:51+09:00",
+ "total": 99,
  "deals": [
   {
    "id": "669e9c7e7d",
@@ -158,6 +158,8 @@
    "price": "39,520원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4903893206",
+   "list_off": 10,
+   "list_price": "43,900원",
    "heat": 2,
    "registered": "2026-12-15T15:45:15+09:00",
    "expires_at": "2026-12-16T15:45:15+09:00"
@@ -278,6 +280,8 @@
    "price": "16,110원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4532629602",
+   "list_off": 56,
+   "list_price": "36,480원",
    "heat": 2,
    "registered": "2026-12-15T14:06:21+09:00",
    "expires_at": "2026-12-16T14:06:21+09:00"
@@ -393,6 +397,7 @@
    "price": "10,400원",
    "note": "",
    "url": "https://link.coupang.com/a/juG6imdsJw",
+   "list_off": 35,
    "heat": 2,
    "checked": true,
    "registered": "2026-12-15T13:38:14+09:00",
@@ -1240,47 +1245,6 @@
    "heat": 1,
    "registered": "2026-12-14T17:51:07+09:00",
    "expires_at": "2026-12-15T17:51:07+09:00"
-  },
-  {
-   "id": "daa65a235a",
-   "shop": "G마켓",
-   "title": "삼립호빵 개별포장 호빵 24입 + 단팥호빵 1입",
-   "image": "https://gdimg.gmarket.co.kr/3267983596/still/600",
-   "price": "19,980원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3267983596",
-   "list_off": 15,
-   "list_price": "23,500원",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T17:40:30+09:00",
-   "expires_at": "2026-12-15T17:40:30+09:00"
-  },
-  {
-   "id": "854032659b",
-   "shop": "G마켓",
-   "title": "대건명가 돼지국밥 630g 5팩",
-   "image": "https://gdimg.gmarket.co.kr/4492514952/still/600",
-   "price": "19,410원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4492514952",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T17:40:27+09:00",
-   "expires_at": "2026-12-15T17:40:27+09:00"
-  },
-  {
-   "id": "bd12a40eb7",
-   "shop": "G마켓",
-   "title": "오엘라 퓨어덴트 WF01 휴대용 구강세정기",
-   "image": "https://gdimg.gmarket.co.kr/4764383143/still/600",
-   "price": "24,340원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4764383143",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T17:39:54+09:00",
-   "expires_at": "2026-12-15T17:39:54+09:00"
   }
  ]
 }
