@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-15T20:25:01+09:00",
- "total": 89,
+ "updated_at": "2026-12-15T20:37:15+09:00",
+ "total": 90,
  "deals": [
+  {
+   "id": "f3323e4633",
+   "shop": "쿠팡",
+   "title": "오리온 도도한 나쵸 치즈맛 92g 4개",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/96608067583187-8b976fec-cfc3-4386-bbf2-c46ce5b24606.jpg",
+   "price": "3,940원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jva5waweYe",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-15T20:36:55+09:00",
+   "expires_at": "2026-12-16T20:36:55+09:00"
+  },
   {
    "id": "37a4a28275",
    "shop": "G마켓",
