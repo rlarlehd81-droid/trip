@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T16:45:01+09:00",
- "total": 103,
+ "updated_at": "2026-12-15T16:55:01+09:00",
+ "total": 101,
  "deals": [
+  {
+   "id": "b96be1afa3",
+   "shop": "G마켓",
+   "title": "농심 카프리썬 40개 (200ml)",
+   "image": "https://gdimg.gmarket.co.kr/4857592573/still/600",
+   "price": "16,910원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4857592573",
+   "heat": 2,
+   "registered": "2026-12-15T16:50:07+09:00",
+   "expires_at": "2026-12-16T16:50:07+09:00"
+  },
   {
    "id": "7e40e25321",
    "shop": "11번가",
@@ -1260,45 +1272,6 @@
    "heat": 2,
    "registered": "2026-12-14T17:26:40+09:00",
    "expires_at": "2026-12-15T17:26:40+09:00"
-  },
-  {
-   "id": "ca4305737b",
-   "shop": "쿠팡",
-   "title": "일본 닛신 UFO 유에프오 야키소바 볶음면 128g, 12개",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/4360/5043770400ff65feea4bdae49cf0924b2b23bcc21cc4d3240cc96a461c22.jpg",
-   "price": "21,600원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jtf5zpGQpM",
-   "list_off": 28,
-   "list_price": "30,000원",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-14T16:54:13+09:00",
-   "expires_at": "2026-12-15T16:54:13+09:00"
-  },
-  {
-   "id": "40594f368f",
-   "shop": "토스",
-   "title": "널담 뚱카롱 8개입 2세트",
-   "image": "https://shopping.toss.im/live/temp/2026-11-23/c4b17775-52c4-422d-a892-c9aafa200334.png",
-   "price": "16,400원",
-   "note": "",
-   "url": "https://toss.shopping/_m/xgpP7B15",
-   "heat": 1,
-   "registered": "2026-12-14T16:50:51+09:00",
-   "expires_at": "2026-12-15T16:50:51+09:00"
-  },
-  {
-   "id": "31cc97d4c5",
-   "shop": "G마켓",
-   "title": "산지직송 통영 생굴 2kg",
-   "image": "https://gdimg.gmarket.co.kr/3472423899/still/600",
-   "price": "18,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3472423899",
-   "heat": 2,
-   "registered": "2026-12-14T16:46:13+09:00",
-   "expires_at": "2026-12-15T16:46:13+09:00"
   }
  ]
 }
