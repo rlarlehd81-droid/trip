@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T11:35:02+09:00",
- "total": 94,
+ "updated_at": "2026-12-15T11:45:02+09:00",
+ "total": 95,
  "deals": [
+  {
+   "id": "acb6ce9a13",
+   "shop": "토스",
+   "title": "광천김 3대째 달인 김자반 60g 5봉",
+   "image": "https://shopping.toss.im/live/taca/ai/NTk0MWRl/QUtXN3ZDbFc2M2x6VjZ0NWIycFQ1dGF0T1dmVHJXRzFyMXJVV1hENjFPYk4.png",
+   "price": "7,240원",
+   "note": "",
+   "url": "https://toss.shopping/_m/nhagUn0s",
+   "heat": 1,
+   "registered": "2026-12-15T11:35:24+09:00",
+   "expires_at": "2026-12-16T11:35:24+09:00"
+  },
   {
    "id": "265f0068d2",
    "shop": "토스",
