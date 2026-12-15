@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T21:15:02+09:00",
- "total": 83,
+ "updated_at": "2026-12-15T21:25:01+09:00",
+ "total": 84,
  "deals": [
+  {
+   "id": "a8ab711930",
+   "shop": "G마켓",
+   "title": "솔리드 4세대 충전 무선 미니 전동 글루건",
+   "image": "https://gdimg.gmarket.co.kr/4636035456/still/600",
+   "price": "30,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4636035456",
+   "heat": 2,
+   "registered": "2026-12-15T21:16:17+09:00",
+   "expires_at": "2026-12-16T21:16:17+09:00"
+  },
   {
    "id": "52691eaf23",
    "shop": "G마켓",
