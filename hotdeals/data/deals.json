@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T18:15:01+09:00",
- "total": 97,
+ "updated_at": "2026-12-15T18:35:02+09:00",
+ "total": 96,
  "deals": [
   {
    "id": "71f4ef387f",
@@ -1207,19 +1207,6 @@
    "heat": 2,
    "registered": "2026-12-14T18:40:19+09:00",
    "expires_at": "2026-12-15T18:40:19+09:00"
-  },
-  {
-   "id": "32aac857fc",
-   "shop": "카카오",
-   "title": "하림 냉동실쟁여템 용가리치킨 1kg 2봉 (용가리키링 증정)",
-   "image": "https://cdn.jirum-alarm.com/community/arca/192174804.webp",
-   "price": "25,900원",
-   "note": "",
-   "url": "https://jirum-alarm.com/hotdeal/43491150",
-   "noaff": true,
-   "heat": 2,
-   "registered": "2026-12-14T18:26:15+09:00",
-   "expires_at": "2026-12-15T18:26:15+09:00"
   }
  ]
 }
