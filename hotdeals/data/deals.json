@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T17:40:51+09:00",
- "total": 99,
+ "updated_at": "2026-12-15T17:55:01+09:00",
+ "total": 100,
  "deals": [
+  {
+   "id": "71f4ef387f",
+   "shop": "옥션",
+   "title": "버터링 4개 골라담기",
+   "image": "",
+   "price": "11,560원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF641453099",
+   "heat": 2,
+   "registered": "2026-12-15T17:50:23+09:00",
+   "expires_at": "2026-12-16T17:50:23+09:00"
+  },
+  {
+   "id": "2754399bb6",
+   "shop": "G마켓",
+   "title": "악당 칸쵸 54g x 10개",
+   "image": "https://gdimg.gmarket.co.kr/4628815005/still/600",
+   "price": "8,700원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4628815005",
+   "heat": 2,
+   "registered": "2026-12-15T17:45:29+09:00",
+   "expires_at": "2026-12-16T17:45:29+09:00"
+  },
   {
    "id": "669e9c7e7d",
    "shop": "옥션",
@@ -1233,18 +1257,6 @@
    "heat": 2,
    "registered": "2026-12-14T18:06:11+09:00",
    "expires_at": "2026-12-15T18:06:11+09:00"
-  },
-  {
-   "id": "4980d73e5b",
-   "shop": "토스",
-   "title": "화덕 파누오쪼 바질 치즈 샌드위치 450g 3개입",
-   "image": "https://shopping.toss.im/live/temp/2026-08-14/b74b043c-0c97-474b-ac69-4934e8c37d54.png",
-   "price": "6,700원",
-   "note": "",
-   "url": "https://toss.shopping/_m/1YYlukYt",
-   "heat": 1,
-   "registered": "2026-12-14T17:51:07+09:00",
-   "expires_at": "2026-12-15T17:51:07+09:00"
   }
  ]
 }
