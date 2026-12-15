@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T20:05:02+09:00",
+ "updated_at": "2026-12-15T20:15:02+09:00",
  "total": 88,
  "deals": [
+  {
+   "id": "bafa93f641",
+   "shop": "G마켓",
+   "title": "아이더 겨울 남성 숏패딩 후디 다운",
+   "image": "https://gdimg.gmarket.co.kr/4191388669/still/600",
+   "price": "153,050원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4191388669",
+   "heat": 2,
+   "registered": "2026-12-15T20:06:00+09:00",
+   "expires_at": "2026-12-16T20:06:00+09:00"
+  },
   {
    "id": "63db8e3f84",
    "shop": "G마켓",
@@ -1096,18 +1108,6 @@
    "checked": true,
    "registered": "2026-12-14T20:41:08+09:00",
    "expires_at": "2026-12-15T20:41:08+09:00"
-  },
-  {
-   "id": "f7f64e3e51",
-   "shop": "G마켓",
-   "title": "라스타 1:14 페라리 458 스페치알레 무선조종 RC카",
-   "image": "https://gdimg.gmarket.co.kr/4910458601/still/600",
-   "price": "35,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910458601",
-   "heat": 2,
-   "registered": "2026-12-14T20:05:17+09:00",
-   "expires_at": "2026-12-15T20:05:17+09:00"
   }
  ]
 }
