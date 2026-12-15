@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-15T10:25:02+09:00",
- "total": 98,
+ "updated_at": "2026-12-15T10:35:02+09:00",
+ "total": 99,
  "deals": [
+  {
+   "id": "ed22be11ec",
+   "shop": "G마켓",
+   "title": "26년산 햅쌀 햇빛담은쌀 20kg",
+   "image": "https://gdimg.gmarket.co.kr/4784159420/still/600",
+   "price": "49,810원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4784159420",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-15T10:30:17+09:00",
+   "expires_at": "2026-12-16T10:30:17+09:00"
+  },
   {
    "id": "ca813c260f",
    "shop": "G마켓",
