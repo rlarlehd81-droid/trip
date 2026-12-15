@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T15:05:01+09:00",
- "total": 104,
+ "updated_at": "2026-12-15T15:15:01+09:00",
+ "total": 102,
  "deals": [
+  {
+   "id": "7f2b3ea716",
+   "shop": "G마켓",
+   "title": "랜드로버 레인지로버 SV 1:24 RC카",
+   "image": "https://gdimg.gmarket.co.kr/4907518800/still/600",
+   "price": "21,199원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907518800",
+   "heat": 2,
+   "registered": "2026-12-15T15:11:25+09:00",
+   "expires_at": "2026-12-16T15:11:25+09:00"
+  },
+  {
+   "id": "5ba19bd447",
+   "shop": "G마켓",
+   "title": "리피트인 대용량 바디워시 1000ml 2개",
+   "image": "https://gdimg.gmarket.co.kr/3392246083/still/600",
+   "price": "7,570원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3392246083",
+   "heat": 2,
+   "registered": "2026-12-15T15:11:20+09:00",
+   "expires_at": "2026-12-16T15:11:20+09:00"
+  },
   {
    "id": "a2fa3ee59d",
    "shop": "옥션",
@@ -1264,56 +1288,6 @@
    "heat": 1,
    "registered": "2026-12-14T15:20:33+09:00",
    "expires_at": "2026-12-15T15:20:33+09:00"
-  },
-  {
-   "id": "368ec09a7a",
-   "shop": "G마켓",
-   "title": "팔공어묵 연육 80% 꼬치어묵 40개",
-   "image": "https://gdimg.gmarket.co.kr/4614917114/still/600",
-   "price": "11,840원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4614917114",
-   "heat": 2,
-   "registered": "2026-12-14T15:10:35+09:00",
-   "expires_at": "2026-12-15T15:10:35+09:00"
-  },
-  {
-   "id": "f27d120046",
-   "shop": "카카오",
-   "title": "루드 파스텔 수저세트 8colors 국내생산 1+1",
-   "image": "",
-   "price": "9,900원",
-   "note": "",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756345",
-   "noaff": true,
-   "heat": 2,
-   "registered": "2026-12-14T15:06:27+09:00",
-   "expires_at": "2026-12-15T15:06:27+09:00"
-  },
-  {
-   "id": "47475a221e",
-   "shop": "G마켓",
-   "title": "토핑 듬뿍 피자설기 5개입",
-   "image": "https://gdimg.gmarket.co.kr/4904095819/still/600",
-   "price": "7,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4904095819",
-   "heat": 2,
-   "registered": "2026-12-14T15:06:26+09:00",
-   "expires_at": "2026-12-15T15:06:26+09:00"
-  },
-  {
-   "id": "2e01e512b6",
-   "shop": "토스",
-   "title": "제주 타이벡 감귤 5kg 1박스",
-   "image": "https://shopping.toss.im/live/temp/2026-12-07/3821fd63-4f4a-4ac5-9373-553eed4cbcf3.jpeg",
-   "price": "7,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/XztJIYm1",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-14T15:06:16+09:00",
-   "expires_at": "2026-12-15T15:06:16+09:00"
   }
  ]
 }
