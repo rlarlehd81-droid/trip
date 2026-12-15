@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T15:45:01+09:00",
+ "updated_at": "2026-12-15T15:55:01+09:00",
  "total": 103,
  "deals": [
+  {
+   "id": "8331d4431a",
+   "shop": "G마켓",
+   "title": "퀵실버키즈 로고 글로시 푸퍼 블랙",
+   "image": "https://gdimg.gmarket.co.kr/4396101149/still/600",
+   "price": "72,140원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4396101149",
+   "heat": 2,
+   "registered": "2026-12-15T15:45:21+09:00",
+   "expires_at": "2026-12-16T15:45:21+09:00"
+  },
+  {
+   "id": "6fff3571f4",
+   "shop": "G마켓",
+   "title": "하루견과 프라임 20gx100봉",
+   "image": "https://gdimg.gmarket.co.kr/4903893206/still/600",
+   "price": "39,520원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4903893206",
+   "heat": 2,
+   "registered": "2026-12-15T15:45:15+09:00",
+   "expires_at": "2026-12-16T15:45:15+09:00"
+  },
   {
    "id": "db7c46b923",
    "shop": "G마켓",
@@ -1276,30 +1300,6 @@
    "heat": 2,
    "registered": "2026-12-14T16:15:53+09:00",
    "expires_at": "2026-12-15T16:15:53+09:00"
-  },
-  {
-   "id": "6943c61d5d",
-   "shop": "G마켓",
-   "title": "오리온 포카칩 황치즈맛 60g x 12개",
-   "image": "https://gdimg.gmarket.co.kr/4855443952/still/600",
-   "price": "15,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4855443952",
-   "heat": 2,
-   "registered": "2026-12-14T15:50:39+09:00",
-   "expires_at": "2026-12-15T15:50:39+09:00"
-  },
-  {
-   "id": "e3373d24f3",
-   "shop": "G마켓",
-   "title": "겉바속촉 숯불 그릴드 로스트 윙봉 400g x 2팩",
-   "image": "https://gdimg.gmarket.co.kr/4921649013/still/600",
-   "price": "14,750원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921649013",
-   "heat": 2,
-   "registered": "2026-12-14T15:46:24+09:00",
-   "expires_at": "2026-12-15T15:46:24+09:00"
   }
  ]
 }
