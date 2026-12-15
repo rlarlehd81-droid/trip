@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T23:15:02+09:00",
- "total": 84,
+ "updated_at": "2026-12-16T07:08:09+09:00",
+ "total": 81,
  "deals": [
   {
    "id": "8ce02763c4",
@@ -1007,42 +1007,6 @@
    "heat": 1,
    "registered": "2026-12-15T07:10:32+09:00",
    "expires_at": "2026-12-16T07:10:32+09:00"
-  },
-  {
-   "id": "b681bfeb9a",
-   "shop": "토스",
-   "title": "가쯔 실리콘 인덕션 보호 매트, 베이지, 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/YTdiZGU2/Wm5OeWZyTTBNNDlUQVFSVEluU3lKbk5MU3NmRFM0MTZoaVJ4cFdtVDJaMD0.png",
-   "price": "7,500원",
-   "note": "",
-   "url": "https://toss.shopping/_m/7EXaOwYC",
-   "heat": 1,
-   "registered": "2026-12-15T07:08:02+09:00",
-   "expires_at": "2026-12-16T07:08:02+09:00"
-  },
-  {
-   "id": "135ed0720a",
-   "shop": "토스",
-   "title": "숨 프리미엄 물티슈, 캡형, 100매, 10팩",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTYzZjc1/ZjU2YmJtTmhNc3haT2RsalR3d2ViL2sxMmJQTkxHNW10cXl4Sm1ueDVwaz0.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/1vBjXjzq",
-   "heat": 1,
-   "registered": "2026-12-15T07:07:57+09:00",
-   "expires_at": "2026-12-16T07:07:57+09:00"
-  },
-  {
-   "id": "45c6cdf4cb",
-   "shop": "토스",
-   "title": "ATK VXE Dragonfly R1 SE+ 저소음 유무선 블루투스 게이밍 마우스, 화이트, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-04-22/ed73d13b-96d6-4c20-a0e2-1d18e9a8e435.jpeg",
-   "price": "29,800원",
-   "note": "",
-   "url": "https://toss.shopping/_m/Ls2FDdKc",
-   "heat": 1,
-   "registered": "2026-12-15T07:07:46+09:00",
-   "expires_at": "2026-12-16T07:07:46+09:00"
   }
  ]
 }
