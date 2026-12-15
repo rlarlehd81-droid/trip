@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T17:55:01+09:00",
- "total": 100,
+ "updated_at": "2026-12-15T18:15:01+09:00",
+ "total": 97,
  "deals": [
   {
    "id": "71f4ef387f",
@@ -1220,43 +1220,6 @@
    "heat": 2,
    "registered": "2026-12-14T18:26:15+09:00",
    "expires_at": "2026-12-15T18:26:15+09:00"
-  },
-  {
-   "id": "8058825228",
-   "shop": "카카오",
-   "title": "광천김 이모카세 1호 곱창김 캔김 30g 4캔",
-   "image": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265311/opengraph-image?v=20260702-tagline",
-   "price": "14,900원",
-   "note": "",
-   "url": "https://www.hotdeals.kr/deals/DasajaHotDeal/6265311",
-   "noaff": true,
-   "heat": 2,
-   "registered": "2026-12-14T18:06:35+09:00",
-   "expires_at": "2026-12-15T18:06:35+09:00"
-  },
-  {
-   "id": "7e0e0f4f5a",
-   "shop": "11번가",
-   "title": "국내산 한돈 냉장 목살 1kg",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9743481131/B.webp",
-   "price": "15,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9743481131",
-   "heat": 2,
-   "registered": "2026-12-14T18:06:21+09:00",
-   "expires_at": "2026-12-15T18:06:21+09:00"
-  },
-  {
-   "id": "151e820bb7",
-   "shop": "G마켓",
-   "title": "레이저 블랙샤크 V2 하이퍼스피드 게이밍헤드셋",
-   "image": "https://gdimg.gmarket.co.kr/4732733301/still/600",
-   "price": "149,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4732733301",
-   "heat": 2,
-   "registered": "2026-12-14T18:06:11+09:00",
-   "expires_at": "2026-12-15T18:06:11+09:00"
   }
  ]
 }
