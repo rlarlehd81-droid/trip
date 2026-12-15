@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T19:05:02+09:00",
- "total": 92,
+ "updated_at": "2026-12-15T19:15:02+09:00",
+ "total": 89,
  "deals": [
   {
    "id": "af2984b3ee",
@@ -1118,46 +1118,6 @@
    "heat": 2,
    "registered": "2026-12-14T19:20:22+09:00",
    "expires_at": "2026-12-15T19:20:22+09:00"
-  },
-  {
-   "id": "0d21c5b1cd",
-   "shop": "G마켓",
-   "title": "서울우유 초코 멸균우유 200ml 24입",
-   "image": "https://gdimg.gmarket.co.kr/2011118213/still/600",
-   "price": "13,770원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2011118213",
-   "list_off": 32,
-   "list_price": "20,300원",
-   "heat": 2,
-   "registered": "2026-12-14T19:10:24+09:00",
-   "expires_at": "2026-12-15T19:10:24+09:00"
-  },
-  {
-   "id": "aa73317d9d",
-   "shop": "G마켓",
-   "title": "농심 육개장 김치 사발면 24개",
-   "image": "https://gdimg.gmarket.co.kr/4827404899/still/600",
-   "price": "18,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4827404899",
-   "list_off": 44,
-   "list_price": "33,900원",
-   "heat": 2,
-   "registered": "2026-12-14T19:10:19+09:00",
-   "expires_at": "2026-12-15T19:10:19+09:00"
-  },
-  {
-   "id": "45e5428737",
-   "shop": "토스",
-   "title": "이노크아든 2단진공 흡착 스팀 다리미 )",
-   "image": "https://shopping.toss.im/live/temp/2026-08-05/748a3012-707e-4d8c-9f06-19f7d65473cd.jpeg",
-   "price": "58,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/nh7RxeJC",
-   "heat": 1,
-   "registered": "2026-12-14T19:05:16+09:00",
-   "expires_at": "2026-12-15T19:05:16+09:00"
   }
  ]
 }
