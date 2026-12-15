@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T10:41:46+09:00",
- "total": 103,
+ "updated_at": "2026-12-15T10:55:02+09:00",
+ "total": 102,
  "deals": [
+  {
+   "id": "d483ee6261",
+   "shop": "G마켓",
+   "title": "강릉 세인트존스호텔 룸온리 얼리체크인",
+   "image": "https://gdimg.gmarket.co.kr/1769279048/still/600",
+   "price": "78,650원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1769279048",
+   "heat": 2,
+   "registered": "2026-12-15T10:50:21+09:00",
+   "expires_at": "2026-12-16T10:50:21+09:00"
+  },
   {
    "id": "cc6a0bc795",
    "shop": "쿠팡",
@@ -1278,30 +1290,6 @@
    "heat": 2,
    "registered": "2026-12-14T11:06:20+09:00",
    "expires_at": "2026-12-15T11:06:20+09:00"
-  },
-  {
-   "id": "3c369e913b",
-   "shop": "G마켓",
-   "title": "마나도 베스트웨스턴 풀패키지 / 아르야두타 에어텔(조식+레체)",
-   "image": "https://gdimg.gmarket.co.kr/4926690250/still/600",
-   "price": "439,950원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926690250",
-   "heat": 2,
-   "registered": "2026-12-14T10:51:18+09:00",
-   "expires_at": "2026-12-15T10:51:18+09:00"
-  },
-  {
-   "id": "376f4d9446",
-   "shop": "G마켓",
-   "title": "노브랜드버거 모바일 금액권 2만원권",
-   "image": "https://gdimg.gmarket.co.kr/4921451526/still/600",
-   "price": "16,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921451526",
-   "heat": 2,
-   "registered": "2026-12-14T10:46:10+09:00",
-   "expires_at": "2026-12-15T10:46:10+09:00"
   }
  ]
 }
