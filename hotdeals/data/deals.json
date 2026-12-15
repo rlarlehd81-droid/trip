@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T22:45:02+09:00",
- "total": 82,
+ "updated_at": "2026-12-15T22:55:02+09:00",
+ "total": 83,
  "deals": [
+  {
+   "id": "06a254e579",
+   "shop": "옥션",
+   "title": "이태리 익스텐션 캐리어 20인치+28인치 세트",
+   "image": "",
+   "price": "98,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF746131747",
+   "heat": 2,
+   "registered": "2026-12-15T22:50:31+09:00",
+   "expires_at": "2026-12-16T22:50:31+09:00"
+  },
   {
    "id": "9808e1785f",
    "shop": "G마켓",
