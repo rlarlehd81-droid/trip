@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-15T19:25:02+09:00",
+ "updated_at": "2026-12-15T19:45:02+09:00",
  "total": 88,
  "deals": [
+  {
+   "id": "3b867bcf46",
+   "shop": "카카오",
+   "title": "앤커 사운드코어 C50i 오픈형 블루투스 이어폰 D1101",
+   "image": "https://cdn.jirum-alarm.com/community/ppomppu/756746.webp",
+   "price": "49,310원",
+   "note": "",
+   "url": "https://jirum-alarm.com/hotdeal/43655726",
+   "noaff": true,
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-15T19:35:50+09:00",
+   "expires_at": "2026-12-16T19:35:50+09:00"
+  },
   {
    "id": "af2984b3ee",
    "shop": "토스",
@@ -1094,18 +1108,6 @@
    "heat": 2,
    "registered": "2026-12-14T20:00:23+09:00",
    "expires_at": "2026-12-15T20:00:23+09:00"
-  },
-  {
-   "id": "22d8d4c8be",
-   "shop": "G마켓",
-   "title": "아이더 남성 데님 카고 팬츠",
-   "image": "https://gdimg.gmarket.co.kr/4901601118/still/600",
-   "price": "23,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4901601118",
-   "heat": 2,
-   "registered": "2026-12-14T19:40:19+09:00",
-   "expires_at": "2026-12-15T19:40:19+09:00"
   }
  ]
 }
