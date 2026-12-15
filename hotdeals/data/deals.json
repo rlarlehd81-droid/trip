@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-15T12:55:02+09:00",
- "total": 101,
+ "updated_at": "2026-12-15T13:25:02+09:00",
+ "total": 97,
  "deals": [
+  {
+   "id": "c7aa1cb4ea",
+   "shop": "토스",
+   "title": "클리어 천연펄프 화장지 3겹 30m 12롤",
+   "image": "https://shopping.toss.im/live/temp/2026-10-29/08c6567b-27d2-419b-8526-8d2ab0485751.jpeg",
+   "price": "5,990원",
+   "note": "",
+   "url": "https://toss.shopping/_m/PeLfzoOb",
+   "heat": 1,
+   "registered": "2026-12-15T13:20:55+09:00",
+   "expires_at": "2026-12-16T13:20:55+09:00"
+  },
   {
    "id": "33124c2caa",
    "shop": "토스",
@@ -1211,66 +1223,6 @@
    "heat": 2,
    "registered": "2026-12-14T13:25:38+09:00",
    "expires_at": "2026-12-15T13:25:38+09:00"
-  },
-  {
-   "id": "ee8a7a58d7",
-   "shop": "토스",
-   "title": "대한농부들 일품삼겹 구이용 4kg 1팩",
-   "image": "https://shopping.toss.im/live/temp/2026-07-20/7b04afd4-2cee-48aa-b2ff-242c7f95039b.png",
-   "price": "27,400원",
-   "note": "",
-   "url": "https://toss.shopping/_m/J5CyGKs6",
-   "heat": 1,
-   "registered": "2026-12-14T13:20:16+09:00",
-   "expires_at": "2026-12-15T13:20:16+09:00"
-  },
-  {
-   "id": "2134ec7aa2",
-   "shop": "토스",
-   "title": "HAAN 초저소음 무드등 간편세척 대용량 복합식 가습기, GF-HAD820HA, 5L, 화이트, 리모컨형, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-19/dd07fa12-e798-4592-ab93-2fc6668fcf6f.jpeg",
-   "price": "63,010원",
-   "note": "",
-   "url": "https://toss.shopping/_m/rMRNqcxm",
-   "heat": 1,
-   "registered": "2026-12-14T13:20:10+09:00",
-   "expires_at": "2026-12-15T13:20:10+09:00"
-  },
-  {
-   "id": "c35e6c1567",
-   "shop": "토스",
-   "title": "켈로그 크렌베리 아몬드 그래놀라 500g + 넛츠 앤 씨드 그래놀라 500g, 1세트",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NjQxY2Y4/RnNHM29jWmNhbkhIOFNqUmV0VEdHZERseWJIYnRiMmJSdVhEL0ErVU5pWT0.png",
-   "price": "7,400원",
-   "note": "",
-   "url": "https://toss.shopping/_m/D1Dn0CUd",
-   "heat": 1,
-   "registered": "2026-12-14T13:15:58+09:00",
-   "expires_at": "2026-12-15T13:15:58+09:00"
-  },
-  {
-   "id": "9b70a2d6e0",
-   "shop": "토스",
-   "title": "농심 올리브짜파게티 140g 10개",
-   "image": "https://shopping.toss.im/live/temp/2026-02-23/98616e3f-7c26-4027-9d61-e5426808e9be.jpeg",
-   "price": "6,325원",
-   "note": "",
-   "url": "https://toss.shopping/_m/1QsBGwkt",
-   "heat": 1,
-   "registered": "2026-12-14T13:15:53+09:00",
-   "expires_at": "2026-12-15T13:15:53+09:00"
-  },
-  {
-   "id": "e9dc83bcb0",
-   "shop": "토스",
-   "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩, 1박스",
-   "image": "https://shopping.toss.im/live/temp/2026-08-07/be8b0c00-e279-4ee3-9860-66dfd269c3d1.jpeg",
-   "price": "4,295원",
-   "note": "",
-   "url": "https://toss.shopping/_m/FnSEh96f",
-   "heat": 1,
-   "registered": "2026-12-14T13:15:47+09:00",
-   "expires_at": "2026-12-15T13:15:47+09:00"
   }
  ]
 }
