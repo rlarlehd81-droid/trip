@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T08:45:02+09:00",
- "total": 81,
+ "updated_at": "2026-12-16T08:55:02+09:00",
+ "total": 80,
  "deals": [
   {
    "id": "867310979b",
@@ -998,18 +998,6 @@
    "heat": 2,
    "registered": "2026-12-15T09:26:20+09:00",
    "expires_at": "2026-12-16T09:26:20+09:00"
-  },
-  {
-   "id": "fddde6d4ee",
-   "shop": "토스",
-   "title": "깜짝쿠폰 대상 농심 육개장 6개+ 김치맛 6개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NDNlZmU0/QUpONWJjdjVPYmFSbWZFNTh3eXdHK1NtMFo2eDIrSGRrbVNkWUI4MkJQTnA.png",
-   "price": "6,440원",
-   "note": "",
-   "url": "https://toss.shopping/_m/zJSW2bju",
-   "heat": 1,
-   "registered": "2026-12-15T08:51:00+09:00",
-   "expires_at": "2026-12-16T08:51:00+09:00"
   }
  ]
 }
