@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-15T13:43:42+09:00",
- "total": 100,
+ "updated_at": "2026-12-15T14:15:01+09:00",
+ "total": 102,
  "deals": [
+  {
+   "id": "0551f6348e",
+   "shop": "G마켓",
+   "title": "아이깨끗해X헬로키티 핸드워시 순향 리필 1.8L 2개 +헬로키티 핸드솝 490mL 공용기",
+   "image": "https://gdimg.gmarket.co.kr/4532629602/still/600",
+   "price": "16,110원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4532629602",
+   "heat": 2,
+   "registered": "2026-12-15T14:06:21+09:00",
+   "expires_at": "2026-12-16T14:06:21+09:00"
+  },
+  {
+   "id": "f86d025f37",
+   "shop": "G마켓",
+   "title": "비비고 왕교자1.05kg x3개 + 315g x1개(선택)",
+   "image": "https://gdimg.gmarket.co.kr/4467917687/still/600",
+   "price": "23,690원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4467917687",
+   "heat": 2,
+   "registered": "2026-12-15T14:06:03+09:00",
+   "expires_at": "2026-12-16T14:06:03+09:00"
+  },
   {
    "id": "91382c3030",
    "shop": "쿠팡",
