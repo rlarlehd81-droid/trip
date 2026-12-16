@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T16:05:02+09:00",
- "total": 75,
+ "updated_at": "2026-12-16T16:15:02+09:00",
+ "total": 74,
  "deals": [
   {
    "id": "2e5a92a7ec",
@@ -928,18 +928,6 @@
    "heat": 2,
    "registered": "2026-12-15T16:50:07+09:00",
    "expires_at": "2026-12-16T16:50:07+09:00"
-  },
-  {
-   "id": "7e40e25321",
-   "shop": "11번가",
-   "title": "다용도 반투명 정리 수납 케이스 10+10 총 20개",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9730848109/B.webp",
-   "price": "7,130원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9730848109",
-   "heat": 2,
-   "registered": "2026-12-15T16:05:23+09:00",
-   "expires_at": "2026-12-16T16:05:23+09:00"
   }
  ]
 }
