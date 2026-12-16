@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T07:35:33+09:00",
- "total": 76,
+ "updated_at": "2026-12-17T07:45:02+09:00",
+ "total": 75,
  "deals": [
   {
    "id": "20da487d69",
@@ -958,20 +958,6 @@
    "heat": 2,
    "registered": "2026-12-16T08:05:08+09:00",
    "expires_at": "2026-12-17T08:05:08+09:00"
-  },
-  {
-   "id": "b3ee59b6fa",
-   "shop": "쿠팡",
-   "title": "폰즈 클리어 스파 마일드 리무빙 클렌징 티슈, 100매입, 2개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/3968526741222-bd79acd7-751a-4f2b-b0b5-9a02f05225ef.png",
-   "price": "5,550원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jvWbGtK1KK",
-   "list_off": 71,
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T07:35:51+09:00",
-   "expires_at": "2026-12-17T07:35:51+09:00"
   }
  ]
 }
