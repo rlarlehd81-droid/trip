@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T13:42:05+09:00",
- "total": 85,
+ "updated_at": "2026-12-16T13:43:13+09:00",
+ "total": 80,
  "deals": [
   {
    "id": "21681c7e00",
@@ -199,6 +199,7 @@
    "price": "13,480원",
    "note": "",
    "url": "https://link.coupang.com/a/jv9nU6iMai",
+   "list_off": 38,
    "heat": 1,
    "checked": true,
    "registered": "2026-12-16T10:41:17+09:00",
@@ -212,6 +213,7 @@
    "price": "13,160원",
    "note": "",
    "url": "https://link.coupang.com/a/jv9mS139Vs",
+   "list_off": 54,
    "heat": 2,
    "checked": true,
    "registered": "2026-12-16T10:41:12+09:00",
@@ -316,6 +318,7 @@
    "price": "8,990원",
    "note": "",
    "url": "https://link.coupang.com/a/jv9e1HnCHk",
+   "list_off": 50,
    "heat": 2,
    "drop": true,
    "checked": true,
@@ -1000,72 +1003,6 @@
    "heat": 2,
    "registered": "2026-12-15T14:06:03+09:00",
    "expires_at": "2026-12-16T14:06:03+09:00"
-  },
-  {
-   "id": "91382c3030",
-   "shop": "쿠팡",
-   "title": "레노버 Yoga Tab AI PKG + 펜 + 키보드 세트",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/30860236427007-87291ccd-dd04-4f25-904a-c3c0aca910d1.jpg",
-   "price": "644,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juHt0zfPa0",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-15T13:42:40+09:00",
-   "expires_at": "2026-12-16T13:42:40+09:00"
-  },
-  {
-   "id": "855a47cfb3",
-   "shop": "쿠팡",
-   "title": "참미역, 100g, 3개",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2021/07/02/10/3/d58bca79-a608-4aac-b6e5-bb0c281814c2.jpg",
-   "price": "9,800원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juHq1F8YjA",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-15T13:42:37+09:00",
-   "expires_at": "2026-12-16T13:42:37+09:00"
-  },
-  {
-   "id": "feda080f28",
-   "shop": "쿠팡",
-   "title": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 3개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/149670249588034-59dbf49c-75e3-4135-bf0b-f1be386b07ba.jpg",
-   "price": "11,990원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juHpftN7sG",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-15T13:42:35+09:00",
-   "expires_at": "2026-12-16T13:42:35+09:00"
-  },
-  {
-   "id": "bddec0d75b",
-   "shop": "쿠팡",
-   "title": "가그린 오리지널 구강청결제, 1.2L, 2개",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/247823989174287-50f6a974-15b6-4485-983f-8cee4707fcfb.jpg",
-   "price": "9,720원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juHm68vL2a",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-15T13:42:33+09:00",
-   "expires_at": "2026-12-16T13:42:33+09:00"
-  },
-  {
-   "id": "7d75706fa2",
-   "shop": "쿠팡",
-   "title": "삼양 1963 라면 131g, 16개",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/267253245068183-516ee1eb-10ab-46b9-981e-25d6129be945.jpg",
-   "price": "15,690원",
-   "note": "",
-   "url": "https://link.coupang.com/a/juHk4lltZc",
-   "list_off": 36,
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-15T13:42:31+09:00",
-   "expires_at": "2026-12-16T13:42:31+09:00"
   }
  ]
 }
