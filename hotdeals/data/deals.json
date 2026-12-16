@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T12:15:02+09:00",
- "total": 85,
+ "updated_at": "2026-12-16T12:25:02+09:00",
+ "total": 86,
  "deals": [
+  {
+   "id": "613d8097ac",
+   "shop": "토스",
+   "title": "웅진식품 하늘보리 무라벨 에코, 500ml, 40개",
+   "image": "https://shopping.toss.im/live/taca/ai/MmY4ZGE3/QUxvNWxxVFBScnNNMkR5UmZVc0hMako5UHRkdTZ1WFFxTFY3K3ZWNjhIeVM.png",
+   "price": "23,800원",
+   "note": "",
+   "url": "https://toss.shopping/_m/P92OWi5e",
+   "heat": 1,
+   "registered": "2026-12-16T12:20:58+09:00",
+   "expires_at": "2026-12-17T12:20:58+09:00"
+  },
+  {
+   "id": "fa8a227d91",
+   "shop": "토스",
+   "title": "유한양행 비컴플 굿나잇 30ml 36개",
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/7c92cf0c-3ffc-49e2-ad29-1c2d1dafa888.jpeg",
+   "price": "29,990원",
+   "note": "",
+   "url": "https://toss.shopping/_m/B0gDaE4o",
+   "heat": 1,
+   "registered": "2026-12-16T12:20:52+09:00",
+   "expires_at": "2026-12-17T12:20:52+09:00"
+  },
   {
    "id": "b3620f291c",
    "shop": "G마켓",
@@ -1051,18 +1075,6 @@
    "heat": 2,
    "registered": "2026-12-15T12:30:46+09:00",
    "expires_at": "2026-12-16T12:30:46+09:00"
-  },
-  {
-   "id": "1c79d37702",
-   "shop": "토스",
-   "title": "CJ제일제당 백설 스팸 클래식 200g 3개 + 스팸 25% 라이트 200g 1개, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-11-06/68f485db-ebad-4016-8163-f73d04f98a0c.jpeg",
-   "price": "7,250원",
-   "note": "",
-   "url": "https://toss.shopping/_m/b2B1FAzk",
-   "heat": 1,
-   "registered": "2026-12-15T12:20:39+09:00",
-   "expires_at": "2026-12-16T12:20:39+09:00"
   }
  ]
 }
