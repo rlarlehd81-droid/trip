@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T11:45:02+09:00",
- "total": 87,
+ "updated_at": "2026-12-16T11:55:02+09:00",
+ "total": 86,
  "deals": [
   {
    "id": "7ccdf105c6",
@@ -1074,20 +1074,6 @@
    "heat": 1,
    "registered": "2026-12-15T12:05:30+09:00",
    "expires_at": "2026-12-16T12:05:30+09:00"
-  },
-  {
-   "id": "6b3cc5a146",
-   "shop": "G마켓",
-   "title": "칼집 양념 돼지 왕구이 600g x 4팩",
-   "image": "https://gdimg.gmarket.co.kr/2845354348/still/600",
-   "price": "15,610원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2845354348",
-   "list_off": 29,
-   "list_price": "21,900원",
-   "heat": 2,
-   "registered": "2026-12-15T11:50:39+09:00",
-   "expires_at": "2026-12-16T11:50:39+09:00"
   }
  ]
 }
