@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T15:35:02+09:00",
- "total": 80,
+ "updated_at": "2026-12-16T15:45:02+09:00",
+ "total": 79,
  "deals": [
   {
    "id": "2e5a92a7ec",
@@ -990,18 +990,6 @@
    "heat": 2,
    "registered": "2026-12-15T15:45:15+09:00",
    "expires_at": "2026-12-16T15:45:15+09:00"
-  },
-  {
-   "id": "db7c46b923",
-   "shop": "G마켓",
-   "title": "레노버 V15 G7 IWC",
-   "image": "https://gdimg.gmarket.co.kr/4861363033/still/600",
-   "price": "599,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4861363033",
-   "heat": 2,
-   "registered": "2026-12-15T15:35:16+09:00",
-   "expires_at": "2026-12-16T15:35:16+09:00"
   }
  ]
 }
