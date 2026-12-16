@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T07:45:02+09:00",
+ "updated_at": "2026-12-17T08:15:03+09:00",
  "total": 75,
  "deals": [
+  {
+   "id": "4836651442",
+   "shop": "토스",
+   "title": "아임닭 한입 볼 닭가슴살 블랙페퍼, 100g, 20개",
+   "image": "https://shopping.toss.im/live/temp/2026-09-09/68f3c6fb-dee7-4828-bab7-db9037d44fea.jpg",
+   "price": "24,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/pwVvXNg4",
+   "heat": 1,
+   "registered": "2026-12-17T08:05:26+09:00",
+   "expires_at": "2026-12-18T08:05:26+09:00"
+  },
   {
    "id": "20da487d69",
    "shop": "토스",
@@ -946,18 +958,6 @@
    "heat": 1,
    "registered": "2026-12-16T08:35:21+09:00",
    "expires_at": "2026-12-17T08:35:21+09:00"
-  },
-  {
-   "id": "373de74ea3",
-   "shop": "G마켓",
-   "title": "삼양 별뽀빠이 72g 24개입",
-   "image": "https://gdimg.gmarket.co.kr/3800171893/still/600",
-   "price": "10,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3800171893",
-   "heat": 2,
-   "registered": "2026-12-16T08:05:08+09:00",
-   "expires_at": "2026-12-17T08:05:08+09:00"
   }
  ]
 }
