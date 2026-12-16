@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T11:15:03+09:00",
- "total": 87,
+ "updated_at": "2026-12-16T11:25:02+09:00",
+ "total": 86,
  "deals": [
   {
    "id": "6d1667400f",
@@ -1076,18 +1076,6 @@
    "heat": 1,
    "registered": "2026-12-15T11:35:24+09:00",
    "expires_at": "2026-12-16T11:35:24+09:00"
-  },
-  {
-   "id": "265f0068d2",
-   "shop": "토스",
-   "title": "한입 큐브 삼겹살, 500g, 4개",
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/bde07868-cdbb-472a-9143-84180de50c38.png",
-   "price": "13,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/bYYFCAFB",
-   "heat": 1,
-   "registered": "2026-12-15T11:20:33+09:00",
-   "expires_at": "2026-12-16T11:20:33+09:00"
   }
  ]
 }
