@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T13:43:13+09:00",
- "total": 80,
+ "updated_at": "2026-12-16T14:05:02+09:00",
+ "total": 82,
  "deals": [
+  {
+   "id": "03acb62b52",
+   "shop": "G마켓",
+   "title": "초코에몽 진하게 타먹는 초코 스틱 30T + 남양 3.4 우유 스틱 30T",
+   "image": "https://gdimg.gmarket.co.kr/4938329171/still/600",
+   "price": "19,640원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938329171",
+   "heat": 2,
+   "registered": "2026-12-16T14:01:22+09:00",
+   "expires_at": "2026-12-17T14:01:22+09:00"
+  },
+  {
+   "id": "f3bf609c4a",
+   "shop": "G마켓",
+   "title": "용궁 팥 붕어빵 1,050g 2팩 총 30개",
+   "image": "https://gdimg.gmarket.co.kr/4167004215/still/600",
+   "price": "19,600원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4167004215",
+   "heat": 2,
+   "registered": "2026-12-16T14:01:08+09:00",
+   "expires_at": "2026-12-17T14:01:08+09:00"
+  },
   {
    "id": "21681c7e00",
    "shop": "G마켓",
