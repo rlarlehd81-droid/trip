@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T08:45:02+09:00",
- "total": 73,
+ "updated_at": "2026-12-17T08:55:02+09:00",
+ "total": 74,
  "deals": [
+  {
+   "id": "37f6d1347b",
+   "shop": "토스",
+   "title": "롱 수면양말, 아이보리+핑크+베이지, FREE, 3P, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2026-08-13/e75df40b-133f-4728-be89-3af7659d7b52.png",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/jGzqKGx2",
+   "heat": 1,
+   "registered": "2026-12-17T08:50:38+09:00",
+   "expires_at": "2026-12-18T08:50:38+09:00"
+  },
   {
    "id": "4836651442",
    "shop": "토스",
