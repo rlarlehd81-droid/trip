@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T21:05:01+09:00",
- "total": 81,
+ "updated_at": "2026-12-16T21:15:01+09:00",
+ "total": 79,
  "deals": [
   {
    "id": "f3c276eb34",
@@ -1006,30 +1006,6 @@
    "heat": 2,
    "registered": "2026-12-15T21:16:17+09:00",
    "expires_at": "2026-12-16T21:16:17+09:00"
-  },
-  {
-   "id": "52691eaf23",
-   "shop": "G마켓",
-   "title": "불스원샷 플래티넘 5in1 2개",
-   "image": "https://gdimg.gmarket.co.kr/2217959476/still/600",
-   "price": "18,470원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2217959476",
-   "heat": 2,
-   "registered": "2026-12-15T21:06:14+09:00",
-   "expires_at": "2026-12-16T21:06:14+09:00"
-  },
-  {
-   "id": "bef6a9d62b",
-   "shop": "G마켓",
-   "title": "스페인산 흑돼지 삼겹살 5kg(사진있음)",
-   "image": "https://gdimg.gmarket.co.kr/4902274464/still/600",
-   "price": "36,850원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4902274464",
-   "heat": 2,
-   "registered": "2026-12-15T21:06:08+09:00",
-   "expires_at": "2026-12-16T21:06:08+09:00"
   }
  ]
 }
