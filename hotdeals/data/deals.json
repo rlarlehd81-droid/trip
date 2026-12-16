@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T17:05:04+09:00",
- "total": 72,
+ "updated_at": "2026-12-16T17:25:01+09:00",
+ "total": 71,
  "deals": [
   {
    "id": "2e5a92a7ec",
@@ -892,18 +892,6 @@
    "heat": 2,
    "registered": "2026-12-15T17:35:35+09:00",
    "expires_at": "2026-12-16T17:35:35+09:00"
-  },
-  {
-   "id": "0d7d38c8e4",
-   "shop": "토스",
-   "title": "한경희 보풀 제거기, IA-7300FS, 베이지, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-08/cca01829-f408-4cd7-83de-69ab5f91634c.jpeg",
-   "price": "15,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/blo9q60o",
-   "heat": 1,
-   "registered": "2026-12-15T17:20:23+09:00",
-   "expires_at": "2026-12-16T17:20:23+09:00"
   }
  ]
 }
