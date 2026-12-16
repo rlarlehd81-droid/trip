@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-16T15:05:02+09:00",
- "total": 79,
+ "updated_at": "2026-12-16T15:15:02+09:00",
+ "total": 78,
  "deals": [
+  {
+   "id": "7349c4c4ee",
+   "shop": "토스",
+   "title": "농심 육개장 사발면 86g 12개",
+   "image": "https://shopping.toss.im/live/temp/2025-08-11/79a78b6a-6789-4e26-8ed3-ce6d7b5debeb.jpeg",
+   "price": "14,500원",
+   "note": "",
+   "url": "https://toss.shopping/_m/PAhPqeeq",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-16T15:05:17+09:00",
+   "expires_at": "2026-12-17T15:05:17+09:00"
+  },
   {
    "id": "bf5b2e911f",
    "shop": "G마켓",
@@ -965,30 +978,6 @@
    "heat": 2,
    "registered": "2026-12-15T15:21:18+09:00",
    "expires_at": "2026-12-16T15:21:18+09:00"
-  },
-  {
-   "id": "7f2b3ea716",
-   "shop": "G마켓",
-   "title": "랜드로버 레인지로버 SV 1:24 RC카",
-   "image": "https://gdimg.gmarket.co.kr/4907518800/still/600",
-   "price": "21,199원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907518800",
-   "heat": 2,
-   "registered": "2026-12-15T15:11:25+09:00",
-   "expires_at": "2026-12-16T15:11:25+09:00"
-  },
-  {
-   "id": "5ba19bd447",
-   "shop": "G마켓",
-   "title": "리피트인 대용량 바디워시 1000ml 2개",
-   "image": "https://gdimg.gmarket.co.kr/3392246083/still/600",
-   "price": "7,570원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3392246083",
-   "heat": 2,
-   "registered": "2026-12-15T15:11:20+09:00",
-   "expires_at": "2026-12-16T15:11:20+09:00"
   }
  ]
 }
