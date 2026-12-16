@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T19:25:01+09:00",
- "total": 78,
+ "updated_at": "2026-12-16T19:45:01+09:00",
+ "total": 77,
  "deals": [
   {
    "id": "45b524681f",
@@ -967,20 +967,6 @@
    "heat": 2,
    "registered": "2026-12-15T19:50:50+09:00",
    "expires_at": "2026-12-16T19:50:50+09:00"
-  },
-  {
-   "id": "3b867bcf46",
-   "shop": "카카오",
-   "title": "앤커 사운드코어 C50i 오픈형 블루투스 이어폰 D1101",
-   "image": "https://cdn.jirum-alarm.com/community/ppomppu/756746.webp",
-   "price": "49,310원",
-   "note": "",
-   "url": "https://jirum-alarm.com/hotdeal/43655726",
-   "noaff": true,
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-15T19:35:50+09:00",
-   "expires_at": "2026-12-16T19:35:50+09:00"
   }
  ]
 }
