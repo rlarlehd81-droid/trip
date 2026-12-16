@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-16T14:25:02+09:00",
- "total": 82,
+ "updated_at": "2026-12-16T14:45:02+09:00",
+ "total": 80,
  "deals": [
+  {
+   "id": "bf5b2e911f",
+   "shop": "G마켓",
+   "title": "한성 에이서 Nitro 라데온 RX 9070 XT OC D6 16GB",
+   "image": "https://gdimg.gmarket.co.kr/4501358967/still/600",
+   "price": "1,296,420원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4501358967",
+   "heat": 2,
+   "registered": "2026-12-16T14:36:09+09:00",
+   "expires_at": "2026-12-17T14:36:09+09:00"
+  },
   {
    "id": "1991e6546b",
    "shop": "G마켓",
@@ -989,42 +1001,6 @@
    "heat": 2,
    "registered": "2026-12-15T14:56:04+09:00",
    "expires_at": "2026-12-16T14:56:04+09:00"
-  },
-  {
-   "id": "8fd6b4f66b",
-   "shop": "G마켓",
-   "title": "나이키키즈 조던 레전드 스쿨 백팩 보조가방 세트",
-   "image": "https://gdimg.gmarket.co.kr/4907786498/still/600",
-   "price": "72,930원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907786498",
-   "heat": 2,
-   "registered": "2026-12-15T14:41:07+09:00",
-   "expires_at": "2026-12-16T14:41:07+09:00"
-  },
-  {
-   "id": "581248d7c2",
-   "shop": "토스",
-   "title": "한예지 클린터치 위생장갑, 도톰형, 200매, 2팩",
-   "image": "https://shopping.toss.im/live/temp/2026-10-28/000fcdc3-e18c-48cd-9bff-bc0f7fd227e1.jpeg",
-   "price": "7,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/tcUqRbpa",
-   "heat": 1,
-   "registered": "2026-12-15T14:36:10+09:00",
-   "expires_at": "2026-12-16T14:36:10+09:00"
-  },
-  {
-   "id": "b9820bbe8e",
-   "shop": "G마켓",
-   "title": "신박하네~ 메가MGC커피 컵어묵탕 20%",
-   "image": "https://gdimg.gmarket.co.kr/4926921200/still/600",
-   "price": "2,640원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926921200",
-   "heat": 2,
-   "registered": "2026-12-15T14:36:04+09:00",
-   "expires_at": "2026-12-16T14:36:04+09:00"
   }
  ]
 }
