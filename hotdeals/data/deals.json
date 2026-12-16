@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T15:55:02+09:00",
- "total": 77,
+ "updated_at": "2026-12-16T16:05:02+09:00",
+ "total": 75,
  "deals": [
   {
    "id": "2e5a92a7ec",
@@ -940,30 +940,6 @@
    "heat": 2,
    "registered": "2026-12-15T16:05:23+09:00",
    "expires_at": "2026-12-16T16:05:23+09:00"
-  },
-  {
-   "id": "ca1735a13c",
-   "shop": "G마켓",
-   "title": "SK매직 워커힐 스위트 매트리스 5년 멤버십",
-   "image": "https://gdimg.gmarket.co.kr/4885528091/still/600",
-   "price": "1,216,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4885528091",
-   "heat": 2,
-   "registered": "2026-12-15T15:55:25+09:00",
-   "expires_at": "2026-12-16T15:55:25+09:00"
-  },
-  {
-   "id": "eb5cfb89e5",
-   "shop": "G마켓",
-   "title": "스케쳐스 남녀 아치핏 스케치 에어 슬립인스",
-   "image": "https://gdimg.gmarket.co.kr/4908813406/still/600",
-   "price": "79,470원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4908813406",
-   "heat": 2,
-   "registered": "2026-12-15T15:55:15+09:00",
-   "expires_at": "2026-12-16T15:55:15+09:00"
   }
  ]
 }
