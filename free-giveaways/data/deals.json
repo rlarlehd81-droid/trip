@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-16T07:08:09+09:00",
- "total": 30,
+ "updated_at": "2026-12-17T07:08:29+09:00",
+ "total": 23,
  "deals": [
   {
-   "id": "event-20261216-001",
+   "id": "event-20261217-001",
    "deadline_label": "12월 30일 마감",
    "ends_at": "2026-12-31T00:00:00+09:00",
    "organizer": "",
@@ -36,7 +36,7 @@
    ]
   },
   {
-   "id": "event-20261216-002",
+   "id": "event-20261217-002",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -69,7 +69,7 @@
    ]
   },
   {
-   "id": "event-20261216-003",
+   "id": "event-20261217-003",
    "deadline_label": "2월 28일 마감",
    "ends_at": "2027-03-01T00:00:00+09:00",
    "organizer": "",
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "id": "event-20261216-004",
+   "id": "event-20261217-004",
    "deadline_label": "3월 31일 마감",
    "ends_at": "2027-04-01T00:00:00+09:00",
    "organizer": "",
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "id": "event-20261216-005",
+   "id": "event-20261217-005",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -169,146 +169,7 @@
    "image": "https://image.istarbucks.co.kr/common/img/kakaotalk.png"
   },
   {
-   "id": "event-20261216-006",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "EBS AI이솦",
-   "benefit": "퀴즈쇼 CU 5천원권+NFC 키링 100명",
-   "entry": "direct",
-   "entry_label": "홈페이지",
-   "entry_icon": "🖱️",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 페이지 열고 안내대로 참여"
-   ],
-   "eligibility": "로그인 필요",
-   "url": "https://ebsai.co.kr/site/cstmrcnter/cstmrEventDetailView.do?bbsId=BBSID_9960&bbscttSn=78560",
-   "tags": [],
-   "image": "https://www.ebsai.co.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000197731&fileSn=0&type=imgView"
-  },
-  {
-   "id": "event-20261216-007",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "누하스",
-   "benefit": "스타벅스 커피+슬라이스 케이크 세트 5명",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 페이지 열기",
-    "인스타 팔로우·좋아요·칭찬 댓글"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/DgwhTW8kgWf/",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261216-008",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "대통령직속 농어업·농어촌특별위원회",
-   "benefit": "SNS 활동 만족도 조사 · 커피 1만원(50명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 설문 페이지 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "",
-   "url": "https://forms.gle/PnEG989TZzKUqKRo6",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261216-009",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "지역N문화",
-   "benefit": "이디야 아메리카노(100명) · 카카오톡 선물 3만원권(10명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 설문 페이지 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "당첨 발표 12월 18일 · 이름·연락처 입력",
-   "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261216-010",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "한국순환자원유통지원센터(KORA)",
-   "benefit": "투썸플레이스 1만원권 10명 추첨",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 페이지 열기",
-    "인스타 팔로우·퍼즐 정답 댓글·친구 태그"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/DgbUw5vk9bi/",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261216-011",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "행정안전부 착한가격업소",
-   "benefit": "홈페이지 만족도 설문 추첨 경품",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 설문 열기",
-    "약 5분 작성 후 제출"
-   ],
-   "eligibility": "",
-   "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261216-012",
-   "deadline_label": "12월 16일 마감",
-   "ends_at": "2026-12-17T00:00:00+09:00",
-   "organizer": "행정안전부 착한가격업소 이용자 만족도 설문",
-   "benefit": "편의점 모바일 상품권 5천원 100명 추첨 + 아이스크림 1만원 우수 3명",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-16",
-   "steps": [
-    "공식 페이지 열기",
-    "공식 공지 확인 후 구글폼 응답·제출(완료 화면 확인)"
-   ],
-   "eligibility": "",
-   "url": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
-   "tags": [
-    "form"
-   ],
-   "image": "https://www.goodprice.go.kr/images/public/common/og_image.png"
-  },
-  {
-   "id": "event-20261216-013",
+   "id": "event-20261217-006",
    "deadline_label": "12월 17일 마감",
    "ends_at": "2026-12-18T00:00:00+09:00",
    "organizer": "데임(DAME)",
@@ -328,7 +189,7 @@
    ]
   },
   {
-   "id": "event-20261216-014",
+   "id": "event-20261217-007",
    "deadline_label": "12월 17일 마감",
    "ends_at": "2026-12-18T00:00:00+09:00",
    "organizer": "일룸",
@@ -346,7 +207,7 @@
    "tags": []
   },
   {
-   "id": "event-20261216-015",
+   "id": "event-20261217-008",
    "deadline_label": "12월 18일 마감",
    "ends_at": "2026-12-19T00:00:00+09:00",
    "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
@@ -366,7 +227,7 @@
    ]
   },
   {
-   "id": "event-20261216-016",
+   "id": "event-20261217-009",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "구리시",
@@ -386,7 +247,7 @@
    ]
   },
   {
-   "id": "event-20261216-017",
+   "id": "event-20261217-010",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "기획예산처",
@@ -406,7 +267,7 @@
    ]
   },
   {
-   "id": "event-20261216-018",
+   "id": "event-20261217-011",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "성평등가족부",
@@ -427,7 +288,7 @@
    "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
-   "id": "event-20261216-019",
+   "id": "event-20261217-012",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "셰플러코리아 공식 블로그",
@@ -447,7 +308,7 @@
    ]
   },
   {
-   "id": "event-20261216-020",
+   "id": "event-20261217-013",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "소곳소곳 김포",
@@ -467,7 +328,7 @@
    ]
   },
   {
-   "id": "event-20261216-021",
+   "id": "event-20261217-014",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "전북특별자치도문화관광재단",
@@ -487,7 +348,7 @@
    ]
   },
   {
-   "id": "event-20261216-022",
+   "id": "event-20261217-015",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국교통안전공단",
@@ -507,7 +368,7 @@
    ]
   },
   {
-   "id": "event-20261216-023",
+   "id": "event-20261217-016",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국은행",
@@ -527,7 +388,7 @@
    ]
   },
   {
-   "id": "event-20261216-024",
+   "id": "event-20261217-017",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "싸이번",
@@ -547,7 +408,7 @@
    ]
   },
   {
-   "id": "event-20261216-025",
+   "id": "event-20261217-018",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "현대자동차",
@@ -565,7 +426,7 @@
    "tags": []
   },
   {
-   "id": "event-20261216-026",
+   "id": "event-20261217-019",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -584,7 +445,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261216-027",
+   "id": "event-20261217-020",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -604,7 +465,7 @@
    ]
   },
   {
-   "id": "event-20261216-028",
+   "id": "event-20261217-021",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "DB손해보험 프로미",
@@ -623,7 +484,7 @@
    "image": "https://dbins-promy.com/wp-content/themes/dbins/event202611/assets/img/thumb_facebook.jpg"
   },
   {
-   "id": "event-20261216-029",
+   "id": "event-20261217-022",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -642,7 +503,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261216-030",
+   "id": "event-20261217-023",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
