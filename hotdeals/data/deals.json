@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T22:05:01+09:00",
- "total": 79,
+ "updated_at": "2026-12-16T22:15:01+09:00",
+ "total": 78,
  "deals": [
   {
    "id": "82ea5524cb",
@@ -991,19 +991,6 @@
    "heat": 2,
    "registered": "2026-12-15T22:20:25+09:00",
    "expires_at": "2026-12-16T22:20:25+09:00"
-  },
-  {
-   "id": "32aba983a8",
-   "shop": "G마켓",
-   "title": "카드) 설성목장 한우 진 사골곰탕 스틱 10개입x5개(총 50개입)",
-   "image": "https://gdimg.gmarket.co.kr/4569505586/still/600",
-   "price": "16,620원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569505586",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-15T22:05:13+09:00",
-   "expires_at": "2026-12-16T22:05:13+09:00"
   }
  ]
 }
