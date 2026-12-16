@@ -1,7 +1,30 @@
 {
- "updated_at": "2026-12-16T17:55:01+09:00",
- "total": 74,
+ "updated_at": "2026-12-16T18:06:53+09:00",
+ "total": 76,
  "deals": [
+  {
+   "id": "9f30796f44",
+   "shop": "G마켓",
+   "title": "헤드 HD-002 에너지 리커버리 워킹화",
+   "image": "https://gdimg.gmarket.co.kr/4905218121/still/600",
+   "price": "39,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4905218121",
+   "heat": 2,
+   "registered": "2026-12-16T18:05:59+09:00",
+   "expires_at": "2026-12-17T18:05:59+09:00"
+  },
+  {
+   "id": "6d1af5107d",
+   "shop": "알리익스프레스",
+   "title": "Lenovo 5MP HD 와이파이 보안 카메라 실외용 스마트 IP 카메라",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa8539e7e694d46529e628e1495a423b1p.jpg",
+   "price": "26,173원",
+   "note": "",
+   "url": "https://s.click.aliexpress.com/e/_c4mzi5Y5",
+   "registered": "2026-12-16T18:05:58+09:00",
+   "expires_at": "2026-12-17T18:05:58+09:00"
+  },
   {
    "id": "3a3619763c",
    "shop": "G마켓",
