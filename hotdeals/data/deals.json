@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T10:15:02+09:00",
- "total": 77,
+ "updated_at": "2026-12-16T10:25:02+09:00",
+ "total": 78,
  "deals": [
+  {
+   "id": "7469477ff8",
+   "shop": "G마켓",
+   "title": "RTX5070Ti ~ 사무용 조립PC",
+   "image": "https://gdimg.gmarket.co.kr/3455888835/still/600",
+   "price": "3,929,600원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3455888835",
+   "heat": 2,
+   "registered": "2026-12-16T10:20:44+09:00",
+   "expires_at": "2026-12-17T10:20:44+09:00"
+  },
+  {
+   "id": "d0a412c36c",
+   "shop": "G마켓",
+   "title": "오리온 비쵸비 5P 125g x 6박스",
+   "image": "https://gdimg.gmarket.co.kr/2655875316/still/600",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2655875316",
+   "heat": 2,
+   "registered": "2026-12-16T10:20:39+09:00",
+   "expires_at": "2026-12-17T10:20:39+09:00"
+  },
   {
    "id": "a93d2050bc",
    "shop": "옥션",
@@ -951,18 +975,6 @@
    "drop": true,
    "registered": "2026-12-15T10:30:17+09:00",
    "expires_at": "2026-12-16T10:30:17+09:00"
-  },
-  {
-   "id": "ca813c260f",
-   "shop": "G마켓",
-   "title": "브라이튼 벤트너 20인치 PC 기내용 캐리어",
-   "image": "https://gdimg.gmarket.co.kr/1631634684/still/600",
-   "price": "29,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1631634684",
-   "heat": 2,
-   "registered": "2026-12-15T10:15:11+09:00",
-   "expires_at": "2026-12-16T10:15:11+09:00"
   }
  ]
 }
