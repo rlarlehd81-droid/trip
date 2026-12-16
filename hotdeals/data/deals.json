@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-16T18:55:01+09:00",
- "total": 76,
+ "updated_at": "2026-12-16T19:05:02+09:00",
+ "total": 77,
  "deals": [
+  {
+   "id": "cc0265e2e9",
+   "shop": "G마켓",
+   "title": "듀록 꽃삼겹 500g x 4팩",
+   "image": "https://gdimg.gmarket.co.kr/4713236112/still/600",
+   "price": "17,950원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4713236112",
+   "heat": 2,
+   "registered": "2026-12-16T19:01:02+09:00",
+   "expires_at": "2026-12-17T19:01:02+09:00"
+  },
   {
    "id": "fc649be1a9",
    "shop": "G마켓",
