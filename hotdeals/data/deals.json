@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-17T07:08:29+09:00",
- "total": 74,
+ "updated_at": "2026-12-17T07:15:02+09:00",
+ "total": 77,
  "deals": [
+  {
+   "id": "20da487d69",
+   "shop": "토스",
+   "title": "3대째 달인 광천김, 4g, 40봉",
+   "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
+   "price": "24,890원",
+   "note": "",
+   "url": "https://toss.shopping/_m/3vroSZ35",
+   "heat": 1,
+   "registered": "2026-12-17T07:09:17+09:00",
+   "expires_at": "2026-12-18T07:09:17+09:00"
+  },
+  {
+   "id": "cc0c15453f",
+   "shop": "토스",
+   "title": "병천식 순대국밥, 180g, 6개",
+   "image": "https://shopping.toss.im/live/taca/ai/OWJlMzQw/U1RjYU40L2tISFYvd1BpVHdrdDczNE5wOWF3UHBQSWN0QUdEZUVpdkVlbz0.png",
+   "price": "14,880원",
+   "note": "",
+   "url": "https://toss.shopping/_m/dOYuXGOC",
+   "heat": 1,
+   "registered": "2026-12-17T07:09:11+09:00",
+   "expires_at": "2026-12-18T07:09:11+09:00"
+  },
+  {
+   "id": "667992dd40",
+   "shop": "토스",
+   "title": "구이삼 소곱창 모둠 한판, 610g, 3팩",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTBjZTQ2/R0V3UkJTT053anhidHB4MEhJazh3U1hUaDRVSmx3Y29ML0l2QS81ZmNnVT0.png",
+   "price": "33,200원",
+   "note": "",
+   "url": "https://toss.shopping/_m/LWRdD0kv",
+   "heat": 1,
+   "registered": "2026-12-17T07:09:05+09:00",
+   "expires_at": "2026-12-18T07:09:05+09:00"
+  },
   {
    "id": "82ea5524cb",
    "shop": "옥션",
