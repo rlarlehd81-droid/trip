@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-16T21:25:01+09:00",
+ "updated_at": "2026-12-16T21:55:01+09:00",
  "total": 78,
  "deals": [
+  {
+   "id": "145002a6f8",
+   "shop": "G마켓",
+   "title": "닥터지 레드 블레미쉬 클리어 수딩크림 50mL 듀오 기프트 세트 +블랙스네일 크림 15ml",
+   "image": "https://gdimg.gmarket.co.kr/4498501917/still/600",
+   "price": "21,880원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4498501917",
+   "heat": 2,
+   "registered": "2026-12-16T21:45:09+09:00",
+   "expires_at": "2026-12-17T21:45:09+09:00"
+  },
   {
    "id": "f3c276eb34",
    "shop": "옥션",
@@ -980,20 +992,6 @@
    "drop": true,
    "registered": "2026-12-15T22:05:13+09:00",
    "expires_at": "2026-12-16T22:05:13+09:00"
-  },
-  {
-   "id": "b4ed2ef621",
-   "shop": "G마켓",
-   "title": "히든 스트링 기모 와이드팬츠 1+1",
-   "image": "https://gdimg.gmarket.co.kr/4938291049/still/600",
-   "price": "18,770원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938291049",
-   "list_off": 8,
-   "list_price": "20,400원",
-   "heat": 2,
-   "registered": "2026-12-15T21:46:16+09:00",
-   "expires_at": "2026-12-16T21:46:16+09:00"
   }
  ]
 }
