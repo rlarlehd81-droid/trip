@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-16T20:43:50+09:00",
- "total": 83,
+ "updated_at": "2026-12-16T21:05:01+09:00",
+ "total": 81,
  "deals": [
+  {
+   "id": "f3c276eb34",
+   "shop": "옥션",
+   "title": "폴햄 히든밴딩 사방스판 코듀로이 팬츠",
+   "image": "",
+   "price": "20,790원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF730375963",
+   "heat": 2,
+   "registered": "2026-12-16T21:00:17+09:00",
+   "expires_at": "2026-12-17T21:00:17+09:00"
+  },
   {
    "id": "3b793aa26f",
    "shop": "G마켓",
@@ -1018,40 +1030,6 @@
    "heat": 2,
    "registered": "2026-12-15T21:06:08+09:00",
    "expires_at": "2026-12-16T21:06:08+09:00"
-  },
-  {
-   "id": "a18a019d6d",
-   "shop": "G마켓",
-   "title": "포카칩 황치즈 60g 5개 + 오리지널 66g 5개 + 어니언 66g 5개",
-   "image": "https://gdimg.gmarket.co.kr/4868433404/still/600",
-   "price": "17,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4868433404",
-   "heat": 2,
-   "registered": "2026-12-15T20:56:11+09:00",
-   "expires_at": "2026-12-16T20:56:11+09:00"
-  },
-  {
-   "id": "2d6c5f7ff0",
-   "shop": "알리익스프레스",
-   "title": "Lenovo LP40 PRO TWS 무선 하이파이 스테레오 헤드셋 저지연 헤드폰 게이밍·음악 듀얼 모드 이어버드",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4bc6c00432314d19bc5d40b078a8c16ek.jpg",
-   "price": "10,501원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c4KGThlr",
-   "registered": "2026-12-15T20:55:58+09:00",
-   "expires_at": "2026-12-16T20:55:58+09:00"
-  },
-  {
-   "id": "04594cf3b3",
-   "shop": "알리익스프레스",
-   "title": "Lenovo XT53 무선 블루투스 이어폰",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sefbe99846df94aec95357f10a16d932cy.jpg",
-   "price": "11,452원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c3xXLEOd",
-   "registered": "2026-12-15T20:55:36+09:00",
-   "expires_at": "2026-12-16T20:55:36+09:00"
   }
  ]
 }
