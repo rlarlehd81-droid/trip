@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-16T20:15:01+09:00",
- "total": 76,
+ "updated_at": "2026-12-16T20:25:01+09:00",
+ "total": 77,
  "deals": [
+  {
+   "id": "fd37712dc4",
+   "shop": "G마켓",
+   "title": "아임닭 볶음밥 간편한끼 n+n 골라담기 최대 30팩",
+   "image": "https://gdimg.gmarket.co.kr/979194150/still/600",
+   "price": "29,240원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D979194150",
+   "heat": 2,
+   "registered": "2026-12-16T20:20:30+09:00",
+   "expires_at": "2026-12-17T20:20:30+09:00"
+  },
+  {
+   "id": "f758a58168",
+   "shop": "G마켓",
+   "title": "노브랜드버거 모바일금액권 1만원권",
+   "image": "https://gdimg.gmarket.co.kr/4921452131/still/600",
+   "price": "8,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921452131",
+   "heat": 2,
+   "registered": "2026-12-16T20:20:25+09:00",
+   "expires_at": "2026-12-17T20:20:25+09:00"
+  },
   {
    "id": "fef114f763",
    "shop": "G마켓",
@@ -943,18 +967,6 @@
    "checked": true,
    "registered": "2026-12-15T20:36:55+09:00",
    "expires_at": "2026-12-16T20:36:55+09:00"
-  },
-  {
-   "id": "37a4a28275",
-   "shop": "G마켓",
-   "title": "멀티 보스턴백 58리터",
-   "image": "https://gdimg.gmarket.co.kr/4869821536/still/600",
-   "price": "15,360원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4869821536",
-   "heat": 2,
-   "registered": "2026-12-15T20:16:13+09:00",
-   "expires_at": "2026-12-16T20:16:13+09:00"
   }
  ]
 }
