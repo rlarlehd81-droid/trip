@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-16T15:25:02+09:00",
- "total": 79,
+ "updated_at": "2026-12-16T15:35:02+09:00",
+ "total": 80,
  "deals": [
+  {
+   "id": "2e5a92a7ec",
+   "shop": "G마켓",
+   "title": "푸마 엠보기모 이너웨어 상하세트",
+   "image": "https://gdimg.gmarket.co.kr/4644914616/still/600",
+   "price": "14,290원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4644914616",
+   "heat": 2,
+   "registered": "2026-12-16T15:25:22+09:00",
+   "expires_at": "2026-12-17T15:25:22+09:00"
+  },
   {
    "id": "f47b5189a4",
    "shop": "G마켓",
