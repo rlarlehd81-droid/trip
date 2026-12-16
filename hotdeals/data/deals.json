@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T14:45:02+09:00",
- "total": 80,
+ "updated_at": "2026-12-16T15:05:02+09:00",
+ "total": 79,
  "deals": [
   {
    "id": "bf5b2e911f",
@@ -989,18 +989,6 @@
    "heat": 2,
    "registered": "2026-12-15T15:11:20+09:00",
    "expires_at": "2026-12-16T15:11:20+09:00"
-  },
-  {
-   "id": "a2fa3ee59d",
-   "shop": "옥션",
-   "title": "춘향골 소문난 왕구이 1kg+1kg 목전지",
-   "image": "",
-   "price": "14,990원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF678892968",
-   "heat": 2,
-   "registered": "2026-12-15T14:56:04+09:00",
-   "expires_at": "2026-12-16T14:56:04+09:00"
   }
  ]
 }
