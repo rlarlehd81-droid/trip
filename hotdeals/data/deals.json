@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-16T12:35:02+09:00",
- "total": 85,
+ "updated_at": "2026-12-16T12:45:02+09:00",
+ "total": 86,
  "deals": [
+  {
+   "id": "f794fe564f",
+   "shop": "토스",
+   "title": "노랑 곱빼기 왕 떡갈비 160g 5봉",
+   "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/V2Jd4Vio",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-16T12:40:52+09:00",
+   "expires_at": "2026-12-17T12:40:52+09:00"
+  },
   {
    "id": "613d8097ac",
    "shop": "토스",
