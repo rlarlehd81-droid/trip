@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T22:25:01+09:00",
- "total": 77,
+ "updated_at": "2026-12-16T22:35:01+09:00",
+ "total": 76,
  "deals": [
   {
    "id": "82ea5524cb",
@@ -967,18 +967,6 @@
    "heat": 2,
    "registered": "2026-12-15T22:50:31+09:00",
    "expires_at": "2026-12-16T22:50:31+09:00"
-  },
-  {
-   "id": "9808e1785f",
-   "shop": "G마켓",
-   "title": "풍년 마레 인티모 스텐 압력솥 6인용",
-   "image": "https://gdimg.gmarket.co.kr/2476886101/still/600",
-   "price": "64,800원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2476886101",
-   "heat": 2,
-   "registered": "2026-12-15T22:30:16+09:00",
-   "expires_at": "2026-12-16T22:30:16+09:00"
   }
  ]
 }
