@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T12:25:02+09:00",
- "total": 59,
+ "updated_at": "2026-12-17T12:35:02+09:00",
+ "total": 60,
  "deals": [
+  {
+   "id": "17685e79d1",
+   "shop": "G마켓",
+   "title": "시골집 고깃집 된장찌개 450g 5팩",
+   "image": "https://gdimg.gmarket.co.kr/4239309604/still/600",
+   "price": "13,890원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4239309604",
+   "heat": 2,
+   "registered": "2026-12-17T12:25:16+09:00",
+   "expires_at": "2026-12-18T12:25:16+09:00"
+  },
   {
    "id": "b0bfec29a9",
    "shop": "G마켓",
