@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T17:45:01+09:00",
+ "updated_at": "2026-12-17T17:55:01+09:00",
  "total": 63,
  "deals": [
+  {
+   "id": "c10b39fc47",
+   "shop": "토스",
+   "title": "HBAF 팝콘 맛보기 세트 8종 1세트",
+   "image": "https://shopping.toss.im/live/temp/2026-08-25/a3e366ef-21da-4a6c-89a8-9e660297c94c.jpeg",
+   "price": "7,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/tg7XSrmu",
+   "heat": 1,
+   "registered": "2026-12-17T17:51:08+09:00",
+   "expires_at": "2026-12-18T17:51:08+09:00"
+  },
   {
    "id": "1c45ed31d2",
    "shop": "G마켓",
@@ -762,18 +774,6 @@
    "url": "https://s.click.aliexpress.com/e/_c4mzi5Y5",
    "registered": "2026-12-16T18:05:58+09:00",
    "expires_at": "2026-12-17T18:05:58+09:00"
-  },
-  {
-   "id": "3a3619763c",
-   "shop": "G마켓",
-   "title": "라리 엑스트라버진 올리브오일 1L 2병",
-   "image": "https://gdimg.gmarket.co.kr/4474789516/still/600",
-   "price": "24,940원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4474789516",
-   "heat": 2,
-   "registered": "2026-12-16T17:50:44+09:00",
-   "expires_at": "2026-12-17T17:50:44+09:00"
   }
  ]
 }
