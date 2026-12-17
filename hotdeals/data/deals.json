@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T22:25:01+09:00",
- "total": 64,
+ "updated_at": "2026-12-17T23:15:01+09:00",
+ "total": 65,
  "deals": [
+  {
+   "id": "dc7b876634",
+   "shop": "G마켓",
+   "title": "도브 바디워시 1L 3개 + 증정",
+   "image": "https://gdimg.gmarket.co.kr/4938187462/still/600",
+   "price": "14,330원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938187462",
+   "heat": 2,
+   "registered": "2026-12-17T23:10:56+09:00",
+   "expires_at": "2026-12-18T23:10:56+09:00"
+  },
   {
    "id": "e4fb66a5c3",
    "shop": "G마켓",
