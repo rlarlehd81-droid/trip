@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-17T08:55:02+09:00",
- "total": 74,
+ "updated_at": "2026-12-17T10:15:02+09:00",
+ "total": 75,
  "deals": [
+  {
+   "id": "5dc6a47aa5",
+   "shop": "토스",
+   "title": "아이킨 2in1 충전식 보풀제거기",
+   "image": "https://shopping.toss.im/live/taca/ai/MGNiMDQ2/QUtIY2dQNFQ0M2ZBL2grY1B3TWNBOXc0NC9xRDVod2NmQmp1NDRQMXdSeDg.png",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/vYpAiJz5",
+   "heat": 1,
+   "registered": "2026-12-17T10:05:55+09:00",
+   "expires_at": "2026-12-18T10:05:55+09:00"
+  },
+  {
+   "id": "74d607bbc0",
+   "shop": "11번가",
+   "title": "오리온 통크 초코 45g 20개",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6785934242/B.webp",
+   "price": "12,670원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6785934242",
+   "heat": 2,
+   "registered": "2026-12-17T10:05:50+09:00",
+   "expires_at": "2026-12-18T10:05:50+09:00"
+  },
   {
    "id": "37f6d1347b",
    "shop": "토스",
@@ -933,19 +957,6 @@
    "heat": 2,
    "registered": "2026-12-16T10:20:39+09:00",
    "expires_at": "2026-12-17T10:20:39+09:00"
-  },
-  {
-   "id": "a93d2050bc",
-   "shop": "옥션",
-   "title": "대추방울토마토 소과 5kg",
-   "image": "",
-   "price": "14,520원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB402023094",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-16T10:10:55+09:00",
-   "expires_at": "2026-12-17T10:10:55+09:00"
   }
  ]
 }
