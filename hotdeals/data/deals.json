@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T14:45:02+09:00",
- "total": 61,
+ "updated_at": "2026-12-17T14:55:02+09:00",
+ "total": 62,
  "deals": [
+  {
+   "id": "0076dc69cf",
+   "shop": "토스",
+   "title": "모나리자 에코 미용티슈, 300매, 12입, 1박스",
+   "image": "https://shopping.toss.im/live/temp/2026-09-08/131ff3ca-add9-4eb4-887d-a5bfc5f03ac0.jpeg",
+   "price": "15,700원",
+   "note": "",
+   "url": "https://toss.shopping/_m/vSxhJhvf",
+   "heat": 1,
+   "registered": "2026-12-17T14:50:26+09:00",
+   "expires_at": "2026-12-18T14:50:26+09:00"
+  },
   {
    "id": "30382e7eed",
    "shop": "옥션",
