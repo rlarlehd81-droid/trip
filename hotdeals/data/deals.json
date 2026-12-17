@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T21:45:01+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T21:55:01+09:00",
+ "total": 62,
  "deals": [
   {
    "id": "145c385556",
@@ -751,20 +751,6 @@
    "heat": 2,
    "registered": "2026-12-16T22:00:18+09:00",
    "expires_at": "2026-12-17T22:00:18+09:00"
-  },
-  {
-   "id": "145002a6f8",
-   "shop": "G마켓",
-   "title": "닥터지 레드 블레미쉬 클리어 수딩크림 50mL 듀오 기프트 세트 +블랙스네일 크림 15ml",
-   "image": "https://gdimg.gmarket.co.kr/4498501917/still/600",
-   "price": "21,880원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4498501917",
-   "list_off": 30,
-   "list_price": "31,250원",
-   "heat": 2,
-   "registered": "2026-12-16T21:45:09+09:00",
-   "expires_at": "2026-12-17T21:45:09+09:00"
   }
  ]
 }
