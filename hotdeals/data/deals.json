@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-17T11:05:02+09:00",
- "total": 62,
+ "updated_at": "2026-12-17T11:15:02+09:00",
+ "total": 63,
  "deals": [
+  {
+   "id": "b746a29e26",
+   "shop": "G마켓",
+   "title": "국내산 대광어회 500g 필렛 / 도다리회 500g 필렛",
+   "image": "https://gdimg.gmarket.co.kr/4918637569/still/600",
+   "price": "17,580원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4918637569",
+   "heat": 2,
+   "registered": "2026-12-17T11:11:11+09:00",
+   "expires_at": "2026-12-18T11:11:11+09:00"
+  },
+  {
+   "id": "29f959df5a",
+   "shop": "G마켓",
+   "title": "대마도 1박 2일 왕복 배+숙박+온천",
+   "image": "https://gdimg.gmarket.co.kr/4920676091/still/600",
+   "price": "125,380원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4920676091",
+   "heat": 2,
+   "registered": "2026-12-17T11:06:03+09:00",
+   "expires_at": "2026-12-18T11:06:03+09:00"
+  },
   {
    "id": "749ce21e92",
    "shop": "토스",
@@ -776,18 +800,6 @@
    "heat": 2,
    "registered": "2026-12-16T11:35:32+09:00",
    "expires_at": "2026-12-17T11:35:32+09:00"
-  },
-  {
-   "id": "6d1667400f",
-   "shop": "옥션",
-   "title": "제주 효돈감귤 로얄과 10kg",
-   "image": "",
-   "price": "13,520원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF728704214",
-   "heat": 2,
-   "registered": "2026-12-16T11:05:28+09:00",
-   "expires_at": "2026-12-17T11:05:28+09:00"
   }
  ]
 }
