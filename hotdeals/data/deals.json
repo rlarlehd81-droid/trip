@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T21:35:01+09:00",
- "total": 62,
+ "updated_at": "2026-12-17T21:45:01+09:00",
+ "total": 63,
  "deals": [
+  {
+   "id": "145c385556",
+   "shop": "G마켓",
+   "title": "튀김소보로 호두과자 14개입",
+   "image": "https://gdimg.gmarket.co.kr/4257686607/still/600",
+   "price": "15,690원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4257686607",
+   "heat": 2,
+   "registered": "2026-12-17T21:40:39+09:00",
+   "expires_at": "2026-12-18T21:40:39+09:00"
+  },
   {
    "id": "7c971e47e2",
    "shop": "G마켓",
