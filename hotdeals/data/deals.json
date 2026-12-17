@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T20:05:01+09:00",
+ "updated_at": "2026-12-17T20:15:01+09:00",
  "total": 68,
  "deals": [
+  {
+   "id": "b73e75c3e1",
+   "shop": "옥션",
+   "title": "투명 젤리케이스 1+1",
+   "image": "",
+   "price": "4,500원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC649739182",
+   "heat": 2,
+   "registered": "2026-12-17T20:05:14+09:00",
+   "expires_at": "2026-12-18T20:05:14+09:00"
+  },
   {
    "id": "35a754d51b",
    "shop": "11번가",
@@ -820,18 +832,6 @@
    "heat": 2,
    "registered": "2026-12-16T20:20:25+09:00",
    "expires_at": "2026-12-17T20:20:25+09:00"
-  },
-  {
-   "id": "fef114f763",
-   "shop": "G마켓",
-   "title": "레인OK 메탈그래핀 하이브리드 와이퍼 차량 한대분",
-   "image": "https://gdimg.gmarket.co.kr/3088783857/still/600",
-   "price": "16,560원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3088783857",
-   "heat": 2,
-   "registered": "2026-12-16T20:10:17+09:00",
-   "expires_at": "2026-12-17T20:10:17+09:00"
   }
  ]
 }
