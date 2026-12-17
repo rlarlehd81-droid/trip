@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-17T10:35:02+09:00",
- "total": 74,
+ "updated_at": "2026-12-17T10:39:22+09:00",
+ "total": 73,
  "deals": [
+  {
+   "id": "55e29a7e72",
+   "shop": "토스",
+   "title": "블랙 트러플 하몽 소다 크래커, 84g, 6팩",
+   "image": "https://shopping.toss.im/live/temp/2026-06-25/4649fea6-ef41-4d4a-b7a8-41d273ca465c.png",
+   "price": "7,710원",
+   "note": "",
+   "url": "https://toss.shopping/_m/3hMpvyEq",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-17T10:35:52+09:00",
+   "expires_at": "2026-12-18T10:35:52+09:00"
+  },
   {
    "id": "5ce68e755f",
    "shop": "G마켓",
@@ -921,30 +934,6 @@
    "heat": 2,
    "registered": "2026-12-16T10:40:41+09:00",
    "expires_at": "2026-12-17T10:40:41+09:00"
-  },
-  {
-   "id": "16340a0624",
-   "shop": "토스",
-   "title": "복이오는날 오대 둥지 수수부꾸미, 800g, 2봉",
-   "image": "https://shopping.toss.im/live/taca/ai/ZjNiZjA3/S2svOXYrdVJveTNuUmNZTmpZdWRQeDB3RFdYMURmaXQ0RGtqdlk3VXF0QT0.png",
-   "price": "7,950원",
-   "note": "",
-   "url": "https://toss.shopping/_m/dewNJERh",
-   "heat": 1,
-   "registered": "2026-12-16T10:35:26+09:00",
-   "expires_at": "2026-12-17T10:35:26+09:00"
-  },
-  {
-   "id": "883380d324",
-   "shop": "토스",
-   "title": "애슐리 주먹밥 체험팩(7가지맛), 700g, 2개",
-   "image": "https://shopping.toss.im/live/temp/2026-08-12/c775957b-aaa8-4b3e-9e00-aabef8c2a89f.jpeg",
-   "price": "10,990원",
-   "note": "",
-   "url": "https://toss.shopping/_m/Va45wyV2",
-   "heat": 1,
-   "registered": "2026-12-16T10:35:20+09:00",
-   "expires_at": "2026-12-17T10:35:20+09:00"
   }
  ]
 }
