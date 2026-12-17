@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T14:55:02+09:00",
+ "updated_at": "2026-12-17T15:15:02+09:00",
  "total": 62,
  "deals": [
+  {
+   "id": "dbaba36aab",
+   "shop": "토스",
+   "title": "베베앙 시그니처 플러스 물티슈 캡형, 100매, 10팩",
+   "image": "https://shopping.toss.im/live/taca/ai/Njk2YmRj/QUsxcm9uYjl6dTNjM1NNdGUxcWgzU3Y2cFArc2dsYzJ0NFJXM3BPZFROeEg.png",
+   "price": "11,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/VacljANi",
+   "heat": 1,
+   "registered": "2026-12-17T15:05:36+09:00",
+   "expires_at": "2026-12-18T15:05:36+09:00"
+  },
   {
    "id": "0076dc69cf",
    "shop": "토스",
@@ -762,19 +774,6 @@
    "heat": 2,
    "registered": "2026-12-16T15:15:26+09:00",
    "expires_at": "2026-12-17T15:15:26+09:00"
-  },
-  {
-   "id": "7349c4c4ee",
-   "shop": "토스",
-   "title": "농심 육개장 사발면 86g 12개",
-   "image": "https://shopping.toss.im/live/temp/2025-08-11/79a78b6a-6789-4e26-8ed3-ce6d7b5debeb.jpeg",
-   "price": "14,500원",
-   "note": "",
-   "url": "https://toss.shopping/_m/PAhPqeeq",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-16T15:05:17+09:00",
-   "expires_at": "2026-12-17T15:05:17+09:00"
   }
  ]
 }
