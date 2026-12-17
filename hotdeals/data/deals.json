@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T19:35:01+09:00",
- "total": 66,
+ "updated_at": "2026-12-17T19:55:01+09:00",
+ "total": 67,
  "deals": [
+  {
+   "id": "80042566d7",
+   "shop": "G마켓",
+   "title": "레쓰비 마일드 175mlx30캔+모카라떼 175mlx30캔 (총 60캔)",
+   "image": "https://gdimg.gmarket.co.kr/4641573204/still/600",
+   "price": "18,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4641573204",
+   "heat": 2,
+   "registered": "2026-12-17T19:50:22+09:00",
+   "expires_at": "2026-12-18T19:50:22+09:00"
+  },
   {
    "id": "95fd15b8a3",
    "shop": "G마켓",
