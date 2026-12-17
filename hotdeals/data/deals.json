@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T14:15:02+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T14:25:02+09:00",
+ "total": 62,
  "deals": [
   {
    "id": "30382e7eed",
@@ -775,20 +775,6 @@
    "heat": 2,
    "registered": "2026-12-16T14:36:09+09:00",
    "expires_at": "2026-12-17T14:36:09+09:00"
-  },
-  {
-   "id": "1991e6546b",
-   "shop": "G마켓",
-   "title": "바세린 모이스처 바디로션 1078ml 2개+핸드크림 60ml",
-   "image": "https://gdimg.gmarket.co.kr/4296868159/still/600",
-   "price": "11,770원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4296868159",
-   "list_off": 60,
-   "list_price": "29,400원",
-   "heat": 2,
-   "registered": "2026-12-16T14:21:16+09:00",
-   "expires_at": "2026-12-17T14:21:16+09:00"
   }
  ]
 }
