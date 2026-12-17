@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-17T13:45:02+09:00",
- "total": 62,
+ "updated_at": "2026-12-17T13:55:02+09:00",
+ "total": 64,
  "deals": [
+  {
+   "id": "7b8499edef",
+   "shop": "토스",
+   "title": "케라시스 러블리 로맨틱 퍼퓸 샴푸, 600ml, 6개",
+   "image": "https://shopping.toss.im/live/temp/2026-12-02/cc43821e-60ad-4f80-a854-a9ef179c1060.png",
+   "price": "22,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/7vdhiSFw",
+   "heat": 1,
+   "registered": "2026-12-17T13:50:19+09:00",
+   "expires_at": "2026-12-18T13:50:19+09:00"
+  },
+  {
+   "id": "79c8dc512d",
+   "shop": "G마켓",
+   "title": "구이용 삼겹살 2kg",
+   "image": "https://gdimg.gmarket.co.kr/4932304850/still/600",
+   "price": "16,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4932304850",
+   "heat": 2,
+   "registered": "2026-12-17T13:45:20+09:00",
+   "expires_at": "2026-12-18T13:45:20+09:00"
+  },
   {
    "id": "1010abbb40",
    "shop": "쿠팡",
