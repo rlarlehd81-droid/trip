@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-17T18:15:01+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T18:25:01+09:00",
+ "total": 65,
  "deals": [
+  {
+   "id": "7d964207c8",
+   "shop": "G마켓",
+   "title": "크라운 쿠크다스 쵸코케이크 202G 3개",
+   "image": "https://gdimg.gmarket.co.kr/4826550426/still/600",
+   "price": "10,540원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4826550426",
+   "heat": 2,
+   "registered": "2026-12-17T18:21:08+09:00",
+   "expires_at": "2026-12-18T18:21:08+09:00"
+  },
+  {
+   "id": "058a8bcaf3",
+   "shop": "G마켓",
+   "title": "아디다스 에센셜+ 프렌티 테리 크루 (KF3716)",
+   "image": "https://gdimg.gmarket.co.kr/4938216788/still/600",
+   "price": "35,880원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938216788",
+   "heat": 2,
+   "registered": "2026-12-17T18:16:25+09:00",
+   "expires_at": "2026-12-18T18:16:25+09:00"
+  },
   {
    "id": "1862e818fc",
    "shop": "G마켓",
