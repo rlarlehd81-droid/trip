@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-17T16:15:02+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T16:25:02+09:00",
+ "total": 65,
  "deals": [
+  {
+   "id": "e806935125",
+   "shop": "토스",
+   "title": "SEMPO 천연펄프 화장지, 30m, 30롤, 3겹, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-11/5b51d9fb-eb20-4385-b2c0-bbd85bce7f0b.png",
+   "price": "8,680원",
+   "note": "",
+   "url": "https://toss.shopping/_m/V3BigWUi",
+   "heat": 1,
+   "registered": "2026-12-17T16:20:51+09:00",
+   "expires_at": "2026-12-18T16:20:51+09:00"
+  },
+  {
+   "id": "888dab018d",
+   "shop": "토스",
+   "title": "르까프 남성용 집업 플리스 자켓, 그레이",
+   "image": "https://shopping.toss.im/cfa/live/product/846606297/cfa5c546-0858-4e84-bd9a-e1656a42015e.jpg",
+   "price": "8,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/t2qKG4WC",
+   "heat": 1,
+   "registered": "2026-12-17T16:20:46+09:00",
+   "expires_at": "2026-12-18T16:20:46+09:00"
+  },
   {
    "id": "4badc4dc6d",
    "shop": "옥션",
