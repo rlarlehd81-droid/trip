@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-17T13:25:02+09:00",
+ "updated_at": "2026-12-17T13:37:12+09:00",
  "total": 67,
  "deals": [
+  {
+   "id": "1010abbb40",
+   "shop": "쿠팡",
+   "title": "킨더 부에노 미니, 97g, 1개",
+   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/91207744516165-0c313223-c399-4ba2-abf7-8fb7e128b62d.jpg",
+   "price": "3,980원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jx0QclT5Z6",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-17T13:36:22+09:00",
+   "expires_at": "2026-12-18T13:36:22+09:00"
+  },
   {
    "id": "dd32382476",
    "shop": "G마켓",
@@ -833,19 +846,6 @@
    "checked": true,
    "registered": "2026-12-16T13:38:37+09:00",
    "expires_at": "2026-12-17T13:38:37+09:00"
-  },
-  {
-   "id": "9e43f19995",
-   "shop": "쿠팡",
-   "title": "마이멜로디 산리오 하트 장우산",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2022/09/07/17/8/91605d4c-4ba1-47ba-8821-c1bd86b399ba.jpg",
-   "price": "7,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwlZGtWHgy",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T13:37:03+09:00",
-   "expires_at": "2026-12-17T13:37:03+09:00"
   }
  ]
 }
