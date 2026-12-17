@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-17T12:35:02+09:00",
- "total": 60,
+ "updated_at": "2026-12-17T12:45:02+09:00",
+ "total": 62,
  "deals": [
+  {
+   "id": "6c5a774fcc",
+   "shop": "토스",
+   "title": "농협 안심 탄탄대로 쌀 10kg",
+   "image": "https://shopping.toss.im/live/temp/2026-10-19/d133c052-8b15-4dae-8938-737e071a5b18.jpeg",
+   "price": "24,500원",
+   "note": "",
+   "url": "https://toss.shopping/_m/9jM0wjpq",
+   "heat": 1,
+   "registered": "2026-12-17T12:35:41+09:00",
+   "expires_at": "2026-12-18T12:35:41+09:00"
+  },
+  {
+   "id": "7a792fbefe",
+   "shop": "옥션",
+   "title": "섬백리향 향수 50ml",
+   "image": "",
+   "price": "8,820원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB818848396",
+   "heat": 2,
+   "registered": "2026-12-17T12:35:22+09:00",
+   "expires_at": "2026-12-18T12:35:22+09:00"
+  },
+  {
+   "id": "36411e54c4",
+   "shop": "G마켓",
+   "title": "인텔 코어 울트라 7 270K Plus (애로우레이크 리프레시) (정품) CYNEX 공식인증점",
+   "image": "https://gdimg.gmarket.co.kr/4865575131/still/600",
+   "price": "422,430원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4865575131",
+   "heat": 2,
+   "registered": "2026-12-17T12:35:17+09:00",
+   "expires_at": "2026-12-18T12:35:17+09:00"
+  },
   {
    "id": "17685e79d1",
    "shop": "G마켓",
@@ -750,19 +786,6 @@
    "checked": true,
    "registered": "2026-12-16T13:37:03+09:00",
    "expires_at": "2026-12-17T13:37:03+09:00"
-  },
-  {
-   "id": "f794fe564f",
-   "shop": "토스",
-   "title": "노랑 곱빼기 왕 떡갈비 160g 5봉",
-   "image": "https://shopping.toss.im/955d5c28-ce13-4baa-9f0a-f06de476fcc0.jpg",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/V2Jd4Vio",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-16T12:40:52+09:00",
-   "expires_at": "2026-12-17T12:40:52+09:00"
   }
  ]
 }
