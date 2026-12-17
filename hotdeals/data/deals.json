@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T11:45:02+09:00",
+ "updated_at": "2026-12-17T12:15:02+09:00",
  "total": 61,
  "deals": [
+  {
+   "id": "b0bfec29a9",
+   "shop": "G마켓",
+   "title": "산지직송 국내산 통영 생굴 3kg (1kgX3팩)",
+   "image": "https://gdimg.gmarket.co.kr/4941005581/still/600",
+   "price": "21,810원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941005581",
+   "heat": 2,
+   "registered": "2026-12-17T12:06:09+09:00",
+   "expires_at": "2026-12-18T12:06:09+09:00"
+  },
   {
    "id": "b746a29e26",
    "shop": "G마켓",
@@ -763,19 +775,6 @@
    "heat": 1,
    "registered": "2026-12-16T12:20:52+09:00",
    "expires_at": "2026-12-17T12:20:52+09:00"
-  },
-  {
-   "id": "b3620f291c",
-   "shop": "G마켓",
-   "title": "불스원 레인OK 프리미엄 에탄올워셔 1.8L",
-   "image": "https://gdimg.gmarket.co.kr/3257209835/still/600",
-   "price": "9,350원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3257209835",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-16T12:05:38+09:00",
-   "expires_at": "2026-12-17T12:05:38+09:00"
   }
  ]
 }
