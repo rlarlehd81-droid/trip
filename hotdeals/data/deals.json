@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T11:15:02+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T11:45:02+09:00",
+ "total": 61,
  "deals": [
   {
    "id": "b746a29e26",
@@ -776,30 +776,6 @@
    "drop": true,
    "registered": "2026-12-16T12:05:38+09:00",
    "expires_at": "2026-12-17T12:05:38+09:00"
-  },
-  {
-   "id": "7ccdf105c6",
-   "shop": "G마켓",
-   "title": "국산 통영 생굴 2KG",
-   "image": "https://gdimg.gmarket.co.kr/4882717910/still/600",
-   "price": "15,590원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4882717910",
-   "heat": 2,
-   "registered": "2026-12-16T11:40:42+09:00",
-   "expires_at": "2026-12-17T11:40:42+09:00"
-  },
-  {
-   "id": "22622c0c17",
-   "shop": "G마켓",
-   "title": "감자탕 오키로",
-   "image": "https://gdimg.gmarket.co.kr/2214017847/still/600",
-   "price": "17,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2214017847",
-   "heat": 2,
-   "registered": "2026-12-16T11:35:32+09:00",
-   "expires_at": "2026-12-17T11:35:32+09:00"
   }
  ]
 }
