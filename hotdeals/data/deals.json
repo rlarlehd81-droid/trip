@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T16:05:02+09:00",
- "total": 62,
+ "updated_at": "2026-12-17T16:15:02+09:00",
+ "total": 63,
  "deals": [
+  {
+   "id": "4badc4dc6d",
+   "shop": "옥션",
+   "title": "사생활보호 프라이버시 강화유리 풀커버 액정필름 아이폰17 16 15 14 13 프로 미니 한정수량 할인",
+   "image": "",
+   "price": "3,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD669155110",
+   "heat": 2,
+   "registered": "2026-12-17T16:05:53+09:00",
+   "expires_at": "2026-12-18T16:05:53+09:00"
+  },
   {
    "id": "38ac626898",
    "shop": "11번가",
