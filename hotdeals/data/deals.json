@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-17T12:45:02+09:00",
- "total": 62,
+ "updated_at": "2026-12-17T12:55:02+09:00",
+ "total": 65,
  "deals": [
+  {
+   "id": "73131cd458",
+   "shop": "G마켓",
+   "title": "하이뮨 울트라 49g 블랙초코 400ml 4개",
+   "image": "https://gdimg.gmarket.co.kr/4907817873/still/600",
+   "price": "4,910원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907817873",
+   "heat": 2,
+   "registered": "2026-12-17T12:45:27+09:00",
+   "expires_at": "2026-12-18T12:45:27+09:00"
+  },
+  {
+   "id": "82b36ac015",
+   "shop": "G마켓",
+   "title": "엡손 EF-62 미니 빔프로젝터",
+   "image": "https://gdimg.gmarket.co.kr/4571126722/still/600",
+   "price": "699,710원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4571126722",
+   "heat": 2,
+   "registered": "2026-12-17T12:45:22+09:00",
+   "expires_at": "2026-12-18T12:45:22+09:00"
+  },
+  {
+   "id": "fafdf8e986",
+   "shop": "G마켓",
+   "title": "폴햄키즈 기모 맨투맨, 팬츠 2종 택1",
+   "image": "https://gdimg.gmarket.co.kr/4923134496/still/600",
+   "price": "14,330원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4923134496",
+   "heat": 2,
+   "registered": "2026-12-17T12:45:17+09:00",
+   "expires_at": "2026-12-18T12:45:17+09:00"
+  },
   {
    "id": "6c5a774fcc",
    "shop": "토스",
