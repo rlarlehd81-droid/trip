@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T17:38:40+09:00",
- "total": 71,
+ "updated_at": "2026-12-17T17:45:01+09:00",
+ "total": 63,
  "deals": [
   {
    "id": "1c45ed31d2",
@@ -774,113 +774,6 @@
    "heat": 2,
    "registered": "2026-12-16T17:50:44+09:00",
    "expires_at": "2026-12-17T17:50:44+09:00"
-  },
-  {
-   "id": "79b03ad1ed",
-   "shop": "G마켓",
-   "title": "말렌카 허니케이크 100g 2종 4개세트",
-   "image": "https://gdimg.gmarket.co.kr/4929372398/still/600",
-   "price": "17,270원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4929372398",
-   "list_off": 34,
-   "list_price": "26,000원",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-16T17:43:40+09:00",
-   "expires_at": "2026-12-17T17:43:40+09:00"
-  },
-  {
-   "id": "7037a40d10",
-   "shop": "G마켓",
-   "title": "로지텍 MX Master 4 무선 블루투스 마우스",
-   "image": "https://gdimg.gmarket.co.kr/4910459791/still/600",
-   "price": "123,230원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910459791",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-16T17:43:37+09:00",
-   "expires_at": "2026-12-17T17:43:37+09:00"
-  },
-  {
-   "id": "3258a84d4b",
-   "shop": "G마켓",
-   "title": "산리오 페이스 피규어 6종 세트",
-   "image": "https://gdimg.gmarket.co.kr/4929881189/still/600",
-   "price": "14,370원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4929881189",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-16T17:43:35+09:00",
-   "expires_at": "2026-12-17T17:43:35+09:00"
-  },
-  {
-   "id": "813901eab0",
-   "shop": "쿠팡",
-   "title": "비비드키친 저칼로리 크레이지핫소스, 315g, 2개",
-   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/63390236451653-cba367f8-242b-4e70-9451-1fe8ff4b9724.png",
-   "price": "4,340원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwDuHCRruC",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T17:42:44+09:00",
-   "expires_at": "2026-12-17T17:42:44+09:00"
-  },
-  {
-   "id": "926705392c",
-   "shop": "쿠팡",
-   "title": "팔도 밥알없는 비락식혜, 175ml, 60개",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/62410171873781-4976f47c-500d-4865-baf1-961424eae9ff.jpg",
-   "price": "16,140원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwDsMmuO5Y",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T17:42:42+09:00",
-   "expires_at": "2026-12-17T17:42:42+09:00"
-  },
-  {
-   "id": "ebf5947540",
-   "shop": "쿠팡",
-   "title": "롯데웰푸드 크런키 초코바 미니 4p, 405g, 4개",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2021/12/28/14/0/e7d855e2-0c67-4c34-a4ce-1d109c73f4ee.jpg",
-   "price": "31,600원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwDlErCh6O",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T17:40:07+09:00",
-   "expires_at": "2026-12-17T17:40:07+09:00"
-  },
-  {
-   "id": "3954e4fd1b",
-   "shop": "쿠팡",
-   "title": "곰곰 고소한 보리차 무라벨, 20개, 500ml",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/150536094651582-7925ed14-3298-44d2-9c8d-ccd3c0f3ae4d.jpg",
-   "price": "9,650원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwDg0OP87o",
-   "list_off": 66,
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T17:40:02+09:00",
-   "expires_at": "2026-12-17T17:40:02+09:00"
-  },
-  {
-   "id": "988aa74f21",
-   "shop": "쿠팡",
-   "title": "미에로화이바 스파클링 제로슈가 250ml 30캔",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/01/26/10/5/1490f9e9-5360-4d6e-a0f3-63dc89f978f6.jpg",
-   "price": "13,160원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwDfsnL6yG",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T17:40:00+09:00",
-   "expires_at": "2026-12-17T17:40:00+09:00"
   }
  ]
 }
