@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T12:55:02+09:00",
- "total": 65,
+ "updated_at": "2026-12-17T13:05:02+09:00",
+ "total": 66,
  "deals": [
+  {
+   "id": "95daa8f91f",
+   "shop": "G마켓",
+   "title": "키친아트 글라스 에어프라이어 4L+2.5L",
+   "image": "https://gdimg.gmarket.co.kr/4800041590/still/600",
+   "price": "84,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4800041590",
+   "heat": 2,
+   "registered": "2026-12-17T12:55:17+09:00",
+   "expires_at": "2026-12-18T12:55:17+09:00"
+  },
   {
    "id": "73131cd458",
    "shop": "G마켓",
