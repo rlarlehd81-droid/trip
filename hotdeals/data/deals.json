@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-18T08:45:01+09:00",
+ "updated_at": "2026-12-18T08:55:01+09:00",
  "total": 62,
  "deals": [
+  {
+   "id": "67323b1bc2",
+   "shop": "토스",
+   "title": "바리스타룰스 원데이 무라벨 저당라떼 350ml 20개",
+   "image": "https://shopping.toss.im/live/temp/2025-06-16/407c2c59-92c4-4f5d-ac34-706e574eca7d.jpeg",
+   "price": "14,400원",
+   "note": "",
+   "url": "https://toss.shopping/_m/1seRH8sv",
+   "heat": 1,
+   "registered": "2026-12-18T08:50:52+09:00",
+   "expires_at": "2026-12-19T08:50:52+09:00"
+  },
   {
    "id": "e4c5681f8f",
    "shop": "토스",
@@ -738,18 +750,6 @@
    "heat": 2,
    "registered": "2026-12-17T10:05:50+09:00",
    "expires_at": "2026-12-18T10:05:50+09:00"
-  },
-  {
-   "id": "37f6d1347b",
-   "shop": "토스",
-   "title": "롱 수면양말, 아이보리+핑크+베이지, FREE, 3P, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-08-13/e75df40b-133f-4728-be89-3af7659d7b52.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jGzqKGx2",
-   "heat": 1,
-   "registered": "2026-12-17T08:50:38+09:00",
-   "expires_at": "2026-12-18T08:50:38+09:00"
   }
  ]
 }
