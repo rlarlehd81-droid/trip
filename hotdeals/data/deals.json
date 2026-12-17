@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T20:25:01+09:00",
- "total": 67,
+ "updated_at": "2026-12-17T20:45:02+09:00",
+ "total": 60,
  "deals": [
   {
    "id": "37ea2e5067",
@@ -729,95 +729,6 @@
    "heat": 2,
    "registered": "2026-12-16T21:00:17+09:00",
    "expires_at": "2026-12-17T21:00:17+09:00"
-  },
-  {
-   "id": "3b793aa26f",
-   "shop": "G마켓",
-   "title": "송월 비즈니스 장우산",
-   "image": "https://gdimg.gmarket.co.kr/4729211285/still/600",
-   "price": "12,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4729211285",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-16T20:42:38+09:00",
-   "expires_at": "2026-12-17T20:42:38+09:00"
-  },
-  {
-   "id": "2989e1334c",
-   "shop": "쿠팡",
-   "title": "양면 스펀지 수세미, 1개입, 10개",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/628868705663277-a281895e-016a-4dd5-ab83-6cc8ccf170ca.jpg",
-   "price": "3,880원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwQihN0hyK",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T20:41:09+09:00",
-   "expires_at": "2026-12-17T20:41:09+09:00"
-  },
-  {
-   "id": "4fa2c281d1",
-   "shop": "쿠팡",
-   "title": "프릴 시크릿 오브 베이킹소다 플러스 오렌지향 2.5L",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/09/18/14/4/a0096915-f7d2-4140-8bc7-7a5eb3ab3bfd.jpg",
-   "price": "9,930원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwQgmWTXJQ",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T20:40:48+09:00",
-   "expires_at": "2026-12-17T20:40:48+09:00"
-  },
-  {
-   "id": "8bf6a839bd",
-   "shop": "G마켓",
-   "title": "오리온 다이제샌드 초코스프레드 x 12개",
-   "image": "https://gdimg.gmarket.co.kr/3270408131/still/600",
-   "price": "13,600원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3270408131",
-   "heat": 2,
-   "registered": "2026-12-16T20:40:17+09:00",
-   "expires_at": "2026-12-17T20:40:17+09:00"
-  },
-  {
-   "id": "224c3ce124",
-   "shop": "쿠팡",
-   "title": "르크루제 미니 애플 디쉬",
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2023/04/03/18/4/b7600887-3bd2-404b-9fdd-96d287690e6f.jpg",
-   "price": "27,670원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwP3MgkhIy",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T20:38:06+09:00",
-   "expires_at": "2026-12-17T20:38:06+09:00"
-  },
-  {
-   "id": "9030da422a",
-   "shop": "쿠팡",
-   "title": "농심 사리곰탕면 컵라면 큰사발 111g, 15개",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/7b7c6e4c-ffcc-4f26-a97b-e8f57a87ddd81045081299304035694.png",
-   "price": "13,940원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwP1luN4Sq",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T20:37:17+09:00",
-   "expires_at": "2026-12-17T20:37:17+09:00"
-  },
-  {
-   "id": "f830ed09f7",
-   "shop": "토스",
-   "title": "대추 방울 토마토 2kg",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTBkMWM0/TFozaG1EbkdISmFXbXVWVVl6Qnh6azB6VGtsbVFlTXRtVHlPRWpqbGltcz0.png",
-   "price": "6,810원",
-   "note": "",
-   "url": "https://toss.shopping/_m/BJGGCXIx",
-   "heat": 1,
-   "registered": "2026-12-16T20:35:12+09:00",
-   "expires_at": "2026-12-17T20:35:12+09:00"
   }
  ]
 }
