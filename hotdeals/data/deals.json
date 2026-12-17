@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-17T22:15:01+09:00",
- "total": 63,
+ "updated_at": "2026-12-17T22:25:01+09:00",
+ "total": 64,
  "deals": [
+  {
+   "id": "e4fb66a5c3",
+   "shop": "G마켓",
+   "title": "코몽트 후리스 하이넥 집업자켓",
+   "image": "https://gdimg.gmarket.co.kr/4814115647/still/600",
+   "price": "6,440원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4814115647",
+   "heat": 2,
+   "registered": "2026-12-17T22:20:55+09:00",
+   "expires_at": "2026-12-18T22:20:55+09:00"
+  },
   {
    "id": "b8c4586c4a",
    "shop": "11번가",
