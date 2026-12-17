@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T07:25:01+09:00",
- "total": 62,
+ "updated_at": "2026-12-18T08:15:01+09:00",
+ "total": 61,
  "deals": [
   {
    "id": "dc7b876634",
@@ -738,18 +738,6 @@
    "heat": 1,
    "registered": "2026-12-17T08:50:38+09:00",
    "expires_at": "2026-12-18T08:50:38+09:00"
-  },
-  {
-   "id": "4836651442",
-   "shop": "토스",
-   "title": "아임닭 한입 볼 닭가슴살 블랙페퍼, 100g, 20개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-09/68f3c6fb-dee7-4828-bab7-db9037d44fea.jpg",
-   "price": "24,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/pwVvXNg4",
-   "heat": 1,
-   "registered": "2026-12-17T08:05:26+09:00",
-   "expires_at": "2026-12-18T08:05:26+09:00"
   }
  ]
 }
