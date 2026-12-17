@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T13:37:12+09:00",
- "total": 67,
+ "updated_at": "2026-12-17T13:45:02+09:00",
+ "total": 62,
  "deals": [
   {
    "id": "1010abbb40",
@@ -781,71 +781,6 @@
    "heat": 2,
    "registered": "2026-12-16T14:01:08+09:00",
    "expires_at": "2026-12-17T14:01:08+09:00"
-  },
-  {
-   "id": "21681c7e00",
-   "shop": "G마켓",
-   "title": "파인뷰 LXQ700 POWER Wi-Fi 스마트폰 연동 QHD 블랙박스+GPS",
-   "image": "https://gdimg.gmarket.co.kr/4522022893/still/600",
-   "price": "129,200원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4522022893",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-16T13:42:00+09:00",
-   "expires_at": "2026-12-17T13:42:00+09:00"
-  },
-  {
-   "id": "6d0b45cdd9",
-   "shop": "쿠팡",
-   "title": "크라운 콘초 초코가나슈 66g 10개",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/580262885489048-18d056fe-e934-4b54-a7d7-1a503d5ebca9.jpg",
-   "price": "9,470원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwmiKExX8m",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T13:41:20+09:00",
-   "expires_at": "2026-12-17T13:41:20+09:00"
-  },
-  {
-   "id": "123c711c85",
-   "shop": "쿠팡",
-   "title": "가그린 어린이용 구강세정제 사과향, 380ml, 3개",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2779441148604899-89312534-afe5-44da-9607-7c85bfe582f6.png",
-   "price": "6,790원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwmcBKS2LY",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T13:39:57+09:00",
-   "expires_at": "2026-12-17T13:39:57+09:00"
-  },
-  {
-   "id": "c6904f6225",
-   "shop": "쿠팡",
-   "title": "스너글 고농축 섬유유연제 블루 스파클 플러스 본품 4L 1개",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/586357656365423-b80bb9dd-67f6-42d2-95b8-528fa47fea94.jpg",
-   "price": "13,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwl9f3AazY",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T13:39:13+09:00",
-   "expires_at": "2026-12-17T13:39:13+09:00"
-  },
-  {
-   "id": "64445a44fb",
-   "shop": "쿠팡",
-   "title": "콜로닐 어그 방수스프레이 200ml",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/51ce/4f9f3dfa2b2240a08a6bd1af9b49a0dcece669efffc487a5552af79394b7.jpg",
-   "price": "12,180원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jwl6z3o6zQ",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-16T13:38:37+09:00",
-   "expires_at": "2026-12-17T13:38:37+09:00"
   }
  ]
 }
