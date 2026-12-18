@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-18T17:15:02+09:00",
- "total": 40,
+ "updated_at": "2026-12-18T17:25:02+09:00",
+ "total": 41,
  "deals": [
+  {
+   "id": "194c1d6448",
+   "shop": "토스",
+   "title": "너트루 와플 땅콩빵 400g x 2팩",
+   "image": "https://shopping.toss.im/live/temp/2026-04-21/0409c17a-6f99-4076-aaf8-82f8438fb0bc.png",
+   "price": "9,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/J3UNJWZj",
+   "heat": 1,
+   "registered": "2026-12-18T17:20:56+09:00",
+   "expires_at": "2026-12-19T17:20:56+09:00"
+  },
+  {
+   "id": "cf61259503",
+   "shop": "G마켓",
+   "title": "하얏트 리젠시 인천 파라다이스시티",
+   "image": "https://gdimg.gmarket.co.kr/4904858033/still/600",
+   "price": "249,240원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4904858033",
+   "heat": 2,
+   "registered": "2026-12-18T17:15:49+09:00",
+   "expires_at": "2026-12-19T17:15:49+09:00"
+  },
   {
    "id": "0bc463e400",
    "shop": "토스",
@@ -472,18 +496,6 @@
    "heat": 2,
    "registered": "2026-12-17T17:36:12+09:00",
    "expires_at": "2026-12-18T17:36:12+09:00"
-  },
-  {
-   "id": "1673240a9b",
-   "shop": "G마켓",
-   "title": "프링글스 110g/100g 2+2+2 총 6개 골라담기",
-   "image": "https://gdimg.gmarket.co.kr/3243850903/still/600",
-   "price": "9,970원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3243850903",
-   "heat": 2,
-   "registered": "2026-12-17T17:20:57+09:00",
-   "expires_at": "2026-12-18T17:20:57+09:00"
   }
  ]
 }
