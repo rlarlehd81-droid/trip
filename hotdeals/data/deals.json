@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-18T18:05:02+09:00",
+ "updated_at": "2026-12-18T18:15:02+09:00",
  "total": 39,
  "deals": [
+  {
+   "id": "049e639cbb",
+   "shop": "토스",
+   "title": "액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
+   "price": "6,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/bFDAGgtv",
+   "heat": 1,
+   "registered": "2026-12-18T18:11:15+09:00",
+   "expires_at": "2026-12-19T18:11:15+09:00"
+  },
+  {
+   "id": "96ca6b7f62",
+   "shop": "G마켓",
+   "title": "동인동 돼지갈비찜 1KG+1KG",
+   "image": "https://gdimg.gmarket.co.kr/4569937322/still/600",
+   "price": "15,940원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569937322",
+   "heat": 2,
+   "registered": "2026-12-18T18:11:10+09:00",
+   "expires_at": "2026-12-19T18:11:10+09:00"
+  },
   {
    "id": "0b53b2dc26",
    "shop": "G마켓",
@@ -447,31 +471,6 @@
    "heat": 2,
    "registered": "2026-12-17T18:16:25+09:00",
    "expires_at": "2026-12-18T18:16:25+09:00"
-  },
-  {
-   "id": "1862e818fc",
-   "shop": "G마켓",
-   "title": "사임당 수면밴드 60매+60매",
-   "image": "https://gdimg.gmarket.co.kr/4658079772/still/600",
-   "price": "9,410원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4658079772",
-   "heat": 2,
-   "registered": "2026-12-17T18:06:18+09:00",
-   "expires_at": "2026-12-18T18:06:18+09:00"
-  },
-  {
-   "id": "287767e62f",
-   "shop": "토스",
-   "title": "명장 김치찌개 김치찜 250g 10개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/ZTRhZDg1/QVA2ZUZ6ZVVKaGRrRFliZzhyY1NvclFGQWRtTGNYdFhRMUpKeW90VEs2a3E.png",
-   "price": "24,500원",
-   "note": "",
-   "url": "https://toss.shopping/_m/HPfmEdB7",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-17T18:06:13+09:00",
-   "expires_at": "2026-12-18T18:06:13+09:00"
   }
  ]
 }
