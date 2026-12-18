@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T21:35:02+09:00",
- "total": 11,
+ "updated_at": "2026-12-18T22:05:02+09:00",
+ "total": 10,
  "deals": [
   {
    "id": "50e67e0f06",
@@ -81,14 +81,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-27/f0fa86c0-f8ea-419a-a698-9fe16837e923.jpeg",
    "url": "https://toss.shopping/_m/jPV50B3C",
    "expires_at": "2026-12-19T08:35:26+09:00"
-  },
-  {
-   "id": "368fbc4d90",
-   "title": "산지직송 부사사과 혼합과 4kg 1박스",
-   "price": "6,940원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-24/d0b47b6a-acc2-4041-bae7-da52476721ff.jpeg",
-   "url": "https://toss.shopping/_m/jTIOgqcz",
-   "expires_at": "2026-12-18T22:00:43+09:00"
   }
  ]
 }
