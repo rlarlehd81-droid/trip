@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-18T14:55:02+09:00",
- "total": 48,
+ "updated_at": "2026-12-18T15:15:02+09:00",
+ "total": 49,
  "deals": [
+  {
+   "id": "d9118cc307",
+   "shop": "G마켓",
+   "title": "국내산 한돈 냉동 대패삼겹살 1kg+1kg",
+   "image": "https://gdimg.gmarket.co.kr/4910620916/still/600",
+   "price": "24,740원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910620916",
+   "heat": 2,
+   "registered": "2026-12-18T15:10:29+09:00",
+   "expires_at": "2026-12-19T15:10:29+09:00"
+  },
+  {
+   "id": "379d0b3c3c",
+   "shop": "G마켓",
+   "title": "시리얼 첵스초코 5종 1+1+1 총 3팩 골라담기",
+   "image": "https://gdimg.gmarket.co.kr/4232476287/still/600",
+   "price": "12,990원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4232476287",
+   "heat": 2,
+   "registered": "2026-12-18T15:05:26+09:00",
+   "expires_at": "2026-12-19T15:05:26+09:00"
+  },
   {
    "id": "14b9786a9b",
    "shop": "G마켓",
@@ -568,18 +592,6 @@
    "heat": 1,
    "registered": "2026-12-17T15:35:42+09:00",
    "expires_at": "2026-12-18T15:35:42+09:00"
-  },
-  {
-   "id": "dbaba36aab",
-   "shop": "토스",
-   "title": "베베앙 시그니처 플러스 물티슈 캡형, 100매, 10팩",
-   "image": "https://shopping.toss.im/live/taca/ai/Njk2YmRj/QUsxcm9uYjl6dTNjM1NNdGUxcWgzU3Y2cFArc2dsYzJ0NFJXM3BPZFROeEg.png",
-   "price": "11,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/VacljANi",
-   "heat": 1,
-   "registered": "2026-12-17T15:05:36+09:00",
-   "expires_at": "2026-12-18T15:05:36+09:00"
   }
  ]
 }
