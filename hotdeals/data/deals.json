@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-18T16:35:02+09:00",
+ "updated_at": "2026-12-18T17:15:02+09:00",
  "total": 40,
  "deals": [
+  {
+   "id": "0bc463e400",
+   "shop": "토스",
+   "title": "디베아 하이라이트 히터 오브히터, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-07/d05db23d-63c1-4170-b482-208592c0a400.png",
+   "price": "73,000원",
+   "note": "",
+   "url": "https://toss.shopping/_m/hWVahCmk",
+   "heat": 1,
+   "registered": "2026-12-18T17:05:46+09:00",
+   "expires_at": "2026-12-19T17:05:46+09:00"
+  },
   {
    "id": "b20cd1e949",
    "shop": "G마켓",
@@ -472,18 +484,6 @@
    "heat": 2,
    "registered": "2026-12-17T17:20:57+09:00",
    "expires_at": "2026-12-18T17:20:57+09:00"
-  },
-  {
-   "id": "2d547cf9fd",
-   "shop": "G마켓",
-   "title": "에이서 아스파이어 GO 14 울트라9 185H 16GB 512GB",
-   "image": "https://gdimg.gmarket.co.kr/4916318275/still/600",
-   "price": "1,029,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4916318275",
-   "heat": 2,
-   "registered": "2026-12-17T17:06:44+09:00",
-   "expires_at": "2026-12-18T17:06:44+09:00"
   }
  ]
 }
