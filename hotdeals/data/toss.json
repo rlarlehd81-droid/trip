@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T07:25:02+09:00",
- "total": 17,
+ "updated_at": "2026-12-19T08:45:02+09:00",
+ "total": 16,
  "deals": [
   {
    "id": "c061860d8a",
@@ -129,14 +129,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-06-16/407c2c59-92c4-4f5d-ac34-706e574eca7d.jpeg",
    "url": "https://toss.shopping/_m/1seRH8sv",
    "expires_at": "2026-12-19T08:50:52+09:00"
-  },
-  {
-   "id": "e4c5681f8f",
-   "title": "센티베르 저분자 히알루론산 대용량 토너, 1000ml, 2개",
-   "price": "11,880원",
-   "image": "https://shopping.toss.im/live/temp/2026-07-27/f0fa86c0-f8ea-419a-a698-9fe16837e923.jpeg",
-   "url": "https://toss.shopping/_m/jPV50B3C",
-   "expires_at": "2026-12-19T08:35:26+09:00"
   }
  ]
 }
