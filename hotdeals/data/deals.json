@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T14:05:02+09:00",
- "total": 47,
+ "updated_at": "2026-12-18T14:15:02+09:00",
+ "total": 46,
  "deals": [
   {
    "id": "197c1861e2",
@@ -556,18 +556,6 @@
    "heat": 1,
    "registered": "2026-12-17T14:50:26+09:00",
    "expires_at": "2026-12-18T14:50:26+09:00"
-  },
-  {
-   "id": "30382e7eed",
-   "shop": "옥션",
-   "title": "BHC 뿌링팝콘 12봉",
-   "image": "",
-   "price": "10,960원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF617219251",
-   "heat": 2,
-   "registered": "2026-12-17T14:05:24+09:00",
-   "expires_at": "2026-12-18T14:05:24+09:00"
   }
  ]
 }
