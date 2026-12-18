@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:25:02+09:00",
+ "updated_at": "2026-12-18T20:37:28+09:00",
  "total": 35,
  "deals": [
   {
@@ -93,6 +93,8 @@
    "price": "15,940원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569937322",
+   "list_off": 12,
+   "list_price": "18,100원",
    "heat": 2,
    "registered": "2026-12-18T18:11:10+09:00",
    "expires_at": "2026-12-19T18:11:10+09:00"
@@ -105,6 +107,8 @@
    "price": "17,890원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4685851378",
+   "list_off": 29,
+   "list_price": "25,100원",
    "heat": 2,
    "registered": "2026-12-18T17:55:55+09:00",
    "expires_at": "2026-12-19T17:55:55+09:00"
@@ -165,6 +169,8 @@
    "price": "24,740원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910620916",
+   "list_off": 34,
+   "list_price": "37,400원",
    "heat": 2,
    "registered": "2026-12-18T15:10:29+09:00",
    "expires_at": "2026-12-19T15:10:29+09:00"
@@ -177,6 +183,8 @@
    "price": "12,990원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4232476287",
+   "list_off": 25,
+   "list_price": "17,300원",
    "heat": 2,
    "registered": "2026-12-18T15:05:26+09:00",
    "expires_at": "2026-12-19T15:05:26+09:00"
@@ -334,6 +342,8 @@
    "price": "14,330원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938187462",
+   "list_off": 36,
+   "list_price": "22,500원",
    "heat": 2,
    "registered": "2026-12-17T23:10:56+09:00",
    "expires_at": "2026-12-18T23:10:56+09:00"
