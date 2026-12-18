@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-18T19:05:02+09:00",
+ "updated_at": "2026-12-18T19:25:02+09:00",
  "total": 37,
  "deals": [
+  {
+   "id": "bb4c4d2671",
+   "shop": "G마켓",
+   "title": "MS 윈도우 11 Home FPP 정품 /Windows11 / 영구사용",
+   "image": "https://gdimg.gmarket.co.kr/2428994217/still/600",
+   "price": "169,400원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2428994217",
+   "heat": 2,
+   "registered": "2026-12-18T19:20:09+09:00",
+   "expires_at": "2026-12-19T19:20:09+09:00"
+  },
   {
    "id": "328c278d86",
    "shop": "11번가",
@@ -435,18 +447,6 @@
    "heat": 2,
    "registered": "2026-12-17T19:30:24+09:00",
    "expires_at": "2026-12-18T19:30:24+09:00"
-  },
-  {
-   "id": "d2294709cf",
-   "shop": "G마켓",
-   "title": "나우푸드 마그네슘 글리시네이트 180정 2통",
-   "image": "https://gdimg.gmarket.co.kr/4257381481/still/600",
-   "price": "35,200원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4257381481",
-   "heat": 2,
-   "registered": "2026-12-17T19:20:25+09:00",
-   "expires_at": "2026-12-18T19:20:25+09:00"
   }
  ]
 }
