@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T18:45:02+09:00",
- "total": 37,
+ "updated_at": "2026-12-18T18:55:02+09:00",
+ "total": 36,
  "deals": [
   {
    "id": "c3d0ab91ce",
@@ -435,18 +435,6 @@
    "heat": 2,
    "registered": "2026-12-17T19:20:25+09:00",
    "expires_at": "2026-12-18T19:20:25+09:00"
-  },
-  {
-   "id": "c9e032ed62",
-   "shop": "G마켓",
-   "title": "레트로에디션 산도161g2개 +하임142g2개+빅파이216g2개+죠리퐁74g2개 +아코티언 멀티백 증정",
-   "image": "https://gdimg.gmarket.co.kr/4720866123/still/600",
-   "price": "12,530원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4720866123",
-   "heat": 2,
-   "registered": "2026-12-17T18:50:16+09:00",
-   "expires_at": "2026-12-18T18:50:16+09:00"
   }
  ]
 }
