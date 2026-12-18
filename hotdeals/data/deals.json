@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T06:15:01+09:00",
- "total": 40,
+ "updated_at": "2026-12-19T06:45:01+09:00",
+ "total": 41,
  "deals": [
+  {
+   "id": "3f663c5250",
+   "shop": "토스",
+   "title": "서울우유 고칼슘 무가당 블랙9곡 두유, 190ml, 32개",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MDljNzQz/QU1INzJlWU5ack5EWVNYNWljalpERFN6ZGo5T0h3YkI4dkgwbjlqaGdYd0g.png",
+   "price": "14,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/hyoQtJio",
+   "heat": 1,
+   "registered": "2026-12-19T06:35:58+09:00",
+   "expires_at": "2026-12-20T06:35:58+09:00"
+  },
   {
    "id": "8c8452b49f",
    "shop": "토스",

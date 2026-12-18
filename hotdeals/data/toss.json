@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T06:15:01+09:00",
- "total": 14,
+ "updated_at": "2026-12-19T06:45:01+09:00",
+ "total": 15,
  "deals": [
+  {
+   "id": "3f663c5250",
+   "title": "서울우유 고칼슘 무가당 블랙9곡 두유, 190ml, 32개",
+   "price": "14,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MDljNzQz/QU1INzJlWU5ack5EWVNYNWljalpERFN6ZGo5T0h3YkI4dkgwbjlqaGdYd0g.png",
+   "url": "https://toss.shopping/_m/hyoQtJio",
+   "expires_at": "2026-12-20T06:35:58+09:00"
+  },
   {
    "id": "8c8452b49f",
    "title": "국내산 무항생제 유황 생오리 오리로스, 1kg, 1팩",
