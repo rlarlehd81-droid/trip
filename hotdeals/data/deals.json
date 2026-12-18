@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T05:45:01+09:00",
- "total": 39,
+ "updated_at": "2026-12-19T06:15:01+09:00",
+ "total": 40,
  "deals": [
+  {
+   "id": "8c8452b49f",
+   "shop": "토스",
+   "title": "국내산 무항생제 유황 생오리 오리로스, 1kg, 1팩",
+   "image": "https://shopping.toss.im/live/temp/2026-10-26/f4213bfb-bfb4-46f4-90f7-1b7a4cd5f6b2.jpeg",
+   "price": "15,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/hvAAEnMb",
+   "heat": 1,
+   "registered": "2026-12-19T06:06:25+09:00",
+   "expires_at": "2026-12-20T06:06:25+09:00"
+  },
   {
    "id": "307e9b98ad",
    "shop": "토스",
