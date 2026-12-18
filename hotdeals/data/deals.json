@@ -1,7 +1,32 @@
 {
- "updated_at": "2026-12-18T09:05:01+09:00",
- "total": 63,
+ "updated_at": "2026-12-18T09:15:01+09:00",
+ "total": 65,
  "deals": [
+  {
+   "id": "1540ca8d46",
+   "shop": "토스",
+   "title": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
+   "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
+   "price": "6,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/PmWIInz1",
+   "heat": 1,
+   "registered": "2026-12-18T09:05:42+09:00",
+   "expires_at": "2026-12-19T09:05:42+09:00"
+  },
+  {
+   "id": "72e41f0542",
+   "shop": "토스",
+   "title": "푸드앳홈 다진 마늘, 1kg, 1팩",
+   "image": "https://shopping.toss.im/live/taca/ai/OWNlYTg0/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
+   "price": "5,580원",
+   "note": "",
+   "url": "https://toss.shopping/_m/bQu6Gsh9",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-18T09:05:31+09:00",
+   "expires_at": "2026-12-19T09:05:31+09:00"
+  },
   {
    "id": "11a0d7f8e5",
    "shop": "G마켓",
