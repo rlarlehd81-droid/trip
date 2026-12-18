@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>poppy.json 무료 생성기 | 꿀팁드림</title>
-<meta name="description" content="AI 비서가 내 가게·사이트를 찾아오게 하는 /.well-known/poppy.json 파일을 1분 만에 무료로 만들어요. Personal Agent Protocol(Poppy) 1.0 공식 규격.">
+<meta name="description" content="AI 비서가 내 가게·사이트를 알아볼 수 있게 하는 /.well-known/poppy.json 파일을 10초 만에 무료로 만들어요.">
 <!-- WEB-ONLY:START -->
 <meta property="og:title" content="🤖 poppy.json 무료 생성기 | 꿀팁드림">
-<meta property="og:description" content="AI 비서가 내 가게를 찾아오게 하는 /.well-known/poppy.json 파일 무료 생성기 (Poppy 1.0 공식 규격)">
+<meta property="og:description" content="AI 비서 연결용 poppy.json 파일을 3단계, 10초 만에 무료로 만들어요">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rlarlehd81-droid.github.io/trip/poppy/">
 <meta name="twitter:card" content="summary">
@@ -18,7 +18,7 @@
   *, *::before, *::after { box-sizing: border-box; }
   :root{
     --ink:#191f28; --body:#4e5968; --sub:#8b95a1; --line:#e5e8eb; --soft:#f2f4f6;
-    --point:#3182f6; --point-press:#1b64da; --red:#f04452; --green:#00b477; --orange:#ff7a00;
+    --point:#3182f6; --point-press:#1b64da; --green:#00b477;
     --safe-b: env(safe-area-inset-bottom, 0px);
   }
   html, body { margin:0; padding:0; }
@@ -32,22 +32,23 @@
   button { font-family:inherit; -webkit-tap-highlight-color:transparent; }
   .wrap{ max-width:720px; margin:0 auto; padding:0 14px; }
 
-  header{ background:#fff; padding:20px 0 16px; }
+  header{ background:#fff; padding:18px 0 14px; }
   .badge{ display:inline-block; font-size:11.5px; font-weight:800; color:var(--point); background:#e8f3ff; border-radius:999px; padding:4px 10px; margin-bottom:8px; }
-  h1{ margin:0; font-size:23px; line-height:1.3; letter-spacing:-.8px; font-weight:800; }
+  h1{ margin:0; font-size:22px; line-height:1.3; letter-spacing:-.8px; font-weight:800; }
   .summary{ margin:6px 0 0; font-size:13.5px; color:var(--body); }
   .summary b{ color:var(--point); font-weight:800; }
 
   main{ padding-bottom:24px; }
-  .card{ background:#fff; border-radius:18px; padding:18px 16px; margin-top:12px; }
+  .card{ background:#fff; border-radius:18px; padding:16px 16px 18px; margin-top:12px; }
   h2{ margin:0 0 12px; font-size:16.5px; font-weight:800; letter-spacing:-.4px; display:flex; align-items:center; gap:8px; }
   .num{ width:22px; height:22px; border-radius:50%; background:var(--point); color:#fff; font-size:12.5px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
   p{ margin:0; }
   code{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
-  .intro p{ font-size:13.5px; color:var(--body); line-height:1.6; }
-  .intro code{ font-size:12px; font-weight:700; background:var(--soft); padding:1px 5px; border-radius:5px; color:var(--ink); }
-  .intro .spec{ margin-top:8px; font-size:11.5px; color:var(--sub); }
+  .h2row{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px; }
+  .h2row h2{ margin:0; }
+  .mini{ height:36px; padding:0 12px; border-radius:10px; border:0; background:var(--soft); color:var(--body); font-weight:800; font-size:12.5px; cursor:pointer; flex:none; }
+  .mini:active{ transform:scale(.97); }
 
   .presets{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
   .preset{
@@ -58,7 +59,6 @@
   .preset span{ min-width:0; }
   .preset:active{ transform:scale(.98); }
   .preset.active{ border-color:var(--point); background:#e8f3ff; color:var(--point-press); }
-  #presetHint{ margin-top:10px; }
 
   .hint{ display:block; font-size:12px; color:var(--sub); margin-top:6px; line-height:1.5; }
   .hint.warn-text{ color:#c46a00; font-weight:700; }
@@ -66,7 +66,6 @@
   .field{ display:block; margin-top:14px; }
   .field:first-of-type{ margin-top:0; }
   .flabel{ display:block; font-size:13.5px; font-weight:700; color:var(--body); margin-bottom:6px; }
-  .req{ font-size:10.5px; font-weight:800; color:var(--point); background:#e8f3ff; border-radius:999px; padding:1px 6px; margin-left:4px; }
   input[type="text"], input[type="url"]{
     width:100%; height:50px; border-radius:14px; border:1.5px solid var(--line); background:#fff;
     padding:0 14px; font-size:16px; font-weight:600; color:var(--ink); outline:none; font-family:inherit;
@@ -74,13 +73,11 @@
   input[type="text"]::placeholder, input[type="url"]::placeholder{ color:#a9b2bd; font-weight:500; }
   input[type="text"]:focus, input[type="url"]:focus{ border-color:var(--point); box-shadow:0 0 0 3px rgba(49,130,246,.12); }
 
-  .info{ margin:12px 0 0; background:#f3f8ff; border:1px solid #d6e7ff; color:#2b5f9e; font-size:12.5px; padding:10px 12px; border-radius:12px; line-height:1.55; }
-  .note{ margin:12px 0 0; background:#fff8e6; border:1px solid #ffe3a3; color:#7a5200; font-size:12.5px; padding:10px 12px; border-radius:12px; line-height:1.55; }
-  .note b{ color:#5c3d00; }
-
+  .perm-head{ margin:18px 0 8px; font-size:13.5px; font-weight:800; color:var(--ink); display:flex; align-items:baseline; gap:6px; }
+  .opt{ font-size:11.5px; font-weight:600; color:var(--sub); }
   .perms{ display:flex; flex-direction:column; gap:8px; }
   .perm{
-    position:relative; display:flex; gap:12px; align-items:flex-start; padding:14px;
+    position:relative; display:flex; gap:12px; align-items:flex-start; padding:12px 13px;
     border-radius:16px; border:1.5px solid var(--line); background:#fbfcfd; cursor:pointer;
     transition:border-color .15s, background-color .15s;
   }
@@ -101,42 +98,29 @@
   .tag{ font-style:normal; font-size:10.5px; font-weight:800; border-radius:999px; padding:2px 7px; }
   .tag.free{ background:#e6f8f1; color:#0a8f63; }
   .tag.acct{ background:#fff1e0; color:#c06800; }
-  .pdesc{ display:block; font-size:12.5px; color:var(--body); margin-top:3px; line-height:1.5; }
-  .pcode{ display:inline-block; margin-top:6px; font-size:11px; font-weight:700; color:#5c6b7f; background:var(--soft); padding:2px 6px; border-radius:6px; }
+  .pdesc{ display:block; font-size:12.5px; color:var(--body); margin-top:2px; line-height:1.5; }
 
-  details.adv summary{ list-style:none; cursor:pointer; font-weight:800; font-size:14.5px; display:flex; align-items:center; gap:8px; letter-spacing:-.3px; }
-  details.adv summary::-webkit-details-marker{ display:none; }
-  details.adv summary .arrow{ margin-left:auto; color:var(--sub); font-size:12px; transition:transform .15s; }
-  details.adv[open] summary .arrow{ transform:rotate(180deg); }
-  .adv-body{ margin-top:4px; }
-
-  .sitecard{ border:1.5px solid var(--line); border-radius:16px; padding:14px; background:#fff; margin-bottom:12px; }
-  .sc-top{ display:flex; gap:10px; align-items:center; }
-  .sc-avatar{ width:42px; height:42px; border-radius:14px; background:linear-gradient(135deg,#3182f6,#6cabff); color:#fff; font-weight:800; font-size:18px; display:flex; align-items:center; justify-content:center; flex:none; }
-  .sc-name{ font-size:15.5px; font-weight:800; }
-  .sc-domain{ font-size:12px; color:var(--sub); font-weight:600; }
-  .sc-intro{ margin:10px 0 0; font-size:13px; color:var(--body); }
-  .sc-contact{ margin:8px 0 0; font-size:12px; color:var(--point); font-weight:700; word-break:break-all; }
-  .sc-label{ font-size:11px; color:var(--sub); font-weight:700; margin-bottom:8px; }
+  .note{ margin:12px 0 0; background:#fff8e6; border:1px solid #ffe3a3; color:#7a5200; font-size:12px; padding:9px 12px; border-radius:12px; line-height:1.55; }
 
   .warn{ margin:0 0 10px; background:#fff1f2; border:1px solid #ffd0d5; color:#c0212f; font-size:12.5px; font-weight:700; padding:10px 12px; border-radius:12px; line-height:1.55; }
+  .info-box{ margin:0 0 10px; background:#f3f8ff; border:1px solid #d6e7ff; color:#2b5f9e; font-size:12.5px; font-weight:600; padding:10px 12px; border-radius:12px; line-height:1.55; }
 
   pre.code{
-    margin:0; background:#0f172a; color:#e2e8f0; border-radius:16px; padding:14px;
+    margin:0; background:#0f172a; color:#e2e8f0; border-radius:14px; padding:12px 13px;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size:12.5px; line-height:1.6; overflow:auto; max-height:420px; white-space:pre-wrap;
+    font-size:12px; line-height:1.55; overflow:auto; max-height:200px; white-space:pre-wrap;
     overflow-wrap:anywhere; word-break:break-word; -webkit-overflow-scrolling:touch; tab-size:2;
+    transition:opacity .15s;
   }
+  pre.code.dim{ opacity:.5; }
   pre.code .k{ color:#7dd3fc; }
   pre.code .s{ color:#a7f3d0; }
   pre.code .n{ color:#fbbf24; }
   pre.code .b{ color:#f9a8d4; }
-  pre.code.light{ background:var(--soft); color:var(--ink); max-height:none; white-space:pre-wrap; word-break:break-word; }
-  pre.code.light ::selection{ background:#cfe3ff; }
 
   .btns{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
   .btn{
-    min-height:52px; border-radius:14px; border:0; font-size:15px; font-weight:800;
+    min-height:54px; border-radius:14px; border:0; font-size:15px; font-weight:800;
     background:var(--soft); color:var(--ink); cursor:pointer;
     display:flex; align-items:center; justify-content:center; gap:6px; padding:0 10px;
   }
@@ -146,28 +130,14 @@
   .btn.done{ background:var(--green); color:#fff; }
   .btn[disabled]{ opacity:.42; pointer-events:none; }
 
-  .tabs{ display:flex; gap:6px; overflow-x:auto; padding:2px 0 4px; -webkit-overflow-scrolling:touch; }
-  .tab{
-    flex:none; height:38px; padding:0 14px; border-radius:999px; border:1.5px solid var(--line);
-    background:#fff; font-size:13px; font-weight:800; color:var(--body); cursor:pointer;
-  }
-  .tab[aria-pressed="true"]{ background:var(--ink); border-color:var(--ink); color:#fff; }
-  ol.steps{ margin:12px 0 0; padding:0; list-style:none; counter-reset:step; display:flex; flex-direction:column; gap:8px; }
-  ol.steps li{
-    position:relative; padding:10px 12px 10px 42px; background:#f8fafc; border-radius:12px;
-    font-size:13px; line-height:1.55; color:var(--body); counter-increment:step;
-  }
-  ol.steps li::before{
-    content:counter(step); position:absolute; left:10px; top:10px; width:22px; height:22px;
-    border-radius:50%; background:var(--point); color:#fff; font-size:12px; font-weight:800;
-    display:flex; align-items:center; justify-content:center;
-  }
-  ol.steps b{ color:var(--ink); word-break:break-all; }
-  .urlbox{ display:flex; align-items:center; gap:8px; margin-top:12px; background:var(--soft); border-radius:12px; padding:10px 12px; flex-wrap:wrap; }
-  .urlbox span{ font-size:12px; color:var(--sub); font-weight:700; }
-  .urlbox code{ font-size:12.5px; font-weight:700; color:var(--ink); word-break:break-all; flex:1; min-width:0; }
-  .mini{ height:34px; padding:0 12px; border-radius:10px; border:0; background:#fff; color:var(--point); font-weight:800; font-size:12.5px; cursor:pointer; box-shadow:inset 0 0 0 1.5px var(--line); }
-  .mini[disabled]{ opacity:.4; pointer-events:none; }
+  .upload{ margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
+  .upload-t{ font-size:13.5px; font-weight:800; margin-bottom:6px; }
+  .upload-line{ font-size:13px; color:var(--body); line-height:1.6; margin-top:4px; }
+  .upload-line b{ color:var(--point); font-weight:800; margin-right:2px; }
+  .upload-line code{ font-size:11.5px; font-weight:700; background:var(--soft); padding:1px 5px; border-radius:5px; color:var(--ink); }
+  .oneline{ display:flex; align-items:center; gap:8px; margin-top:10px; background:var(--soft); border-radius:12px; padding:10px 12px; }
+  .oneline span{ flex:1; min-width:0; font-size:12.5px; font-weight:700; color:var(--ink); line-height:1.5; word-break:break-all; }
+  .oneline .mini{ background:#fff; color:var(--point); box-shadow:inset 0 0 0 1.5px var(--line); }
 
 /* WEB-ONLY:START */
   footer{ padding:0 0 calc(24px + var(--safe-b)); }
@@ -179,7 +149,7 @@
   .banner .big{ font-size:14.5px; font-weight:800; }
   .banner .sm{ font-size:11.5px; font-weight:600; opacity:.75; }
   .foot{ font-size:11.5px; color:var(--sub); line-height:1.6; margin:14px 0 0; text-align:center; }
-  /* WEB-ONLY:END */
+/* WEB-ONLY:END */
 
   .toast{
     position:fixed; left:50%; bottom:calc(24px + var(--safe-b)); transform:translate(-50%, 12px);
@@ -199,125 +169,72 @@
 
 <header>
   <div class="wrap">
-    <span class="badge">Poppy 1.0 · Personal Agent Protocol</span>
-    <h1>🤖 poppy.json 무료 생성기</h1>
-    <p class="summary">AI 비서가 내 가게·사이트를 <b>찾아오게</b> 하는 파일을 1분 만에 만들어요</p>
+    <span class="badge">무료 · 10초 완성</span>
+    <h1>🤖 poppy.json 생성기</h1>
+    <p class="summary">AI 비서에게 우리 가게 이름·주소·<b>할 수 있는 일</b>을 알려주는 파일을 만들어요</p>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section class="card intro" aria-label="poppy.json 소개">
-    <p><b>poppy.json</b>을 내 사이트의 <code>/.well-known/poppy.json</code> 주소에 올려 두면, AI 비서가 이 사이트의 이름·도메인과 <b>AI가 해도 되는 일</b>을 공식 규격(Poppy)으로 읽어요.</p>
-    <p class="spec">Personal Agent Protocol(Poppy) 1.0 스펙의 <code>protocol_version</code> · <code>organization</code> · <code>auth</code>(<code>scopes</code>, <code>scope_hints</code>) · <code>web</code> · <code>agent</code> · <code>apis</code> 필드만 사용해요.</p>
-  </section>
-
   <section class="card">
-    <h2><span class="num">1</span>업종을 고르면 예시가 쏙 들어가요</h2>
+    <h2><span class="num">1</span>업종 고르기</h2>
     <div class="presets" id="presets">
-      <button class="preset" type="button" data-preset="shop">🛍️<span>쇼핑몰/자사몰</span></button>
-      <button class="preset" type="button" data-preset="clinic">🏥<span>병원/한의원</span></button>
-      <button class="preset" type="button" data-preset="cafe">🍽️<span>식당/카페</span></button>
-      <button class="preset" type="button" data-preset="blog">📝<span>블로그/웹사이트</span></button>
+      <button class="preset" type="button" data-preset="shop">🛍️<span>쇼핑몰</span></button>
+      <button class="preset" type="button" data-preset="clinic">🏥<span>병원·한의원</span></button>
+      <button class="preset" type="button" data-preset="cafe">🍽️<span>식당·카페</span></button>
+      <button class="preset" type="button" data-preset="blog">📝<span>블로그</span></button>
     </div>
-    <p class="hint" id="presetHint">버튼을 누르면 예시 값이 채워져요. 내 가게 정보로 바꿔 주세요.</p>
+    <p class="hint">누르면 예시 이름·주소·허용 범위가 자동으로 채워져요. 내 정보로 바꿔도 돼요.</p>
   </section>
 
   <section class="card">
-    <h2><span class="num">2</span>내 사이트 정보</h2>
+    <div class="h2row">
+      <h2><span class="num">2</span>이름과 주소 적기</h2>
+      <button id="resetBtn" class="mini" type="button">↺ 초기화</button>
+    </div>
     <label class="field" for="f-name">
-      <span class="flabel">가게·사이트 이름<b class="req">필수</b></span>
-      <input id="f-name" type="text" autocomplete="organization" placeholder="예: 기동한의원" maxlength="60">
+      <span class="flabel">가게·사이트 이름</span>
+      <input id="f-name" type="text" autocomplete="organization" placeholder="예: 행복쇼핑몰" maxlength="60">
     </label>
     <label class="field" for="f-domain">
-      <span class="flabel">대표 도메인<b class="req">필수</b></span>
+      <span class="flabel">사이트 주소</span>
       <input id="f-domain" type="url" inputmode="url" autocomplete="url" placeholder="https://www.example.com" spellcheck="false" autocapitalize="off">
-      <span class="hint" id="domainHint">poppy.json을 올릴 사이트 주소예요. www가 있으면 www까지 그대로!</span>
+      <span class="hint" id="domainHint">https:// 로 시작하는 주소를 그대로 적어 주세요.</span>
     </label>
-    <label class="field" for="f-intro">
-      <span class="flabel">한 줄 소개</span>
-      <input id="f-intro" type="text" placeholder="예: 체질에 맞는 한약 진료를 하는 한의원" maxlength="80">
-      <span class="hint">에이전트·API 주소를 넣으면 그 설명(description)이 되고, 아래 안내 카드·안내 문구에도 쓰여요.</span>
-    </label>
-    <label class="field" for="f-contact">
-      <span class="flabel">안내·문의 페이지 URL</span>
-      <input id="f-contact" type="url" inputmode="url" placeholder="https://www.example.com/contact" spellcheck="false" autocapitalize="off">
-      <span class="hint">사이트에 붙일 'AI 비서 안내 문구'에 들어가요.</span>
-    </label>
-    <p class="info">💡 Poppy 1.0의 poppy.json에는 '가게 소개'나 '문의 페이지'를 담는 공식 칸이 없어요. 그래서 이 두 값은 파일에 억지로 넣지 않고, 아래 <b>안내 카드</b>와 <b>안내 문구</b>에만 써요.</p>
-  </section>
 
-  <section class="card">
-    <h2><span class="num">3</span>AI 에이전트 허용 범위</h2>
+    <div class="perm-head">AI에게 허용할 일 <span class="opt">여러 개 골라도 돼요</span></div>
     <div class="perms">
       <label class="perm">
         <input type="checkbox" id="p-search" checked>
         <span class="box" aria-hidden="true"></span>
         <span class="ptext">
-          <span class="ptitle">🔍 검색·조회 <em class="tag free">누구나</em></span>
-          <span class="pdesc">AI 비서가 웹사이트를 일반 방문자처럼 둘러보고 가격·메뉴·정보를 읽어요.</span>
-          <code class="pcode">web: {}</code>
+          <span class="ptitle">🔍 정보·상품 검색 <em class="tag free">기본</em></span>
+          <span class="pdesc">AI가 가격·메뉴·상품 정보를 읽어요.</span>
         </span>
       </label>
       <label class="perm">
         <input type="checkbox" id="p-book">
         <span class="box" aria-hidden="true"></span>
         <span class="ptext">
-          <span class="ptitle">📅 예약·문의 <em class="tag acct">고객 로그인</em></span>
-          <span class="pdesc">고객 계정으로 예약·문의를 접수하고 내역을 확인해요. 실행 전에 고객 승인을 받아요.</span>
-          <code class="pcode">scope: bookings:write</code>
+          <span class="ptitle">📅 예약·문의 안내 <em class="tag acct">회원 로그인</em></span>
+          <span class="pdesc">예약·상담·문의 접수와 확인을 도와드려요.</span>
         </span>
       </label>
       <label class="perm">
         <input type="checkbox" id="p-order">
         <span class="box" aria-hidden="true"></span>
         <span class="ptext">
-          <span class="ptitle">🛒 주문 <em class="tag acct">고객 로그인</em></span>
-          <span class="pdesc">고객 계정으로 상품을 주문해요. 되돌리기 어려워 실행 전에 고객 승인을 받아요.</span>
-          <code class="pcode">scope: orders:write</code>
+          <span class="ptitle">🛒 주문 안내 <em class="tag acct">회원 로그인</em></span>
+          <span class="pdesc">상품 주문과 주문 내역 확인을 도와드려요.</span>
         </span>
       </label>
     </div>
-    <p class="note">🔐 <b>예약·문의·주문</b>은 사이트에 회원 로그인(OAuth) 연동이 있을 때 실제로 동작해요. 지금 홈페이지만 있다면 <b>검색·조회</b>만 켜 둬도 돼요.</p>
+    <p class="note">🔐 예약·문의 안내와 주문 안내는 홈페이지에 회원 로그인이 있을 때 실제로 동작해요.</p>
   </section>
 
-  <details class="card adv">
-    <summary>⚙️ 고급 설정 (선택) — AI 상담 에이전트·API 주소가 있다면<span class="arrow">▼</span></summary>
-    <div class="adv-body">
-      <p class="hint">이미 AI 상담 에이전트나 API가 있다면 주소를 넣어 주세요. 없으면 비워 두세요. (모두 https:// 주소)</p>
-      <label class="field" for="f-logo">
-        <span class="flabel">로고 이미지 주소</span>
-        <input id="f-logo" type="url" inputmode="url" placeholder="https://www.example.com/logo.png" spellcheck="false" autocapitalize="off">
-      </label>
-      <label class="field" for="f-agent">
-        <span class="flabel">AI 상담 에이전트 주소 (회사 에이전트)</span>
-        <input id="f-agent" type="url" inputmode="url" placeholder="https://www.example.com/poppy/conversations" spellcheck="false" autocapitalize="off">
-      </label>
-      <label class="field" for="f-openapi">
-        <span class="flabel">OpenAPI 문서 주소</span>
-        <input id="f-openapi" type="url" inputmode="url" placeholder="https://www.example.com/openapi.json" spellcheck="false" autocapitalize="off">
-      </label>
-      <label class="field" for="f-mcp">
-        <span class="flabel">MCP 서버 주소</span>
-        <input id="f-mcp" type="url" inputmode="url" placeholder="https://www.example.com/mcp" spellcheck="false" autocapitalize="off">
-      </label>
-    </div>
-  </details>
-
   <section class="card result">
-    <h2><span class="num">4</span>완성된 poppy.json</h2>
-    <div class="sitecard" aria-label="AI 비서에게 보일 내 사이트 카드">
-      <div class="sc-label">AI 비서에게 보일 내 사이트 카드</div>
-      <div class="sc-top">
-        <div class="sc-avatar" id="scAvatar">?</div>
-        <div>
-          <div class="sc-name" id="scName">가게·사이트 이름</div>
-          <div class="sc-domain" id="scDomain">example.com</div>
-        </div>
-      </div>
-      <p class="sc-intro" id="scIntro">한 줄 소개가 여기에 보여요.</p>
-      <p class="sc-contact" id="scContact">문의·안내 페이지 주소를 넣으면 여기에 보여요</p>
-    </div>
+    <h2><span class="num">3</span>완성! 받아서 올리기만 하면 돼요</h2>
     <div class="warn" id="warn" hidden></div>
     <pre class="code" id="out" aria-live="polite">{
   "protocol_version": "1.0",
@@ -328,35 +245,19 @@
   "web": {}
 }</pre>
     <div class="btns">
-      <button id="copyBtn" class="btn primary" type="button">📋 복사하기</button>
-      <button id="dlBtn" class="btn" type="button">⬇️ poppy.json 다운로드</button>
+      <button id="dlBtn" class="btn primary" type="button">⬇️ 파일 다운로드</button>
+      <button id="copyBtn" class="btn" type="button">📋 코드 복사</button>
     </div>
-    <p class="hint">복사가 안 되면 코드를 길게 눌러 직접 복사해 주세요. 다운로드가 안 되면 복사하기 → 메모장에 붙여넣어 <b>poppy.json</b>으로 저장하세요.</p>
-  </section>
-
-  <section class="card">
-    <h2><span class="num">5</span>사이트에 붙일 AI 비서 안내 문구</h2>
-    <pre class="code light" id="blurb">안내 문구가 여기에 나와요.</pre>
-    <div class="btns">
-      <button id="blurbBtn" class="btn" type="button">📋 안내 문구 복사</button>
+    <p class="hint">복사·다운로드가 안 되면 코드를 길게 눌러 직접 복사해 주세요.</p>
+    <div class="upload">
+      <p class="upload-t">어디에 올리나요?</p>
+      <p class="upload-line"><b>①</b> 직접 관리 중이면 사이트 최상단 <code>/.well-known/poppy.json</code>에 올리세요.</p>
+      <p class="upload-line"><b>②</b> 어렵다면 홈페이지 제작업체·관리자에게 다운받은 파일과 아래 한 줄을 그대로 전달하세요.</p>
+      <div class="oneline">
+        <span>AI 비서 연결용 poppy.json 파일을 /.well-known/poppy.json 경로에 올려주세요</span>
+        <button id="lineCopy" class="mini" type="button">복사</button>
+      </div>
     </div>
-  </section>
-
-  <section class="card">
-    <h2><span class="num">6</span>어디에 올리나요?</h2>
-    <div class="tabs" role="group" aria-label="사이트 제작 도구 선택">
-      <button class="tab" type="button" data-plat="cafe24" aria-pressed="true">카페24</button>
-      <button class="tab" type="button" data-plat="wp" aria-pressed="false">워드프레스</button>
-      <button class="tab" type="button" data-plat="imweb" aria-pressed="false">아임웹</button>
-      <button class="tab" type="button" data-plat="self" aria-pressed="false">일반 웹서버</button>
-    </div>
-    <ol class="steps" id="guideSteps"></ol>
-    <div class="urlbox">
-      <span>내 poppy.json 주소</span>
-      <code id="finalUrl">https://내도메인/.well-known/poppy.json</code>
-      <button class="mini" id="urlCopy" type="button">주소 복사</button>
-    </div>
-    <p class="note">🙈 AI 에이전트를 막고 싶다면? 이 파일을 올리지 않으면 돼요.</p>
   </section>
 
 </main>
@@ -374,7 +275,7 @@
         <span class="sm">참여비 0원, 공식 경품 이벤트</span>
       </a>
     </div>
-    <p class="foot">이 도구는 Personal Agent Protocol(Poppy) 1.0 공식 스펙의 poppy.json 필드만 사용해요. · 꿀팁드림<br>poppy.json을 올려도 Poppy를 지원하는 AI 비서가 읽을 때 도움이 되는 파일이에요. 모든 AI가 자동으로 찾아오는 것은 아니에요.</p>
+    <p class="foot">이 도구는 Poppy 1.0 공식 규격의 poppy.json 필드만 사용해요. · 꿀팁드림<br>poppy.json을 올려도 Poppy를 지원하는 AI 비서가 읽을 때 도움이 되는 파일이에요. 모든 AI가 자동으로 찾아오는 것은 아니에요.</p>
   </div>
 </footer>
 <!-- WEB-ONLY:END -->
@@ -387,46 +288,25 @@
 
   var $ = function (id) { return document.getElementById(id); };
   var els = {
-    name: $('f-name'), domain: $('f-domain'), intro: $('f-intro'), contact: $('f-contact'),
-    logo: $('f-logo'), agent: $('f-agent'), openapi: $('f-openapi'), mcp: $('f-mcp'),
+    name: $('f-name'), domain: $('f-domain'), domainHint: $('domainHint'),
     pSearch: $('p-search'), pBook: $('p-book'), pOrder: $('p-order'),
-    domainHint: $('domainHint'), warn: $('warn'), out: $('out'),
-    copyBtn: $('copyBtn'), dlBtn: $('dlBtn'), blurb: $('blurb'), blurbBtn: $('blurbBtn'),
-    scAvatar: $('scAvatar'), scName: $('scName'), scDomain: $('scDomain'), scIntro: $('scIntro'), scContact: $('scContact'),
-    guideSteps: $('guideSteps'), finalUrl: $('finalUrl'), urlCopy: $('urlCopy'),
-    toast: $('toast')
+    resetBtn: $('resetBtn'), warn: $('warn'), out: $('out'),
+    copyBtn: $('copyBtn'), dlBtn: $('dlBtn'), lineCopy: $('lineCopy'), toast: $('toast')
   };
+
+  var HANDOFF_LINE = 'AI 비서 연결용 poppy.json 파일을 /.well-known/poppy.json 경로에 올려주세요';
 
   var currentJson = '';
-  var currentBlurb = '';
-  var currentHost = '';
   var isValid = false;
-  var currentGuide = 'cafe24';
 
   var PRESETS = {
-    shop: {
-      name: '기동상회', domain: 'https://www.example-shop.com',
-      intro: '좋은 물건을 정직한 가격에 파는 온라인 쇼핑몰', contact: 'https://www.example-shop.com/cs',
-      perms: { search: true, book: false, order: true }
-    },
-    clinic: {
-      name: '기동한의원', domain: 'https://www.example-clinic.com',
-      intro: '체질에 맞는 한약 진료를 하는 동네 한의원', contact: 'https://www.example-clinic.com/reservation',
-      perms: { search: true, book: true, order: false }
-    },
-    cafe: {
-      name: '기동카페', domain: 'https://www.example-cafe.com',
-      intro: '수제 디저트와 커피를 파는 동네 카페', contact: 'https://www.example-cafe.com/inquiry',
-      perms: { search: true, book: true, order: false }
-    },
-    blog: {
-      name: '기동 블로그', domain: 'https://www.example-blog.com',
-      intro: '생활 정보와 후기를 정리한 블로그', contact: 'https://www.example-blog.com/contact',
-      perms: { search: true, book: false, order: false }
-    }
+    shop:   { name: '행복쇼핑몰',      domain: 'https://shop.example.com',   perms: { book: false, order: true } },
+    clinic: { name: '우리동네한의원',  domain: 'https://clinic.example.com', perms: { book: true,  order: false } },
+    cafe:   { name: '동네카페',        domain: 'https://cafe.example.com',   perms: { book: true,  order: false } },
+    blog:   { name: '생활정보 블로그', domain: 'https://blog.example.com',   perms: { book: false, order: false } }
   };
 
-  // Poppy 1.0 official scope descriptions + hints (auth.scopes / auth.scope_hints)
+  // Poppy 1.0 공식 이름과 설명 그대로 (auth.scopes / auth.scope_hints)
   var SCOPES = {
     book: {
       name: 'bookings:write',
@@ -440,34 +320,8 @@
     }
   };
 
-  var GUIDES = {
-    cafe24: [
-      'FTP 프로그램(예: FileZilla)으로 카페24 호스팅에 접속해 <b>www</b> 폴더 안에 <b>.well-known</b> 폴더를 만들어요. 점(.)이 맨 앞에 꼭 있어야 해요. 이미 있으면 그대로 써요.',
-      '내려받은 <b>poppy.json</b>을 <b>www/.well-known/poppy.json</b> 경로에 올려요.',
-      '주소창에 <b>{url}</b> 을 열어 파일 내용이 보이면 성공이에요!'
-    ],
-    wp: [
-      '호스팅 관리 화면의 파일 관리자(cPanel 등)나 FTP로 사이트 루트(<b>public_html</b>)에 들어가요.',
-      '<b>.well-known</b> 폴더를 만들고(없을 때만) 그 안에 poppy.json을 올려요. 숨김 파일 보기를 켜야 폴더가 보여요.',
-      '주소창에 <b>{url}</b> 을 열어 파일이 보이면 성공이에요! 안 보이면 캐시·리다이렉트를 확인하세요.'
-    ],
-    imweb: [
-      '아임웹은 서버 폴더에 파일을 직접 올리는 기능(FTP·파일 업로드)이 없어요.',
-      '아임웹 고객센터에 "AI 비서용 /.well-known/poppy.json 파일을 내 도메인에 올리고 싶다"고 문의해 보세요.',
-      '지금 바로 올리려면 카페24 같은 웹호스팅을 따로 받아 poppy.json을 올리고, 내 도메인을 그 호스팅에 연결하면 돼요.'
-    ],
-    self: [
-      '웹사이트 루트 폴더에 <b>.well-known</b> 폴더를 만들고 그 안에 <b>poppy.json</b>을 넣어요.',
-      '<b>{url}</b> 로 접속했을 때 200 OK와 <b>application/json</b>으로 나오게 해요.',
-      'https 주소인지, www 유무가 organization.domain(<b>{host}</b>)과 정확히 같은지 확인해요.'
-    ]
-  };
-
   function escHtml(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  }
-  function escAll(s) {
-    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
   function highlight(json) {
@@ -499,52 +353,20 @@
     return { host: host, state: 'ok', http: u.protocol !== 'https:', path: path };
   }
 
-  // '' = empty, null = invalid, string = https URL
-  function httpsUrl(raw) {
-    var s = (raw || '').trim();
-    if (!s) return '';
-    if (!/^https:\/\/[^\s/?#]+/i.test(s)) return null;
-    try {
-      var u = new URL(s);
-      if (u.protocol !== 'https:' || !u.host) return null;
-      return s;
-    } catch (e) { return null; }
-  }
-
   function buildDoc() {
     var errors = [];
-    var domainNote = '';
     var name = els.name.value.trim();
     var dom = parseDomain(els.domain.value);
-    var intro = els.intro.value.trim();
 
-    if (!name) errors.push('가게·사이트 이름을 적어 주세요.');
-    if (dom.state === 'empty') errors.push('대표 도메인을 적어 주세요. 예: https://www.example.com');
-    if (dom.state === 'bad') errors.push('도메인 형식이 맞지 않아요. 예: https://www.example.com');
-    var domainNotes = [];
-    if (dom.state === 'ok' && dom.http) {
-      domainNotes.push('https:// 주소로 올려야 Personal Agent Protocol이 읽어요. https://' + dom.host + ' 기준으로 만들었어요.');
-    }
-    if (dom.state === 'ok' && dom.path) {
-      domainNotes.push('주소 중 도메인(' + dom.host + ')만 썼어요. 파일은 https://' + dom.host + '/.well-known/poppy.json 에 올려요.');
-    }
-    if (domainNotes.length) domainNote = domainNotes.join(' ');
+    if (dom.state === 'bad') errors.push('사이트 주소 형식이 맞지 않아요. 예: https://www.example.com');
 
-    var logo = httpsUrl(els.logo.value);
-    var agent = httpsUrl(els.agent.value);
-    var openapi = httpsUrl(els.openapi.value);
-    var mcp = httpsUrl(els.mcp.value);
-    if (logo === null) errors.push('로고 이미지 주소는 https:// 로 시작하는 올바른 주소여야 해요.');
-    if (agent === null) errors.push('AI 상담 에이전트 주소는 https:// 로 시작하는 올바른 주소여야 해요.');
-    if (openapi === null) errors.push('OpenAPI 문서 주소는 https:// 로 시작하는 올바른 주소여야 해요.');
-    if (mcp === null) errors.push('MCP 서버 주소는 https:// 로 시작하는 올바른 주소여야 해요.');
-
-    var desc = intro || ((name || '사이트') + '의 정보·문의 안내');
+    var notes = [];
+    if (dom.state === 'ok' && dom.http) notes.push('https:// 주소로 적어 주세요. https://' + dom.host + ' 기준으로 만들었어요.');
+    if (dom.state === 'ok' && dom.path) notes.push('주소 중 도메인(' + dom.host + ')만 넣었어요. 파일은 https://' + dom.host + '/.well-known/poppy.json 에 올려요.');
 
     var doc = {};
     doc.protocol_version = '1.0';
     doc.organization = { name: name, domain: dom.host };
-    if (logo) doc.organization.logo_uri = logo;
 
     if (els.pBook.checked || els.pOrder.checked) {
       var scopes = {}, hints = {};
@@ -558,98 +380,43 @@
       }
       doc.auth = { scopes: scopes, scope_hints: hints };
     }
+    doc.web = {};
 
-    if (agent) {
-      doc.agent = {
-        protocols: [{ type: 'poppy', endpoint: agent, description: desc }]
-      };
-    }
-    if (els.pSearch.checked) doc.web = {};
-
-    var apis = [];
-    if (openapi) apis.push({ type: 'openapi', url: openapi, description: desc });
-    if (mcp) apis.push({ type: 'mcp', url: mcp, description: desc });
-    if (apis.length) doc.apis = apis;
-
-    if (!doc.agent && !doc.web && !doc.apis) {
-      errors.push('허용 범위를 하나 이상 켜 주세요. 검색·조회를 켜거나, 고급 설정에 AI 상담 에이전트·API 주소를 넣어요.');
-    }
-
-    var valid = (name.length > 0) && (dom.state === 'ok') &&
-      !!(doc.agent || doc.web || doc.apis) &&
-      logo !== null && agent !== null && openapi !== null && mcp !== null;
-
-    return { doc: doc, json: JSON.stringify(doc, null, 2), valid: valid, errors: errors, domainNote: domainNote, host: dom.host };
-  }
-
-  function buildBlurb() {
-    var nm = els.name.value.trim() || '내 사이트';
-    var dom = parseDomain(els.domain.value);
-    var lines = ['🤖 AI 비서 이용 안내 — ' + nm];
-    if (els.intro.value.trim()) lines.push(els.intro.value.trim());
-    if (dom.state === 'ok') lines.push('· AI 비서용 안내 파일: https://' + dom.host + '/.well-known/poppy.json');
-    if (els.contact.value.trim()) lines.push('· 문의·안내: ' + els.contact.value.trim());
-    return lines.join('\n');
-  }
-
-  function renderGuide(host) {
-    var url = host ? 'https://' + host + '/.well-known/poppy.json' : 'https://내도메인/.well-known/poppy.json';
-    var lines = GUIDES[currentGuide] || GUIDES.cafe24;
-    var html = '';
-    for (var i = 0; i < lines.length; i++) {
-      var t = lines[i].split('{url}').join(escHtml(url)).split('{host}').join(escHtml(host || '내 도메인'));
-      html += '<li>' + t + '</li>';
-    }
-    els.guideSteps.innerHTML = html;
-    if (els.finalUrl) els.finalUrl.textContent = url;
+    var valid = name.length > 0 && dom.state === 'ok';
+    return { json: JSON.stringify(doc, null, 2), valid: valid, errors: errors, note: notes.join(' '), host: dom.host };
   }
 
   function render() {
     var r = buildDoc();
     currentJson = r.json;
-    currentHost = r.host;
     isValid = r.valid;
 
     els.out.innerHTML = highlight(r.json);
+    els.out.classList.toggle('dim', !r.valid);
 
-    // site card
-    var nm = els.name.value.trim();
-    els.scName.textContent = nm || '가게·사이트 이름';
-    els.scDomain.textContent = r.host || 'example.com';
-    els.scAvatar.textContent = nm ? nm.charAt(0) : '?';
-    els.scIntro.textContent = els.intro.value.trim() || '한 줄 소개가 여기에 보여요.';
-    var c = els.contact.value.trim();
-    els.scContact.textContent = c ? ('문의·안내 → ' + c) : '문의·안내 페이지 주소를 넣으면 여기에 보여요';
-
-    // warnings
     if (r.errors.length) {
+      els.warn.className = 'warn';
+      els.warn.innerHTML = r.errors.map(function (m) { return '⚠️ ' + escHtml(m); }).join('<br>');
       els.warn.hidden = false;
-      els.warn.innerHTML = '⚠️ ' + r.errors.map(escHtml).join('<br>⚠️ ');
+    } else if (!r.valid) {
+      els.warn.className = 'info-box';
+      els.warn.textContent = '가게 이름과 사이트 주소를 적으면 파일이 완성돼요.';
+      els.warn.hidden = false;
     } else {
       els.warn.hidden = true;
-      els.warn.innerHTML = '';
+      els.warn.textContent = '';
     }
 
-    // domain hint
-    els.domainHint.textContent = r.domainNote || 'poppy.json을 올릴 사이트 주소예요. www가 있으면 www까지 그대로!';
-    els.domainHint.className = 'hint' + (r.domainNote ? ' warn-text' : '');
+    els.domainHint.textContent = r.note || 'https:// 로 시작하는 주소를 그대로 적어 주세요.';
+    els.domainHint.className = 'hint' + (r.note ? ' warn-text' : '');
 
-    // permission card highlight
     [els.pSearch, els.pBook, els.pOrder].forEach(function (cb) {
       var label = cb.closest ? cb.closest('.perm') : cb.parentNode;
       if (label && label.classList) label.classList.toggle('on', cb.checked);
     });
 
-    // buttons
     els.copyBtn.disabled = !r.valid;
     els.dlBtn.disabled = !r.valid;
-    els.blurbBtn.disabled = !r.valid;
-    els.urlCopy.disabled = !r.host;
-
-    currentBlurb = buildBlurb();
-    els.blurb.textContent = currentBlurb;
-
-    renderGuide(r.host);
   }
 
   /* ---------- 복사 (모바일 웹뷰 폴백 포함) ---------- */
@@ -711,28 +478,9 @@
       toast('poppy.json 복사 완료!');
       setTimeout(function () {
         els.copyBtn.classList.remove('done');
-        els.copyBtn.textContent = '📋 복사하기';
+        els.copyBtn.textContent = '📋 코드 복사';
       }, 2200);
     });
-  });
-
-  els.blurbBtn.addEventListener('click', function () {
-    if (!isValid) return;
-    copyText(currentBlurb, function () {
-      els.blurbBtn.classList.add('done');
-      els.blurbBtn.textContent = '✅ 복사됐어요!';
-      toast('안내 문구 복사 완료!');
-      setTimeout(function () {
-        els.blurbBtn.classList.remove('done');
-        els.blurbBtn.textContent = '📋 안내 문구 복사';
-      }, 2200);
-    });
-  });
-
-  els.urlCopy.addEventListener('click', function () {
-    if (!currentHost) return;
-    var url = 'https://' + currentHost + '/.well-known/poppy.json';
-    copyText(url, function () { toast('주소 복사 완료!'); });
   });
 
   els.dlBtn.addEventListener('click', function () {
@@ -749,12 +497,34 @@
       setTimeout(function () { URL.revokeObjectURL(url); if (a.parentNode) a.parentNode.removeChild(a); }, 2000);
       toast('poppy.json 다운로드를 시작했어요');
     } catch (e) {
-      toast('다운로드가 안 되면 복사하기로 저장해 주세요');
+      toast('다운로드가 안 되면 코드 복사로 저장해 주세요');
     }
   });
 
-  /* ---------- 프리셋 ---------- */
+  els.lineCopy.addEventListener('click', function () {
+    copyText(HANDOFF_LINE, function () { toast('한 줄 복사 완료!'); });
+  });
+
+  /* ---------- 초기화 ---------- */
   var presetBtns = document.querySelectorAll('[data-preset]');
+  function setActivePreset(active) {
+    for (var j = 0; j < presetBtns.length; j++) {
+      presetBtns[j].classList.toggle('active', presetBtns[j] === active);
+    }
+  }
+
+  els.resetBtn.addEventListener('click', function () {
+    els.name.value = '';
+    els.domain.value = '';
+    els.pSearch.checked = true;
+    els.pBook.checked = false;
+    els.pOrder.checked = false;
+    setActivePreset(null);
+    render();
+    toast('입력한 내용을 지웠어요. 처음부터 다시 써 보세요.');
+  });
+
+  /* ---------- 업종 프리셋 ---------- */
   for (var i = 0; i < presetBtns.length; i++) {
     presetBtns[i].addEventListener('click', function () {
       var key = this.getAttribute('data-preset');
@@ -762,38 +532,33 @@
       if (!p) return;
       els.name.value = p.name;
       els.domain.value = p.domain;
-      els.intro.value = p.intro;
-      els.contact.value = p.contact;
-      els.pSearch.checked = p.perms.search;
+      els.pSearch.checked = true;
       els.pBook.checked = p.perms.book;
       els.pOrder.checked = p.perms.order;
-      for (var j = 0; j < presetBtns.length; j++) {
-        presetBtns[j].classList.toggle('active', presetBtns[j] === this);
-      }
+      setActivePreset(this);
       render();
-      toast('예시 값을 채웠어요 — 내 가게 정보로 바꿔 주세요');
+      toast('예시를 채웠어요 — 내 가게 정보로 바꿔 주세요');
     });
   }
 
   /* ---------- 입력 감지 ---------- */
-  var inputs = [els.name, els.domain, els.intro, els.contact, els.logo, els.agent, els.openapi, els.mcp,
-    els.pSearch, els.pBook, els.pOrder];
-  for (var k = 0; k < inputs.length; k++) {
-    inputs[k].addEventListener('input', render);
-    inputs[k].addEventListener('change', render);
+  function onEdit() {
+    setActivePreset(null);
+    render();
   }
+  els.name.addEventListener('input', onEdit);
+  els.domain.addEventListener('input', onEdit);
+  els.pBook.addEventListener('change', render);
+  els.pOrder.addEventListener('change', render);
 
-  /* ---------- 플랫폼 탭 ---------- */
-  var tabs = document.querySelectorAll('.tab[data-plat]');
-  for (var t = 0; t < tabs.length; t++) {
-    tabs[t].addEventListener('click', function () {
-      currentGuide = this.getAttribute('data-plat');
-      for (var q = 0; q < tabs.length; q++) {
-        tabs[q].setAttribute('aria-pressed', tabs[q] === this ? 'true' : 'false');
-      }
-      renderGuide(currentHost);
-    });
-  }
+  // 정보·상품 검색은 기본으로 항상 포함 (web: {})
+  els.pSearch.addEventListener('change', function () {
+    if (!els.pSearch.checked) {
+      els.pSearch.checked = true;
+      toast('정보·상품 검색은 기본으로 항상 포함돼요');
+    }
+    render();
+  });
 
   render();
 })();
