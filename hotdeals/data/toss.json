@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T08:45:02+09:00",
- "total": 16,
+ "updated_at": "2026-12-19T08:55:02+09:00",
+ "total": 15,
  "deals": [
   {
    "id": "c061860d8a",
@@ -121,14 +121,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/OWNlYTg0/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
    "url": "https://toss.shopping/_m/bQu6Gsh9",
    "expires_at": "2026-12-19T09:05:31+09:00"
-  },
-  {
-   "id": "67323b1bc2",
-   "title": "바리스타룰스 원데이 무라벨 저당라떼 350ml 20개",
-   "price": "14,400원",
-   "image": "https://shopping.toss.im/live/temp/2025-06-16/407c2c59-92c4-4f5d-ac34-706e574eca7d.jpeg",
-   "url": "https://toss.shopping/_m/1seRH8sv",
-   "expires_at": "2026-12-19T08:50:52+09:00"
   }
  ]
 }
