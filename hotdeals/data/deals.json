@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T15:15:02+09:00",
- "total": 49,
+ "updated_at": "2026-12-18T15:45:02+09:00",
+ "total": 47,
  "deals": [
   {
    "id": "d9118cc307",
@@ -568,30 +568,6 @@
    "heat": 2,
    "registered": "2026-12-17T15:45:44+09:00",
    "expires_at": "2026-12-18T15:45:44+09:00"
-  },
-  {
-   "id": "5d61cb8244",
-   "shop": "토스",
-   "title": "다온햄 조각 닭가슴살, 블랙페퍼 오리지널, 100g, 50개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-23/155a1e8e-45d0-4b1f-b6cd-8fc3654c1438.jpeg",
-   "price": "44,486원",
-   "note": "",
-   "url": "https://toss.shopping/_m/7bUm8D3p",
-   "heat": 1,
-   "registered": "2026-12-17T15:35:52+09:00",
-   "expires_at": "2026-12-18T15:35:52+09:00"
-  },
-  {
-   "id": "22603376b1",
-   "shop": "토스",
-   "title": "모란카노 GaN PD 25W C타입 초고속 충전기 어댑터, 화이트, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-04/d4103f7b-3272-458a-a88d-0289440a7606.jpeg",
-   "price": "5,158원",
-   "note": "",
-   "url": "https://toss.shopping/_m/p3gcr8jl",
-   "heat": 1,
-   "registered": "2026-12-17T15:35:42+09:00",
-   "expires_at": "2026-12-18T15:35:42+09:00"
   }
  ]
 }
