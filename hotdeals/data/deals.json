@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T16:25:02+09:00",
- "total": 43,
+ "updated_at": "2026-12-18T16:35:02+09:00",
+ "total": 40,
  "deals": [
   {
    "id": "b20cd1e949",
@@ -484,42 +484,6 @@
    "heat": 2,
    "registered": "2026-12-17T17:06:44+09:00",
    "expires_at": "2026-12-18T17:06:44+09:00"
-  },
-  {
-   "id": "eb826263a7",
-   "shop": "G마켓",
-   "title": "애플펜슬 2세대 직구",
-   "image": "https://gdimg.gmarket.co.kr/2931394538/still/600",
-   "price": "76,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2931394538",
-   "heat": 2,
-   "registered": "2026-12-17T16:26:03+09:00",
-   "expires_at": "2026-12-18T16:26:03+09:00"
-  },
-  {
-   "id": "49bd97253d",
-   "shop": "G마켓",
-   "title": "한돈 돼지국밥 600g 5팩",
-   "image": "https://gdimg.gmarket.co.kr/4716099533/still/600",
-   "price": "15,190원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4716099533",
-   "heat": 2,
-   "registered": "2026-12-17T16:25:57+09:00",
-   "expires_at": "2026-12-18T16:25:57+09:00"
-  },
-  {
-   "id": "cc870370d5",
-   "shop": "11번가",
-   "title": "위닉스 뽀송 1등급 17L 제습기 DN3E170-LWK",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8960629890/B.webp",
-   "price": "219,700원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8960629890",
-   "heat": 2,
-   "registered": "2026-12-17T16:25:52+09:00",
-   "expires_at": "2026-12-18T16:25:52+09:00"
   }
  ]
 }
