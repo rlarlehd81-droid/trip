@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T07:08:29+09:00",
- "total": 23,
+ "updated_at": "2026-12-19T06:00:01+09:00",
+ "total": 20,
  "deals": [
   {
-   "id": "event-20261217-001",
+   "id": "event-20261219-001",
    "deadline_label": "12월 30일 마감",
    "ends_at": "2026-12-31T00:00:00+09:00",
    "organizer": "",
@@ -36,7 +36,7 @@
    ]
   },
   {
-   "id": "event-20261217-002",
+   "id": "event-20261219-002",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -69,7 +69,7 @@
    ]
   },
   {
-   "id": "event-20261217-003",
+   "id": "event-20261219-003",
    "deadline_label": "2월 28일 마감",
    "ends_at": "2027-03-01T00:00:00+09:00",
    "organizer": "",
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "id": "event-20261217-004",
+   "id": "event-20261219-004",
    "deadline_label": "3월 31일 마감",
    "ends_at": "2027-04-01T00:00:00+09:00",
    "organizer": "",
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "id": "event-20261217-005",
+   "id": "event-20261219-005",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "",
@@ -169,65 +169,7 @@
    "image": "https://image.istarbucks.co.kr/common/img/kakaotalk.png"
   },
   {
-   "id": "event-20261217-006",
-   "deadline_label": "12월 17일 마감",
-   "ends_at": "2026-12-18T00:00:00+09:00",
-   "organizer": "데임(DAME)",
-   "benefit": "F&P ARC TBK 베이스기타",
-   "entry": "instagram",
-   "entry_label": "인스타 댓글",
-   "entry_icon": "💬",
-   "deadline": "2026-12-17",
-   "steps": [
-    "공식 페이지 열기",
-    "인스타 팔로우·응원 댓글"
-   ],
-   "eligibility": "",
-   "url": "https://www.instagram.com/p/DgwIsd8BCfn/",
-   "tags": [
-    "instagram"
-   ]
-  },
-  {
-   "id": "event-20261217-007",
-   "deadline_label": "12월 17일 마감",
-   "ends_at": "2026-12-18T00:00:00+09:00",
-   "organizer": "일룸",
-   "benefit": "현재 3회차 경품: 닛 데이베드 + 등쿠션, 수량 표기 없음, 회차별 추첨",
-   "entry": "direct",
-   "entry_label": "홈페이지",
-   "entry_icon": "🖱️",
-   "deadline": "2026-12-17",
-   "steps": [
-    "공식 페이지 열기",
-    "공식몰 위클리 래플, 회차마다 1회 응모, 당첨자 발표 12월 18일"
-   ],
-   "eligibility": "참여 조건은 공식 페이지에서 확인",
-   "url": "https://www.iloom.com/study-festa/main.do",
-   "tags": []
-  },
-  {
-   "id": "event-20261217-008",
-   "deadline_label": "12월 18일 마감",
-   "ends_at": "2026-12-19T00:00:00+09:00",
-   "organizer": "한국국제문화교류진흥원 (KOFICE NOW)",
-   "benefit": "배민 1만원권(5명) · 투썸 5천원권(10명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-18",
-   "steps": [
-    "KOFICE NOW 뉴스레터 구독",
-    "12월호 읽고 퀴즈 정답 제출"
-   ],
-   "eligibility": "뉴스레터 구독자 대상",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261217-009",
+   "id": "event-20261219-006",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "구리시",
@@ -247,7 +189,7 @@
    ]
   },
   {
-   "id": "event-20261217-010",
+   "id": "event-20261219-007",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "기획예산처",
@@ -267,7 +209,7 @@
    ]
   },
   {
-   "id": "event-20261217-011",
+   "id": "event-20261219-008",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "성평등가족부",
@@ -288,7 +230,7 @@
    "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
   },
   {
-   "id": "event-20261217-012",
+   "id": "event-20261219-009",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "셰플러코리아 공식 블로그",
@@ -308,7 +250,7 @@
    ]
   },
   {
-   "id": "event-20261217-013",
+   "id": "event-20261219-010",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "소곳소곳 김포",
@@ -328,7 +270,7 @@
    ]
   },
   {
-   "id": "event-20261217-014",
+   "id": "event-20261219-011",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "전북특별자치도문화관광재단",
@@ -348,7 +290,7 @@
    ]
   },
   {
-   "id": "event-20261217-015",
+   "id": "event-20261219-012",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국교통안전공단",
@@ -368,7 +310,7 @@
    ]
   },
   {
-   "id": "event-20261217-016",
+   "id": "event-20261219-013",
    "deadline_label": "12월 20일 마감",
    "ends_at": "2026-12-21T00:00:00+09:00",
    "organizer": "한국은행",
@@ -388,7 +330,7 @@
    ]
   },
   {
-   "id": "event-20261217-017",
+   "id": "event-20261219-014",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "싸이번",
@@ -408,7 +350,7 @@
    ]
   },
   {
-   "id": "event-20261217-018",
+   "id": "event-20261219-015",
    "deadline_label": "12월 21일 마감",
    "ends_at": "2026-12-22T00:00:00+09:00",
    "organizer": "현대자동차",
@@ -426,7 +368,7 @@
    "tags": []
   },
   {
-   "id": "event-20261217-019",
+   "id": "event-20261219-016",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -445,7 +387,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261217-020",
+   "id": "event-20261219-017",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -465,7 +407,7 @@
    ]
   },
   {
-   "id": "event-20261217-021",
+   "id": "event-20261219-018",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "DB손해보험 프로미",
@@ -484,7 +426,7 @@
    "image": "https://dbins-promy.com/wp-content/themes/dbins/event202611/assets/img/thumb_facebook.jpg"
   },
   {
-   "id": "event-20261217-022",
+   "id": "event-20261219-019",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -503,7 +445,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261217-023",
+   "id": "event-20261219-020",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
