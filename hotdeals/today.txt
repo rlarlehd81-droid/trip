@@ -1,122 +1,129 @@
 # 오늘의 핫딜 (등록 24시간 안 딜)
 페이지: https://rlarlehd81-droid.github.io/trip/hotdeals/
-딜 수: 36건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
+딜 수: 37건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
 링크 안내: '제휴 링크'는 구매 시 운영자가 수수료를 받는 광고 링크입니다. '제휴 없음'은 원글 주소입니다.
 더 자세한 항목(JSON): https://rlarlehd81-droid.github.io/trip/hotdeals/data/deals.json
 
-1. [옥션] 올반 볶음밥 10봉 새우/김치/우삼겹
+1. [G마켓] 덴마크 구강유산균 올인원 4개월분
+   가격: 14,560원
+   등록: 2026-12-19 01:26
+   마감: 2026-12-20 01:26
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4893352349
+
+2. [옥션] 올반 볶음밥 10봉 새우/김치/우삼겹
    가격: 15,130원
    등록: 2026-12-19 00:20
    마감: 2026-12-20 00:20
    출처: 옥션
    제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC456875604
 
-2. [토스] 오프라이스 한촌 사골 양지고기 설렁탕 500g 5개
+3. [토스] 오프라이스 한촌 사골 양지고기 설렁탕 500g 5개
    가격: 12,900원
    등록: 2026-12-19 00:20
    마감: 2026-12-20 00:20
    출처: 토스
    제휴 링크: https://toss.shopping/_m/9EYGAG5D
 
-3. [G마켓] 폴햄 덤블 플리스 집업 외 여러 종
+4. [G마켓] 폴햄 덤블 플리스 집업 외 여러 종
    가격: 27,660원
    등록: 2026-12-18 23:35
    마감: 2026-12-19 23:35
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4916418333
 
-4. [G마켓] 프로젝트엠 26FW 여성 스커트 3종 택1
+5. [G마켓] 프로젝트엠 26FW 여성 스커트 3종 택1
    가격: 24,200원
    등록: 2026-12-18 22:55
    마감: 2026-12-19 22:55
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4929682339
 
-5. [G마켓] 3장세트 맨투맨 오버핏 백프린트 NY레터링
+6. [G마켓] 3장세트 맨투맨 오버핏 백프린트 NY레터링
    가격: 27,800원
    등록: 2026-12-18 21:40
    마감: 2026-12-19 21:40
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4154587009
 
-6. [G마켓] 블랙야크 공용 벤치 롱다운자켓
+7. [G마켓] 블랙야크 공용 벤치 롱다운자켓
    가격: 139,320원
    등록: 2026-12-18 21:35
    마감: 2026-12-19 21:35
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4545395727
 
-7. [G마켓] 2개세트 마인크래프트 TNT 크리퍼무드등 26종
+8. [G마켓] 2개세트 마인크래프트 TNT 크리퍼무드등 26종
    가격: 17,900원
    등록: 2026-12-18 21:25
    마감: 2026-12-19 21:25
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4543823097
 
-8. [G마켓] 코카콜라 190ml 30캔 탄산음료 모음
+9. [G마켓] 코카콜라 190ml 30캔 탄산음료 모음
    가격: 13,380원
    등록: 2026-12-18 21:20
    마감: 2026-12-19 21:20
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4867606840
 
-9. [11번가] 국내산 알배추 1kg
+10. [11번가] 국내산 알배추 1kg
    가격: 4,990원
    등록: 2026-12-18 20:45
    마감: 2026-12-19 20:45
    출처: 11번가
    제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9837061420
 
-10. [알리익스프레스] Lenovo XT53 무선 블루투스 5.4 이어폰
+11. [알리익스프레스] Lenovo XT53 무선 블루투스 5.4 이어폰
    가격: 13,900원
    등록: 2026-12-18 20:03
    마감: 2026-12-19 20:03
    출처: 알리익스프레스
    제휴 링크: https://s.click.aliexpress.com/e/_c2RpWGtB
 
-11. [옥션] 내셔널지오그래픽 튜브 덕다운 남성점퍼
+12. [옥션] 내셔널지오그래픽 튜브 덕다운 남성점퍼
    가격: 121,460원
    등록: 2026-12-18 19:35
    마감: 2026-12-19 19:35
    출처: 옥션
    제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF735625840
 
-12. [토스] 구룡포 과메기, 5미(10쪽) 해초세트
+13. [토스] 구룡포 과메기, 5미(10쪽) 해초세트
    가격: 7,450원
    등록: 2026-12-18 19:25
    마감: 2026-12-19 19:25
    출처: 토스
    제휴 링크: https://toss.shopping/_m/z7z382g5
 
-13. [G마켓] MS 윈도우 11 Home FPP 정품 /Windows11 / 영구사용
+14. [G마켓] MS 윈도우 11 Home FPP 정품 /Windows11 / 영구사용
    가격: 169,400원
    등록: 2026-12-18 19:20
    마감: 2026-12-19 19:20
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2428994217
 
-14. [11번가] 삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB 실버
+15. [11번가] 삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB 실버
    가격: 1,159,000원
    등록: 2026-12-18 19:01
    마감: 2026-12-19 19:01
    출처: 11번가
    제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9830084438
 
-15. [토스] 한맥 불벅 145g 10개
+16. [토스] 한맥 불벅 145g 10개
    가격: 9,730원
    등록: 2026-12-18 18:41
    마감: 2026-12-19 18:41
    출처: 토스
    제휴 링크: https://toss.shopping/_m/pv9PzEMh
 
-16. [토스] 액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치 1개
+17. [토스] 액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치 1개
    가격: 6,900원
    등록: 2026-12-18 18:11
    마감: 2026-12-19 18:11
    출처: 토스
    제휴 링크: https://toss.shopping/_m/bFDAGgtv
 
-17. [G마켓] 동인동 돼지갈비찜 1KG+1KG
+18. [G마켓] 동인동 돼지갈비찜 1KG+1KG
    가격: 15,940원
    판매처 정가: 18,100원 대비 12%↓
    등록: 2026-12-18 18:11
@@ -124,7 +131,7 @@
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569937322
 
-18. [G마켓] 자이언트 통닭다리치킨 1.3kg 내외 x 2팩
+19. [G마켓] 자이언트 통닭다리치킨 1.3kg 내외 x 2팩
    가격: 17,890원
    판매처 정가: 25,100원 대비 29%↓
    등록: 2026-12-18 17:55
@@ -132,35 +139,35 @@
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4685851378
 
-19. [토스] 너트루 와플 땅콩빵 400g x 2팩
+20. [토스] 너트루 와플 땅콩빵 400g x 2팩
    가격: 9,000원
    등록: 2026-12-18 17:20
    마감: 2026-12-19 17:20
    출처: 토스
    제휴 링크: https://toss.shopping/_m/J3UNJWZj
 
-20. [G마켓] 하얏트 리젠시 인천 파라다이스시티
+21. [G마켓] 하얏트 리젠시 인천 파라다이스시티
    가격: 249,240원
    등록: 2026-12-18 17:15
    마감: 2026-12-19 17:15
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4904858033
 
-21. [토스] 디베아 하이라이트 히터 오브히터, 1개
+22. [토스] 디베아 하이라이트 히터 오브히터, 1개
    가격: 73,000원
    등록: 2026-12-18 17:05
    마감: 2026-12-19 17:05
    출처: 토스
    제휴 링크: https://toss.shopping/_m/hWVahCmk
 
-22. [G마켓] 옵션선택 몬스터에너지 355ml x 24캔
+23. [G마켓] 옵션선택 몬스터에너지 355ml x 24캔
    가격: 26,600원
    등록: 2026-12-18 15:50
    마감: 2026-12-19 15:50
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4902849991
 
-23. [G마켓] 국내산 한돈 냉동 대패삼겹살 1kg+1kg
+24. [G마켓] 국내산 한돈 냉동 대패삼겹살 1kg+1kg
    가격: 24,740원
    판매처 정가: 37,400원 대비 34%↓
    등록: 2026-12-18 15:10
@@ -168,7 +175,7 @@
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910620916
 
-24. [G마켓] 시리얼 첵스초코 5종 1+1+1 총 3팩 골라담기
+25. [G마켓] 시리얼 첵스초코 5종 1+1+1 총 3팩 골라담기
    가격: 12,990원
    판매처 정가: 17,300원 대비 25%↓
    등록: 2026-12-18 15:05
@@ -176,84 +183,84 @@
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4232476287
 
-25. [G마켓] 메가MGC커피 아아, 컵어묵탕 20%
+26. [G마켓] 메가MGC커피 아아, 컵어묵탕 20%
    가격: 2,640원
    등록: 2026-12-18 14:50
    마감: 2026-12-19 14:50
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926927506
 
-26. [G마켓] 하프클럽/나이키 후드집업 프렌치테리 기본 스우시 로고 후드티
+27. [G마켓] 하프클럽/나이키 후드집업 프렌치테리 기본 스우시 로고 후드티
    가격: 30,110원
    등록: 2026-12-18 14:40
    마감: 2026-12-19 14:40
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4690984402
 
-27. [G마켓] 뚜레쥬르 제품교환권 2만원권
+28. [G마켓] 뚜레쥬르 제품교환권 2만원권
    가격: 16,000원
    등록: 2026-12-18 14:20
    마감: 2026-12-19 14:20
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936506301
 
-28. [토스] 유한양행 비컴플 모닝샷 30ml 36개
+29. [토스] 유한양행 비컴플 모닝샷 30ml 36개
    가격: 29,890원
    등록: 2026-12-18 13:40
    마감: 2026-12-19 13:40
    출처: 토스
    제휴 링크: https://toss.shopping/_m/DxbRo7Ts
 
-29. [G마켓] 리퍼S급) 미닉스 음식물 처리기 더플렌더 MAX 최종
+30. [G마켓] 리퍼S급) 미닉스 음식물 처리기 더플렌더 MAX 최종
    가격: 339,000원
    등록: 2026-12-18 10:00
    마감: 2026-12-19 10:00
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4875738818
 
-30. [G마켓] 하남쭈꾸미 보통매운맛 500gX3팩 + 매운맛 500gX2팩
+31. [G마켓] 하남쭈꾸미 보통매운맛 500gX3팩 + 매운맛 500gX2팩
    가격: 44,010원
    등록: 2026-12-18 10:00
    마감: 2026-12-19 10:00
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851302495
 
-31. [G마켓] 롯데 PTC 저소음 이동식 온풍기 EH-2500
+32. [G마켓] 롯데 PTC 저소음 이동식 온풍기 EH-2500
    가격: 68,400원
    등록: 2026-12-18 09:30
    마감: 2026-12-19 09:30
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4582740977
 
-32. [토스] 숨 시그니처 물티슈, 63gsm, 70매, 10팩
+33. [토스] 숨 시그니처 물티슈, 63gsm, 70매, 10팩
    가격: 6,900원
    등록: 2026-12-18 09:05
    마감: 2026-12-19 09:05
    출처: 토스
    제휴 링크: https://toss.shopping/_m/PmWIInz1
 
-33. [토스] 푸드앳홈 다진 마늘, 1kg, 1팩
+34. [토스] 푸드앳홈 다진 마늘, 1kg, 1팩
    가격: 5,580원
    등록: 2026-12-18 09:05
    마감: 2026-12-19 09:05
    출처: 토스
    제휴 링크: https://toss.shopping/_m/bQu6Gsh9
 
-34. [G마켓] 뚜레쥬르 홀리데이 스트로베리 퀸
+35. [G마켓] 뚜레쥬르 홀리데이 스트로베리 퀸
    가격: 28,880원
    등록: 2026-12-18 09:00
    마감: 2026-12-19 09:00
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936528779
 
-35. [토스] 바리스타룰스 원데이 무라벨 저당라떼 350ml 20개
+36. [토스] 바리스타룰스 원데이 무라벨 저당라떼 350ml 20개
    가격: 14,400원
    등록: 2026-12-18 08:50
    마감: 2026-12-19 08:50
    출처: 토스
    제휴 링크: https://toss.shopping/_m/1seRH8sv
 
-36. [토스] 센티베르 저분자 히알루론산 대용량 토너, 1000ml, 2개
+37. [토스] 센티베르 저분자 히알루론산 대용량 토너, 1000ml, 2개
    가격: 11,880원
    등록: 2026-12-18 08:35
    마감: 2026-12-19 08:35
