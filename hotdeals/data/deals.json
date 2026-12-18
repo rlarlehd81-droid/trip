@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T17:25:02+09:00",
- "total": 41,
+ "updated_at": "2026-12-18T17:40:36+09:00",
+ "total": 39,
  "deals": [
   {
    "id": "194c1d6448",
@@ -472,30 +472,6 @@
    "heat": 1,
    "registered": "2026-12-17T17:51:08+09:00",
    "expires_at": "2026-12-18T17:51:08+09:00"
-  },
-  {
-   "id": "1c45ed31d2",
-   "shop": "G마켓",
-   "title": "펩시제로라임 제로카페인 210ml 30캔+ 355ml 24캔",
-   "image": "https://gdimg.gmarket.co.kr/4667917611/still/600",
-   "price": "24,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4667917611",
-   "heat": 2,
-   "registered": "2026-12-17T17:36:17+09:00",
-   "expires_at": "2026-12-18T17:36:17+09:00"
-  },
-  {
-   "id": "1470bbc2a3",
-   "shop": "G마켓",
-   "title": "CJ제일제당 고메 함박스테이크 540g + 치즈함박스테이크 465g",
-   "image": "https://gdimg.gmarket.co.kr/4820983295/still/600",
-   "price": "15,200원",
-   "note": "카드",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4820983295",
-   "heat": 2,
-   "registered": "2026-12-17T17:36:12+09:00",
-   "expires_at": "2026-12-18T17:36:12+09:00"
   }
  ]
 }
