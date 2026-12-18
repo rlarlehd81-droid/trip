@@ -45,6 +45,12 @@
   p{ margin:0; }
   code{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
+  .why{ background:#f3f8ff; border:1px solid #d6e7ff; }
+  .why h2{ margin-bottom:8px; font-size:15.5px; color:#1b64da; }
+  .why p{ font-size:13.5px; color:#2b5f9e; line-height:1.65; }
+  .why p + p{ margin-top:5px; }
+  .why b{ color:#174ea6; font-weight:800; }
+
   .h2row{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px; }
   .h2row h2{ margin:0; }
   .mini{ height:36px; padding:0 12px; border-radius:10px; border:0; background:var(--soft); color:var(--body); font-weight:800; font-size:12.5px; cursor:pointer; flex:none; }
@@ -118,7 +124,15 @@
   pre.code .n{ color:#fbbf24; }
   pre.code .b{ color:#f9a8d4; }
 
+  .prompt-lead{ font-size:13px; color:var(--body); line-height:1.6; }
+  .prompt-box{
+    margin-top:10px; background:var(--soft); border-radius:14px; padding:13px 14px;
+    font-size:13.5px; font-weight:700; color:var(--ink); line-height:1.65; word-break:keep-all; overflow-wrap:anywhere;
+  }
+  .prompt-box .ph{ color:var(--point); font-weight:800; }
+
   .btns{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+  .btns.one{ grid-template-columns:1fr; }
   .btn{
     min-height:54px; border-radius:14px; border:0; font-size:15px; font-weight:800;
     background:var(--soft); color:var(--ink); cursor:pointer;
@@ -141,6 +155,16 @@
 
 /* WEB-ONLY:START */
   footer{ padding:0 0 calc(24px + var(--safe-b)); }
+  .invite{ margin-top:18px; }
+  .invite-t{ font-size:16px; font-weight:800; letter-spacing:-.4px; display:flex; align-items:center; gap:7px; }
+  .invite-d{ margin-top:6px; font-size:12.5px; color:var(--body); line-height:1.6; }
+  .invite-btn{
+    display:flex; align-items:center; justify-content:center; gap:4px; flex-wrap:wrap;
+    margin-top:12px; min-height:52px; padding:10px 14px; border-radius:14px;
+    background:linear-gradient(135deg,#3182f6,#5b9bff); color:#fff; font-size:14.5px; font-weight:800; text-align:center;
+  }
+  .invite-btn:active{ transform:scale(.98); }
+  .invite-btn span{ font-size:12px; font-weight:700; opacity:.92; }
   .banner{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:18px; }
   .banner a{ display:flex; flex-direction:column; gap:2px; padding:14px; border-radius:16px; }
   .banner a:active{ transform:scale(.98); }
@@ -176,6 +200,12 @@
 </header>
 
 <main class="wrap">
+
+  <section class="card why" aria-label="왜 필요한가요">
+    <h2>💡 왜 필요한가요?</h2>
+    <p>메타·시에라·쇼피파이·월마트·피클 등 <b>글로벌 100여 개 기업</b>이 참여하는 AI 에이전트 국제표준(<b>Poppy 1.0</b>)입니다.</p>
+    <p>내 가게·사이트에 <b>이 파일 하나만</b> 올려두면, AI 비서가 내 가게 정보를 정확히 읽고 <b>손님을 연결</b>해 줍니다.</p>
+  </section>
 
   <section class="card">
     <h2><span class="num">1</span>업종 고르기</h2>
@@ -260,11 +290,26 @@
     </div>
   </section>
 
+  <section class="card">
+    <h2>💬 정 어려우면 AI 비서(피클)한테 이렇게 시키세요!</h2>
+    <p class="prompt-lead">아래 문구를 그대로 복사해서 피클에게 보내면, 파일 만들기부터 올리는 방법 안내까지 한 번에 시켜요.</p>
+    <div class="prompt-box" id="promptText">내 사이트<span class="ph">(주소)</span>에 들어갈 AI 연결 국제표준 파일(poppy.json) 만들어서 /.well-known/poppy.json 에 올리는 방법까지 단계별로 안내해 줘.</div>
+    <div class="btns one">
+      <button id="promptCopy" class="btn primary" type="button">📋 이 문구 복사하기</button>
+    </div>
+    <p class="hint">복사한 뒤 <b>(주소)</b> 부분만 내 사이트 주소로 바꿔서 보내세요.</p>
+  </section>
+
 </main>
 
 <!-- WEB-ONLY:START -->
 <footer>
   <div class="wrap">
+    <section class="card invite" aria-label="아직 피클이 없다면">
+      <div class="invite-t">🧩 아직 피클이 없다면?</div>
+      <p class="invite-d">이런 파일 만들기부터 홈페이지 안내, 쇼핑 핫딜까지 AI 비서 피클에게 맡겨 보세요.</p>
+      <a class="invite-btn" href="https://pickle.com/i/RPZBTQPJNRW9" target="_blank" rel="noopener">🎁 피클 초대장으로 시작하기 <span>(초기화 티켓 혜택)</span></a>
+    </section>
     <div class="banner">
       <a class="hot" href="https://rlarlehd81-droid.github.io/trip/hotdeals/">
         <span class="big">🔥 오늘 핫딜 보기</span>
@@ -291,10 +336,11 @@
     name: $('f-name'), domain: $('f-domain'), domainHint: $('domainHint'),
     pSearch: $('p-search'), pBook: $('p-book'), pOrder: $('p-order'),
     resetBtn: $('resetBtn'), warn: $('warn'), out: $('out'),
-    copyBtn: $('copyBtn'), dlBtn: $('dlBtn'), lineCopy: $('lineCopy'), toast: $('toast')
+    copyBtn: $('copyBtn'), dlBtn: $('dlBtn'), lineCopy: $('lineCopy'), promptCopy: $('promptCopy'), toast: $('toast')
   };
 
   var HANDOFF_LINE = 'AI 비서 연결용 poppy.json 파일을 /.well-known/poppy.json 경로에 올려주세요';
+  var PROMPT_TEXT = '내 사이트(주소)에 들어갈 AI 연결 국제표준 파일(poppy.json) 만들어서 /.well-known/poppy.json 에 올리는 방법까지 단계별로 안내해 줘.';
 
   var currentJson = '';
   var isValid = false;
@@ -503,6 +549,18 @@
 
   els.lineCopy.addEventListener('click', function () {
     copyText(HANDOFF_LINE, function () { toast('한 줄 복사 완료!'); });
+  });
+
+  els.promptCopy.addEventListener('click', function () {
+    copyText(PROMPT_TEXT, function () {
+      els.promptCopy.classList.add('done');
+      els.promptCopy.textContent = '✅ 복사됐어요!';
+      toast('피클에게 보낼 문구 복사 완료!');
+      setTimeout(function () {
+        els.promptCopy.classList.remove('done');
+        els.promptCopy.textContent = '📋 이 문구 복사하기';
+      }, 2200);
+    });
   });
 
   /* ---------- 초기화 ---------- */
