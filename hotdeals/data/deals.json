@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T20:03:05+09:00",
- "total": 37,
+ "updated_at": "2026-12-18T20:15:02+09:00",
+ "total": 36,
  "deals": [
   {
    "id": "84a2246417",
@@ -434,18 +434,6 @@
    "heat": 2,
    "registered": "2026-12-17T20:20:33+09:00",
    "expires_at": "2026-12-18T20:20:33+09:00"
-  },
-  {
-   "id": "b73e75c3e1",
-   "shop": "옥션",
-   "title": "투명 젤리케이스 1+1",
-   "image": "",
-   "price": "4,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DC649739182",
-   "heat": 2,
-   "registered": "2026-12-17T20:05:14+09:00",
-   "expires_at": "2026-12-18T20:05:14+09:00"
   }
  ]
 }
