@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-18T21:25:02+09:00",
+ "updated_at": "2026-12-18T21:35:02+09:00",
  "total": 35,
  "deals": [
+  {
+   "id": "596f5ba1ce",
+   "shop": "G마켓",
+   "title": "2개세트 마인크래프트 TNT 크리퍼무드등 26종",
+   "image": "https://gdimg.gmarket.co.kr/4543823097/still/600",
+   "price": "17,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4543823097",
+   "heat": 2,
+   "registered": "2026-12-18T21:25:27+09:00",
+   "expires_at": "2026-12-19T21:25:27+09:00"
+  },
   {
    "id": "129add2aff",
    "shop": "G마켓",
@@ -420,18 +432,6 @@
    "heat": 2,
    "registered": "2026-12-17T21:40:39+09:00",
    "expires_at": "2026-12-18T21:40:39+09:00"
-  },
-  {
-   "id": "7c971e47e2",
-   "shop": "G마켓",
-   "title": "스마트폰 투명 케이스 1+1",
-   "image": "https://gdimg.gmarket.co.kr/4517338205/still/600",
-   "price": "4,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4517338205",
-   "heat": 2,
-   "registered": "2026-12-17T21:30:37+09:00",
-   "expires_at": "2026-12-18T21:30:37+09:00"
   }
  ]
 }
