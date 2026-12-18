@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-18T17:55:02+09:00",
- "total": 38,
+ "updated_at": "2026-12-18T18:05:02+09:00",
+ "total": 39,
  "deals": [
+  {
+   "id": "0b53b2dc26",
+   "shop": "G마켓",
+   "title": "자이언트 통닭다리치킨 1.3kg 내외 x 2팩",
+   "image": "https://gdimg.gmarket.co.kr/4685851378/still/600",
+   "price": "17,890원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4685851378",
+   "heat": 2,
+   "registered": "2026-12-18T17:55:55+09:00",
+   "expires_at": "2026-12-19T17:55:55+09:00"
+  },
   {
    "id": "194c1d6448",
    "shop": "토스",
