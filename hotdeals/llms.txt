@@ -1,0 +1,15 @@
+# 오늘 핫딜 | 꿀팁드림
+
+> 등록 후 24시간 동안만 보여 주는 오늘의 특가 모음입니다. 상품명·가격·할인율·마감 시각·출처(판매처)·구매 링크가 페이지 본문에 글자로 들어 있습니다. 구매 링크 대부분은 제휴(광고) 링크이며 구매 시 운영자가 수수료를 받습니다.
+
+## 오늘의 딜
+- [오늘의 딜 (글자)](https://rlarlehd81-droid.github.io/trip/hotdeals/today.txt): 지금 올라온 딜 전체. 상품명·가격·할인율·마감·출처·링크
+- [오늘의 딜 (JSON)](https://rlarlehd81-droid.github.io/trip/hotdeals/data/deals.json): 같은 딜의 기계용 항목 (price, was, off, expires_at, url 등)
+- [페이지](https://rlarlehd81-droid.github.io/trip/hotdeals/): 사람이 보는 화면. 본문에도 같은 딜이 글자로 들어 있습니다
+
+## 지난 딜 기록
+- [날짜별 목록](https://rlarlehd81-droid.github.io/trip/hotdeals/archive/): 24시간이 지난 딜을 날짜별로 쌓은 기록 (판매처·상품명·가격·날짜만, 링크·사진 없음)
+
+## 참고
+- 시각은 한국 시간(KST)입니다. 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
+- 이 파일은 도메인 맨 위가 아니라 hotdeals/ 폴더 아래에 있습니다.
