@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T20:55:02+09:00",
- "total": 36,
+ "updated_at": "2026-12-18T21:05:02+09:00",
+ "total": 34,
  "deals": [
   {
    "id": "fdb402f833",
@@ -420,30 +420,6 @@
    "heat": 2,
    "registered": "2026-12-17T21:30:37+09:00",
    "expires_at": "2026-12-18T21:30:37+09:00"
-  },
-  {
-   "id": "56d78e2f2e",
-   "shop": "G마켓",
-   "title": "탑텐키즈 윌레스와그로밋 플리스 셋업",
-   "image": "https://gdimg.gmarket.co.kr/4865056199/still/600",
-   "price": "22,280원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4865056199",
-   "heat": 2,
-   "registered": "2026-12-17T21:00:36+09:00",
-   "expires_at": "2026-12-18T21:00:36+09:00"
-  },
-  {
-   "id": "1d3a44a9a5",
-   "shop": "G마켓",
-   "title": "베스킨라빈스 홀리데이 스노우맨",
-   "image": "https://gdimg.gmarket.co.kr/4930742366/still/600",
-   "price": "5,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930742366",
-   "heat": 2,
-   "registered": "2026-12-17T21:00:31+09:00",
-   "expires_at": "2026-12-18T21:00:31+09:00"
   }
  ]
 }
