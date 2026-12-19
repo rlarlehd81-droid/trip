@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T19:35:02+09:00",
- "total": 41,
+ "updated_at": "2026-12-19T19:45:02+09:00",
+ "total": 40,
  "deals": [
   {
    "id": "d7688dde38",
@@ -492,18 +492,6 @@
    "url": "https://s.click.aliexpress.com/e/_c2RpWGtB",
    "registered": "2026-12-18T20:03:03+09:00",
    "expires_at": "2026-12-19T20:03:03+09:00"
-  },
-  {
-   "id": "46cfa38788",
-   "shop": "옥션",
-   "title": "내셔널지오그래픽 튜브 덕다운 남성점퍼",
-   "image": "",
-   "price": "121,460원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF735625840",
-   "heat": 2,
-   "registered": "2026-12-18T19:35:21+09:00",
-   "expires_at": "2026-12-19T19:35:21+09:00"
   }
  ]
 }
