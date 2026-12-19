@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T11:45:02+09:00",
- "total": 18,
+ "updated_at": "2026-12-19T13:45:02+09:00",
+ "total": 17,
  "deals": [
   {
    "id": "ba7d0fff99",
@@ -137,14 +137,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-07/d05db23d-63c1-4170-b482-208592c0a400.png",
    "url": "https://toss.shopping/_m/hWVahCmk",
    "expires_at": "2026-12-19T17:05:46+09:00"
-  },
-  {
-   "id": "197c1861e2",
-   "title": "유한양행 비컴플 모닝샷 30ml 36개",
-   "price": "29,890원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/d7188076-6bf1-4a80-970d-b8dbe65376f8.jpeg",
-   "url": "https://toss.shopping/_m/DxbRo7Ts",
-   "expires_at": "2026-12-19T13:40:14+09:00"
   }
  ]
 }
