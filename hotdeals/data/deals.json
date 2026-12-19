@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T23:05:01+09:00",
- "total": 36,
+ "updated_at": "2026-12-19T23:35:01+09:00",
+ "total": 37,
  "deals": [
+  {
+   "id": "67decf4a8e",
+   "shop": "G마켓",
+   "title": "금강제화 리차드 소가죽 티롤리안 구두",
+   "image": "https://gdimg.gmarket.co.kr/4782458354/still/600",
+   "price": "65,700원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4782458354",
+   "heat": 2,
+   "registered": "2026-12-19T23:30:46+09:00",
+   "expires_at": "2026-12-20T23:30:46+09:00"
+  },
   {
    "id": "61f9685d45",
    "shop": "G마켓",
