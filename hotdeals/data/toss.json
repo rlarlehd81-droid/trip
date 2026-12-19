@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-19T13:45:02+09:00",
- "total": 17,
+ "updated_at": "2026-12-19T14:55:02+09:00",
+ "total": 19,
  "deals": [
+  {
+   "id": "89635a2a75",
+   "title": "액츠 퍼펙트 대용량 실내건조 세탁세제, 일반드럼겸용, 2.6L, 2개",
+   "price": "12,200원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-28/e1ad7732-5005-4d95-9cef-f84536d3feb7.jpeg",
+   "url": "https://toss.shopping/_m/XH5o8iUi",
+   "expires_at": "2026-12-20T14:50:40+09:00"
+  },
+  {
+   "id": "78aa78ba18",
+   "title": "송병장 주머니 핫팩, 100g, 100개",
+   "price": "31,980원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-28/87c0f842-01eb-47a9-8ec2-caf0c28b89cf.jpeg",
+   "url": "https://toss.shopping/_m/r4XSjLQ3",
+   "expires_at": "2026-12-20T14:50:34+09:00"
+  },
   {
    "id": "ba7d0fff99",
    "title": "농심 신라면 120g, 20개 외",
