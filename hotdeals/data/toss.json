@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-19T10:55:02+09:00",
- "total": 16,
+ "updated_at": "2026-12-19T11:45:02+09:00",
+ "total": 18,
  "deals": [
+  {
+   "id": "ba7d0fff99",
+   "title": "농심 신라면 120g, 20개 외",
+   "price": "7,889원",
+   "image": "https://shopping.toss.im/live/temp/2026-04-11/e7df6484-5905-4fe3-a56f-044a6ec956e6.png",
+   "url": "https://toss.shopping/_m/fJLlqTum",
+   "expires_at": "2026-12-20T11:36:11+09:00"
+  },
+  {
+   "id": "2357513c4f",
+   "title": "쟌슨빌 클래식 통조림햄, 200g, 6개",
+   "price": "9,300원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-10/a81f461b-5b80-4b21-9f74-a60eb08de091.jpeg",
+   "url": "https://toss.shopping/_m/hdjm9lL3",
+   "expires_at": "2026-12-20T11:36:05+09:00"
+  },
   {
    "id": "b7b6f86f9f",
    "title": "청원생명쌀 알찬미 특등급 10kg",
