@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T06:05:02+09:00",
- "total": 24,
+ "updated_at": "2026-12-20T06:15:02+09:00",
+ "total": 23,
  "deals": [
   {
    "id": "cc9f5450ce",
@@ -185,14 +185,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/MDljNzQz/QU1INzJlWU5ack5EWVNYNWljalpERFN6ZGo5T0h3YkI4dkgwbjlqaGdYd0g.png",
    "url": "https://toss.shopping/_m/hyoQtJio",
    "expires_at": "2026-12-20T06:35:58+09:00"
-  },
-  {
-   "id": "8c8452b49f",
-   "title": "국내산 무항생제 유황 생오리 오리로스, 1kg, 1팩",
-   "price": "15,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-26/f4213bfb-bfb4-46f4-90f7-1b7a4cd5f6b2.jpeg",
-   "url": "https://toss.shopping/_m/hvAAEnMb",
-   "expires_at": "2026-12-20T06:06:25+09:00"
   }
  ]
 }
