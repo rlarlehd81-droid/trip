@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T15:15:02+09:00",
- "total": 45,
+ "updated_at": "2026-12-19T15:55:02+09:00",
+ "total": 44,
  "deals": [
   {
    "id": "99a514642e",
@@ -541,18 +541,6 @@
    "heat": 1,
    "registered": "2026-12-18T17:05:46+09:00",
    "expires_at": "2026-12-19T17:05:46+09:00"
-  },
-  {
-   "id": "b20cd1e949",
-   "shop": "G마켓",
-   "title": "옵션선택 몬스터에너지 355ml x 24캔",
-   "image": "https://gdimg.gmarket.co.kr/4902849991/still/600",
-   "price": "26,600원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4902849991",
-   "heat": 2,
-   "registered": "2026-12-18T15:50:37+09:00",
-   "expires_at": "2026-12-19T15:50:37+09:00"
   }
  ]
 }
