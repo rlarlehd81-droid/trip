@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T08:55:02+09:00",
- "total": 15,
+ "updated_at": "2026-12-19T09:15:02+09:00",
+ "total": 14,
  "deals": [
+  {
+   "id": "8dc1b89254",
+   "title": "동아오츠카 나랑드사이다 제로 , 345ml, 24개",
+   "price": "7,499원",
+   "image": "https://shopping.toss.im/live/temp/2025-08-16/583742ce-0d94-4d21-b53f-341a22dc0bc6.jpeg",
+   "url": "https://toss.shopping/_m/lY1elyz",
+   "expires_at": "2026-12-20T09:05:30+09:00"
+  },
   {
    "id": "c061860d8a",
    "title": "자동회전냄비, 인덕션 가스렌지 호환, 39cm, 1개",
@@ -105,22 +113,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-23/d7188076-6bf1-4a80-970d-b8dbe65376f8.jpeg",
    "url": "https://toss.shopping/_m/DxbRo7Ts",
    "expires_at": "2026-12-19T13:40:14+09:00"
-  },
-  {
-   "id": "1540ca8d46",
-   "title": "숨 시그니처 물티슈, 63gsm, 70매, 10팩",
-   "price": "6,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/ZGFhZTVh/QVB1QlhwdlZ0VmpuUzd3YTV2ODBheFpBcGJsR3EzUXladmY4cTFxb1FkYTU.png",
-   "url": "https://toss.shopping/_m/PmWIInz1",
-   "expires_at": "2026-12-19T09:05:42+09:00"
-  },
-  {
-   "id": "72e41f0542",
-   "title": "푸드앳홈 다진 마늘, 1kg, 1팩",
-   "price": "5,580원",
-   "image": "https://shopping.toss.im/live/taca/ai/OWNlYTg0/QU5MT3ZMYkR5UERITGJoRHo3NGNQMGhRUGZ3czYvQ1F0WWZqYjlSYUJoZ1k.png",
-   "url": "https://toss.shopping/_m/bQu6Gsh9",
-   "expires_at": "2026-12-19T09:05:31+09:00"
   }
  ]
 }
