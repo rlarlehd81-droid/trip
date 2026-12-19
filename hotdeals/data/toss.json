@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T19:35:02+09:00",
- "total": 19,
+ "updated_at": "2026-12-20T00:25:01+09:00",
+ "total": 18,
  "deals": [
   {
    "id": "09b3522d79",
@@ -145,14 +145,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-17/5c152971-f68e-4041-b224-aae41ae3a1db.jpeg",
    "url": "https://toss.shopping/_m/NlQe5zy1",
    "expires_at": "2026-12-20T01:36:16+09:00"
-  },
-  {
-   "id": "068c816a6a",
-   "title": "오프라이스 한촌 사골 양지고기 설렁탕 500g 5개",
-   "price": "12,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-09/8c98f1a1-1a85-4c8b-828e-b8809a375862.jpeg",
-   "url": "https://toss.shopping/_m/9EYGAG5D",
-   "expires_at": "2026-12-20T00:20:52+09:00"
   }
  ]
 }
