@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T09:35:02+09:00",
- "total": 40,
+ "updated_at": "2026-12-19T10:05:02+09:00",
+ "total": 38,
  "deals": [
   {
    "id": "8dc1b89254",
@@ -464,30 +464,6 @@
    "heat": 1,
    "registered": "2026-12-18T13:40:14+09:00",
    "expires_at": "2026-12-19T13:40:14+09:00"
-  },
-  {
-   "id": "5da72af7aa",
-   "shop": "G마켓",
-   "title": "리퍼S급) 미닉스 음식물 처리기 더플렌더 MAX 최종",
-   "image": "https://gdimg.gmarket.co.kr/4875738818/still/600",
-   "price": "339,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4875738818",
-   "heat": 2,
-   "registered": "2026-12-18T10:00:55+09:00",
-   "expires_at": "2026-12-19T10:00:55+09:00"
-  },
-  {
-   "id": "d0de6ecbc9",
-   "shop": "G마켓",
-   "title": "하남쭈꾸미 보통매운맛 500gX3팩 + 매운맛 500gX2팩",
-   "image": "https://gdimg.gmarket.co.kr/4851302495/still/600",
-   "price": "44,010원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851302495",
-   "heat": 2,
-   "registered": "2026-12-18T10:00:49+09:00",
-   "expires_at": "2026-12-19T10:00:49+09:00"
   }
  ]
 }
