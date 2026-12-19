@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-20T06:45:02+09:00",
- "total": 25,
+ "updated_at": "2026-12-20T06:55:02+09:00",
+ "total": 26,
  "deals": [
+  {
+   "id": "437bf614f0",
+   "title": "파파네정육점 통삼겹살 수육용 1kg 2개",
+   "price": "11,880원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-11/d9c79b0d-a6d7-4b23-925b-9293c399fde5.jpeg",
+   "url": "https://toss.shopping/_m/dZpzXL99",
+   "expires_at": "2026-12-21T06:50:31+09:00"
+  },
   {
    "id": "ced9d4cba9",
    "title": "파오리 가염 포션 버터, 125g, 2개",
