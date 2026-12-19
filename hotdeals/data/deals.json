@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-20T08:05:02+09:00",
- "total": 40,
+ "updated_at": "2026-12-20T08:15:02+09:00",
+ "total": 41,
  "deals": [
+  {
+   "id": "0bf5ad3d9c",
+   "shop": "토스",
+   "title": "더 빅토리아, 청포도, 500ml, 20개 + 파인애플, 500ml, 20개",
+   "image": "https://shopping.toss.im/live/taca/ai/ZWMxOGNm/QUtFZHdZMUw2MkpGNzd5QUdIclJvWk8xa1RiRU1wSlNHMDF0bFhic1JLNys.png",
+   "price": "17,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/lDLV6HKA",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-20T08:10:47+09:00",
+   "expires_at": "2026-12-21T08:10:47+09:00"
+  },
   {
    "id": "d82797820e",
    "shop": "토스",
