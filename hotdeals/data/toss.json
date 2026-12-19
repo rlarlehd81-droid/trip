@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-20T00:25:01+09:00",
- "total": 18,
+ "updated_at": "2026-12-20T00:45:01+09:00",
+ "total": 19,
  "deals": [
+  {
+   "id": "69702b0a49",
+   "title": "할리스 블랙아리아 아메리카노, 550ml, 24개",
+   "price": "21,700원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
+   "url": "https://toss.shopping/_m/BGDRbw6e",
+   "expires_at": "2026-12-21T00:41:05+09:00"
+  },
   {
    "id": "09b3522d79",
    "title": "국내산 햇 호풍미 한입 호박고구마, 3kg, 1박스",

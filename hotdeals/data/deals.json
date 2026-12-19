@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T00:25:01+09:00",
- "total": 34,
+ "updated_at": "2026-12-20T00:45:01+09:00",
+ "total": 35,
  "deals": [
+  {
+   "id": "69702b0a49",
+   "shop": "토스",
+   "title": "할리스 블랙아리아 아메리카노, 550ml, 24개",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
+   "price": "21,700원",
+   "note": "",
+   "url": "https://toss.shopping/_m/BGDRbw6e",
+   "heat": 1,
+   "registered": "2026-12-20T00:41:05+09:00",
+   "expires_at": "2026-12-21T00:41:05+09:00"
+  },
   {
    "id": "67decf4a8e",
    "shop": "G마켓",
