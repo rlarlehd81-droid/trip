@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T07:35:11+09:00",
- "total": 42,
+ "updated_at": "2026-12-20T08:05:02+09:00",
+ "total": 40,
  "deals": [
   {
    "id": "d82797820e",
@@ -501,28 +501,6 @@
    "drop": true,
    "registered": "2026-12-19T09:05:30+09:00",
    "expires_at": "2026-12-20T09:05:30+09:00"
-  },
-  {
-   "id": "84159a78f2",
-   "shop": "알리익스프레스",
-   "title": "Edifier Neobuds 평면형 무선 블루투스 이어폰",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7b1d05586cb8421abd28f223f96f74d2r.jpg",
-   "price": "228,600원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c3M2zkn7",
-   "registered": "2026-12-19T08:02:46+09:00",
-   "expires_at": "2026-12-20T08:02:46+09:00"
-  },
-  {
-   "id": "8eb745f706",
-   "shop": "알리익스프레스",
-   "title": "정품 Aqara 조도 센서 T1 Zigbee 3.0 밝기 감지 센서 스마트 인덕션 조명 제어 Mi Home 및 HomeKit 스마트 홈용",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7f070ce635ab4b4c92f0e99762ab7cd9J.jpg",
-   "price": "21,284원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c3np1wBj",
-   "registered": "2026-12-19T08:02:29+09:00",
-   "expires_at": "2026-12-20T08:02:29+09:00"
   }
  ]
 }
