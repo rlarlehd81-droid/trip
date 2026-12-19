@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T10:55:02+09:00",
- "total": 42,
+ "updated_at": "2026-12-19T11:25:02+09:00",
+ "total": 43,
  "deals": [
+  {
+   "id": "669e6036a6",
+   "shop": "G마켓",
+   "title": "배스킨라빈스 쿼터 아이스크림 21%할인",
+   "image": "https://gdimg.gmarket.co.kr/4930739534/still/600",
+   "price": "15,700원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930739534",
+   "heat": 2,
+   "registered": "2026-12-19T11:20:50+09:00",
+   "expires_at": "2026-12-20T11:20:50+09:00"
+  },
   {
    "id": "b7b6f86f9f",
    "shop": "토스",
