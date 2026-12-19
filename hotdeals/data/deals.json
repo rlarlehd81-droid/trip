@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T06:55:02+09:00",
- "total": 43,
+ "updated_at": "2026-12-20T07:15:02+09:00",
+ "total": 42,
  "deals": [
   {
    "id": "437bf614f0",
@@ -519,18 +519,6 @@
    "heat": 1,
    "registered": "2026-12-19T07:21:13+09:00",
    "expires_at": "2026-12-20T07:21:13+09:00"
-  },
-  {
-   "id": "cc1d5deb06",
-   "shop": "토스",
-   "title": "메르헨트 마이크로 미셀라 딥 클렌징폼, 230ml, 4개",
-   "image": "https://shopping.toss.im/live/temp/2025-07-17/e90ab4bc-f1a4-498e-8666-cb4e70475286.jpeg",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/JpHzQQzg",
-   "heat": 1,
-   "registered": "2026-12-19T07:06:21+09:00",
-   "expires_at": "2026-12-20T07:06:21+09:00"
   }
  ]
 }
