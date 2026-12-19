@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T21:35:01+09:00",
- "total": 39,
+ "updated_at": "2026-12-19T21:45:01+09:00",
+ "total": 37,
  "deals": [
   {
    "id": "61f9685d45",
@@ -457,30 +457,6 @@
    "heat": 2,
    "registered": "2026-12-18T22:55:40+09:00",
    "expires_at": "2026-12-19T22:55:40+09:00"
-  },
-  {
-   "id": "6e5f067b51",
-   "shop": "G마켓",
-   "title": "3장세트 맨투맨 오버핏 백프린트 NY레터링",
-   "image": "https://gdimg.gmarket.co.kr/4154587009/still/600",
-   "price": "27,800원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4154587009",
-   "heat": 2,
-   "registered": "2026-12-18T21:40:32+09:00",
-   "expires_at": "2026-12-19T21:40:32+09:00"
-  },
-  {
-   "id": "b87d76d667",
-   "shop": "G마켓",
-   "title": "블랙야크 공용 벤치 롱다운자켓",
-   "image": "https://gdimg.gmarket.co.kr/4545395727/still/600",
-   "price": "139,320원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4545395727",
-   "heat": 2,
-   "registered": "2026-12-18T21:35:37+09:00",
-   "expires_at": "2026-12-19T21:35:37+09:00"
   }
  ]
 }
