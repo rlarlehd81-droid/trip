@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T00:45:01+09:00",
- "total": 19,
+ "updated_at": "2026-12-20T01:45:02+09:00",
+ "total": 18,
  "deals": [
   {
    "id": "69702b0a49",
@@ -145,14 +145,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-29/4dacc404-d0ae-4e8b-8bb6-ce466686dab0.png",
    "url": "https://toss.shopping/_m/tZWHLdww",
    "expires_at": "2026-12-20T05:35:50+09:00"
-  },
-  {
-   "id": "f573511011",
-   "title": "유한락스 곰팡이 제거제, 900ml, 4개",
-   "price": "14,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-17/5c152971-f68e-4041-b224-aae41ae3a1db.jpeg",
-   "url": "https://toss.shopping/_m/NlQe5zy1",
-   "expires_at": "2026-12-20T01:36:16+09:00"
   }
  ]
 }
