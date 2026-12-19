@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T15:55:02+09:00",
- "total": 44,
+ "updated_at": "2026-12-19T16:15:02+09:00",
+ "total": 45,
  "deals": [
+  {
+   "id": "dc538e4e66",
+   "shop": "토스",
+   "title": "삼대가 족발 편육 돈젤라 240g 4개 + 새우젓 증정",
+   "image": "https://shopping.toss.im/live/temp/2026-09-21/56371320-a2ce-4de9-87e4-1228bf65d6e3.jpeg",
+   "price": "19,945원",
+   "note": "",
+   "url": "https://toss.shopping/_m/hreOStvA",
+   "heat": 1,
+   "registered": "2026-12-19T16:05:45+09:00",
+   "expires_at": "2026-12-20T16:05:45+09:00"
+  },
   {
    "id": "99a514642e",
    "shop": "토스",
