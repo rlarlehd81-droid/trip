@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T18:05:02+09:00",
- "total": 45,
+ "updated_at": "2026-12-19T18:15:02+09:00",
+ "total": 43,
  "deals": [
   {
    "id": "09b3522d79",
@@ -528,32 +528,6 @@
    "heat": 1,
    "registered": "2026-12-18T18:41:21+09:00",
    "expires_at": "2026-12-19T18:41:21+09:00"
-  },
-  {
-   "id": "049e639cbb",
-   "shop": "토스",
-   "title": "액화방지 360도 회전 초고온 1300도 화력 부탄 가스 토치 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
-   "price": "6,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/bFDAGgtv",
-   "heat": 1,
-   "registered": "2026-12-18T18:11:15+09:00",
-   "expires_at": "2026-12-19T18:11:15+09:00"
-  },
-  {
-   "id": "96ca6b7f62",
-   "shop": "G마켓",
-   "title": "동인동 돼지갈비찜 1KG+1KG",
-   "image": "https://gdimg.gmarket.co.kr/4569937322/still/600",
-   "price": "15,940원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569937322",
-   "list_off": 12,
-   "list_price": "18,100원",
-   "heat": 2,
-   "registered": "2026-12-18T18:11:10+09:00",
-   "expires_at": "2026-12-19T18:11:10+09:00"
   }
  ]
 }
