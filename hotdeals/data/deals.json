@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T19:45:02+09:00",
- "total": 40,
+ "updated_at": "2026-12-19T20:05:02+09:00",
+ "total": 39,
  "deals": [
   {
    "id": "d7688dde38",
@@ -481,17 +481,6 @@
    "heat": 2,
    "registered": "2026-12-18T20:45:25+09:00",
    "expires_at": "2026-12-19T20:45:25+09:00"
-  },
-  {
-   "id": "84a2246417",
-   "shop": "알리익스프레스",
-   "title": "Lenovo XT53 무선 블루투스 5.4 이어폰",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6af5475af25e4e13bf9dea3702c60a56D.jpg",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c2RpWGtB",
-   "registered": "2026-12-18T20:03:03+09:00",
-   "expires_at": "2026-12-19T20:03:03+09:00"
   }
  ]
 }
