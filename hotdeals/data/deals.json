@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T19:25:02+09:00",
- "total": 42,
+ "updated_at": "2026-12-19T19:35:02+09:00",
+ "total": 41,
  "deals": [
   {
    "id": "d7688dde38",
@@ -504,18 +504,6 @@
    "heat": 2,
    "registered": "2026-12-18T19:35:21+09:00",
    "expires_at": "2026-12-19T19:35:21+09:00"
-  },
-  {
-   "id": "50e67e0f06",
-   "shop": "토스",
-   "title": "구룡포 과메기, 5미(10쪽) 해초세트",
-   "image": "https://shopping.toss.im/live/temp/2026-11-18/1a09cb51-9bea-4f77-ad53-84e6e0c17822.png",
-   "price": "7,450원",
-   "note": "",
-   "url": "https://toss.shopping/_m/z7z382g5",
-   "heat": 2,
-   "registered": "2026-12-18T19:25:21+09:00",
-   "expires_at": "2026-12-19T19:25:21+09:00"
   }
  ]
 }
