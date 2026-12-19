@@ -1,7 +1,32 @@
 {
- "updated_at": "2026-12-19T17:25:02+09:00",
- "total": 43,
+ "updated_at": "2026-12-19T17:45:02+09:00",
+ "total": 45,
  "deals": [
+  {
+   "id": "3aa7039876",
+   "shop": "G마켓",
+   "title": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
+   "image": "https://gdimg.gmarket.co.kr/3094871928/still/600",
+   "price": "180,450원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3094871928",
+   "heat": 2,
+   "registered": "2026-12-19T17:41:08+09:00",
+   "expires_at": "2026-12-20T17:41:08+09:00"
+  },
+  {
+   "id": "cfb70ce296",
+   "shop": "토스",
+   "title": "페스츄리 바비큐 오징어, 200g, 4개",
+   "image": "https://shopping.toss.im/live/temp/2026-05-29/695974d4-4a3e-48d5-84bf-14c13dbcd099.jpeg",
+   "price": "16,844원",
+   "note": "",
+   "url": "https://toss.shopping/_m/VBKa4z0n",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-19T17:36:01+09:00",
+   "expires_at": "2026-12-20T17:36:01+09:00"
+  },
   {
    "id": "1d3aca9161",
    "shop": "토스",

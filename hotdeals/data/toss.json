@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T17:25:02+09:00",
- "total": 20,
+ "updated_at": "2026-12-19T17:45:02+09:00",
+ "total": 21,
  "deals": [
+  {
+   "id": "cfb70ce296",
+   "title": "페스츄리 바비큐 오징어, 200g, 4개",
+   "price": "16,844원",
+   "image": "https://shopping.toss.im/live/temp/2026-05-29/695974d4-4a3e-48d5-84bf-14c13dbcd099.jpeg",
+   "url": "https://toss.shopping/_m/VBKa4z0n",
+   "expires_at": "2026-12-20T17:36:01+09:00"
+  },
   {
    "id": "1d3aca9161",
    "title": "사리원 소불고기, 500g, 4팩",
