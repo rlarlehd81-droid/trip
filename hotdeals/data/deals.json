@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T18:15:02+09:00",
+ "updated_at": "2026-12-19T18:45:02+09:00",
  "total": 43,
  "deals": [
+  {
+   "id": "388999f17c",
+   "shop": "G마켓",
+   "title": "르꼬끄 겨울 가방/목도리",
+   "image": "https://gdimg.gmarket.co.kr/4852589137/still/600",
+   "price": "29,810원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4852589137",
+   "heat": 2,
+   "registered": "2026-12-19T18:35:16+09:00",
+   "expires_at": "2026-12-20T18:35:16+09:00"
+  },
   {
    "id": "09b3522d79",
    "shop": "토스",
@@ -516,18 +528,6 @@
    "heat": 2,
    "registered": "2026-12-18T19:01:21+09:00",
    "expires_at": "2026-12-19T19:01:21+09:00"
-  },
-  {
-   "id": "c3d0ab91ce",
-   "shop": "토스",
-   "title": "한맥 불벅 145g 10개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-08/7a3ea228-8743-4685-96bd-dc090b18026c.jpeg",
-   "price": "9,730원",
-   "note": "",
-   "url": "https://toss.shopping/_m/pv9PzEMh",
-   "heat": 1,
-   "registered": "2026-12-18T18:41:21+09:00",
-   "expires_at": "2026-12-19T18:41:21+09:00"
   }
  ]
 }
