@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-20T05:45:02+09:00",
- "total": 37,
+ "updated_at": "2026-12-20T05:55:02+09:00",
+ "total": 39,
  "deals": [
+  {
+   "id": "b3b4370f88",
+   "shop": "토스",
+   "title": "바스 차량용 탈취제 컴팩트, 코튼향, 140g, 1개",
+   "image": "https://shopping.toss.im/live/taca/ai/YWU0Mjkx/U3M2MlBUOCtUL1NGa2JQVFV1RnRibWxldExHMUc3UFIwYTlOTGtyQXR0RT0.png",
+   "price": "7,400원",
+   "note": "",
+   "url": "https://toss.shopping/_m/r4wcAkHA",
+   "heat": 1,
+   "registered": "2026-12-20T05:50:33+09:00",
+   "expires_at": "2026-12-21T05:50:33+09:00"
+  },
+  {
+   "id": "895c4f1555",
+   "shop": "토스",
+   "title": "헬로바이오 알파CD 원데이핏 알파시클로덱스트린 난소화성말토덱스트린, 3g, 14포, 12개",
+   "image": "https://shopping.toss.im/live/temp/2025-11-05/00d4a0b2-f806-4ec8-affb-71f91babddf9.jpeg",
+   "price": "29,300원",
+   "note": "",
+   "url": "https://toss.shopping/_m/ZLSN62su",
+   "heat": 1,
+   "registered": "2026-12-20T05:50:26+09:00",
+   "expires_at": "2026-12-21T05:50:26+09:00"
+  },
   {
    "id": "b785e41b02",
    "shop": "토스",
