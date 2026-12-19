@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T17:15:02+09:00",
- "total": 21,
+ "updated_at": "2026-12-19T17:25:02+09:00",
+ "total": 20,
  "deals": [
   {
    "id": "1d3aca9161",
@@ -161,14 +161,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-18/59455c57-ffbe-40aa-b0ba-8c7b208105e9.webp",
    "url": "https://toss.shopping/_m/bFDAGgtv",
    "expires_at": "2026-12-19T18:11:15+09:00"
-  },
-  {
-   "id": "194c1d6448",
-   "title": "너트루 와플 땅콩빵 400g x 2팩",
-   "price": "9,000원",
-   "image": "https://shopping.toss.im/live/temp/2026-04-21/0409c17a-6f99-4076-aaf8-82f8438fb0bc.png",
-   "url": "https://toss.shopping/_m/J3UNJWZj",
-   "expires_at": "2026-12-19T17:20:56+09:00"
   }
  ]
 }
