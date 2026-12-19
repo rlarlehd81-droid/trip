@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T11:45:02+09:00",
- "total": 46,
+ "updated_at": "2026-12-19T12:15:02+09:00",
+ "total": 47,
  "deals": [
+  {
+   "id": "c4e2aa27e8",
+   "shop": "G마켓",
+   "title": "휠라 웨이비 맥스 운동화",
+   "image": "https://gdimg.gmarket.co.kr/3183381275/still/600",
+   "price": "41,330원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3183381275",
+   "heat": 3,
+   "registered": "2026-12-19T12:06:11+09:00",
+   "expires_at": "2026-12-20T12:06:11+09:00"
+  },
   {
    "id": "ba7d0fff99",
    "shop": "토스",
