@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-19T13:45:02+09:00",
+ "updated_at": "2026-12-19T14:25:02+09:00",
  "total": 46,
  "deals": [
+  {
+   "id": "eef17580d9",
+   "shop": "G마켓",
+   "title": "발스낵 그랜드 감자칩 8개",
+   "image": "https://gdimg.gmarket.co.kr/4913609036/still/600",
+   "price": "18,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913609036",
+   "heat": 2,
+   "registered": "2026-12-19T14:20:37+09:00",
+   "expires_at": "2026-12-20T14:20:37+09:00"
+  },
   {
    "id": "c4e2aa27e8",
    "shop": "G마켓",
@@ -555,18 +567,6 @@
    "heat": 2,
    "registered": "2026-12-18T14:40:29+09:00",
    "expires_at": "2026-12-19T14:40:29+09:00"
-  },
-  {
-   "id": "8b7b04097b",
-   "shop": "G마켓",
-   "title": "뚜레쥬르 제품교환권 2만원권",
-   "image": "https://gdimg.gmarket.co.kr/4936506301/still/600",
-   "price": "16,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936506301",
-   "heat": 2,
-   "registered": "2026-12-18T14:20:23+09:00",
-   "expires_at": "2026-12-19T14:20:23+09:00"
   }
  ]
 }
