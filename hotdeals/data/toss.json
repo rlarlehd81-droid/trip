@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-19T10:25:02+09:00",
- "total": 15,
+ "updated_at": "2026-12-19T10:55:02+09:00",
+ "total": 16,
  "deals": [
+  {
+   "id": "b7b6f86f9f",
+   "title": "청원생명쌀 알찬미 특등급 10kg",
+   "price": "29,520원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-10/62a6f0d3-a4a7-4f85-8c1d-6d1fb2d7cf95.jpeg",
+   "url": "https://toss.shopping/_m/LzYfQ9Cq",
+   "expires_at": "2026-12-20T10:50:44+09:00"
+  },
   {
    "id": "ddbe880cb3",
    "title": "익스트림 퍼스트 펭귄 에너지드링크, 제로슈거, 저칼로리, 250ml, 24캔",
