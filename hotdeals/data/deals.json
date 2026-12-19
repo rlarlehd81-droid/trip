@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T14:25:02+09:00",
- "total": 46,
+ "updated_at": "2026-12-19T14:45:03+09:00",
+ "total": 45,
  "deals": [
   {
    "id": "eef17580d9",
@@ -555,18 +555,6 @@
    "heat": 2,
    "registered": "2026-12-18T14:50:25+09:00",
    "expires_at": "2026-12-19T14:50:25+09:00"
-  },
-  {
-   "id": "4e8ab61e79",
-   "shop": "G마켓",
-   "title": "하프클럽/나이키 후드집업 프렌치테리 기본 스우시 로고 후드티",
-   "image": "https://gdimg.gmarket.co.kr/4690984402/still/600",
-   "price": "30,110원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4690984402",
-   "heat": 2,
-   "registered": "2026-12-18T14:40:29+09:00",
-   "expires_at": "2026-12-19T14:40:29+09:00"
   }
  ]
 }
