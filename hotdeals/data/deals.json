@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-19T16:15:02+09:00",
- "total": 45,
+ "updated_at": "2026-12-19T16:45:02+09:00",
+ "total": 46,
  "deals": [
+  {
+   "id": "1d3aca9161",
+   "shop": "토스",
+   "title": "사리원 소불고기, 500g, 4팩",
+   "image": "https://shopping.toss.im/live/taca/ai/MDVkNWU3/QU9uMEFXT0h1WUhHdjlEeHJCNUFRNlg5WUlleDhDSWZBV1BDQ0QvT0R2UGk.png",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/B53GTGKn",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-19T16:35:50+09:00",
+   "expires_at": "2026-12-20T16:35:50+09:00"
+  },
   {
    "id": "dc538e4e66",
    "shop": "토스",
