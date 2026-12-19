@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T23:35:01+09:00",
- "total": 37,
+ "updated_at": "2026-12-19T23:45:01+09:00",
+ "total": 36,
  "deals": [
   {
    "id": "67decf4a8e",
@@ -445,18 +445,6 @@
    "drop": true,
    "registered": "2026-12-19T00:20:52+09:00",
    "expires_at": "2026-12-20T00:20:52+09:00"
-  },
-  {
-   "id": "9cfbb0b2c1",
-   "shop": "G마켓",
-   "title": "폴햄 덤블 플리스 집업 외 여러 종",
-   "image": "https://gdimg.gmarket.co.kr/4916418333/still/600",
-   "price": "27,660원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4916418333",
-   "heat": 2,
-   "registered": "2026-12-18T23:35:56+09:00",
-   "expires_at": "2026-12-19T23:35:56+09:00"
   }
  ]
 }
