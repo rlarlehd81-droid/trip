@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-20T06:15:02+09:00",
- "total": 23,
+ "updated_at": "2026-12-20T06:45:02+09:00",
+ "total": 25,
  "deals": [
+  {
+   "id": "ced9d4cba9",
+   "title": "파오리 가염 포션 버터, 125g, 2개",
+   "price": "10,980원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/OGQ2NmM1/QU1iWjU3bGg1cHRzT1hOYzA0emJxeHAydWVTbjF4dmJheTQ0WnRsU3RMejA.png",
+   "url": "https://toss.shopping/_m/fAIoqNiA",
+   "expires_at": "2026-12-21T06:40:40+09:00"
+  },
+  {
+   "id": "cf76f14110",
+   "title": "풀무원 생수, 500ml, 40개",
+   "price": "9,880원",
+   "image": "https://shopping.toss.im/live/temp/2026-05-08/0cb4a102-8c03-49ba-96d8-227df288493a.jpeg",
+   "url": "https://toss.shopping/_m/FZeaX0jv",
+   "expires_at": "2026-12-21T06:40:35+09:00"
+  },
+  {
+   "id": "a100304598",
+   "title": "김삼두장인 두부야채어묵바 150g 5봉",
+   "price": "8,810원",
+   "image": "https://shopping.toss.im/live/temp/2026-06-05/04ca20ba-b4fb-4b0a-b6bb-1306650cd638.jpeg",
+   "url": "https://toss.shopping/_m/XQZ7ULnq",
+   "expires_at": "2026-12-21T06:40:29+09:00"
+  },
   {
    "id": "cc9f5450ce",
    "title": "G7 커피 퓨어블랙 라이트, 0.9g, 110개입, 2개",
@@ -177,14 +201,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-07-17/e90ab4bc-f1a4-498e-8666-cb4e70475286.jpeg",
    "url": "https://toss.shopping/_m/JpHzQQzg",
    "expires_at": "2026-12-20T07:06:21+09:00"
-  },
-  {
-   "id": "3f663c5250",
-   "title": "서울우유 고칼슘 무가당 블랙9곡 두유, 190ml, 32개",
-   "price": "14,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MDljNzQz/QU1INzJlWU5ack5EWVNYNWljalpERFN6ZGo5T0h3YkI4dkgwbjlqaGdYd0g.png",
-   "url": "https://toss.shopping/_m/hyoQtJio",
-   "expires_at": "2026-12-20T06:35:58+09:00"
   }
  ]
 }
