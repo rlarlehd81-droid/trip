@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-19T10:15:02+09:00",
- "total": 39,
+ "updated_at": "2026-12-19T10:25:02+09:00",
+ "total": 40,
  "deals": [
+  {
+   "id": "ddbe880cb3",
+   "shop": "토스",
+   "title": "익스트림 퍼스트 펭귄 에너지드링크, 제로슈거, 저칼로리, 250ml, 24캔",
+   "image": "https://shopping.toss.im/live/temp/2026-08-10/d3b3c4f5-33fc-4324-9121-61a1a8c5ac56.jpeg",
+   "price": "15,552원",
+   "note": "",
+   "url": "https://toss.shopping/_m/xDzznX4s",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-19T10:20:38+09:00",
+   "expires_at": "2026-12-20T10:20:38+09:00"
+  },
   {
    "id": "1db111cd8a",
    "shop": "11번가",
