@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T16:45:02+09:00",
- "total": 46,
+ "updated_at": "2026-12-19T17:15:02+09:00",
+ "total": 45,
  "deals": [
   {
    "id": "1d3aca9161",
@@ -554,18 +554,6 @@
    "heat": 2,
    "registered": "2026-12-18T17:15:49+09:00",
    "expires_at": "2026-12-19T17:15:49+09:00"
-  },
-  {
-   "id": "0bc463e400",
-   "shop": "토스",
-   "title": "디베아 하이라이트 히터 오브히터, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-07/d05db23d-63c1-4170-b482-208592c0a400.png",
-   "price": "73,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/hWVahCmk",
-   "heat": 1,
-   "registered": "2026-12-18T17:05:46+09:00",
-   "expires_at": "2026-12-19T17:05:46+09:00"
   }
  ]
 }
