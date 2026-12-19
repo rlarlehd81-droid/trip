@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-20T01:45:02+09:00",
- "total": 35,
+ "updated_at": "2026-12-20T02:45:02+09:00",
+ "total": 36,
  "deals": [
+  {
+   "id": "e56b2748c3",
+   "shop": "토스",
+   "title": "해담별 제주 흑돼지 왕구이, 1.2kg, 2개",
+   "image": "https://shopping.toss.im/live/taca/ai/MmY5OTFm/QVBneVFOcVd6UDJVRkRTa2VwQ1NRVVZqc1JCdGdNM2dreisrYkg3d0NPdng.png",
+   "price": "15,800원",
+   "note": "",
+   "url": "https://toss.shopping/_m/Nkr92hqf",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-20T02:35:08+09:00",
+   "expires_at": "2026-12-21T02:35:08+09:00"
+  },
   {
    "id": "9e77ef515c",
    "shop": "G마켓",
