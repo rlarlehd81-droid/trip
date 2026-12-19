@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T09:15:02+09:00",
- "total": 41,
+ "updated_at": "2026-12-19T09:35:02+09:00",
+ "total": 40,
  "deals": [
   {
    "id": "8dc1b89254",
@@ -488,18 +488,6 @@
    "heat": 2,
    "registered": "2026-12-18T10:00:49+09:00",
    "expires_at": "2026-12-19T10:00:49+09:00"
-  },
-  {
-   "id": "b68c737080",
-   "shop": "G마켓",
-   "title": "롯데 PTC 저소음 이동식 온풍기 EH-2500",
-   "image": "https://gdimg.gmarket.co.kr/4582740977/still/600",
-   "price": "68,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4582740977",
-   "heat": 2,
-   "registered": "2026-12-18T09:30:42+09:00",
-   "expires_at": "2026-12-19T09:30:42+09:00"
   }
  ]
 }
