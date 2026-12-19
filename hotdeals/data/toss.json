@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-20T08:15:02+09:00",
- "total": 26,
+ "updated_at": "2026-12-20T08:45:02+09:00",
+ "total": 27,
  "deals": [
+  {
+   "id": "f62c8e2295",
+   "title": "글루글루 하루가글, 레몬향, 36정, 2개",
+   "price": "10,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/MzZmMWZm/QU5lZUtFUXA5UDhFUVB0Mmc4RXJxMk15Um92MVJaQXUzWXBnM1MraFlGMFA.png",
+   "url": "https://toss.shopping/_m/NE6DVWtv",
+   "expires_at": "2026-12-21T08:40:53+09:00"
+  },
   {
    "id": "0bf5ad3d9c",
    "title": "더 빅토리아, 청포도, 500ml, 20개 + 파인애플, 500ml, 20개",
