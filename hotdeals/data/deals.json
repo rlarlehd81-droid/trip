@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T02:55:01+09:00",
- "total": 37,
+ "updated_at": "2026-12-20T05:25:02+09:00",
+ "total": 38,
  "deals": [
+  {
+   "id": "b785e41b02",
+   "shop": "토스",
+   "title": "이지앤프리 담은 김치통, 블랙, 3.2L, 2통",
+   "image": "https://shopping.toss.im/9a2/live/product/846585429/9a204993-3731-4186-8353-22d252d815af.jpg",
+   "price": "6,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/1od0uH4i",
+   "heat": 1,
+   "registered": "2026-12-20T05:20:21+09:00",
+   "expires_at": "2026-12-21T05:20:21+09:00"
+  },
   {
    "id": "c45e6e8cad",
    "shop": "토스",
