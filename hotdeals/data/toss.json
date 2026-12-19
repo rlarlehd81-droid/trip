@@ -1,7 +1,15 @@
 {
- "updated_at": "2026-12-20T02:45:02+09:00",
- "total": 19,
+ "updated_at": "2026-12-20T02:55:01+09:00",
+ "total": 20,
  "deals": [
+  {
+   "id": "c45e6e8cad",
+   "title": "예진원 ABC주스, 80ml, 35개",
+   "price": "8,500원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-28/780143de-df4a-49b0-9700-2d92628fb408.jpeg",
+   "url": "https://toss.shopping/_m/tWnQ9ZL8",
+   "expires_at": "2026-12-21T02:50:17+09:00"
+  },
   {
    "id": "e56b2748c3",
    "title": "해담별 제주 흑돼지 왕구이, 1.2kg, 2개",
