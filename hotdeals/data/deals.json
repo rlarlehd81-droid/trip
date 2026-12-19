@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T05:25:02+09:00",
- "total": 38,
+ "updated_at": "2026-12-20T05:45:02+09:00",
+ "total": 37,
  "deals": [
   {
    "id": "b785e41b02",
@@ -457,18 +457,6 @@
    "heat": 1,
    "registered": "2026-12-19T06:06:25+09:00",
    "expires_at": "2026-12-20T06:06:25+09:00"
-  },
-  {
-   "id": "307e9b98ad",
-   "shop": "토스",
-   "title": "부엉이 히트 테라피 붙이는 슬림 온열팩, 30매입, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-10-29/4dacc404-d0ae-4e8b-8bb6-ce466686dab0.png",
-   "price": "6,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/tZWHLdww",
-   "heat": 1,
-   "registered": "2026-12-19T05:35:50+09:00",
-   "expires_at": "2026-12-20T05:35:50+09:00"
   }
  ]
 }
