@@ -1,8 +1,46 @@
 {
- "updated_at": "2026-12-20T16:51:29+09:00",
+ "updated_at": "2026-12-20T17:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 41,
+ "total": 44,
  "deals": [
+  {
+   "id": "5a979c843f",
+   "shop": "G마켓",
+   "title": "스팸 라이트 120g 10개",
+   "image": "https://gdimg.gmarket.co.kr/4865760599/still/600",
+   "price": "14,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4865760599",
+   "heat": 2,
+   "registered": "2026-12-20T17:10:39+09:00",
+   "expires_at": "2026-12-21T17:10:39+09:00"
+  },
+  {
+   "id": "e2b1b5d807",
+   "shop": "토스",
+   "title": "플로비즈 시그니처 야생화꿀, 2kg, 1개",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjgyMTM3/QUxUbnNPRmJjazhQbk16eThHY2pUczhZWExNNTUrUEswQW9mTlEvMTRPNUY.png",
+   "price": "13,120원",
+   "note": "",
+   "url": "https://toss.shopping/_m/RpZ9nJsv",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-20T17:10:34+09:00",
+   "expires_at": "2026-12-21T17:10:34+09:00"
+  },
+  {
+   "id": "023b3c1561",
+   "shop": "토스",
+   "title": "지그비 컴팩트 초미세모 칫솔, 22개입, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2025-11-24/17bf3af3-1a4f-45f0-bd43-f2047cced52a.jpeg",
+   "price": "10,210원",
+   "note": "",
+   "url": "https://toss.shopping/_m/7NTfrdWd",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-20T17:10:28+09:00",
+   "expires_at": "2026-12-21T17:10:28+09:00"
+  },
   {
    "id": "483391b30a",
    "shop": "G마켓",
