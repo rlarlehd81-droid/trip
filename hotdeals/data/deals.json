@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T14:25:02+09:00",
- "total": 43,
+ "updated_at": "2026-12-20T14:55:02+09:00",
+ "total": 41,
  "deals": [
   {
    "id": "8641e38b56",
@@ -512,31 +512,6 @@
    "drop": true,
    "registered": "2026-12-19T15:10:45+09:00",
    "expires_at": "2026-12-20T15:10:45+09:00"
-  },
-  {
-   "id": "89635a2a75",
-   "shop": "토스",
-   "title": "액츠 퍼펙트 대용량 실내건조 세탁세제, 일반드럼겸용, 2.6L, 2개",
-   "image": "https://shopping.toss.im/live/temp/2026-10-28/e1ad7732-5005-4d95-9cef-f84536d3feb7.jpeg",
-   "price": "12,200원",
-   "note": "",
-   "url": "https://toss.shopping/_m/XH5o8iUi",
-   "heat": 1,
-   "registered": "2026-12-19T14:50:40+09:00",
-   "expires_at": "2026-12-20T14:50:40+09:00"
-  },
-  {
-   "id": "78aa78ba18",
-   "shop": "토스",
-   "title": "송병장 주머니 핫팩, 100g, 100개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-28/87c0f842-01eb-47a9-8ec2-caf0c28b89cf.jpeg",
-   "price": "31,980원",
-   "note": "",
-   "url": "https://toss.shopping/_m/r4XSjLQ3",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-19T14:50:34+09:00",
-   "expires_at": "2026-12-20T14:50:34+09:00"
   }
  ]
 }
