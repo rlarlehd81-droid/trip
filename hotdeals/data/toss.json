@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-20T17:44:20+09:00",
+ "updated_at": "2026-12-20T18:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 29,
  "deals": [
+  {
+   "id": "ebde7d0a51",
+   "title": "맥스 앤 맥스 전자레인지 라면 용기, 아이보리 1L 1개 + 올리브그린 1L 1개 + 뚜껑, 2개",
+   "price": "5,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
+   "url": "https://toss.shopping/_m/tNTONOxl",
+   "expires_at": "2026-12-21T17:55:33+09:00"
+  },
   {
    "id": "f1f5296582",
    "title": "법성포 정품 영광 굴비, 18cm 내외, 20마리, 1.2-1.3kg, 1세트",
@@ -226,14 +234,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/OWMwNDcy/QVBIUDhhOFBFd096T0h5K1hNZURRNnM0Zkx3MDlZSExTVkorTmJhdEVNNTU.png",
    "url": "https://toss.shopping/_m/BGDRbw6e",
    "expires_at": "2026-12-21T00:41:05+09:00"
-  },
-  {
-   "id": "09b3522d79",
-   "title": "국내산 햇 호풍미 한입 호박고구마, 3kg, 1박스",
-   "price": "7,400원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/6f06b118-e9e3-4e68-b102-c3bb94aa0aef.png",
-   "url": "https://toss.shopping/_m/XX1R6Tz6",
-   "expires_at": "2026-12-20T18:01:13+09:00"
   }
  ]
 }
