@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-20T18:05:01+09:00",
+ "updated_at": "2026-12-20T18:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 48,
+ "total": 49,
  "deals": [
+  {
+   "id": "7e4d86a390",
+   "shop": "G마켓",
+   "title": "미홀 ECO 17L 스마트 센서 휴지통 외 다양",
+   "image": "https://gdimg.gmarket.co.kr/3840482493/still/600",
+   "price": "24,280원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3840482493",
+   "heat": 2,
+   "registered": "2026-12-20T18:10:38+09:00",
+   "expires_at": "2026-12-21T18:10:38+09:00"
+  },
   {
    "id": "ebde7d0a51",
    "shop": "토스",
