@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T13:45:02+09:00",
- "total": 44,
+ "updated_at": "2026-12-20T14:25:02+09:00",
+ "total": 43,
  "deals": [
   {
    "id": "8641e38b56",
@@ -537,18 +537,6 @@
    "drop": true,
    "registered": "2026-12-19T14:50:34+09:00",
    "expires_at": "2026-12-20T14:50:34+09:00"
-  },
-  {
-   "id": "eef17580d9",
-   "shop": "G마켓",
-   "title": "발스낵 그랜드 감자칩 8개",
-   "image": "https://gdimg.gmarket.co.kr/4913609036/still/600",
-   "price": "18,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913609036",
-   "heat": 2,
-   "registered": "2026-12-19T14:20:37+09:00",
-   "expires_at": "2026-12-20T14:20:37+09:00"
   }
  ]
 }
