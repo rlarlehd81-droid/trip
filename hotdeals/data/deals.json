@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T14:55:02+09:00",
- "total": 41,
+ "updated_at": "2026-12-20T15:15:02+09:00",
+ "total": 40,
  "deals": [
   {
    "id": "8641e38b56",
@@ -499,19 +499,6 @@
    "heat": 1,
    "registered": "2026-12-19T16:05:45+09:00",
    "expires_at": "2026-12-20T16:05:45+09:00"
-  },
-  {
-   "id": "99a514642e",
-   "shop": "토스",
-   "title": "오즈랜드 리얼 생감자 스틱 20g 18봉 2박스",
-   "image": "https://shopping.toss.im/live/temp/2026-07-31/b0d16d16-39b3-4b77-876d-63264a53ce0a.jpeg",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/LwamXUd4",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-19T15:10:45+09:00",
-   "expires_at": "2026-12-20T15:10:45+09:00"
   }
  ]
 }
