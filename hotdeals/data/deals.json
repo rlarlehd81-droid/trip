@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-20T20:55:01+09:00",
+ "updated_at": "2026-12-20T21:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 57,
+ "total": 58,
  "deals": [
+  {
+   "id": "930679fe31",
+   "shop": "G마켓",
+   "title": "10종세트 편안한핏 남성 팬티 드로즈",
+   "image": "https://gdimg.gmarket.co.kr/4166711476/still/600",
+   "price": "12,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4166711476",
+   "heat": 2,
+   "registered": "2026-12-20T21:16:32+09:00",
+   "expires_at": "2026-12-21T21:16:32+09:00"
+  },
   {
    "id": "49da36e84e",
    "shop": "11번가",
