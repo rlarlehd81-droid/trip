@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T10:34:42+09:00",
- "total": 28,
+ "updated_at": "2026-12-20T10:55:04+09:00",
+ "total": 27,
  "deals": [
   {
    "id": "29a1b54955",
@@ -217,14 +217,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-10/a81f461b-5b80-4b21-9f74-a60eb08de091.jpeg",
    "url": "https://toss.shopping/_m/hdjm9lL3",
    "expires_at": "2026-12-20T11:36:05+09:00"
-  },
-  {
-   "id": "b7b6f86f9f",
-   "title": "청원생명쌀 알찬미 특등급 10kg",
-   "price": "29,520원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-10/62a6f0d3-a4a7-4f85-8c1d-6d1fb2d7cf95.jpeg",
-   "url": "https://toss.shopping/_m/LzYfQ9Cq",
-   "expires_at": "2026-12-20T10:50:44+09:00"
   }
  ]
 }
