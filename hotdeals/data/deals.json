@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-20T19:15:01+09:00",
+ "updated_at": "2026-12-20T19:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 51,
+ "total": 52,
  "deals": [
+  {
+   "id": "90d5bba2ca",
+   "shop": "G마켓",
+   "title": "베트남 천연벌꿀 6종 크리스마스 선물세트",
+   "image": "https://gdimg.gmarket.co.kr/4821318802/still/600",
+   "price": "21,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4821318802",
+   "heat": 2,
+   "registered": "2026-12-20T19:31:12+09:00",
+   "expires_at": "2026-12-21T19:31:12+09:00"
+  },
   {
    "id": "f7774a9ffd",
    "shop": "G마켓",
