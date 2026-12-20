@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T10:34:42+09:00",
- "total": 44,
+ "updated_at": "2026-12-20T10:45:04+09:00",
+ "total": 43,
  "deals": [
   {
    "id": "29a1b54955",
@@ -535,20 +535,6 @@
    "heat": 1,
    "registered": "2026-12-19T10:50:44+09:00",
    "expires_at": "2026-12-20T10:50:44+09:00"
-  },
-  {
-   "id": "ea796eebb8",
-   "shop": "G마켓",
-   "title": "옥구촌 한우해장국 530g 4팩",
-   "image": "https://gdimg.gmarket.co.kr/4756614668/still/600",
-   "price": "11,550원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4756614668",
-   "list_off": 17,
-   "list_price": "13,900원",
-   "heat": 2,
-   "registered": "2026-12-19T10:35:49+09:00",
-   "expires_at": "2026-12-20T10:35:49+09:00"
   }
  ]
 }
