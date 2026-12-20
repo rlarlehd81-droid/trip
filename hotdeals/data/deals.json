@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T20:03:13+09:00",
+ "updated_at": "2026-12-20T20:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 54,
+ "total": 53,
  "deals": [
   {
    "id": "c681a23491",
@@ -660,18 +660,6 @@
    "heat": 2,
    "registered": "2026-12-19T20:15:24+09:00",
    "expires_at": "2026-12-20T20:15:24+09:00"
-  },
-  {
-   "id": "6970d2b509",
-   "shop": "11번가",
-   "title": "오므론 개인용 저주파 자극기 HV-F022",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/3300707938/B.webp",
-   "price": "52,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3300707938",
-   "heat": 2,
-   "registered": "2026-12-19T20:05:28+09:00",
-   "expires_at": "2026-12-20T20:05:28+09:00"
   }
  ]
 }

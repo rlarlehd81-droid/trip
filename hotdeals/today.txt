@@ -1,6 +1,6 @@
 # 오늘의 핫딜 (등록 24시간 안 딜)
 페이지: https://rlarlehd81-droid.github.io/trip/hotdeals/
-딜 수: 54건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
+딜 수: 53건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
 링크 안내: '제휴 링크'는 구매 시 운영자가 수수료를 받는 광고 링크입니다. '제휴 없음'은 원글 주소입니다.
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 더 자세한 항목(JSON): https://rlarlehd81-droid.github.io/trip/hotdeals/data/deals.json
@@ -378,10 +378,3 @@
    마감: 2026-12-20 20:15
    출처: G마켓
    제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3088827853
-
-54. [11번가] 오므론 개인용 저주파 자극기 HV-F022
-   가격: 52,900원
-   등록: 2026-12-19 20:05
-   마감: 2026-12-20 20:05
-   출처: 11번가
-   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3300707938
