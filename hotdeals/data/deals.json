@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T09:05:02+09:00",
- "total": 44,
+ "updated_at": "2026-12-20T09:15:02+09:00",
+ "total": 43,
  "deals": [
   {
    "id": "c9fee18591",
@@ -537,19 +537,6 @@
    "heat": 2,
    "registered": "2026-12-19T10:05:41+09:00",
    "expires_at": "2026-12-20T10:05:41+09:00"
-  },
-  {
-   "id": "8dc1b89254",
-   "shop": "토스",
-   "title": "동아오츠카 나랑드사이다 제로 , 345ml, 24개",
-   "image": "https://shopping.toss.im/live/temp/2025-08-16/583742ce-0d94-4d21-b53f-341a22dc0bc6.jpeg",
-   "price": "7,499원",
-   "note": "",
-   "url": "https://toss.shopping/_m/lY1elyz",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-19T09:05:30+09:00",
-   "expires_at": "2026-12-20T09:05:30+09:00"
   }
  ]
 }
