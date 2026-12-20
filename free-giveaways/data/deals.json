@@ -1,50 +1,9 @@
 {
- "updated_at": "2026-12-20T06:00:01+09:00",
- "total": 6,
+ "updated_at": "2026-12-21T07:11:50+09:00",
+ "total": 4,
  "deals": [
   {
-   "id": "event-20261220-001",
-   "deadline_label": "12월 20일 마감",
-   "ends_at": "2026-12-21T00:00:00+09:00",
-   "organizer": "성평등가족부",
-   "benefit": "누리집 만족도 조사 · 커피·제과상품권 1만원권 상당(300명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-20",
-   "steps": [
-    "공식 설문 페이지 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "당첨 발표 12월 24일",
-   "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
-   "tags": [
-    "form"
-   ],
-   "image": "https://mogef.go.kr/ce3/namoimage/images/000175/20261130092853982_FP770WG3.png"
-  },
-  {
-   "id": "event-20261220-002",
-   "deadline_label": "12월 20일 마감",
-   "ends_at": "2026-12-21T00:00:00+09:00",
-   "organizer": "소곳소곳 김포",
-   "benefit": "1만원 상당 모바일 교환권(10명)",
-   "entry": "direct",
-   "entry_label": "설문·웹폼",
-   "entry_icon": "📝",
-   "deadline": "2026-12-20",
-   "steps": [
-    "공식 설문 페이지 열기",
-    "설문 작성 후 제출"
-   ],
-   "eligibility": "'소곳소곳 김포' 플랫폼 이용자 대상 · 당첨 발표 12월 22일",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
-   "tags": [
-    "form"
-   ]
-  },
-  {
-   "id": "event-20261220-003",
+   "id": "event-20261221-001",
    "deadline_label": "12월 27일 마감",
    "ends_at": "2026-12-28T00:00:00+09:00",
    "organizer": "교육부 × Daum 공익캠페인",
@@ -63,7 +22,7 @@
    "image": "https://campaign.daum-kg.net/shineyouth/assets/pc_img/support-14-og-main-only-20261120.png"
   },
   {
-   "id": "event-20261220-004",
+   "id": "event-20261221-002",
    "deadline_label": "12월 28일 마감",
    "ends_at": "2026-12-29T00:00:00+09:00",
    "organizer": "EBS",
@@ -83,7 +42,7 @@
    ]
   },
   {
-   "id": "event-20261220-005",
+   "id": "event-20261221-003",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -102,7 +61,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261220-006",
+   "id": "event-20261221-004",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
