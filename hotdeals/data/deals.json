@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T12:15:02+09:00",
- "total": 38,
+ "updated_at": "2026-12-20T12:45:02+09:00",
+ "total": 39,
  "deals": [
+  {
+   "id": "07c1010c6a",
+   "shop": "G마켓",
+   "title": "하림 닭가슴살 블랙페퍼 100g 10봉",
+   "image": "https://gdimg.gmarket.co.kr/3179086721/still/600",
+   "price": "18,280원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3179086721",
+   "heat": 2,
+   "registered": "2026-12-20T12:35:37+09:00",
+   "expires_at": "2026-12-21T12:35:37+09:00"
+  },
   {
    "id": "2cd8d5e7c4",
    "shop": "토스",
