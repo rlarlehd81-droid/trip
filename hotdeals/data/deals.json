@@ -1,8 +1,21 @@
 {
- "updated_at": "2026-12-21T08:02:59+09:00",
+ "updated_at": "2026-12-21T08:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 54,
  "deals": [
+  {
+   "id": "75efaaa72d",
+   "shop": "토스",
+   "title": "스페시핏 곰팡이 제거제, 500ml, 4개",
+   "image": "https://shopping.toss.im/live/temp/2025-12-06/bc7b10ed-6617-4bbb-aa8e-c8f4b9bd9bd9.jpeg",
+   "price": "18,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/Pgw1wFLv",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-21T08:10:25+09:00",
+   "expires_at": "2026-12-22T08:10:25+09:00"
+  },
   {
    "id": "dcbc3f07f0",
    "shop": "알리익스프레스",
@@ -659,19 +672,6 @@
    "heat": 1,
    "registered": "2026-12-20T08:40:53+09:00",
    "expires_at": "2026-12-21T08:40:53+09:00"
-  },
-  {
-   "id": "0bf5ad3d9c",
-   "shop": "토스",
-   "title": "더 빅토리아, 청포도, 500ml, 20개 + 파인애플, 500ml, 20개",
-   "image": "https://shopping.toss.im/live/taca/ai/ZWMxOGNm/QUtFZHdZMUw2MkpGNzd5QUdIclJvWk8xa1RiRU1wSlNHMDF0bFhic1JLNys.png",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/lDLV6HKA",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-20T08:10:47+09:00",
-   "expires_at": "2026-12-21T08:10:47+09:00"
   }
  ]
 }
