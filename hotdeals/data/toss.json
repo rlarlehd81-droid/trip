@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-21T08:45:02+09:00",
+ "updated_at": "2026-12-21T08:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 27,
+ "total": 28,
  "deals": [
+  {
+   "id": "5a45654e26",
+   "title": "사리원 소불고기 500g 10팩",
+   "price": "38,160원",
+   "image": "https://shopping.toss.im/live/taca/ai/OTI4ZjJm/QU9uMEFXT0h1WUhHdjlEeHJCNUFRNlg5WUlleDhDSWZBV1BDQ0QvT0R2UGk.png",
+   "url": "https://toss.shopping/_m/3T8dd0w7",
+   "expires_at": "2026-12-22T08:45:39+09:00"
+  },
   {
    "id": "0a4fee8dc4",
    "title": "자동 변기세정제 맥스, 320g, 12개",
