@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T13:25:02+09:00",
- "total": 40,
+ "updated_at": "2026-12-20T13:34:56+09:00",
+ "total": 41,
  "deals": [
+  {
+   "id": "f452894b94",
+   "shop": "G마켓",
+   "title": "동원 꽁치 캔 300g 5개",
+   "image": "https://gdimg.gmarket.co.kr/1587636111/still/600",
+   "price": "14,300원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1587636111",
+   "heat": 2,
+   "registered": "2026-12-20T13:25:55+09:00",
+   "expires_at": "2026-12-21T13:25:55+09:00"
+  },
   {
    "id": "728636e25f",
    "shop": "토스",
@@ -23,6 +35,8 @@
    "price": "18,280원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3179086721",
+   "list_off": 27,
+   "list_price": "24,900원",
    "heat": 2,
    "registered": "2026-12-20T12:35:37+09:00",
    "expires_at": "2026-12-21T12:35:37+09:00"
