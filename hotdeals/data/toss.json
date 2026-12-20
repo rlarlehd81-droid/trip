@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-20T18:35:01+09:00",
+ "updated_at": "2026-12-20T20:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 31,
+ "total": 32,
  "deals": [
+  {
+   "id": "ab018a2d83",
+   "title": "에브리워터 무라벨, 2L, 12개",
+   "price": "6,290원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-22/ec632fdc-f0dc-4254-a4bf-203e6adfba16.jpeg",
+   "url": "https://toss.shopping/_m/dgbXqTKd",
+   "expires_at": "2026-12-21T20:41:26+09:00"
+  },
   {
    "id": "6cceb5adc3",
    "title": "프리디 4in1 맥세이프 무선 충전 블루투스 스피커, EA1902, 1개",
