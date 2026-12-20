@@ -1,8 +1,58 @@
 {
- "updated_at": "2026-12-21T07:37:19+09:00",
+ "updated_at": "2026-12-21T08:02:59+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 50,
+ "total": 54,
  "deals": [
+  {
+   "id": "dcbc3f07f0",
+   "shop": "알리익스프레스",
+   "title": "베이스어스 시큐리티 S2 야외 카메라 4K 고화질 태양광 무선 와이파이 카메라 IP67 방수",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S677934b18e4044c3b8c0dc34bec802adk.jpg",
+   "price": "211,200원",
+   "note": "",
+   "url": "https://s.click.aliexpress.com/e/_c4551ZOH",
+   "registered": "2026-12-21T08:02:52+09:00",
+   "expires_at": "2026-12-22T08:02:52+09:00"
+  },
+  {
+   "id": "13653b27fd",
+   "shop": "토스",
+   "title": "베베앙 라이트 물티슈 리필형, 100매입, 10팩",
+   "image": "https://shopping.toss.im/live/product/811393/f1ddcca5-4736-4f2a-afdd-f34b4795e932.jpeg",
+   "price": "8,400원",
+   "note": "",
+   "url": "https://toss.shopping/_m/HpcRFpqz",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-21T07:55:39+09:00",
+   "expires_at": "2026-12-22T07:55:39+09:00"
+  },
+  {
+   "id": "0e638cf3d9",
+   "shop": "토스",
+   "title": "하림펫푸드 밥이보약 DOG, 튼튼한 관절, 전연령, 3.4kg, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-02-23/fb3b6550-df7d-48f1-9f77-15ed60ce9c6f.jpeg",
+   "price": "26,429원",
+   "note": "",
+   "url": "https://toss.shopping/_m/BDLWC9rk",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-21T07:55:34+09:00",
+   "expires_at": "2026-12-22T07:55:34+09:00"
+  },
+  {
+   "id": "8574a7ac79",
+   "shop": "토스",
+   "title": "꿀이구마 호박 찹쌀 약과, 30g, 30개",
+   "image": "https://shopping.toss.im/live/temp/2025-12-18/0ca30fd4-88c9-4293-9819-051b311e8efe.jpeg",
+   "price": "8,400원",
+   "note": "",
+   "url": "https://toss.shopping/_m/L1timR99",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-21T07:55:28+09:00",
+   "expires_at": "2026-12-22T07:55:28+09:00"
+  },
   {
    "id": "23c8ecd83b",
    "shop": "쿠팡",
