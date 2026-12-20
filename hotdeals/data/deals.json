@@ -1,8 +1,33 @@
 {
- "updated_at": "2026-12-20T18:15:01+09:00",
+ "updated_at": "2026-12-20T18:25:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 49,
+ "total": 51,
  "deals": [
+  {
+   "id": "94661d58a4",
+   "shop": "G마켓",
+   "title": "오뗄 규그릴 직화 근본소시지 210g 10팩",
+   "image": "https://gdimg.gmarket.co.kr/4939954431/still/600",
+   "price": "28,500원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4939954431",
+   "heat": 2,
+   "registered": "2026-12-20T18:20:50+09:00",
+   "expires_at": "2026-12-21T18:20:50+09:00"
+  },
+  {
+   "id": "9c9e9d7152",
+   "shop": "토스",
+   "title": "인썸 코털제거기 INT-15",
+   "image": "https://shopping.toss.im/live/temp/2026-02-25/ff7832b3-3564-46dd-9eb5-a6575efc22e9.jpeg",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/X2Cm46ik",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-20T18:20:40+09:00",
+   "expires_at": "2026-12-21T18:20:40+09:00"
+  },
   {
    "id": "7e4d86a390",
    "shop": "G마켓",
