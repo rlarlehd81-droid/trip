@@ -1,8 +1,47 @@
 {
- "updated_at": "2026-12-21T07:25:02+09:00",
+ "updated_at": "2026-12-21T07:37:19+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 47,
+ "total": 50,
  "deals": [
+  {
+   "id": "23c8ecd83b",
+   "shop": "쿠팡",
+   "title": "오뚜기 흰밥 210g 12개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/609f/2a16b027330af1bc54cc37669c6c5602d19e5e1cd5465789acd4fc9210d1.jpg",
+   "price": "12,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeOix5waa",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T07:37:17+09:00",
+   "expires_at": "2026-12-22T07:37:17+09:00"
+  },
+  {
+   "id": "64be34b9db",
+   "shop": "쿠팡",
+   "title": "필립스 에브니아 32M2N5800 4K IPS 모니터",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/145652919081239-622b7895-fd17-45ad-b71d-4cf2882e723e.jpg",
+   "price": "509,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeLUdPf3Y",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T07:36:47+09:00",
+   "expires_at": "2026-12-22T07:36:47+09:00"
+  },
+  {
+   "id": "9563a5f13e",
+   "shop": "쿠팡",
+   "title": "스프라이트 제로 사이다 with TEA, 350ml, 24개",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/05/19/18/1/b5de012e-d332-49ab-9be4-5e6b00896427.jpg",
+   "price": "16,020원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeJkKwHoi",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-21T07:36:11+09:00",
+   "expires_at": "2026-12-22T07:36:11+09:00"
+  },
   {
    "id": "c125672e6a",
    "shop": "토스",
