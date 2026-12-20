@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>대중교통 길찾기</title>
+<style>
+  :root{
+    --bg:#eef2f7; --card:#ffffff; --ink:#14202e; --sub:#5a6b7d; --line:#d7e0ea;
+    --blue:#0b63d6; --blue-d:#084fa8; --green:#0a8a4b; --amber:#b96a00; --red:#d64545;
+    --chip:#e8eff8; --soft:#f4f8fc; --shadow:0 6px 24px rgba(16,42,72,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0d141d; --card:#16202e; --ink:#eef4fb; --sub:#9db0c3; --line:#2a3a4d;
+      --blue:#4d9bff; --blue-d:#2f7fe8; --green:#35c47c; --amber:#f0a13c; --red:#ff7a7a;
+      --chip:#1e2e42; --soft:#1a2839; --shadow:0 6px 24px rgba(0,0,0,.35); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  main{max-width:880px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:6px 0 8px;letter-spacing:-.02em}
+  .lede{font-size:17px;line-height:1.55;color:var(--sub);margin:0 0 18px}
+  .lede b{color:var(--ink)}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:20px;
+    box-shadow:var(--shadow);padding:20px;margin:0 0 18px}
+  h2{font-size:22px;margin:0 0 6px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  h2 .ic{flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--chip)}
+  h2 .ic svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .hint{color:var(--sub);font-size:15px;line-height:1.55;margin:0 0 14px}
+
+  /* 길찾기 폼 */
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:15px;font-weight:700;margin:0 0 6px}
+  .field label .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:1px}
+  .dot.from{background:var(--green)} .dot.to{background:var(--red)}
+  .row{display:flex;gap:8px}
+  input[type=text]{flex:1;min-width:0;min-height:56px;font-size:18px;padding:0 14px;
+    border:2px solid var(--line);border-radius:14px;background:var(--soft);color:var(--ink)}
+  input[type=text]:focus{outline:none;border-color:var(--blue)}
+  .ac-wrap{position:relative;flex:1;min-width:0}
+  .ac-wrap input{width:100%}
+  .ac-list{display:none;position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:40;
+    background:var(--card);border:1.5px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+    max-height:344px;overflow-y:auto}
+  .ac-list.show{display:block}
+  .ac-item{display:flex;align-items:center;gap:10px;width:100%;min-height:60px;padding:10px 14px;
+    border:0;border-top:1px solid var(--line);background:var(--card);color:var(--ink);
+    text-align:left;font-size:17px;font-weight:700;line-height:1.35}
+  .ac-item:first-child{border-top:0}
+  .ac-item .txt{flex:1;min-width:0}
+  .ac-item small{display:block;font-size:14px;font-weight:500;color:var(--sub);margin-top:2px}
+  .ac-item .badge{flex:0 0 auto;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;
+    background:var(--chip);color:var(--sub)}
+  .ac-item.on,.ac-item:active{background:var(--chip)}
+  .ac-msg{padding:14px 16px;font-size:15px;color:var(--sub);line-height:1.55}
+  button{font-family:inherit;cursor:pointer}
+  .btn{min-height:56px;border:0;border-radius:14px;padding:0 18px;font-size:17px;font-weight:700;
+    background:var(--chip);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{background:var(--blue);color:#fff;width:100%;font-size:20px;min-height:64px;border-radius:16px}
+  .btn.primary:hover{background:var(--blue-d)}
+  .btn.loc{flex:0 0 auto;background:var(--green);color:#fff}
+  .swap{display:flex;justify-content:center;margin:-2px 0 10px}
+  .swap button{min-width:52px;min-height:44px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--sub);font-size:15px;font-weight:700;padding:0 16px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+  .chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);
+    background:var(--card);color:var(--ink);font-size:16px;font-weight:600}
+  .chips button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+  .chips-label{font-size:14px;color:var(--sub);font-weight:700;margin:0 0 8px}
+  .status{font-size:15px;line-height:1.55;color:var(--sub);margin:12px 2px 0;min-height:1.2em}
+  .status.err{color:var(--red);font-weight:600}
+
+  /* 결과 */
+  #result{display:none;margin-top:18px;border-top:2px dashed var(--line);padding-top:18px}
+  #result.show{display:block}
+  .route-line{font-size:20px;font-weight:800;line-height:1.45;margin:0 0 4px;word-break:keep-all}
+  .route-line .arrow{color:var(--blue);padding:0 4px}
+  .dist{font-size:16px;color:var(--sub);margin:0 0 6px;line-height:1.55}
+  .advice{font-size:17px;line-height:1.6;background:var(--soft);border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;margin:12px 0 16px}
+  .advice b{color:var(--blue)}
+  .go-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:560px){ .go-grid{grid-template-columns:1fr} }
+  .go{display:flex;flex-direction:column;gap:3px;align-items:flex-start;text-align:left;
+    min-height:72px;padding:14px 16px;border-radius:16px;border:0;text-decoration:none;font-size:18px;font-weight:800}
+  .go small{font-size:14px;font-weight:500;opacity:.85;line-height:1.45}
+  .go.naver{background:#03c75a;color:#fff}
+  .go.kakao{background:#fee500;color:#191919}
+  .go.car{background:var(--chip);color:var(--ink)}
+  .go.copy{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+  .candidates{display:none;margin:12px 0 4px}
+  .candidates.show{display:block}
+  .cand-box{background:var(--soft);border:1.5px solid var(--amber);border-radius:16px;padding:14px;margin:0 0 12px}
+  .cand-box h3{margin:0 0 4px;font-size:17px}
+  .cand-box p{font-size:15px;line-height:1.55;color:var(--sub);margin:0 0 10px}
+  .cand-box .list{display:grid;gap:8px}
+  .cand-box button{min-height:56px;width:100%;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);
+    background:var(--card);color:var(--ink);font-size:16px;font-weight:700;text-align:left;line-height:1.4;
+    display:flex;align-items:center;gap:10px}
+  .cand-box button .txt{flex:1;min-width:0}
+  .cand-box button small{display:block;font-size:14px;font-weight:500;color:var(--sub);margin-top:2px}
+  .cand-box button .badge{flex:0 0 auto;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;
+    background:var(--chip);color:var(--sub)}
+  .cand-box button.on{border-color:var(--blue);background:var(--chip)}
+  .cand-box button.on .badge{background:var(--blue);color:#fff}
+  .fallback{margin-top:14px;font-size:15px;color:var(--sub);line-height:1.7}
+  .fallback a{color:var(--blue);font-weight:700;padding:6px 2px}
+
+  /* 예시 배너 */
+  .example{background:linear-gradient(120deg,var(--blue),#0a8a9e);color:#fff;border-radius:20px;
+    padding:20px;margin:0 0 18px;box-shadow:var(--shadow)}
+  .example h2{color:#fff;font-size:21px}
+  .example p{margin:0 0 14px;font-size:16px;line-height:1.55;opacity:.95}
+  .example .btn{background:#fff;color:#084fa8;font-size:18px;min-height:60px;width:100%}
+
+  /* 예약 카드 */
+  .svc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:620px){ .svc{grid-template-columns:1fr} }
+  .svc .item{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--soft)}
+  .svc .item h3{margin:0 0 4px;font-size:18px}
+  .svc .item p{margin:0 0 12px;font-size:15px;line-height:1.55;color:var(--sub)}
+  .svc .item a.btn{width:100%;background:var(--blue);color:#fff;min-height:52px;font-size:16px}
+  .svc .item a.btn.alt{background:var(--chip);color:var(--ink)}
+  @media (max-width:400px){ .svc .item a.btn{font-size:15px;padding:0 10px;letter-spacing:-.01em} }
+  .svc .item .stack{display:grid;gap:8px}
+  .note{font-size:15px;line-height:1.65;color:var(--sub);margin:14px 2px 0}
+  .note b{color:var(--ink)}
+
+  /* 초보 가이드 */
+  .guide{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .guide li{display:flex;gap:14px;padding:14px 2px;border-top:1px solid var(--line);font-size:16px;line-height:1.6}
+  .guide li:first-child{border-top:0}
+  .guide .n{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;
+    font-weight:800;display:grid;place-items:center;font-size:16px;margin-top:1px}
+  .guide b{display:block;font-size:17px}
+  .guide span{color:var(--sub)}
+  footer{color:var(--sub);font-size:14px;line-height:1.65;padding:4px 6px}
+  .quicknav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+  .quicknav a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;
+    background:var(--card);border:1.5px solid var(--line);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>차 없이, 어디든 가기</h1>
+  <p class="lede">평소 차만 타서 버스·지하철이 낯설어도 괜찮아요. <b>출발지와 도착지만 넣으면</b> 대중교통 길찾기부터 택시·기차·고속버스·비행기 예약까지 한곳에서 바로 연결해 드려요.</p>
+
+  <nav class="quicknav" aria-label="바로가기">
+    <a href="#route">대중교통 길찾기</a>
+    <a href="#taxi">택시</a>
+    <a href="#train">기차 예매</a>
+    <a href="#bus">고속·시외버스</a>
+    <a href="#flight">비행기</a>
+    <a href="#airportbus">공항버스 예약</a>
+    <a href="#guide">처음 타는 법</a>
+  </nav>
+
+  <div class="example">
+    <h2>예시 그대로 해보기</h2>
+    <p>“지금 있는 곳에서 용인 코스트코(공세점)까지 대중교통으로 어떻게 가지?” — 버튼 하나면 현위치를 잡고 길찾기까지 준비해요.</p>
+    <button class="btn" id="exampleBtn" type="button">현위치 → 코스트코 공세점 길찾기</button>
+  </div>
+
+  <section class="card" id="route">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 16V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v10"/><path d="M4 16h16M4 16a2 2 0 0 0 2 2h1M20 16a2 2 0 0 1-2 2h-1"/><circle cx="8" cy="13" r="1" fill="currentColor"/><circle cx="16" cy="13" r="1" fill="currentColor"/><path d="M7 21l1.5-3M17 21l-1.5-3"/></svg></span>대중교통 길찾기</h2>
+    <p class="hint">출발지는 비워 두면 현위치를 써요. 출발지·도착지는 <b>이름 일부만 쳐도 아래에 목록이 떠요</b>(예: 대평중 → 대평중학교). 목록에서 맞는 곳을 누르면 정확히 잡혀요. 같은 이름이 여러 곳이면 주소와 거리를 보고 고르세요.</p>
+
+    <div class="field">
+      <label for="fromInput"><span class="dot from"></span>출발지</label>
+      <div class="row">
+        <div class="ac-wrap">
+          <input type="text" id="fromInput" placeholder="현위치 또는 장소 이름 일부" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="fromSuggest" aria-autocomplete="list">
+          <div class="ac-list" id="fromSuggest" role="listbox" aria-label="출발지 자동완성 목록"></div>
+        </div>
+        <button class="btn loc" id="locBtn" type="button">현위치</button>
+      </div>
+    </div>
+
+    <div class="swap"><button id="swapBtn" type="button" aria-label="출발지와 도착지 바꾸기">⇅ 출발·도착 바꾸기</button></div>
+
+    <div class="field">
+      <label for="toInput"><span class="dot to"></span>도착지</label>
+      <div class="ac-wrap">
+        <input type="text" id="toInput" placeholder="예: 대평중, 코스트코 공세점" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="toSuggest" aria-autocomplete="list">
+        <div class="ac-list" id="toSuggest" role="listbox" aria-label="도착지 자동완성 목록"></div>
+      </div>
+    </div>
+
+    <p class="chips-label">자주 가는 곳 빠르게 고르기</p>
+    <div class="chips" id="presetChips"></div>
+
+    <button class="btn primary" id="routeBtn" type="button">대중교통으로 길찾기</button>
+    <p class="status" id="status" role="status"></p>
+
+    <div id="result">
+      <p class="route-line" id="routeLine"></p>
+      <p class="dist" id="distLine"></p>
+      <div class="candidates" id="candidates"></div>
+      <div class="advice" id="advice"></div>
+      <div class="go-grid">
+        <a class="go naver" id="goNaver" href="#" target="_blank" rel="noopener">네이버지도 웹으로 열기<small>앱 없이 웹 지도가 바로 열려요. 출발·도착이 채워진 대중교통 경로와 버스 도착시간·환승 안내를 확인하세요.</small></a>
+        <a class="go kakao" id="goKakao" href="#" target="_blank" rel="noopener">카카오맵으로 열기<small>대중교통 경로를 카카오맵에서 확인해요. 앱이 없으면 웹 지도가 열려요.</small></a>
+        <a class="go car" id="goCar" href="#" target="_blank" rel="noopener">택시·자동차 경로 보기<small>짐이 많거나 늦었을 때, 차로 가면 얼마나 걸리는지 카카오맵으로 비교해요.</small></a>
+        <button class="go copy" id="copyDest" type="button">도착지 이름 복사<small>카카오T 같은 택시 앱 목적지 칸에 붙여넣기 좋아요.</small></button>
+      </div>
+      <p class="fallback" id="fallback"></p>
+    </div>
+  </section>
+
+  <section class="card" id="taxi">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-6A2 2 0 0 1 8.4 8.5h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M4 16h16v3h-2.5M4 19h2.5"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="16.5" cy="19" r="1.6"/><path d="M9.5 5.5h5"/></svg></span>택시 부르기</h2>
+    <p class="hint">버스·지하철이 애매한 거리, 짐이 많은 날, 늦은 밤에는 택시가 답이에요. 앱에서 목적지를 넣으면 예상 요금이 먼저 나와요.</p>
+    <div class="svc">
+      <div class="item">
+        <h3>카카오T</h3>
+        <p>가장 많이 쓰는 택시 앱. 일반·블루·벤티(짐 많을 때)·모범·블랙 중에서 고를 수 있고, 카드 등록해 두면 내릴 때 결제 걱정이 없어요.</p>
+        <div class="stack">
+          <a class="btn" href="https://www.kakaomobility.com" target="_blank" rel="noopener">카카오T 공식 안내·앱 받기</a>
+        </div>
+      </div>
+      <div class="item">
+        <h3>티머니GO</h3>
+        <p>온다택시·타다 호출에 고속·시외버스, 기차, 국내선 항공까지 한 앱에 모여 있어요. 교통카드를 등록하면 마일리지 혜택도 쌓여요.</p>
+        <div class="stack">
+          <a class="btn alt" href="https://txbus.t-money.co.kr/" target="_blank" rel="noopener">티머니 시외버스·앱 안내</a>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>팁:</b> 위 길찾기에서 <b>“도착지 이름 복사”</b>를 눌러 택시 앱 목적지에 붙여넣으면 오타 없이 바로 호출돼요. 타기 전에 앱에 뜬 <b>차량 번호</b>를 꼭 확인하세요.</p>
+  </section>
+
+  <section class="card" id="train">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12"/><circle cx="9.5" cy="13.5" r=".8" fill="currentColor"/><circle cx="14.5" cy="13.5" r=".8" fill="currentColor"/><path d="M8.5 16L6 21M15.5 16L18 21M8 18.5h8"/></svg></span>기차 예매 (KTX·일반열차)</h2>
+    <p class="hint">먼 거리는 기차가 제일 편해요. 용인 근처에서는 <b>동탄역·수서역·수원역</b>에서 타는 경우가 많아요.</p>
+    <div class="svc">
+      <div class="item">
+        <h3>코레일 (공식 예매)</h3>
+        <p>KTX와 일반열차 승차권을 예매해요. 2026년 9월부터 옛 SRT 노선(수서 출발)도 KTX로 통합돼서, <b>수서역 출발 열차도 코레일에서</b> 예매하면 돼요.</p>
+        <div class="stack">
+          <a class="btn" href="https://www.korail.com" target="_blank" rel="noopener">코레일에서 기차표 예매</a>
+        </div>
+      </div>
+      <div class="item">
+        <h3>앱으로 예매하기</h3>
+        <p>폰에서는 <b>코레일+</b> 앱이 기본이에요. 카카오T·티머니GO 앱 안에서도 기차 예매가 되니, 이미 깔린 앱이 있으면 그걸 써도 돼요.</p>
+        <div class="stack">
+          <a class="btn alt" href="https://www.kakaomobility.com/service-kakaot/train" target="_blank" rel="noopener">카카오T 기차 안내</a>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>팁:</b> 주말·명절 표는 빨리 빠져요. 일정이 정해지면 미리 예매하고, 역에는 <b>출발 20분 전</b>까지 도착하세요. 표는 앱 화면으로 보여주면 돼요.</p>
+  </section>
+
+  <section class="card" id="bus">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16"/><circle cx="8" cy="14.5" r=".8" fill="currentColor"/><circle cx="16" cy="14.5" r=".8" fill="currentColor"/><path d="M7 17v3M17 17v3"/></svg></span>고속버스 · 시외버스 예매</h2>
+    <p class="hint">기차역이 없는 도시로 갈 때는 버스가 답이에요. <b>고속버스와 시외버스는 예매처가 달라서</b> 둘 다 확인하는 게 좋아요.</p>
+    <div class="svc">
+      <div class="item">
+        <h3>고속버스 — 코버스</h3>
+        <p>서울·부산·대구 등 큰 터미널을 잇는 고속버스 공식 예매처예요.</p>
+        <div class="stack">
+          <a class="btn" href="https://www.kobus.co.kr/" target="_blank" rel="noopener">코버스에서 예매</a>
+        </div>
+      </div>
+      <div class="item">
+        <h3>시외버스 — 티머니 · 버스타고</h3>
+        <p>중소도시·공항버스 노선은 시외버스 예매처에서 찾아요. 한쪽에 노선이 없으면 다른 쪽도 보세요.</p>
+        <div class="stack">
+          <a class="btn" href="https://txbus.t-money.co.kr/" target="_blank" rel="noopener">티머니 시외버스 예매</a>
+          <a class="btn alt" href="https://www.bustago.or.kr/" target="_blank" rel="noopener">버스타고 예매</a>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>팁:</b> 티머니GO 앱 하나면 고속·시외버스를 같이 예매할 수 있어요. 터미널에서는 <b>승차홈 번호</b>를 확인하고, 출발 10분 전에는 홈 앞에 서 계세요.</p>
+  </section>
+
+  <section class="card" id="flight">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><path d="M10.5 13.5L3 11l1.5-1.8 6 .7L15 4.6a2 2 0 0 1 3.2 2.3L15.4 12l.8 5.4L14.4 19l-2.3-4.2-3.4 2.6-1.6-.4 2-2.9z"/></svg></span>비행기 예약</h2>
+    <p class="hint">제주·해외로 갈 때는 항공권 가격을 한눈에 비교하는 곳부터 보세요.</p>
+    <div class="svc">
+      <div class="item">
+        <h3>네이버 항공권</h3>
+        <p>항공사·여행사 요금을 모아 비교해 줘요. 결제 전에 <b>수하물 포함 여부</b>와 취소 규정을 꼭 확인하세요.</p>
+        <div class="stack">
+          <a class="btn" href="https://flight.naver.com" target="_blank" rel="noopener">네이버 항공권에서 비교·예약</a>
+        </div>
+      </div>
+      <div class="item">
+        <h3>공항까지 대중교통으로</h3>
+        <p>공항버스·공항철도가 차보다 편할 때가 많아요. 도착지를 공항으로 잡고 바로 길찾기를 해보세요.</p>
+        <div class="stack">
+          <button class="btn alt" type="button" data-airport="인천국제공항">현위치 → 인천공항 길찾기</button>
+          <button class="btn alt" type="button" data-airport="김포국제공항">현위치 → 김포공항 길찾기</button>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>팁:</b> 국내선은 출발 <b>1시간 전</b>, 국제선은 <b>2~3시간 전</b> 공항 도착이 안전해요. 신분증(해외는 여권)을 챙기세요.</p>
+  </section>
+
+  <section class="card" id="airportbus">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16"/><circle cx="8" cy="14.5" r=".8" fill="currentColor"/><circle cx="16" cy="14.5" r=".8" fill="currentColor"/><path d="M7 17v3M17 17v3"/></svg></span>공항버스 · 리무진 예약</h2>
+    <p class="hint">공항버스는 노선마다 예약 방식이 달라요. <b>경기·지방행 시외버스는 미리 예매</b>하고, <b>서울행 리무진은 예약 없이 선착순</b>으로 타는 노선이 많아요.</p>
+    <div class="svc">
+      <div class="item">
+        <h3>인천공항 리무진·공항버스</h3>
+        <p>먼저 인천공항 공식 버스 검색에서 목적지·노선번호·승차장을 확인하세요. 수원·용인 등 경기·지방행은 시외버스 통합예매에서 날짜와 좌석을 미리 잡을 수 있어요.</p>
+        <div class="stack">
+          <a class="btn" href="https://www.airport.kr/ap_ko/976/subview.do" target="_blank" rel="noopener">인천공항 공식 버스 검색·예매 안내</a>
+          <a class="btn alt" href="https://txbus.t-money.co.kr/" target="_blank" rel="noopener">티머니 시외버스 통합예매</a>
+          <a class="btn alt" href="https://www.bustago.or.kr/" target="_blank" rel="noopener">버스타고에서 예매</a>
+        </div>
+      </div>
+      <div class="item">
+        <h3>김포공항 리무진·공항버스</h3>
+        <p>수원·용인·동탄·성남 등 경기·지방행은 버스타고나 티머니에서 미리 예매하세요. 서울행 리무진(6003·6014 등)은 현장에서 교통카드·승차권으로 타는 방식이에요.</p>
+        <div class="stack">
+          <a class="btn" href="https://www.bustago.or.kr/" target="_blank" rel="noopener">버스타고에서 김포공항 버스 예매</a>
+          <a class="btn alt" href="https://txbus.t-money.co.kr/" target="_blank" rel="noopener">티머니 시외버스 통합예매</a>
+          <a class="btn alt" href="https://www.airport.co.kr/gimpo/main.do" target="_blank" rel="noopener">김포공항 공식 안내</a>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>서울행 리무진 주의:</b> 공항리무진(6001·6002 등)은 <b>온라인 예약이 없고 선착순 좌석제</b>예요. 노선·시간표는 <a href="https://airportlimousine.co.kr/sub/sub01.php" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">공항리무진 공식 노선 안내</a>에서 확인하고, 인천공항 제2터미널에서는 타기 전에 <b>승차권을 먼저 구매</b>하세요. 예매 화면에서 출발지를 인천공항·김포공항으로, 도착지를 집 근처 정류장·터미널로 고르면 돼요.</p>
+  </section>
+
+  <section class="card" id="guide">
+    <h2><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".9" fill="currentColor"/></svg></span>처음 타는 사람 가이드</h2>
+    <p class="hint">차만 타던 분들이 제일 헷갈리는 것만 모았어요.</p>
+    <ul class="guide">
+      <li><span class="n">1</span><div><b>결제는 교통카드나 후불교통카드로</b><span>신용·체크카드에 후불교통 기능이 있으면 그냥 찍으면 돼요. 없으면 편의점에서 교통카드를 사서 충전하세요. 현금은 거스름돈이 안 나오는 경우가 많아요.</span></div></li>
+      <li><span class="n">2</span><div><b>버스는 탈 때·내릴 때 모두 찍기</b><span>앞문으로 타면서 찍고, 내릴 때 뒷문 단말기에 또 찍어야 환승 할인이 돼요. 내릴 정류장 한 정거장 전에 벨을 누르세요.</span></div></li>
+      <li><span class="n">3</span><div><b>지하철은 방향(종착역 이름) 확인</b><span>같은 승강장이라도 방향이 반대면 정반대로 가요. 길찾기 화면에 나오는 “○○ 방면”과 승강장 안내판을 맞춰 보세요.</span></div></li>
+      <li><span class="n">4</span><div><b>환승은 30분 안에</b><span>수도권은 내리고 30분 안에 다음 버스·지하철을 타면 환승 할인이 이어져요. 그래서 내릴 때 꼭 찍어야 해요.</span></div></li>
+      <li><span class="n">5</span><div><b>막차 시간 조심</b><span>지하철·버스는 밤 12시 전후로 끊겨요. 늦은 일정이면 길찾기에서 막차 시간을 확인하거나 택시를 준비하세요.</span></div></li>
+      <li><span class="n">6</span><div><b>짐이 많으면 돌아올 때만 택시</b><span>코스트코처럼 장을 많이 보는 날은 갈 때는 대중교통, 올 때는 택시가 제일 편해요. 위에서 도착지 이름을 복사해 택시 앱에 넣으세요.</span></div></li>
+    </ul>
+  </section>
+
+  <footer>
+    길찾기 결과(소요시간·요금·버스 도착시간)는 네이버지도·카카오맵에서 실시간으로 확인해요. 이 페이지는 출발·도착을 정리해서 각 앱·공식 예매처로 바로 연결해 주는 역할이에요. 예매·결제는 각 공식 사이트와 앱에서 진행됩니다.
+  </footer>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var PRESETS = [
+    {name:"코스트코 공세점 (용인)", short:"코스트코 공세점", lat:37.23823, lng:127.10883},
+    {name:"기흥역", short:"기흥역", lat:37.27597, lng:127.11669},
+    {name:"동탄역 (SRT·GTX)", short:"동탄역", lat:37.20036, lng:127.09558},
+    {name:"수원역", short:"수원역", lat:37.26551, lng:127.00022},
+    {name:"강남역", short:"강남역", lat:37.49426, lng:127.02963},
+    {name:"서울역", short:"서울역", lat:37.55542, lng:126.97259},
+    {name:"판교역", short:"판교역", lat:37.39472, lng:127.11153},
+    {name:"인천국제공항", short:"인천국제공항", lat:37.46346, lng:126.44171},
+    {name:"김포국제공항", short:"김포국제공항", lat:37.55901, lng:126.79424}
+  ];
+  var from = {name:"", lat:null, lng:null};
+  var to = {name:"", lat:null, lng:null};
+
+  var fromInput = document.getElementById("fromInput");
+  var toInput = document.getElementById("toInput");
+  var statusEl = document.getElementById("status");
+  var resultEl = document.getElementById("result");
+
+  function setStatus(msg, isErr){
+    statusEl.textContent = msg || "";
+    statusEl.className = "status" + (isErr ? " err" : "");
+  }
+  function enc(s){ return encodeURIComponent(s); }
+
+  /* 프리셋 칩 */
+  var chipsWrap = document.getElementById("presetChips");
+  PRESETS.forEach(function(p){
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = p.name;
+    b.addEventListener("click", function(){
+      to = {name:p.short, lat:p.lat, lng:p.lng};
+      toInput.value = p.name;
+      markChips();
+      setStatus("도착지를 " + p.name + "(으)로 정했어요. 출발지를 넣거나 비워 두고 길찾기를 누르세요.");
+    });
+    b.dataset.short = p.short;
+    chipsWrap.appendChild(b);
+  });
+  function markChips(){
+    Array.prototype.forEach.call(chipsWrap.children, function(b){
+      b.classList.toggle("on", b.dataset.short === to.name && to.lat !== null);
+    });
+  }
+
+  fromInput.addEventListener("input", function(){ from = {name:fromInput.value.trim(), lat:null, lng:null}; });
+  toInput.addEventListener("input", function(){ to = {name:toInput.value.trim(), lat:null, lng:null}; markChips(); });
+
+  document.getElementById("swapBtn").addEventListener("click", function(){
+    var t = from; from = to; to = t;
+    from.candidates = null; to.candidates = null;
+    fromInput.value = from.name; toInput.value = to.name;
+    markChips(); setStatus("출발지와 도착지를 바꿨어요.");
+  });
+
+  /* 현위치 */
+  function getLocation(){
+    return new Promise(function(resolve, reject){
+      if(!navigator.geolocation){ reject(new Error("이 기기에서는 위치를 쓸 수 없어요. 출발지 주소를 직접 넣어 주세요.")); return; }
+      navigator.geolocation.getCurrentPosition(function(pos){
+        resolve({lat:pos.coords.latitude, lng:pos.coords.longitude});
+      }, function(){
+        reject(new Error("위치 권한이 꺼져 있어요. 출발지 주소나 가까운 역 이름을 직접 넣어 주세요."));
+      }, {enableHighAccuracy:true, timeout:10000});
+    });
+  }
+  function reverseName(lat, lng){
+    var url = "https://nominatim.openstreetmap.org/reverse?format=jsonv2&accept-language=ko&zoom=16&lat=" + lat + "&lon=" + lng;
+    return fetch(url).then(function(r){ return r.json(); }).then(function(d){
+      var a = d.address || {};
+      var parts = [a.city || a.town || a.county, a.borough || a.suburb, a.neighbourhood || a.quarter].filter(Boolean);
+      return parts.length ? parts.join(" ") : "현위치";
+    }).catch(function(){ return "현위치"; });
+  }
+  function useCurrentLocation(){
+    setStatus("현위치를 찾는 중이에요…");
+    return getLocation().then(function(c){
+      return reverseName(c.lat, c.lng).then(function(name){
+        from = {name:name, lat:c.lat, lng:c.lng};
+        fromInput.value = name + " (현위치)";
+        setStatus("현위치를 잡았어요: " + name);
+        return from;
+      });
+    });
+  }
+  document.getElementById("locBtn").addEventListener("click", function(){
+    useCurrentLocation().catch(function(e){ setStatus(e.message, true); });
+  });
+
+  /* 주소·장소 이름 → 좌표 후보들.
+     같은 이름이 여러 곳이면(예: 대평중학교) 기준점(near)에서 가장 가까운 곳을 고른다. */
+  function shortAddress(a){
+    if(!a) return "";
+    var parts = [a.province, a.city || a.town || a.county, a.borough, a.quarter || a.suburb || a.neighbourhood]
+      .filter(Boolean);
+    var seen = {}, out = [];
+    parts.forEach(function(p){ if(!seen[p]){ seen[p] = 1; out.push(p); } });
+    return out.join(" ");
+  }
+  function geocodeCandidates(query, near){
+    var base = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=10&addressdetails=1" +
+      "&accept-language=ko&countrycodes=kr&q=" + enc(query);
+    var urls = [base];
+    if(near && near.lat !== null && near.lng !== null){
+      /* 기준점 주변 검색(가까운 같은 이름 보장)과 전국 검색(다른 지역 같은 이름)을 합친다 */
+      urls.push(base + "&viewbox=" + (near.lng - 0.7) + "," + (near.lat + 0.5) + "," +
+             (near.lng + 0.7) + "," + (near.lat - 0.5) + "&bounded=0");
+    }
+    function one(url){
+      return fetch(url).then(function(r){
+        if(!r.ok) throw new Error("검색 실패");
+        return r.json();
+      }).catch(function(){ return null; });
+    }
+    return Promise.all(urls.map(one)).then(function(results){
+      var list = [];
+      results.forEach(function(r){ if(r) list = list.concat(r); });
+      if(!list.length && results.every(function(r){ return r === null; })) throw new Error("검색 실패");
+      var cands = list.map(function(d){
+        return {lat:parseFloat(d.lat), lng:parseFloat(d.lon),
+                name:d.name || (d.display_name || "").split(",")[0],
+                display:d.display_name, address:shortAddress(d.address)};
+      });
+      /* 같은 장소가 건물·부지로 중복 등록된 경우(수백 m 이내)는 하나로 합친다 */
+      var kept = [];
+      cands.forEach(function(c){
+        var dup = kept.some(function(k){ return haversineKm(k, c) < 0.3; });
+        if(!dup) kept.push(c);
+      });
+      if(near && near.lat !== null && near.lng !== null){
+        kept.sort(function(a, b){ return haversineKm(near, a) - haversineKm(near, b); });
+      }
+      return kept;
+    });
+  }
+  function resolvePoint(point, label, near){
+    /* 프리셋·현위치이거나, 같은 이름 후보 중 직접 고른 곳이면 다시 찾지 않는다 */
+    if(point.lat !== null && point.lng !== null && (!point.fromText || point.chosen)) return Promise.resolve(point);
+    if(!point.name) return Promise.reject(new Error(label + "를 넣어 주세요."));
+    return geocodeCandidates(point.name, near).then(function(cands){
+      if(cands.length) return cands;
+      /* 부분 이름(예: 대평중)은 자동완성 검색으로 다시 찾는다 */
+      return photonCandidates(point.name, near);
+    }).then(function(cands){
+      if(!cands.length) throw new Error(label + " “" + point.name + "”을(를) 찾지 못했어요. 입력칸에 이름을 치면 뜨는 목록에서 골라 보세요.");
+      var best = cands[0];
+      point.lat = best.lat; point.lng = best.lng;
+      if(best.name && best.name.indexOf(point.name) === 0) point.name = best.name;
+      point.address = best.address; point.fromText = true;
+      point.candidates = cands.filter(function(c){ return c.name === best.name; });
+      return point;
+    });
+  }
+
+  /* 자동완성 검색: 이름 일부만 쳐도(대평중 → 대평중학교) 후보를 찾아준다.
+     반대쪽 지점 근처를 먼저 보여줘서 같은 이름 중 가까운 곳이 위에 온다. */
+  var photonCache = {};
+  function expandSchool(q){
+    if(/중$/.test(q)) return q + "학교";
+    if(/초$/.test(q) || /고$/.test(q)) return q + "등학교";
+    return q;
+  }
+  function photonFallback(query, near, retried){
+    if(!retried){
+      var expanded = expandSchool(query);
+      if(expanded !== query) return photonCandidates(expanded, near, true);
+      /* 검색 서버가 일시적으로 끊기면 한 번 더 시도한다 */
+      return new Promise(function(res){ setTimeout(res, 500); })
+        .then(function(){ return photonCandidates(query, near, true); });
+    }
+    return geocodeCandidates(expandSchool(query), near).catch(function(){ return []; });
+  }
+  function photonCandidates(query, near, retried){
+    var hasNear = near && near.lat !== null && near.lng !== null;
+    var cacheKey = query + "|" + (hasNear ? near.lat.toFixed(2) + "," + near.lng.toFixed(2) : "");
+    if(photonCache[cacheKey]) return Promise.resolve(photonCache[cacheKey]);
+    var url = "https://photon.komoot.io/api/?limit=12&q=" + enc(query);
+    if(hasNear) url += "&lat=" + near.lat + "&lon=" + near.lng;
+    var ctrl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 7000) : null;
+    return fetch(url, ctrl ? {signal: ctrl.signal} : undefined).then(function(r){
+      if(!r.ok) throw new Error("검색 실패");
+      return r.json();
+    }).then(function(d){
+      var list = (d.features || []).filter(function(f){
+        var p = f.properties || {};
+        return p.countrycode === "KR" && f.geometry && f.geometry.coordinates;
+      }).map(function(f){
+        var p = f.properties, seen = {}, addr = [];
+        [p.state, p.city, p.district, p.locality].filter(Boolean).forEach(function(x){
+          if(!seen[x]){ seen[x] = 1; addr.push(x); }
+        });
+        return {
+          name: p.name || [p.street, p.housenumber].filter(Boolean).join(" ") || addr.join(" "),
+          lat: f.geometry.coordinates[1], lng: f.geometry.coordinates[0],
+          address: addr.join(" "), display: addr.join(" "),
+          highway: p.osm_key === "highway"
+        };
+      }).filter(function(c){ return c.name; });
+      /* 입력으로 시작하는 이름 먼저, 정류장·사거리보다 학교·역·건물 먼저.
+         그다음은 가까운 순이되 이름이 길게 붙은 곳(체육관·아파트)은 뒤로 민다. */
+      function rank(c){ return c.name.indexOf(query) === 0 ? 0 : 1; }
+      function score(c){ return haversineKm(near, c) + Math.max(0, c.name.length - query.length) * 0.3; }
+      list = list.map(function(c, i){ c._i = i; return c; }).sort(function(a, b){
+        if(rank(a) !== rank(b)) return rank(a) - rank(b);
+        if(a.highway !== b.highway) return a.highway ? 1 : -1;
+        if(hasNear) return score(a) - score(b);
+        return a._i - b._i;
+      });
+      var kept = [];
+      list.forEach(function(c){
+        var dup = kept.some(function(k){
+          if(haversineKm(k, c) >= 0.5) return false;
+          if(k.name === c.name) return true;
+          /* 대평중학교 체육관처럼 같은 곳의 일부 건물은 하나로 합친다 */
+          return query.length <= k.name.length && c.name.indexOf(k.name) === 0;
+        });
+        if(!dup) kept.push(c);
+      });
+      return kept.slice(0, 8);
+    }).then(function(list){
+      if(timer) clearTimeout(timer);
+      if(list.length){ photonCache[cacheKey] = list; return list; }
+      return photonFallback(query, near, retried);
+    }).catch(function(){
+      if(timer) clearTimeout(timer);
+      return photonFallback(query, near, retried);
+    });
+  }
+
+  function closeAllSuggest(){
+    Array.prototype.forEach.call(document.querySelectorAll(".ac-list"), function(el){
+      el.classList.remove("show"); el.innerHTML = "";
+    });
+  }
+  function makeAutocomplete(input, listEl, side){
+    var timer = null, seq = 0, items = [], highlight = -1;
+    var label = side === "from" ? "출발지" : "도착지";
+    var otherLabel = side === "from" ? "도착지" : "출발지";
+    function other(){ return side === "from" ? to : from; }
+    function mine(){ return side === "from" ? from : to; }
+    function close(){
+      listEl.classList.remove("show"); listEl.innerHTML = "";
+      items = []; highlight = -1; input.setAttribute("aria-expanded", "false");
+    }
+    function openMsg(html){
+      items = []; highlight = -1;
+      listEl.innerHTML = html; listEl.classList.add("show");
+      input.setAttribute("aria-expanded", "true");
+    }
+    function render(list, query){
+      items = list; highlight = -1;
+      if(!list.length){
+        openMsg("<div class='ac-msg'>“" + escapeHtml(query) + "” 검색 결과가 없어요. 전체 이름으로 쳐 보세요. 예: 대평중 → 대평중학교</div>");
+        return;
+      }
+      listEl.innerHTML = "";
+      list.forEach(function(c, idx){
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "ac-item"; b.setAttribute("role", "option");
+        var o = other(), distTxt = "";
+        if(o.lat !== null && o.lng !== null){
+          var d = haversineKm(o, c);
+          distTxt = " · " + otherLabel + "에서 약 " + (d < 10 ? d.toFixed(1) : Math.round(d)) + "km";
+        }
+        b.innerHTML = "<span class='txt'>" + escapeHtml(c.name) +
+          "<small>" + escapeHtml(c.address || "") + escapeHtml(distTxt) + "</small></span>" +
+          (c.preset ? "<span class='badge'>자주 가는 곳</span>" : "");
+        b.addEventListener("pointerdown", function(e){ e.preventDefault(); pick(idx); });
+        listEl.appendChild(b);
+      });
+      listEl.classList.add("show");
+      input.setAttribute("aria-expanded", "true");
+      listEl.scrollIntoView({block:"nearest"});
+    }
+    function pick(idx){
+      var c = items[idx];
+      if(!c) return;
+      var point = {name:c.name, lat:c.lat, lng:c.lng, address:c.address,
+        chosen:true, fromText:true,
+        candidates:items.filter(function(x){ return x.name === c.name; })};
+      if(side === "from"){ from = point; } else { to = point; markChips(); }
+      input.value = c.name;
+      close();
+      setStatus(label + "를 " + c.name + (c.address ? " (" + c.address + ")" : "") + "(으)로 정했어요. " +
+        (side === "to" ? "출발지를 넣거나 비워 두고 길찾기를 누르세요." : "도착지를 넣고 길찾기를 누르세요."));
+    }
+    function search(){
+      var q = input.value.trim();
+      if(q.length < 2){ close(); return; }
+      var my = ++seq;
+      openMsg("<div class='ac-msg'>찾는 중이에요…</div>");
+      var o = other();
+      var near = (o.lat !== null && o.lng !== null) ? o :
+        ((from.lat !== null && from.lng !== null) ? from : null);
+      photonCandidates(q, near).then(function(list){
+        if(my !== seq) return;
+        var presets = PRESETS.filter(function(p){
+          return p.name.indexOf(q) > -1 || p.short.indexOf(q) > -1;
+        }).map(function(p){
+          return {name:p.short, lat:p.lat, lng:p.lng, address:p.name, preset:true};
+        });
+        var merged = presets.concat(list.filter(function(c){
+          return !presets.some(function(p){ return haversineKm(p, c) < 0.5; });
+        })).slice(0, 8);
+        render(merged, q);
+      });
+    }
+    input.addEventListener("input", function(){
+      clearTimeout(timer);
+      if(input.value.trim().length < 2){ close(); return; }
+      timer = setTimeout(search, 280);
+    });
+    input.addEventListener("focus", function(){
+      if(input.value.trim().length >= 2 && mine().lat === null && !listEl.classList.contains("show")){
+        timer = setTimeout(search, 150);
+      }
+    });
+    input.addEventListener("blur", function(){ setTimeout(close, 180); });
+    return {
+      close: close,
+      handleKey: function(e){
+        if(!listEl.classList.contains("show") || !items.length) return false;
+        if(e.key === "ArrowDown" || e.key === "ArrowUp"){
+          e.preventDefault();
+          highlight += e.key === "ArrowDown" ? 1 : -1;
+          if(highlight < 0) highlight = items.length - 1;
+          if(highlight >= items.length) highlight = 0;
+          Array.prototype.forEach.call(listEl.children, function(el, i){
+            el.classList.toggle("on", i === highlight);
+          });
+          return true;
+        }
+        if(e.key === "Enter" && highlight >= 0){ e.preventDefault(); pick(highlight); return true; }
+        if(e.key === "Escape"){ close(); return true; }
+        return false;
+      }
+    };
+  }
+  var acFrom = makeAutocomplete(fromInput, document.getElementById("fromSuggest"), "from");
+  var acTo = makeAutocomplete(toInput, document.getElementById("toSuggest"), "to");
+
+  function haversineKm(a, b){
+    var R = 6371, dLat = (b.lat-a.lat)*Math.PI/180, dLng = (b.lng-a.lng)*Math.PI/180;
+    var s = Math.sin(dLat/2)*Math.sin(dLat/2) +
+      Math.cos(a.lat*Math.PI/180)*Math.cos(b.lat*Math.PI/180)*Math.sin(dLng/2)*Math.sin(dLng/2);
+    return 2*R*Math.asin(Math.sqrt(s));
+  }
+  function adviceFor(km){
+    if(km < 1.2) return "<b>걸어갈 만한 거리예요.</b> 그래도 짐이 많거나 비가 오면 택시·버스를 보세요.";
+    if(km < 6) return "<b>버스나 택시가 편한 거리예요.</b> 대중교통 길찾기로 버스 노선과 도착시간을 먼저 확인하세요.";
+    if(km < 35) return "<b>버스·지하철이 기본이에요.</b> 택시는 요금이 꽤 나올 수 있으니, 아래에서 자동차 경로와 비교해 보세요.";
+    if(km < 90) return "<b>지하철·광역버스와 택시 요금 차이가 커요.</b> 시간 여유가 있으면 대중교통, 급하면 택시나 기차를 비교하세요.";
+    return "<b>먼 거리예요.</b> 대중교통만으로는 오래 걸릴 수 있으니 아래 <b>기차·고속버스·비행기</b> 예매도 같이 비교하세요.";
+  }
+
+  /* 같은 이름이 여러 곳이면 출발지·도착지 모두 목록에서 직접 고를 수 있게 한다.
+     처음에는 반대쪽 지점에서 가장 가까운 곳을 골라 둔 상태로 보여준다. */
+  function renderCandidates(){
+    var wrap = document.getElementById("candidates");
+    wrap.innerHTML = "";
+    var shown = false;
+    [
+      {point:from, other:to, label:"출발지", otherLabel:"도착지"},
+      {point:to, other:from, label:"도착지", otherLabel:"출발지"}
+    ].forEach(function(side){
+      var cands = side.point.candidates || [];
+      if(cands.length < 2) return;
+      shown = true;
+      var box = document.createElement("div");
+      box.className = "cand-box";
+      var h = document.createElement("h3");
+      h.textContent = side.label + " “" + side.point.name + "” — 같은 이름이 " + cands.length + "곳 있어요";
+      box.appendChild(h);
+      var p = document.createElement("p");
+      p.textContent = side.otherLabel + "에서 가장 가까운 곳을 먼저 골라 뒀어요. 가려는 곳이 다르면 아래에서 눌러서 바꾸세요. 고르면 길찾기가 바로 그곳 기준으로 바뀌어요.";
+      box.appendChild(p);
+      var list = document.createElement("div");
+      list.className = "list";
+      cands.forEach(function(c){
+        var b = document.createElement("button");
+        b.type = "button";
+        var selected = Math.abs(c.lat - side.point.lat) < 1e-9 && Math.abs(c.lng - side.point.lng) < 1e-9;
+        var d = haversineKm(side.other, c);
+        var dist = d < 10 ? d.toFixed(1) + "km" : Math.round(d) + "km";
+        b.innerHTML = "<span class='txt'>" + escapeHtml(c.name || side.point.name) +
+          "<small>" + escapeHtml(c.address || c.display) + " · " + side.otherLabel +
+          "에서 직선거리 약 " + dist + "</small></span>" +
+          "<span class='badge'>" + (selected ? "선택됨" : "고르기") + "</span>";
+        if(selected) b.className = "on";
+        b.setAttribute("aria-pressed", selected ? "true" : "false");
+        b.addEventListener("click", function(){
+          side.point.lat = c.lat; side.point.lng = c.lng;
+          side.point.address = c.address; side.point.chosen = true;
+          showResult();
+        });
+        list.appendChild(b);
+      });
+      box.appendChild(list);
+      wrap.appendChild(box);
+    });
+    wrap.className = "candidates" + (shown ? " show" : "");
+  }
+
+  function showResult(){
+    var km = haversineKm(from, to);
+    document.getElementById("routeLine").innerHTML =
+      escapeHtml(from.name) + "<span class='arrow'>→</span>" + escapeHtml(to.name);
+    document.getElementById("distLine").textContent =
+      (from.address ? "출발지: " + from.address + " · " : "") +
+      (to.address ? "도착지: " + to.address + " · " : "") +
+      "직선거리 약 " + (km < 10 ? km.toFixed(1) : Math.round(km)) + "km · 실제 소요시간과 요금은 지도에서 실시간으로 확인해요.";
+    document.getElementById("advice").innerHTML = adviceFor(km);
+    renderCandidates();
+
+    /* 네이버지도 웹 길찾기 (앱 스킴은 폰 웹뷰에서 안 열려서 웹 링크 사용) */
+    var naver = "https://map.naver.com/p/directions/" +
+      from.lng + "," + from.lat + "," + enc(from.name) + ",,/" +
+      to.lng + "," + to.lat + "," + enc(to.name) + ",,/-/transit";
+    document.getElementById("goNaver").href = naver;
+
+    var kakaoBase = "https://map.kakao.com/link/by/";
+    var seg = enc(from.name) + "," + from.lat + "," + from.lng + "/" + enc(to.name) + "," + to.lat + "," + to.lng;
+    document.getElementById("goKakao").href = kakaoBase + "traffic/" + seg;
+    document.getElementById("goCar").href = kakaoBase + "car/" + seg;
+
+    document.getElementById("fallback").innerHTML =
+      "도착지만 검색해 보려면: " +
+      "<a target='_blank' rel='noopener' href='https://map.naver.com/p/search/" + enc(to.name) + "'>네이버지도에서 도착지 검색</a> · " +
+      "<a target='_blank' rel='noopener' href='https://map.kakao.com/link/search/" + enc(to.name) + "'>카카오맵에서 도착지 검색</a>";
+
+    resultEl.classList.add("show");
+    resultEl.scrollIntoView({behavior:"smooth", block:"nearest"});
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function runRoute(){
+    closeAllSuggest();
+    setStatus("길을 찾는 중이에요…");
+    var start = Promise.resolve();
+    if(!from.name && from.lat === null){
+      start = useCurrentLocation();
+    }
+    return start.then(function(){
+      /* 도착지가 이미 정해져 있으면 출발지도 그 근처에서 찾고,
+         도착지는 출발지에서 가장 가까운 같은 이름 장소를 고른다 */
+      return resolvePoint(from, "출발지", to);
+    }).then(function(){
+      return resolvePoint(to, "도착지", from);
+    }).then(function(){
+      setStatus("");
+      showResult();
+    }).catch(function(e){
+      setStatus(e.message || "길찾기에 실패했어요. 입력을 확인해 주세요.", true);
+    });
+  }
+  document.getElementById("routeBtn").addEventListener("click", runRoute);
+  [[fromInput, acFrom], [toInput, acTo]].forEach(function(pair){
+    pair[0].addEventListener("keydown", function(e){
+      if(pair[1].handleKey(e)) return;
+      if(e.key === "Enter"){ e.preventDefault(); closeAllSuggest(); runRoute(); }
+    });
+  });
+
+  document.getElementById("copyDest").addEventListener("click", function(){
+    var text = to.name;
+    function done(){ setStatus("도착지 “" + text + "”을(를) 복사했어요. 택시 앱 목적지에 붙여넣으세요."); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ setStatus("복사가 안 됐어요. 도착지 이름을 직접 입력해 주세요: " + text, true); });
+    } else {
+      setStatus("복사가 안 됐어요. 도착지 이름을 직접 입력해 주세요: " + text, true);
+    }
+  });
+
+  /* 예시: 현위치 → 코스트코 공세점 */
+  document.getElementById("exampleBtn").addEventListener("click", function(){
+    var p = PRESETS[0];
+    to = {name:p.short, lat:p.lat, lng:p.lng};
+    toInput.value = p.name; markChips();
+    document.getElementById("route").scrollIntoView({behavior:"smooth"});
+    useCurrentLocation().then(function(){ return runRoute(); })
+      .catch(function(e){ setStatus(e.message, true); });
+  });
+
+  /* 공항 버튼 */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-airport]"), function(btn){
+    btn.addEventListener("click", function(){
+      var name = btn.dataset.airport;
+      var p = PRESETS.filter(function(x){ return x.short === name; })[0];
+      if(p){ to = {name:p.short, lat:p.lat, lng:p.lng}; toInput.value = p.name; markChips(); }
+      document.getElementById("route").scrollIntoView({behavior:"smooth"});
+      useCurrentLocation().then(function(){ return runRoute(); })
+        .catch(function(e){ setStatus(e.message, true); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
