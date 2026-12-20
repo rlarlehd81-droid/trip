@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T09:25:02+09:00",
+ "updated_at": "2026-12-20T10:15:02+09:00",
  "total": 44,
  "deals": [
+  {
+   "id": "148bb023d0",
+   "shop": "11번가",
+   "title": "10분러시 메가MGC커피 (HOT)카페라떼",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9785229349/B.webp",
+   "price": "2,170원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785229349",
+   "heat": 2,
+   "registered": "2026-12-20T10:06:11+09:00",
+   "expires_at": "2026-12-21T10:06:11+09:00"
+  },
   {
    "id": "cbbf823210",
    "shop": "G마켓",
@@ -538,18 +550,6 @@
    "drop": true,
    "registered": "2026-12-19T10:20:38+09:00",
    "expires_at": "2026-12-20T10:20:38+09:00"
-  },
-  {
-   "id": "1db111cd8a",
-   "shop": "11번가",
-   "title": "10분러시 메가MGC커피 (HOT)아메리카노",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9785225273/B.webp",
-   "price": "1,270원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785225273",
-   "heat": 2,
-   "registered": "2026-12-19T10:05:41+09:00",
-   "expires_at": "2026-12-20T10:05:41+09:00"
   }
  ]
 }
