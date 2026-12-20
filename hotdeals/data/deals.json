@@ -1,8 +1,73 @@
 {
- "updated_at": "2026-12-20T17:25:02+09:00",
+ "updated_at": "2026-12-20T17:44:20+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 45,
+ "total": 48,
  "deals": [
+  {
+   "id": "2b29a5db01",
+   "shop": "G마켓",
+   "title": "샤오미 미지아 스마트 BMI체중계 S200 MJTZC02YM 화이트 MIHOME앱연동 삼카",
+   "image": "https://gdimg.gmarket.co.kr/4386117928/still/600",
+   "price": "17,850원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4386117928",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-20T17:44:18+09:00",
+   "expires_at": "2026-12-21T17:44:18+09:00"
+  },
+  {
+   "id": "eb23da20b8",
+   "shop": "G마켓",
+   "title": "하남쭈꾸미 500g 5팩 카드할인가",
+   "image": "https://gdimg.gmarket.co.kr/2872005960/still/600",
+   "price": "47,180원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2872005960",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-20T17:43:50+09:00",
+   "expires_at": "2026-12-21T17:43:50+09:00"
+  },
+  {
+   "id": "1724c7353e",
+   "shop": "쿠팡",
+   "title": "QCY T13 프로 (HT23) 블루투스 이어폰",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/533d/03066174877691e6eadd9d2d4ff0002eaca5393111626fc1946bc96633ea.jpg",
+   "price": "17,410원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jDhcr9KmUC",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-20T17:43:19+09:00",
+   "expires_at": "2026-12-21T17:43:19+09:00"
+  },
+  {
+   "id": "73e08c2ea6",
+   "shop": "쿠팡",
+   "title": "엠앤엠즈 크런치 쿠키120g×3개",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/0cf0b660-5a37-40b1-9ddb-0e045b088b3814599609558569098715.png",
+   "price": "9,820원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jDgWW5UhtQ",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-20T17:42:17+09:00",
+   "expires_at": "2026-12-21T17:42:17+09:00"
+  },
+  {
+   "id": "03c5b4cd21",
+   "shop": "쿠팡",
+   "title": "프로그 매직블럭 대형 50개 2세트(총 100개)",
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/49233106294314-2fd71210-14cc-4601-bc19-f23c783c5284.jpg",
+   "price": "20,900원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jDgGCr1ABM",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-20T17:41:48+09:00",
+   "expires_at": "2026-12-21T17:41:48+09:00"
+  },
   {
    "id": "f1f5296582",
    "shop": "토스",
@@ -536,31 +601,6 @@
    "drop": true,
    "registered": "2026-12-19T18:01:13+09:00",
    "expires_at": "2026-12-20T18:01:13+09:00"
-  },
-  {
-   "id": "3aa7039876",
-   "shop": "G마켓",
-   "title": "아이더 남성 라벨르 캐시미어 미들 코트 다운",
-   "image": "https://gdimg.gmarket.co.kr/3094871928/still/600",
-   "price": "180,450원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3094871928",
-   "heat": 2,
-   "registered": "2026-12-19T17:41:08+09:00",
-   "expires_at": "2026-12-20T17:41:08+09:00"
-  },
-  {
-   "id": "cfb70ce296",
-   "shop": "토스",
-   "title": "페스츄리 바비큐 오징어, 200g, 4개",
-   "image": "https://shopping.toss.im/live/temp/2026-05-29/695974d4-4a3e-48d5-84bf-14c13dbcd099.jpeg",
-   "price": "16,844원",
-   "note": "",
-   "url": "https://toss.shopping/_m/VBKa4z0n",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-19T17:36:01+09:00",
-   "expires_at": "2026-12-20T17:36:01+09:00"
   }
  ]
 }

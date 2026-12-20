@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T17:25:02+09:00",
+ "updated_at": "2026-12-20T17:44:20+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 30,
+ "total": 29,
  "deals": [
   {
    "id": "f1f5296582",
@@ -234,14 +234,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-18/6f06b118-e9e3-4e68-b102-c3bb94aa0aef.png",
    "url": "https://toss.shopping/_m/XX1R6Tz6",
    "expires_at": "2026-12-20T18:01:13+09:00"
-  },
-  {
-   "id": "cfb70ce296",
-   "title": "페스츄리 바비큐 오징어, 200g, 4개",
-   "price": "16,844원",
-   "image": "https://shopping.toss.im/live/temp/2026-05-29/695974d4-4a3e-48d5-84bf-14c13dbcd099.jpeg",
-   "url": "https://toss.shopping/_m/VBKa4z0n",
-   "expires_at": "2026-12-20T17:36:01+09:00"
   }
  ]
 }
