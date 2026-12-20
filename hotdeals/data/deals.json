@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-20T11:25:04+09:00",
- "total": 41,
+ "updated_at": "2026-12-20T11:45:02+09:00",
+ "total": 39,
  "deals": [
+  {
+   "id": "2cd8d5e7c4",
+   "shop": "토스",
+   "title": "수뜰리에 고농축 소프트 섬유유연제, 코튼블랑향, 2.5L, 4개",
+   "image": "https://shopping.toss.im/live/temp/2026-12-14/8c5e8a69-5a98-4dbe-a1ad-a34c4be5c202.png",
+   "price": "8,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/L8frVRo1",
+   "heat": 1,
+   "registered": "2026-12-20T11:35:28+09:00",
+   "expires_at": "2026-12-21T11:35:28+09:00"
+  },
   {
    "id": "29a1b54955",
    "shop": "토스",
@@ -471,44 +483,6 @@
    "heat": 3,
    "registered": "2026-12-19T12:06:11+09:00",
    "expires_at": "2026-12-20T12:06:11+09:00"
-  },
-  {
-   "id": "ba7d0fff99",
-   "shop": "토스",
-   "title": "농심 신라면 120g, 20개 외",
-   "image": "https://shopping.toss.im/live/temp/2026-04-11/e7df6484-5905-4fe3-a56f-044a6ec956e6.png",
-   "price": "7,889원",
-   "note": "",
-   "url": "https://toss.shopping/_m/fJLlqTum",
-   "heat": 1,
-   "registered": "2026-12-19T11:36:11+09:00",
-   "expires_at": "2026-12-20T11:36:11+09:00"
-  },
-  {
-   "id": "2357513c4f",
-   "shop": "토스",
-   "title": "쟌슨빌 클래식 통조림햄, 200g, 6개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-10/a81f461b-5b80-4b21-9f74-a60eb08de091.jpeg",
-   "price": "9,300원",
-   "note": "",
-   "url": "https://toss.shopping/_m/hdjm9lL3",
-   "heat": 1,
-   "registered": "2026-12-19T11:36:05+09:00",
-   "expires_at": "2026-12-20T11:36:05+09:00"
-  },
-  {
-   "id": "e0963dfb4b",
-   "shop": "G마켓",
-   "title": "게스 본사 패딩",
-   "image": "https://gdimg.gmarket.co.kr/1267464808/still/600",
-   "price": "31,680원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1267464808",
-   "list_off": 78,
-   "list_price": "146,000원",
-   "heat": 2,
-   "registered": "2026-12-19T11:35:59+09:00",
-   "expires_at": "2026-12-20T11:35:59+09:00"
   }
  ]
 }
