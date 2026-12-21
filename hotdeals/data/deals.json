@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T09:05:02+09:00",
+ "updated_at": "2026-12-21T09:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 57,
+ "total": 56,
  "deals": [
   {
    "id": "132e273397",
@@ -699,19 +699,6 @@
    "heat": 2,
    "registered": "2026-12-20T10:06:11+09:00",
    "expires_at": "2026-12-21T10:06:11+09:00"
-  },
-  {
-   "id": "cbbf823210",
-   "shop": "G마켓",
-   "title": "불스원샷 시그니처 연료첨가제 500ML",
-   "image": "https://gdimg.gmarket.co.kr/2384710011/still/600",
-   "price": "23,310원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2384710011",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-20T09:21:03+09:00",
-   "expires_at": "2026-12-21T09:21:03+09:00"
   }
  ]
 }
