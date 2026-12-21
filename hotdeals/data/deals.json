@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-21T18:35:02+09:00",
+ "updated_at": "2026-12-21T18:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 73,
+ "total": 74,
  "deals": [
+  {
+   "id": "b3a91fbf5e",
+   "shop": "11번가",
+   "title": "플랙커스 트윈라인 치실 300개입",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/6940516459/B.webp",
+   "price": "12,000원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6940516459",
+   "heat": 2,
+   "registered": "2026-12-21T18:35:31+09:00",
+   "expires_at": "2026-12-22T18:35:31+09:00"
+  },
   {
    "id": "c267470fef",
    "shop": "토스",
