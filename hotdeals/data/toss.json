@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-21T09:05:02+09:00",
+ "updated_at": "2026-12-21T09:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 28,
+ "total": 29,
  "deals": [
+  {
+   "id": "e2ba73aeb2",
+   "title": "베네틴 플랜트 프로틴 쉐이크 아이솔레이트 초코맛 2kg 1개",
+   "price": "22,710원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-22/f7b4dbe1-0b39-45a8-8754-9b2895e21941.png",
+   "url": "https://toss.shopping/_m/XKobPAC7",
+   "expires_at": "2026-12-22T09:35:48+09:00"
+  },
   {
    "id": "132e273397",
    "title": "이지앤프리 에어클립 김보관용기, 1L, 2개",
