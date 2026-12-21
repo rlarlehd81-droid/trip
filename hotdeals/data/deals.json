@@ -1,8 +1,44 @@
 {
- "updated_at": "2026-12-21T12:25:01+09:00",
+ "updated_at": "2026-12-21T12:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 73,
+ "total": 75,
  "deals": [
+  {
+   "id": "1a59079aff",
+   "shop": "토스",
+   "title": "칠성사이다 제로, 210ml, 30캔",
+   "image": "https://shopping.toss.im/live/taca/ai/NjJhMzA2/S1dkN2VkZXpwYXhLWEZLVHRhZXRiY3RKVXBZOHRJbHBvMHYybGx5MHFXaz0.png",
+   "price": "9,210원",
+   "note": "",
+   "url": "https://toss.shopping/_m/zXs6n6B7",
+   "heat": 1,
+   "registered": "2026-12-21T12:35:23+09:00",
+   "expires_at": "2026-12-22T12:35:23+09:00"
+  },
+  {
+   "id": "41d12c2644",
+   "shop": "G마켓",
+   "title": "국내산 당일손질 냉장 닭다리살 정육 2kg",
+   "image": "https://gdimg.gmarket.co.kr/4821438894/still/600",
+   "price": "17,870원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4821438894",
+   "heat": 2,
+   "registered": "2026-12-21T12:35:17+09:00",
+   "expires_at": "2026-12-22T12:35:17+09:00"
+  },
+  {
+   "id": "495a16558e",
+   "shop": "G마켓",
+   "title": "삼겹살 2KG 통삼겹/수육용/구이용",
+   "image": "https://gdimg.gmarket.co.kr/4732384559/still/600",
+   "price": "16,580원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4732384559",
+   "heat": 2,
+   "registered": "2026-12-21T12:35:12+09:00",
+   "expires_at": "2026-12-22T12:35:12+09:00"
+  },
   {
    "id": "3d4009e759",
    "shop": "G마켓",
@@ -899,20 +935,6 @@
    "drop": true,
    "registered": "2026-12-20T13:20:44+09:00",
    "expires_at": "2026-12-21T13:20:44+09:00"
-  },
-  {
-   "id": "07c1010c6a",
-   "shop": "G마켓",
-   "title": "하림 닭가슴살 블랙페퍼 100g 10봉",
-   "image": "https://gdimg.gmarket.co.kr/3179086721/still/600",
-   "price": "18,280원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3179086721",
-   "list_off": 27,
-   "list_price": "24,900원",
-   "heat": 2,
-   "registered": "2026-12-20T12:35:37+09:00",
-   "expires_at": "2026-12-21T12:35:37+09:00"
   }
  ]
 }
