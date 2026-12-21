@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-21T13:39:02+09:00",
+ "updated_at": "2026-12-21T13:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 79,
+ "total": 77,
  "deals": [
+  {
+   "id": "d4b9136a9f",
+   "shop": "G마켓",
+   "title": "쿠첸 브레인풀스텐 6인용 전기압력밥솥",
+   "image": "https://gdimg.gmarket.co.kr/3082067852/still/600",
+   "price": "173,360원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3082067852",
+   "heat": 2,
+   "registered": "2026-12-21T13:40:34+09:00",
+   "expires_at": "2026-12-22T13:40:34+09:00"
+  },
   {
    "id": "831aa54ae6",
    "shop": "쿠팡",
@@ -949,45 +961,6 @@
    "heat": 1,
    "registered": "2026-12-20T15:21:05+09:00",
    "expires_at": "2026-12-21T15:21:05+09:00"
-  },
-  {
-   "id": "8641e38b56",
-   "shop": "토스",
-   "title": "한경희 초저소음 벽걸이형 PTC 욕실 온풍기, GF-FN4700, 화이트, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-09/1945e613-240f-4889-96a0-bc2e694a5a22.jpeg",
-   "price": "46,560원",
-   "note": "",
-   "url": "https://toss.shopping/_m/XWJztB1i",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-20T13:40:59+09:00",
-   "expires_at": "2026-12-21T13:40:59+09:00"
-  },
-  {
-   "id": "e1d0f9f8c5",
-   "shop": "토스",
-   "title": "베라 뱀부 뽑아쓰는 키친타올, 3겹, 팝업, 100매, 9팩",
-   "image": "https://shopping.toss.im/live/taca/ai/MWI5Yjdh/V1N4MnJHL1ovRVJFTncvSDNyM0xZWkdKYmd2bGpGN1lUSFA1UmpsbWQzcz0.png",
-   "price": "7,838원",
-   "note": "",
-   "url": "https://toss.shopping/_m/32jHnRKA",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-20T13:40:53+09:00",
-   "expires_at": "2026-12-21T13:40:53+09:00"
-  },
-  {
-   "id": "44a008b8ac",
-   "shop": "토스",
-   "title": "여성용 럭셔리 무지 장목 양말, 블랙, FREE, 10켤레",
-   "image": "https://shopping.toss.im/live/taca/ai/YjE4YTU3/QU41OEo0ZUo0M0k4S1N3bnRteUhMbnh0bU1raFNWNi9CbjhrUzJ5eVliYVo.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/ZBOZ6Gu5",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-20T13:40:47+09:00",
-   "expires_at": "2026-12-21T13:40:47+09:00"
   }
  ]
 }
