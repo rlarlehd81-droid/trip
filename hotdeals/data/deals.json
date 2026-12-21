@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T17:25:01+09:00",
+ "updated_at": "2026-12-21T17:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 82,
+ "total": 78,
  "deals": [
   {
    "id": "c267470fef",
@@ -970,58 +970,6 @@
    "heat": 1,
    "registered": "2026-12-20T17:55:33+09:00",
    "expires_at": "2026-12-21T17:55:33+09:00"
-  },
-  {
-   "id": "eb23da20b8",
-   "shop": "G마켓",
-   "title": "하남쭈꾸미 500g 5팩 카드할인가",
-   "image": "https://gdimg.gmarket.co.kr/2872005960/still/600",
-   "price": "47,180원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2872005960",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-20T17:43:50+09:00",
-   "expires_at": "2026-12-21T17:43:50+09:00"
-  },
-  {
-   "id": "1724c7353e",
-   "shop": "쿠팡",
-   "title": "QCY T13 프로 (HT23) 블루투스 이어폰",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/533d/03066174877691e6eadd9d2d4ff0002eaca5393111626fc1946bc96633ea.jpg",
-   "price": "17,410원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jDhcr9KmUC",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-20T17:43:19+09:00",
-   "expires_at": "2026-12-21T17:43:19+09:00"
-  },
-  {
-   "id": "73e08c2ea6",
-   "shop": "쿠팡",
-   "title": "엠앤엠즈 크런치 쿠키120g×3개",
-   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/0cf0b660-5a37-40b1-9ddb-0e045b088b3814599609558569098715.png",
-   "price": "9,820원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jDgWW5UhtQ",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-20T17:42:17+09:00",
-   "expires_at": "2026-12-21T17:42:17+09:00"
-  },
-  {
-   "id": "03c5b4cd21",
-   "shop": "쿠팡",
-   "title": "프로그 매직블럭 대형 50개 2세트(총 100개)",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/49233106294314-2fd71210-14cc-4601-bc19-f23c783c5284.jpg",
-   "price": "20,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jDgGCr1ABM",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-20T17:41:48+09:00",
-   "expires_at": "2026-12-21T17:41:48+09:00"
   }
  ]
 }
