@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-21T18:35:02+09:00",
+ "updated_at": "2026-12-21T20:25:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 31,
+ "total": 33,
  "deals": [
+  {
+   "id": "caa9d3e7d1",
+   "title": "던킨 미니도넛, 딸기 듬뿍 250g 1팩 + 바바리안 250g 1팩 + 글레이즈드 150g 1팩, 3팩",
+   "price": "14,860원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-08/f23cdba2-f0bb-4800-84f5-7e04cafdfbd4.png",
+   "url": "https://toss.shopping/_m/nDmdxsk6",
+   "expires_at": "2026-12-22T20:21:12+09:00"
+  },
+  {
+   "id": "e6a1e433f0",
+   "title": "대용량 대패 삼겹살, 1kg, 2팩",
+   "price": "17,680원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-05/3cd7c5e0-917e-495e-8b45-c6c2510c1bb6.jpeg",
+   "url": "https://toss.shopping/_m/jrKDrPyz",
+   "expires_at": "2026-12-22T20:21:07+09:00"
+  },
   {
    "id": "c267470fef",
    "title": "아티즌 쿡 국산 실리콘 네모 밥용기, 피치베이지, 300ml, 2개",
