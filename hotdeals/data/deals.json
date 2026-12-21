@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-21T16:05:01+09:00",
+ "updated_at": "2026-12-21T16:25:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 82,
+ "total": 83,
  "deals": [
+  {
+   "id": "64365801d8",
+   "shop": "G마켓",
+   "title": "위트빅스 통밀 시리얼 1.2kg 2통 2.4kg+증정드링크",
+   "image": "https://gdimg.gmarket.co.kr/4481984384/still/600",
+   "price": "15,970원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4481984384",
+   "heat": 2,
+   "registered": "2026-12-21T16:20:43+09:00",
+   "expires_at": "2026-12-22T16:20:43+09:00"
+  },
   {
    "id": "4ef62de149",
    "shop": "토스",
