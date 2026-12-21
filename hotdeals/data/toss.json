@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T10:15:02+09:00",
+ "updated_at": "2026-12-21T10:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 30,
+ "total": 29,
  "deals": [
   {
    "id": "4fcc7ae7cc",
@@ -234,14 +234,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-14/8c5e8a69-5a98-4dbe-a1ad-a34c4be5c202.png",
    "url": "https://toss.shopping/_m/L8frVRo1",
    "expires_at": "2026-12-21T11:35:28+09:00"
-  },
-  {
-   "id": "29a1b54955",
-   "title": "휴스톰 이오닉 플라즈마 BLDC 드라이기 BLDC-SB",
-   "price": "24,090원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-04/033b08a2-4dd0-4242-81b9-59c91d63067c.jpeg",
-   "url": "https://toss.shopping/_m/FzZIl7EB",
-   "expires_at": "2026-12-21T10:26:08+09:00"
   }
  ]
 }
