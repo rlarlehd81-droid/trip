@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T18:25:01+09:00",
+ "updated_at": "2026-12-21T18:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 74,
+ "total": 73,
  "deals": [
   {
    "id": "c267470fef",
@@ -909,18 +909,6 @@
    "heat": 2,
    "registered": "2026-12-20T19:05:42+09:00",
    "expires_at": "2026-12-21T19:05:42+09:00"
-  },
-  {
-   "id": "6cceb5adc3",
-   "shop": "토스",
-   "title": "프리디 4in1 맥세이프 무선 충전 블루투스 스피커, EA1902, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-07-02/e1d2b33e-743b-46d6-a543-1a29d515e249.jpeg",
-   "price": "19,800원",
-   "note": "",
-   "url": "https://toss.shopping/_m/RfIgmyt6",
-   "heat": 1,
-   "registered": "2026-12-20T18:25:35+09:00",
-   "expires_at": "2026-12-21T18:25:35+09:00"
   }
  ]
 }
