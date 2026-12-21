@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T20:25:01+09:00",
+ "updated_at": "2026-12-21T20:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 33,
+ "total": 32,
  "deals": [
   {
    "id": "caa9d3e7d1",
@@ -258,14 +258,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-23/055ff865-d00c-483d-8621-71cf4028d910.jpeg",
    "url": "https://toss.shopping/_m/VwwfQ3ap",
    "expires_at": "2026-12-21T20:51:14+09:00"
-  },
-  {
-   "id": "ab018a2d83",
-   "title": "에브리워터 무라벨, 2L, 12개",
-   "price": "6,290원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-22/ec632fdc-f0dc-4254-a4bf-203e6adfba16.jpeg",
-   "url": "https://toss.shopping/_m/dgbXqTKd",
-   "expires_at": "2026-12-21T20:41:26+09:00"
   }
  ]
 }

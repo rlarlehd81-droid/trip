@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:36:39+09:00",
+ "updated_at": "2026-12-21T20:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "11번가",
   "옥션"
  ],
- "total": 179,
+ "total": 176,
  "deals": [
   {
    "id": "c584d85395",
@@ -1604,18 +1604,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "ab018a2d83",
-   "shop": "토스",
-   "title": "에브리워터 무라벨, 2L, 12개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-22/ec632fdc-f0dc-4254-a4bf-203e6adfba16.jpeg",
-   "price": "6,290원",
-   "note": "",
-   "url": "https://toss.shopping/_m/dgbXqTKd",
-   "heat": 1,
-   "registered": "2026-12-20T20:41:26+09:00",
-   "expires_at": "2026-12-21T20:41:26+09:00"
-  },
-  {
    "id": "4adf19b292",
    "shop": "쿠팡",
    "title": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입, 1개",
@@ -1630,18 +1618,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "a2607966dd",
-   "shop": "옥션",
-   "title": "밀크씨슬 솔루션 13 6개월분",
-   "image": "",
-   "price": "16,780원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DA622273673",
-   "heat": 2,
-   "registered": "2026-12-20T20:41:20+09:00",
-   "expires_at": "2026-12-21T20:41:20+09:00"
-  },
-  {
    "id": "d12a101954",
    "shop": "쿠팡",
    "title": "종이나라 업소용 점보롤 화장지 2겹 무형광, 100m, 8롤, 1개",
@@ -1654,18 +1630,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "f70550859f",
-   "shop": "11번가",
-   "title": "26년 진품 경기미 상등급 10kg",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9842832659/B.webp",
-   "price": "26,800원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9842832659",
-   "heat": 2,
-   "registered": "2026-12-20T20:41:15+09:00",
-   "expires_at": "2026-12-21T20:41:15+09:00"
   },
   {
    "id": "4f4ad0c55e",
