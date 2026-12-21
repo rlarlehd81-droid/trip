@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T15:25:01+09:00",
+ "updated_at": "2026-12-21T15:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 83,
+ "total": 82,
  "deals": [
   {
    "id": "570d633cf3",
@@ -1023,18 +1023,6 @@
    "heat": 2,
    "registered": "2026-12-20T15:51:16+09:00",
    "expires_at": "2026-12-21T15:51:16+09:00"
-  },
-  {
-   "id": "ec2e85398c",
-   "shop": "토스",
-   "title": "프리디 플렉스 15W 고속 무선 충전 스탠드, EA1203, 블랙, 1개",
-   "image": "https://shopping.toss.im/291/live/product/785860557/2919e6eb-29e5-40f6-a193-ec7e7e6f24f9.jpg",
-   "price": "4,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/JIr663GA",
-   "heat": 1,
-   "registered": "2026-12-20T15:26:11+09:00",
-   "expires_at": "2026-12-21T15:26:11+09:00"
   }
  ]
 }
