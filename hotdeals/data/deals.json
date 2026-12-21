@@ -1,8 +1,21 @@
 {
- "updated_at": "2026-12-21T10:41:52+09:00",
+ "updated_at": "2026-12-21T10:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 65,
+ "total": 66,
  "deals": [
+  {
+   "id": "2129618ff4",
+   "shop": "토스",
+   "title": "스파클 생수 무라벨 2L 24개",
+   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
+   "price": "10,210원",
+   "note": "",
+   "url": "https://toss.shopping/_m/lpBzbMx2",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-21T10:46:04+09:00",
+   "expires_at": "2026-12-22T10:46:04+09:00"
+  },
   {
    "id": "4e2c58e004",
    "shop": "토스",
