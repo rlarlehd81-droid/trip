@@ -1,7 +1,15 @@
 {
  "date": "2026-12-20",
- "total": 31,
+ "total": 32,
  "deals": [
+  {
+   "id": "483391b30a",
+   "shop": "G마켓",
+   "title": "ASUS ROG 스트릭스 스카 18 U9 290HX Plus / RTX 5090 Laptop",
+   "price": "8,744,000원",
+   "registered": "2026-12-20T15:51:16+09:00",
+   "expires_at": "2026-12-21T15:51:16+09:00"
+  },
   {
    "id": "ec2e85398c",
    "shop": "토스",

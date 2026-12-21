@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T15:35:01+09:00",
+ "updated_at": "2026-12-21T15:55:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 82,
+ "total": 81,
  "deals": [
   {
    "id": "570d633cf3",
@@ -1011,18 +1011,6 @@
    "drop": true,
    "registered": "2026-12-20T17:10:28+09:00",
    "expires_at": "2026-12-21T17:10:28+09:00"
-  },
-  {
-   "id": "483391b30a",
-   "shop": "G마켓",
-   "title": "ASUS ROG 스트릭스 스카 18 U9 290HX Plus / RTX 5090 Laptop",
-   "image": "https://gdimg.gmarket.co.kr/4886421058/still/600",
-   "price": "8,744,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4886421058",
-   "heat": 2,
-   "registered": "2026-12-20T15:51:16+09:00",
-   "expires_at": "2026-12-21T15:51:16+09:00"
   }
  ]
 }
