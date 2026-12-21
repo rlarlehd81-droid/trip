@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T07:15:03+09:00",
+ "updated_at": "2026-12-22T08:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 32,
+ "total": 29,
  "deals": [
   {
    "id": "5413a3d71a",
@@ -234,30 +234,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-12-06/bc7b10ed-6617-4bbb-aa8e-c8f4b9bd9bd9.jpeg",
    "url": "https://toss.shopping/_m/Pgw1wFLv",
    "expires_at": "2026-12-22T08:10:25+09:00"
-  },
-  {
-   "id": "13653b27fd",
-   "title": "베베앙 라이트 물티슈 리필형, 100매입, 10팩",
-   "price": "8,400원",
-   "image": "https://shopping.toss.im/live/product/811393/f1ddcca5-4736-4f2a-afdd-f34b4795e932.jpeg",
-   "url": "https://toss.shopping/_m/HpcRFpqz",
-   "expires_at": "2026-12-22T07:55:39+09:00"
-  },
-  {
-   "id": "0e638cf3d9",
-   "title": "하림펫푸드 밥이보약 DOG, 튼튼한 관절, 전연령, 3.4kg, 1개",
-   "price": "26,429원",
-   "image": "https://shopping.toss.im/live/temp/2026-02-23/fb3b6550-df7d-48f1-9f77-15ed60ce9c6f.jpeg",
-   "url": "https://toss.shopping/_m/BDLWC9rk",
-   "expires_at": "2026-12-22T07:55:34+09:00"
-  },
-  {
-   "id": "8574a7ac79",
-   "title": "꿀이구마 호박 찹쌀 약과, 30g, 30개",
-   "price": "8,400원",
-   "image": "https://shopping.toss.im/live/temp/2025-12-18/0ca30fd4-88c9-4293-9819-051b311e8efe.jpeg",
-   "url": "https://toss.shopping/_m/L1timR99",
-   "expires_at": "2026-12-22T07:55:28+09:00"
   }
  ]
 }
