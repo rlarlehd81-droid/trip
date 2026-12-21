@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T21:55:02+09:00",
+ "updated_at": "2026-12-21T22:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "알리익스프레스",
   "11번가"
  ],
- "total": 179,
+ "total": 176,
  "deals": [
   {
    "id": "c584d85395",
@@ -1603,18 +1603,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "aa6794c95b",
-   "shop": "G마켓",
-   "title": "피코크 꿔바로우 500g 4팩",
-   "image": "https://gdimg.gmarket.co.kr/4190148940/still/600",
-   "price": "21,080원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4190148940",
-   "heat": 2,
-   "registered": "2026-12-20T21:55:33+09:00",
-   "expires_at": "2026-12-21T21:55:33+09:00"
-  },
-  {
    "id": "4adf19b292",
    "shop": "쿠팡",
    "title": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입, 1개",
@@ -1629,18 +1617,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "c41a31698c",
-   "shop": "G마켓",
-   "title": "금강제화 리차드 플레인토 더비 구두",
-   "image": "https://gdimg.gmarket.co.kr/4782468912/still/600",
-   "price": "63,750원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4782468912",
-   "heat": 2,
-   "registered": "2026-12-20T21:55:27+09:00",
-   "expires_at": "2026-12-21T21:55:27+09:00"
-  },
-  {
    "id": "d12a101954",
    "shop": "쿠팡",
    "title": "종이나라 업소용 점보롤 화장지 2겹 무형광, 100m, 8롤, 1개",
@@ -1653,18 +1629,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "dd9632cb1a",
-   "shop": "11번가",
-   "title": "3M 베이킹소다 크린스틱 시트타입 30입+천연펄프 수세미",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8636836878/B.webp",
-   "price": "14,760원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8636836878",
-   "heat": 2,
-   "registered": "2026-12-20T21:55:17+09:00",
-   "expires_at": "2026-12-21T21:55:17+09:00"
   },
   {
    "id": "4f4ad0c55e",
