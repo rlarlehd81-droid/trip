@@ -1,8 +1,30 @@
 {
- "updated_at": "2026-12-21T19:35:02+09:00",
+ "updated_at": "2026-12-21T19:45:06+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 73,
+ "shops": [
+  "쿠팡",
+  "G마켓",
+  "11번가",
+  "토스",
+  "옥션",
+  "알리익스프레스"
+ ],
+ "total": 75,
  "deals": [
+  {
+   "id": "7b462eb5dc",
+   "shop": "쿠팡",
+   "title": "봉지라면 세트 신라면4 안성탕면4 진라면매운맛4 너구리4 짜파게티4 라면스틱4, 1세트",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/3fa1/f3aade8713d9f6111aafd09b769f2805a1d5b7ccce8466c9b6ece1c526a0.png",
+   "price": "29,900원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jE4xUOdUOW",
+   "list_off": 45,
+   "list_price": "54,000원",
+   "checked": true,
+   "registered": "2026-12-21T19:41:32+09:00",
+   "expires_at": "2026-12-22T19:41:32+09:00"
+  },
   {
    "id": "d4f55bc35b",
    "shop": "G마켓",
@@ -14,6 +36,20 @@
    "heat": 2,
    "registered": "2026-12-21T19:15:44+09:00",
    "expires_at": "2026-12-22T19:15:44+09:00"
+  },
+  {
+   "id": "39aa0633a0",
+   "shop": "쿠팡",
+   "title": "한끼든든 쌀국수 소컵 멸치5+김치5+곰탕5, 15개",
+   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/c037/74b93a7b16a99d18b6d15a7a5e4ee777d52ebdf81671f91ee2c456531178.png",
+   "price": "31,240원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jE4yi2984i",
+   "list_off": 17,
+   "list_price": "37,500원",
+   "checked": true,
+   "registered": "2026-12-21T19:41:32+09:00",
+   "expires_at": "2026-12-22T19:41:32+09:00"
   },
   {
    "id": "b3a91fbf5e",
@@ -28,6 +64,20 @@
    "expires_at": "2026-12-22T18:35:31+09:00"
   },
   {
+   "id": "30939a6d7f",
+   "shop": "쿠팡",
+   "title": "팔도 바지락 짬뽕 120g, 4개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/10/15/16/0/5481a818-d620-4252-8cd2-c9a287e2f900.jpg",
+   "price": "4,400원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jE4yHAREAu",
+   "list_off": 29,
+   "list_price": "6,200원",
+   "checked": true,
+   "registered": "2026-12-21T19:41:32+09:00",
+   "expires_at": "2026-12-22T19:41:32+09:00"
+  },
+  {
    "id": "c267470fef",
    "shop": "토스",
    "title": "아티즌 쿡 국산 실리콘 네모 밥용기, 피치베이지, 300ml, 2개",
@@ -40,6 +90,19 @@
    "expires_at": "2026-12-22T16:55:08+09:00"
   },
   {
+   "id": "831aa54ae6",
+   "shop": "쿠팡",
+   "title": "백설 1분링 분말스틱 멸치디포리 60g (12스틱)",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
+   "price": "2,650원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEEzota6AC",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T13:37:48+09:00",
+   "expires_at": "2026-12-22T13:37:48+09:00"
+  },
+  {
    "id": "5b997a9041",
    "shop": "G마켓",
    "title": "레노버 샤오신패드 프로 13 8GB+256GB",
@@ -50,6 +113,19 @@
    "heat": 2,
    "registered": "2026-12-21T16:30:48+09:00",
    "expires_at": "2026-12-22T16:30:48+09:00"
+  },
+  {
+   "id": "6d8b862ad8",
+   "shop": "쿠팡",
+   "title": "오리온 포카칩 오리지널, 66g, 5개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/4ed1/71519f223d4704b27e637f975544db1fcf81cb8bcd61d446bf85356e463d.jpg",
+   "price": "6,450원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEEw4bar2y",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T13:37:18+09:00",
+   "expires_at": "2026-12-22T13:37:18+09:00"
   },
   {
    "id": "b8ec2a06ea",
@@ -65,6 +141,19 @@
    "expires_at": "2026-12-22T16:25:08+09:00"
   },
   {
+   "id": "0de8891e82",
+   "shop": "쿠팡",
+   "title": "해찬들 사계절 양념 듬뿍 쌈장, 300g, 2개",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/35365755218873-8497d2c8-5093-4651-9acc-11f60e320c32.jpg",
+   "price": "2,780원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEEuB66vQq",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-21T13:36:45+09:00",
+   "expires_at": "2026-12-22T13:36:45+09:00"
+  },
+  {
    "id": "64365801d8",
    "shop": "G마켓",
    "title": "위트빅스 통밀 시리얼 1.2kg 2통 2.4kg+증정드링크",
@@ -75,6 +164,19 @@
    "heat": 2,
    "registered": "2026-12-21T16:20:43+09:00",
    "expires_at": "2026-12-22T16:20:43+09:00"
+  },
+  {
+   "id": "87d5bb684b",
+   "shop": "쿠팡",
+   "title": "꼬북칩 카라멜팝콘맛, 108g, 3개",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/295053405494024-680ca66b-abf8-44a9-9ad5-f989fa914dba.jpg",
+   "price": "5,940원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jErSa5wpoa",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T10:40:26+09:00",
+   "expires_at": "2026-12-22T10:40:26+09:00"
   },
   {
    "id": "4ef62de149",
@@ -89,6 +191,19 @@
    "expires_at": "2026-12-22T15:55:11+09:00"
   },
   {
+   "id": "bf7c45f5b8",
+   "shop": "쿠팡",
+   "title": "환타 제로 파인애플 탄산음료 190ml 30개",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/02/06/15/0/870b5684-68be-4760-831d-c72ad38fe392.jpg",
+   "price": "11,550원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jErQPuKrF6",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T10:40:24+09:00",
+   "expires_at": "2026-12-22T10:40:24+09:00"
+  },
+  {
    "id": "570d633cf3",
    "shop": "토스",
    "title": "프로덕트랩 웨어리스 고무장갑, 다크그린, 중(M), 10개",
@@ -99,6 +214,19 @@
    "heat": 1,
    "registered": "2026-12-21T15:05:08+09:00",
    "expires_at": "2026-12-22T15:05:08+09:00"
+  },
+  {
+   "id": "cb7504c4aa",
+   "shop": "쿠팡",
+   "title": "오뚜기 진라면 매운맛 120g, 5개, (5개입 X 1팩 X 1개)",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/146334482453870-551cb6db-4905-4c66-aa8e-474a69450a95.jpg",
+   "price": "3,950원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jErMsMtkY0",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T10:39:22+09:00",
+   "expires_at": "2026-12-22T10:39:22+09:00"
   },
   {
    "id": "23841253e2",
@@ -113,6 +241,19 @@
    "expires_at": "2026-12-22T15:00:36+09:00"
   },
   {
+   "id": "f9c7a69708",
+   "shop": "쿠팡",
+   "title": "포카칩 오리온 황치즈 60g 3개",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5916328943368-a24cb6cd-2050-4483-a0ae-291ff757c8e4.jpg",
+   "price": "4,600원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jErJOWNHki",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T10:38:25+09:00",
+   "expires_at": "2026-12-22T10:38:25+09:00"
+  },
+  {
    "id": "f07f2d79da",
    "shop": "G마켓",
    "title": "AMD 라이젠 7800X3D CPU 멀티팩 국내정품",
@@ -123,6 +264,19 @@
    "heat": 2,
    "registered": "2026-12-21T14:55:12+09:00",
    "expires_at": "2026-12-22T14:55:12+09:00"
+  },
+  {
+   "id": "73639c4721",
+   "shop": "쿠팡",
+   "title": "오뚜기 열라면 120g, 5개",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/117234271947663-2bfeb55b-b089-463b-8ae9-ff116723d894.jpg",
+   "price": "3,880원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jErHu5Rxi8",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-21T10:37:42+09:00",
+   "expires_at": "2026-12-22T10:37:42+09:00"
   },
   {
    "id": "854032659b",
@@ -137,6 +291,19 @@
    "expires_at": "2026-12-22T14:35:08+09:00"
   },
   {
+   "id": "23c8ecd83b",
+   "shop": "쿠팡",
+   "title": "오뚜기 흰밥 210g 12개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/609f/2a16b027330af1bc54cc37669c6c5602d19e5e1cd5465789acd4fc9210d1.jpg",
+   "price": "12,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeOix5waa",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T07:37:17+09:00",
+   "expires_at": "2026-12-22T07:37:17+09:00"
+  },
+  {
    "id": "b435b001d4",
    "shop": "G마켓",
    "title": "CJ제일제당 고메 함박스테이크 152g 2종 x12개 골라담기",
@@ -147,6 +314,19 @@
    "heat": 2,
    "registered": "2026-12-21T14:25:08+09:00",
    "expires_at": "2026-12-22T14:25:08+09:00"
+  },
+  {
+   "id": "64be34b9db",
+   "shop": "쿠팡",
+   "title": "필립스 에브니아 32M2N5800 4K IPS 모니터",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/145652919081239-622b7895-fd17-45ad-b71d-4cf2882e723e.jpg",
+   "price": "509,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeLUdPf3Y",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-21T07:36:47+09:00",
+   "expires_at": "2026-12-22T07:36:47+09:00"
   },
   {
    "id": "cb7abff61f",
@@ -160,6 +340,19 @@
    "drop": true,
    "registered": "2026-12-21T14:10:38+09:00",
    "expires_at": "2026-12-22T14:10:38+09:00"
+  },
+  {
+   "id": "9563a5f13e",
+   "shop": "쿠팡",
+   "title": "스프라이트 제로 사이다 with TEA, 350ml, 24개",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/05/19/18/1/b5de012e-d332-49ab-9be4-5e6b00896427.jpg",
+   "price": "16,020원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jEeJkKwHoi",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-21T07:36:11+09:00",
+   "expires_at": "2026-12-22T07:36:11+09:00"
   },
   {
    "id": "3d33c2bf13",
@@ -185,45 +378,6 @@
    "heat": 2,
    "registered": "2026-12-21T13:40:34+09:00",
    "expires_at": "2026-12-22T13:40:34+09:00"
-  },
-  {
-   "id": "831aa54ae6",
-   "shop": "쿠팡",
-   "title": "백설 1분링 분말스틱 멸치디포리 60g (12스틱)",
-   "image": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/08/31/16/1/8be4b0f7-f0c4-4e1d-bf2c-8bc4f6314d1e.jpg",
-   "price": "2,650원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEEzota6AC",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T13:37:48+09:00",
-   "expires_at": "2026-12-22T13:37:48+09:00"
-  },
-  {
-   "id": "6d8b862ad8",
-   "shop": "쿠팡",
-   "title": "오리온 포카칩 오리지널, 66g, 5개",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/4ed1/71519f223d4704b27e637f975544db1fcf81cb8bcd61d446bf85356e463d.jpg",
-   "price": "6,450원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEEw4bar2y",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T13:37:18+09:00",
-   "expires_at": "2026-12-22T13:37:18+09:00"
-  },
-  {
-   "id": "0de8891e82",
-   "shop": "쿠팡",
-   "title": "해찬들 사계절 양념 듬뿍 쌈장, 300g, 2개",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/35365755218873-8497d2c8-5093-4651-9acc-11f60e320c32.jpg",
-   "price": "2,780원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEEuB66vQq",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-21T13:36:45+09:00",
-   "expires_at": "2026-12-22T13:36:45+09:00"
   },
   {
    "id": "2318606f73",
@@ -422,71 +576,6 @@
    "heat": 1,
    "registered": "2026-12-21T10:41:05+09:00",
    "expires_at": "2026-12-22T10:41:05+09:00"
-  },
-  {
-   "id": "87d5bb684b",
-   "shop": "쿠팡",
-   "title": "꼬북칩 카라멜팝콘맛, 108g, 3개",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/295053405494024-680ca66b-abf8-44a9-9ad5-f989fa914dba.jpg",
-   "price": "5,940원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jErSa5wpoa",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T10:40:26+09:00",
-   "expires_at": "2026-12-22T10:40:26+09:00"
-  },
-  {
-   "id": "bf7c45f5b8",
-   "shop": "쿠팡",
-   "title": "환타 제로 파인애플 탄산음료 190ml 30개",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/02/06/15/0/870b5684-68be-4760-831d-c72ad38fe392.jpg",
-   "price": "11,550원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jErQPuKrF6",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T10:40:24+09:00",
-   "expires_at": "2026-12-22T10:40:24+09:00"
-  },
-  {
-   "id": "cb7504c4aa",
-   "shop": "쿠팡",
-   "title": "오뚜기 진라면 매운맛 120g, 5개, (5개입 X 1팩 X 1개)",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/146334482453870-551cb6db-4905-4c66-aa8e-474a69450a95.jpg",
-   "price": "3,950원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jErMsMtkY0",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T10:39:22+09:00",
-   "expires_at": "2026-12-22T10:39:22+09:00"
-  },
-  {
-   "id": "f9c7a69708",
-   "shop": "쿠팡",
-   "title": "포카칩 오리온 황치즈 60g 3개",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5916328943368-a24cb6cd-2050-4483-a0ae-291ff757c8e4.jpg",
-   "price": "4,600원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jErJOWNHki",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T10:38:25+09:00",
-   "expires_at": "2026-12-22T10:38:25+09:00"
-  },
-  {
-   "id": "73639c4721",
-   "shop": "쿠팡",
-   "title": "오뚜기 열라면 120g, 5개",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/117234271947663-2bfeb55b-b089-463b-8ae9-ff116723d894.jpg",
-   "price": "3,880원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jErHu5Rxi8",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-21T10:37:42+09:00",
-   "expires_at": "2026-12-22T10:37:42+09:00"
   },
   {
    "id": "edd8b433ab",
@@ -690,45 +779,6 @@
    "expires_at": "2026-12-22T07:55:28+09:00"
   },
   {
-   "id": "23c8ecd83b",
-   "shop": "쿠팡",
-   "title": "오뚜기 흰밥 210g 12개",
-   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/609f/2a16b027330af1bc54cc37669c6c5602d19e5e1cd5465789acd4fc9210d1.jpg",
-   "price": "12,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEeOix5waa",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T07:37:17+09:00",
-   "expires_at": "2026-12-22T07:37:17+09:00"
-  },
-  {
-   "id": "64be34b9db",
-   "shop": "쿠팡",
-   "title": "필립스 에브니아 32M2N5800 4K IPS 모니터",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/145652919081239-622b7895-fd17-45ad-b71d-4cf2882e723e.jpg",
-   "price": "509,000원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEeLUdPf3Y",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-21T07:36:47+09:00",
-   "expires_at": "2026-12-22T07:36:47+09:00"
-  },
-  {
-   "id": "9563a5f13e",
-   "shop": "쿠팡",
-   "title": "스프라이트 제로 사이다 with TEA, 350ml, 24개",
-   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/05/19/18/1/b5de012e-d332-49ab-9be4-5e6b00896427.jpg",
-   "price": "16,020원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jEeJkKwHoi",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-21T07:36:11+09:00",
-   "expires_at": "2026-12-22T07:36:11+09:00"
-  },
-  {
    "id": "c125672e6a",
    "shop": "토스",
    "title": "펩시 제로 슈거 라임향, 355ml, 24개",
@@ -897,18 +947,6 @@
    "url": "https://s.click.aliexpress.com/e/_c38AESqh",
    "registered": "2026-12-20T20:03:07+09:00",
    "expires_at": "2026-12-21T20:03:07+09:00"
-  },
-  {
-   "id": "e34b3b3e2c",
-   "shop": "G마켓",
-   "title": "애슐리 패밀리 홈파티 세트",
-   "image": "https://gdimg.gmarket.co.kr/4903066926/still/600",
-   "price": "33,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4903066926",
-   "heat": 2,
-   "registered": "2026-12-20T19:41:35+09:00",
-   "expires_at": "2026-12-21T19:41:35+09:00"
   }
  ]
 }
