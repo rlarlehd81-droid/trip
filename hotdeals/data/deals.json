@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T08:25:01+09:00",
+ "updated_at": "2026-12-22T08:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 174,
+ "total": 171,
  "deals": [
   {
    "id": "087658b7d7",
@@ -1521,18 +1521,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "0a4fee8dc4",
-   "shop": "토스",
-   "title": "자동 변기세정제 맥스, 320g, 12개",
-   "image": "https://shopping.toss.im/live/temp/2026-08-26/4e3daee7-51fd-498a-b856-0a5fae0723e1.png",
-   "price": "22,770원",
-   "note": "",
-   "url": "https://toss.shopping/_m/L5zFWEkf",
-   "heat": 1,
-   "registered": "2026-12-21T08:25:47+09:00",
-   "expires_at": "2026-12-22T08:25:47+09:00"
-  },
-  {
    "id": "40dc1c7ac8",
    "shop": "쿠팡",
    "title": "코멧 코지 파우더 도톰한 3겹 천연펄프 화장지, 30m, 30롤, 1개",
@@ -1547,18 +1535,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "f70e67e81c",
-   "shop": "토스",
-   "title": "파리생제르맹 남성 시그니쳐 드로즈 팬티 10종 + 파우치 세트, 100, 1세트",
-   "image": "https://shopping.toss.im/live/taca/ai/YTJmYTgz/QUwrckxDMy9tdi9XY21YYlZxNnQxVkxyM3Yrc1VrVDU5Q3RFKy94V1VBWXA.png",
-   "price": "29,665원",
-   "note": "",
-   "url": "https://toss.shopping/_m/5prevYS7",
-   "heat": 1,
-   "registered": "2026-12-21T08:25:40+09:00",
-   "expires_at": "2026-12-22T08:25:40+09:00"
-  },
-  {
    "id": "7d73a53bd7",
    "shop": "쿠팡",
    "title": "잘풀리는집 3겹 클래식 화장지, 27m, 12개입, 1개",
@@ -1571,19 +1547,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "26d7eea1da",
-   "shop": "토스",
-   "title": "덴티클린스 컬러풀 초미세모 어린이 칫솔, 혼합색상, 12개입, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-01-29/08e84d37-334d-4c7c-8758-169501f988fe.jpeg",
-   "price": "7,500원",
-   "note": "",
-   "url": "https://toss.shopping/_m/RomMEGA1",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-21T08:25:34+09:00",
-   "expires_at": "2026-12-22T08:25:34+09:00"
   },
   {
    "id": "54386a08e1",

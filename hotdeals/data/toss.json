@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T08:25:01+09:00",
+ "updated_at": "2026-12-22T08:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 29,
+ "total": 26,
  "deals": [
   {
    "id": "d53eadb359",
@@ -210,30 +210,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/OTI4ZjJm/QU9uMEFXT0h1WUhHdjlEeHJCNUFRNlg5WUlleDhDSWZBV1BDQ0QvT0R2UGk.png",
    "url": "https://toss.shopping/_m/3T8dd0w7",
    "expires_at": "2026-12-22T08:45:39+09:00"
-  },
-  {
-   "id": "0a4fee8dc4",
-   "title": "자동 변기세정제 맥스, 320g, 12개",
-   "price": "22,770원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-26/4e3daee7-51fd-498a-b856-0a5fae0723e1.png",
-   "url": "https://toss.shopping/_m/L5zFWEkf",
-   "expires_at": "2026-12-22T08:25:47+09:00"
-  },
-  {
-   "id": "f70e67e81c",
-   "title": "파리생제르맹 남성 시그니쳐 드로즈 팬티 10종 + 파우치 세트, 100, 1세트",
-   "price": "29,665원",
-   "image": "https://shopping.toss.im/live/taca/ai/YTJmYTgz/QUwrckxDMy9tdi9XY21YYlZxNnQxVkxyM3Yrc1VrVDU5Q3RFKy94V1VBWXA.png",
-   "url": "https://toss.shopping/_m/5prevYS7",
-   "expires_at": "2026-12-22T08:25:40+09:00"
-  },
-  {
-   "id": "26d7eea1da",
-   "title": "덴티클린스 컬러풀 초미세모 어린이 칫솔, 혼합색상, 12개입, 1세트",
-   "price": "7,500원",
-   "image": "https://shopping.toss.im/live/temp/2026-01-29/08e84d37-334d-4c7c-8758-169501f988fe.jpeg",
-   "url": "https://toss.shopping/_m/RomMEGA1",
-   "expires_at": "2026-12-22T08:25:34+09:00"
   }
  ]
 }
