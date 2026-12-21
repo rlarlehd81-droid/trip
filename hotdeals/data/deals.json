@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:25:01+09:00",
+ "updated_at": "2026-12-21T20:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "11번가",
   "옥션"
  ],
- "total": 179,
+ "total": 178,
  "deals": [
   {
    "id": "743f661d1f",
@@ -1682,19 +1682,6 @@
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
    "expires_at": "2026-12-22T19:48:26+09:00"
-  },
-  {
-   "id": "bd7167e483",
-   "shop": "G마켓",
-   "title": "한돈1+등급 구이용 삼겹살 1kg",
-   "image": "https://gdimg.gmarket.co.kr/4932267717/still/600",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4932267717",
-   "heat": 3,
-   "drop": true,
-   "registered": "2026-12-20T20:26:02+09:00",
-   "expires_at": "2026-12-21T20:26:02+09:00"
   },
   {
    "id": "10ec6d4b87",
