@@ -1,8 +1,34 @@
 {
- "updated_at": "2026-12-21T08:55:02+09:00",
+ "updated_at": "2026-12-21T09:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 57,
  "deals": [
+  {
+   "id": "132e273397",
+   "shop": "토스",
+   "title": "이지앤프리 에어클립 김보관용기, 1L, 2개",
+   "image": "https://shopping.toss.im/live/temp/2026-09-08/e3d23a22-2b87-4fac-a59d-cb8876295539.jpg",
+   "price": "7,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/94jlrk7u",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-21T08:55:46+09:00",
+   "expires_at": "2026-12-22T08:55:46+09:00"
+  },
+  {
+   "id": "38b129d7cc",
+   "shop": "토스",
+   "title": "스파클 생수 무라벨, 500ml, 100개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-24/2db515c7-d66f-41fb-a3a5-3eee4c8ce44d.jpeg",
+   "price": "16,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/py4tuVCh",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-21T08:55:40+09:00",
+   "expires_at": "2026-12-22T08:55:40+09:00"
+  },
   {
    "id": "5a45654e26",
    "shop": "토스",
@@ -686,30 +712,6 @@
    "drop": true,
    "registered": "2026-12-20T09:21:03+09:00",
    "expires_at": "2026-12-21T09:21:03+09:00"
-  },
-  {
-   "id": "c9fee18591",
-   "shop": "토스",
-   "title": "뉴트리원 비비랩 저분자 콜라겐, 2g, 80포, 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/OTdmMjQy/QU10eDVpd2ZubXpUNUdNYWtadVQ1TzBiamhveHBITWpsbm1NN0d2RHNaTHg.png",
-   "price": "44,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/58tiyh5k",
-   "heat": 1,
-   "registered": "2026-12-20T08:55:55+09:00",
-   "expires_at": "2026-12-21T08:55:55+09:00"
-  },
-  {
-   "id": "a002154b15",
-   "shop": "토스",
-   "title": "한경희 휴대용 충전식 세탁소 전문 보풀제거기, HAAN-FS3000, 화이트, 1개",
-   "image": "https://shopping.toss.im/live/taca/ai/MzgzM2E1/QUpoMFdNSTVkcVdOdEtCYU5ua3dMVGUyb2R2bUMrY3ozRUtkMGtuc0l3bUE.png",
-   "price": "24,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/rkCpNevc",
-   "heat": 1,
-   "registered": "2026-12-20T08:55:49+09:00",
-   "expires_at": "2026-12-21T08:55:49+09:00"
   }
  ]
 }
