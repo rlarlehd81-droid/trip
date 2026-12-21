@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-22T08:15:01+09:00",
+ "updated_at": "2026-12-22T08:25:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 28,
+ "total": 29,
  "deals": [
+  {
+   "id": "d53eadb359",
+   "title": "던킨 미니 글레이즈드 15g 10개 3팩",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-05-20/cd8c9328-da99-40ea-a335-e890e3270a29.png",
+   "url": "https://toss.shopping/_m/TMSvrWLB",
+   "expires_at": "2026-12-23T08:15:32+09:00"
+  },
   {
    "id": "5413a3d71a",
    "title": "건국우유에 반했다쿠 2종 혼합구성, 초코 24팩 + 바나나 24팩, 190ml, 48팩",
