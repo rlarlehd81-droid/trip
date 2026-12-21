@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-21T14:45:01+09:00",
+ "updated_at": "2026-12-21T15:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 81,
+ "total": 83,
  "deals": [
+  {
+   "id": "23841253e2",
+   "shop": "G마켓",
+   "title": "한일 무선 다지기 쵸퍼 HCC-400P+보관파우치",
+   "image": "https://gdimg.gmarket.co.kr/2299611221/still/600",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2299611221",
+   "heat": 2,
+   "registered": "2026-12-21T15:00:36+09:00",
+   "expires_at": "2026-12-22T15:00:36+09:00"
+  },
+  {
+   "id": "f07f2d79da",
+   "shop": "G마켓",
+   "title": "AMD 라이젠 7800X3D CPU 멀티팩 국내정품",
+   "image": "https://gdimg.gmarket.co.kr/3272124970/still/600",
+   "price": "293,240원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3272124970",
+   "heat": 2,
+   "registered": "2026-12-21T14:55:12+09:00",
+   "expires_at": "2026-12-22T14:55:12+09:00"
+  },
   {
    "id": "854032659b",
    "shop": "G마켓",
