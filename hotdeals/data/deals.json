@@ -1,8 +1,20 @@
 {
- "updated_at": "2026-12-21T14:35:01+09:00",
+ "updated_at": "2026-12-21T14:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 80,
+ "total": 81,
  "deals": [
+  {
+   "id": "854032659b",
+   "shop": "G마켓",
+   "title": "대건명가 돼지국밥 630g 5팩+양념장 소금 증정",
+   "image": "https://gdimg.gmarket.co.kr/4492514952/still/600",
+   "price": "19,570원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4492514952",
+   "heat": 2,
+   "registered": "2026-12-21T14:35:08+09:00",
+   "expires_at": "2026-12-22T14:35:08+09:00"
+  },
   {
    "id": "b435b001d4",
    "shop": "G마켓",
