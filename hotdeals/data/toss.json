@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-21T20:45:02+09:00",
+ "updated_at": "2026-12-21T20:53:09+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 32,
+ "total": 31,
  "deals": [
   {
    "id": "caa9d3e7d1",
@@ -250,14 +250,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-03-14/0d308d6d-f977-4091-befe-b0fdef7d011c.png",
    "url": "https://toss.shopping/_m/JXXZCn2o",
    "expires_at": "2026-12-22T07:10:14+09:00"
-  },
-  {
-   "id": "681af4e0ff",
-   "title": "빌리스홈 퍼팩트 클린 실내건조 캡슐세제, 라벤더, 8g, 200개입, 1팩",
-   "price": "7,100원",
-   "image": "https://shopping.toss.im/live/temp/2026-07-23/055ff865-d00c-483d-8621-71cf4028d910.jpeg",
-   "url": "https://toss.shopping/_m/VwwfQ3ap",
-   "expires_at": "2026-12-21T20:51:14+09:00"
   }
  ]
 }

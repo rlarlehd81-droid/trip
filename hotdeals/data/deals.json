@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:45:02+09:00",
+ "updated_at": "2026-12-21T20:53:09+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "11번가",
   "옥션"
  ],
- "total": 176,
+ "total": 173,
  "deals": [
   {
    "id": "c584d85395",
@@ -1525,18 +1525,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "49da36e84e",
-   "shop": "11번가",
-   "title": "노지 시금치 1kg",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8361865936/B.webp",
-   "price": "6,990원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8361865936",
-   "heat": 2,
-   "registered": "2026-12-20T20:51:29+09:00",
-   "expires_at": "2026-12-21T20:51:29+09:00"
-  },
-  {
    "id": "7d73a53bd7",
    "shop": "쿠팡",
    "title": "잘풀리는집 3겹 클래식 화장지, 27m, 12개입, 1개",
@@ -1551,18 +1539,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "2b29a5db01",
-   "shop": "G마켓",
-   "title": "샤오미 스마트 BMI체중계 S200 MIHOME앱연동",
-   "image": "https://gdimg.gmarket.co.kr/4386117928/still/600",
-   "price": "15,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4386117928",
-   "heat": 2,
-   "registered": "2026-12-20T20:51:24+09:00",
-   "expires_at": "2026-12-21T20:51:24+09:00"
-  },
-  {
    "id": "54386a08e1",
    "shop": "쿠팡",
    "title": "프리미엄골드3겹 데코 화장지 천연펄프 함유, 30m, 30롤, 2개",
@@ -1575,19 +1551,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "681af4e0ff",
-   "shop": "토스",
-   "title": "빌리스홈 퍼팩트 클린 실내건조 캡슐세제, 라벤더, 8g, 200개입, 1팩",
-   "image": "https://shopping.toss.im/live/temp/2026-07-23/055ff865-d00c-483d-8621-71cf4028d910.jpeg",
-   "price": "7,100원",
-   "note": "",
-   "url": "https://toss.shopping/_m/VwwfQ3ap",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-20T20:51:14+09:00",
-   "expires_at": "2026-12-21T20:51:14+09:00"
   },
   {
    "id": "f68fb8df07",
