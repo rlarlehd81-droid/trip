@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="방송사 공식 게시판의 방송 정보로 방송에 소개된 맛집·명소를 모아 보여드려요." />
+    <title>방송 맛집 모음</title>
+    <script type="module" crossorigin src="./assets/index-D305L835.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B0-_Ig9k.css">
+  </head>
+  <body>
+    <div id="app" class="page">
+      <header class="head">
+        <div class="head__row">
+          <h1 class="head__title">방송 맛집 모음</h1>
+          <button type="button" class="refresh" id="refreshBtn" aria-label="새로고침">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <path d="M21 3v6h-6" />
+            </svg>
+          </button>
+        </div>
+        <div class="head__meta">
+          <span class="total-badge" id="totalBadge" hidden>총 0곳</span>
+          <span class="updated" id="updatedAt">불러오는 중…</span>
+          <span class="cache-tag" id="cacheTag" hidden>저장된 목록</span>
+        </div>
+      </header>
+
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.2-3.2" />
+        </svg>
+        <input
+          class="search__input"
+          id="searchInput"
+          type="search"
+          inputmode="search"
+          enterkeyhint="search"
+          placeholder="상호명, 지역, 주소, 메뉴, 프로그램 검색"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          aria-label="검색"
+        />
+        <button type="button" class="search__clear" id="searchClear" aria-label="검색어 지우기" hidden>✕</button>
+      </div>
+
+      <section class="filters" id="filters" aria-label="필터" hidden>
+        <div class="filter-group">
+          <p class="filter-group__label">프로그램</p>
+          <div class="chips" id="programChips" role="group" aria-label="프로그램 필터"></div>
+        </div>
+        <div class="filter-group">
+          <p class="filter-group__label">지역</p>
+          <div class="chips" id="sidoChips" role="group" aria-label="지역 필터"></div>
+        </div>
+      </section>
+
+      <main class="listwrap">
+        <div class="banner" id="banner" role="status" hidden>
+          <p class="banner__text" id="bannerText"></p>
+          <button type="button" class="banner__btn" id="bannerRetry">다시 시도</button>
+        </div>
+
+        <div class="result-meta" id="resultMeta" hidden>
+          <span>최신 방송순</span>
+          <span id="resultCount"></span>
+        </div>
+
+        <ul class="list" id="list" aria-live="polite"></ul>
+
+        <div class="empty" id="empty" hidden>
+          <p class="empty__title">조건에 맞는 곳이 없어요</p>
+          <p class="empty__sub">검색어나 필터를 바꿔 보세요.</p>
+          <button type="button" class="btn btn--soft empty__reset" id="resetFilters">필터 초기화</button>
+        </div>
+
+        <div class="error" id="error" hidden>
+          <p class="error__emoji" aria-hidden="true">📡</p>
+          <p class="error__title">방송 맛집 목록을 불러오지 못했어요</p>
+          <p class="error__sub">네트워크 상태를 확인한 뒤 다시 시도해 주세요.</p>
+          <button type="button" class="btn btn--blue error__btn" id="retryBtn">다시 시도</button>
+        </div>
+
+        <aside class="notice" id="notice" hidden aria-label="안내">
+          <p class="notice__text" id="noticeText"></p>
+          <p class="notice__src" id="noticeSrc"></p>
+        </aside>
+      </main>
+    </div>
+
+    <div class="sheet" id="sheet" aria-hidden="true">
+      <div class="sheet__dim" data-sheet-close></div>
+      <section class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+        <div class="sheet__grip" aria-hidden="true"></div>
+        <button type="button" class="sheet__close" data-sheet-close aria-label="닫기">✕</button>
+        <div class="sheet__body" id="sheetBody"></div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  </body>
+</html>
