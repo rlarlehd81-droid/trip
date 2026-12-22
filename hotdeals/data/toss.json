@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-22T16:15:02+09:00",
+ "updated_at": "2026-12-22T16:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 21,
+ "total": 23,
  "deals": [
+  {
+   "id": "afe88abeac",
+   "title": "크리넥스 마이비데 클린케어 46매 12팩",
+   "price": "14,600원",
+   "image": "https://shopping.toss.im/live/taca/ai/OTE2ODdj/QVBLMDVtYmpreHk2UWJxYzZhd2NtTzIrTTNubGxNa3BoRXRPRWxMa3RnMHA.png",
+   "url": "https://toss.shopping/_m/9wZv6lq6",
+   "expires_at": "2026-12-23T16:41:12+09:00"
+  },
+  {
+   "id": "6f637a1d6b",
+   "title": "26년산 햅쌀 고시히카리 10kg 상등급",
+   "price": "31,800원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-28/a7552fc0-8973-46de-84cf-1a82a46edf20.jpeg",
+   "url": "https://toss.shopping/_m/Zogh2pYs",
+   "expires_at": "2026-12-23T16:41:06+09:00"
+  },
   {
    "id": "a813539faf",
    "title": "유한락스 욕실청소용, 900ml, 4개",
