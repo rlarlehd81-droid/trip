@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T08:55:02+09:00",
+ "updated_at": "2026-12-22T09:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 172,
+ "total": 170,
  "deals": [
   {
    "id": "087658b7d7",
@@ -1492,19 +1492,6 @@
    "expires_at": "2026-12-22T19:52:11+09:00"
   },
   {
-   "id": "132e273397",
-   "shop": "토스",
-   "title": "이지앤프리 에어클립 김보관용기, 1L, 2개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-08/e3d23a22-2b87-4fac-a59d-cb8876295539.jpg",
-   "price": "7,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/94jlrk7u",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-21T08:55:46+09:00",
-   "expires_at": "2026-12-22T08:55:46+09:00"
-  },
-  {
    "id": "891f5c7aaa",
    "shop": "쿠팡",
    "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 1개",
@@ -1517,19 +1504,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "38b129d7cc",
-   "shop": "토스",
-   "title": "스파클 생수 무라벨, 500ml, 100개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-24/2db515c7-d66f-41fb-a3a5-3eee4c8ce44d.jpeg",
-   "price": "16,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/py4tuVCh",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-21T08:55:40+09:00",
-   "expires_at": "2026-12-22T08:55:40+09:00"
   },
   {
    "id": "40dc1c7ac8",
