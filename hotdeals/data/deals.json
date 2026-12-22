@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:20:44+09:00",
+ "updated_at": "2026-12-22T19:21:50+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -588,6 +588,8 @@
    "price": "17,900원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4563707592",
+   "list_off": 25,
+   "list_price": "24,000원",
    "heat": 2,
    "registered": "2026-12-22T13:55:26+09:00",
    "expires_at": "2026-12-23T13:55:26+09:00",
@@ -614,6 +616,8 @@
    "price": "15,240원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4914311441",
+   "list_off": 21,
+   "list_price": "19,280원",
    "heat": 2,
    "registered": "2026-12-22T13:40:28+09:00",
    "expires_at": "2026-12-23T13:40:28+09:00",
