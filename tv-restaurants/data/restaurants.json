@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:15:05+09:00",
+ "updated_at": "2026-12-22T20:30:51+09:00",
  "source": "각 방송사 공식 게시판의 방송 정보",
  "note": "방송 당시 안내 기준입니다. 영업 여부·메뉴·가격은 바뀔 수 있으니 방문 전에 확인하세요.",
  "total": 12,
@@ -13,7 +13,11 @@
    "sido": "서울",
    "sigungu": "종로구",
    "address": "서울 종로구 종로44길 90-2",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://programs.sbs.co.kr/culture/today3/board/54208?cmd=view&page=1&board_no=442374"
   },
   {
    "id": "a5cf918c19",
@@ -24,7 +28,11 @@
    "sido": "서울",
    "sigungu": "종로구",
    "address": "서울 종로구 종로44길 92 1층",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://programs.sbs.co.kr/culture/today3/board/54208?cmd=view&page=1&board_no=442374"
   },
   {
    "id": "f2d9f90390",
@@ -35,7 +43,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 인왕동 839-1",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "8c0044eba3",
@@ -46,7 +58,11 @@
    "sido": "서울",
    "sigungu": "관악구",
    "address": "서울특별시 관악구 보라매로3길 16",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "dcd7e69f63",
@@ -57,7 +73,11 @@
    "sido": "충북",
    "sigungu": "단양군",
    "address": "충청북도 단양군 단양읍 삼봉로 179",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "8dc909c7ae",
@@ -68,7 +88,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 산내면 대현길 259-6",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "99e9866077",
@@ -79,7 +103,11 @@
    "sido": "충북",
    "sigungu": "단양군",
    "address": "충청북도 단양군 적성면 옷바위길 10 만천하스카이워크",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "f2eab05404",
@@ -90,7 +118,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 원화로 102",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "a2c298da8a",
@@ -101,7 +133,11 @@
    "sido": "충북",
    "sigungu": "단양군",
    "address": "충청북도 단양군 단양읍 도전4길 30 115호 단양흑마늘닭강정",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "0e1a240b6b",
@@ -112,7 +148,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 교촌길 39-11",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "998b7d9530",
@@ -123,7 +163,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 교동",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   },
   {
    "id": "93e3f5f19b",
@@ -134,7 +178,11 @@
    "sido": "경북",
    "sigungu": "경주시",
    "address": "경상북도 경주시 교동 71",
-   "menu": []
+   "menu": [],
+   "naver_url": null,
+   "kakao_url": null,
+   "image": null,
+   "source_url": "https://pbbs.kbs.co.kr/general/read.html?bbs_id=T2014-0844-04-785706&id=1536332&post_no=3206&page=1&post_header=&sort_order=01"
   }
  ]
 }
