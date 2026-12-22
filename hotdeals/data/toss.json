@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-22T10:55:02+09:00",
+ "updated_at": "2026-12-22T11:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 21,
  "deals": [
+  {
+   "id": "66bfe521ba",
+   "title": "포켓몬 모션 센서 무드등 메타몽 1개",
+   "price": "11,790원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-07/6da1c0aa-8f18-42ab-8ad5-acaa1410c211.jpeg",
+   "url": "https://toss.shopping/_m/zE2wQuAu",
+   "expires_at": "2026-12-23T10:56:03+09:00"
+  },
   {
    "id": "2d53df1944",
    "title": "클리어 대나무 3겹 키친타월, 100매, 9팩",
@@ -162,22 +170,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-01-02/b286b961-a0c0-41e1-94f9-e3a182417b55.jpg",
    "url": "https://toss.shopping/_m/dRazF1vg",
    "expires_at": "2026-12-22T12:10:25+09:00"
-  },
-  {
-   "id": "8340f09cf2",
-   "title": "웅진 하늘보리, 500ml, 20개",
-   "price": "11,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NDgxYTA5/QVBUa0c5MzA1TEdaeHZUbG5pdlRXbVRkTytVUHg2L25uM0xVZWFseTFONzI.png",
-   "url": "https://toss.shopping/_m/9JeGxulu",
-   "expires_at": "2026-12-22T10:56:11+09:00"
-  },
-  {
-   "id": "4fe7b0f335",
-   "title": "석관동떡볶이 오리지날맛 즉석떡볶이, 오리지날맛, 520g, 4개",
-   "price": "14,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-09/26acc150-5b17-41d4-9887-78f347d8a467.jpeg",
-   "url": "https://toss.shopping/_m/fnEm5F8o",
-   "expires_at": "2026-12-22T10:56:05+09:00"
   }
  ]
 }
