@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:15:02+09:00",
+ "updated_at": "2026-12-22T11:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 166,
+ "total": 165,
  "deals": [
   {
    "id": "087658b7d7",
@@ -1463,18 +1463,6 @@
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
    "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "a06be768d3",
-   "shop": "옥션",
-   "title": "독거미 AULA F108 PRO 3모드 기계식 키보드 세이야축",
-   "image": "",
-   "price": "48,890원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF752321847",
-   "heat": 2,
-   "registered": "2026-12-21T11:16:13+09:00",
-   "expires_at": "2026-12-22T11:16:13+09:00"
   },
   {
    "id": "128fb9ada9",
