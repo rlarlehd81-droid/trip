@@ -1,0 +1,118 @@
+{
+ "updated_at": "2026-12-22T18:05:05+09:00",
+ "source": "각 방송사 공식 게시판의 방송 정보",
+ "note": "방송 당시 안내 기준입니다. 영업 여부·메뉴·가격은 바뀔 수 있으니 방문 전에 확인하세요.",
+ "total": 10,
+ "restaurants": [
+  {
+   "id": "f2d9f90390",
+   "name": "첨성대",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 인왕동 839-1",
+   "menu": []
+  },
+  {
+   "id": "8c0044eba3",
+   "name": "월화고기 보라매점",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "서울",
+   "sigungu": "관악구",
+   "address": "서울특별시 관악구 보라매로3길 16",
+   "menu": []
+  },
+  {
+   "id": "dcd7e69f63",
+   "name": "비원쏘가리매운탕 회 소노문 본점",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "충북",
+   "sigungu": "단양군",
+   "address": "충청북도 단양군 단양읍 삼봉로 179",
+   "menu": []
+  },
+  {
+   "id": "8dc909c7ae",
+   "name": "보광사",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 산내면 대현길 259-6",
+   "menu": []
+  },
+  {
+   "id": "99e9866077",
+   "name": "만천하스카이워크",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "충북",
+   "sigungu": "단양군",
+   "address": "충청북도 단양군 적성면 옷바위길 10 만천하스카이워크",
+   "menu": []
+  },
+  {
+   "id": "f2eab05404",
+   "name": "동궁과 월지",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 원화로 102",
+   "menu": []
+  },
+  {
+   "id": "a2c298da8a",
+   "name": "단양흑마늘닭강정",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "충북",
+   "sigungu": "단양군",
+   "address": "충청북도 단양군 단양읍 도전4길 30 115호 단양흑마늘닭강정",
+   "menu": []
+  },
+  {
+   "id": "0e1a240b6b",
+   "name": "교촌가람",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 교촌길 39-11",
+   "menu": []
+  },
+  {
+   "id": "998b7d9530",
+   "name": "경주계림",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 교동",
+   "menu": []
+  },
+  {
+   "id": "93e3f5f19b",
+   "name": "경주 교촌한옥마을",
+   "program": "KBS 2TV 생생정보",
+   "episode": 2671,
+   "air_date": "2026-12-22",
+   "sido": "경북",
+   "sigungu": "경주시",
+   "address": "경상북도 경주시 교동 71",
+   "menu": []
+  }
+ ]
+}
