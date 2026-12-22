@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-22T16:45:02+09:00",
+ "updated_at": "2026-12-22T17:05:04+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 23,
  "deals": [
+  {
+   "id": "6fef7f3fd5",
+   "title": "제주 타이벡 감귤 특품 M-L 10kg",
+   "price": "7,980원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-21/a16fd541-e18a-4061-8781-28ec36a955d3.png",
+   "url": "https://toss.shopping/_m/lANwJlG1",
+   "expires_at": "2026-12-23T16:56:04+09:00"
+  },
   {
    "id": "afe88abeac",
    "title": "크리넥스 마이비데 클린케어 46매 12팩",
@@ -178,14 +186,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-05/3cd7c5e0-917e-495e-8b45-c6c2510c1bb6.jpeg",
    "url": "https://toss.shopping/_m/jrKDrPyz",
    "expires_at": "2026-12-22T20:21:07+09:00"
-  },
-  {
-   "id": "c267470fef",
-   "title": "아티즌 쿡 국산 실리콘 네모 밥용기, 피치베이지, 300ml, 2개",
-   "price": "7,990원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-21/7a5eb9b7-8df8-4e96-86ad-5ac5df5573b7.png",
-   "url": "https://toss.shopping/_m/xWVKkNik",
-   "expires_at": "2026-12-22T16:55:08+09:00"
   }
  ]
 }
