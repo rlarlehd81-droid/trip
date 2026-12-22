@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:05:02+09:00",
+ "updated_at": "2026-12-22T14:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 162,
+ "total": 160,
  "deals": [
   {
    "id": "087658b7d7",
@@ -22,7 +22,8 @@
    "heat": 1,
    "checked": true,
    "registered": "2026-12-22T07:35:53+09:00",
-   "expires_at": "2026-12-23T07:35:53+09:00"
+   "expires_at": "2026-12-23T07:35:53+09:00",
+   "price_as_of": "12/22 오전 7:35 기준"
   },
   {
    "id": "5dc7239613",
@@ -34,7 +35,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4563707592",
    "heat": 2,
    "registered": "2026-12-22T13:55:26+09:00",
-   "expires_at": "2026-12-23T13:55:26+09:00"
+   "expires_at": "2026-12-23T13:55:26+09:00",
+   "price_as_of": "12/22 오후 1:55 기준"
   },
   {
    "id": "c584d85395",
@@ -46,7 +48,8 @@
    "url": "https://link.coupang.com/a/jE8tMLVvKC",
    "checked": true,
    "registered": "2026-12-21T20:36:32+09:00",
-   "expires_at": "2026-12-22T20:36:32+09:00"
+   "expires_at": "2026-12-22T20:36:32+09:00",
+   "price_as_of": "12/21 오후 8:36 기준"
   },
   {
    "id": "76f66d0bf4",
@@ -58,7 +61,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4914311441",
    "heat": 2,
    "registered": "2026-12-22T13:40:28+09:00",
-   "expires_at": "2026-12-23T13:40:28+09:00"
+   "expires_at": "2026-12-23T13:40:28+09:00",
+   "price_as_of": "12/22 오후 1:40 기준"
   },
   {
    "id": "743f661d1f",
@@ -72,7 +76,8 @@
    "list_price": "19,900원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "3da92130a8",
@@ -84,7 +89,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4942611530",
    "heat": 2,
    "registered": "2026-12-22T13:30:38+09:00",
-   "expires_at": "2026-12-23T13:30:38+09:00"
+   "expires_at": "2026-12-23T13:30:38+09:00",
+   "price_as_of": "12/22 오후 1:30 기준"
   },
   {
    "id": "5606c32c0b",
@@ -98,7 +104,8 @@
    "list_price": "17,600원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "6c44604592",
@@ -110,7 +117,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2935313941",
    "heat": 2,
    "registered": "2026-12-22T12:45:14+09:00",
-   "expires_at": "2026-12-23T12:45:14+09:00"
+   "expires_at": "2026-12-23T12:45:14+09:00",
+   "price_as_of": "12/22 오후 12:45 기준"
   },
   {
    "id": "a1f04176b2",
@@ -124,7 +132,8 @@
    "list_price": "22,900원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "9f0a30868c",
@@ -136,7 +145,8 @@
    "url": "https://toss.shopping/_m/JVvLSBXx",
    "heat": 1,
    "registered": "2026-12-22T12:35:09+09:00",
-   "expires_at": "2026-12-23T12:35:09+09:00"
+   "expires_at": "2026-12-23T12:35:09+09:00",
+   "price_as_of": "12/22 오후 12:35 기준"
   },
   {
    "id": "681a58e45f",
@@ -150,7 +160,8 @@
    "list_price": "23,900원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "a82b551e67",
@@ -162,7 +173,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4822040447",
    "heat": 2,
    "registered": "2026-12-22T12:25:12+09:00",
-   "expires_at": "2026-12-23T12:25:12+09:00"
+   "expires_at": "2026-12-23T12:25:12+09:00",
+   "price_as_of": "12/22 오후 12:25 기준"
   },
   {
    "id": "42dc5cd9ef",
@@ -176,7 +188,8 @@
    "list_price": "9,200원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "f785195e8c",
@@ -188,7 +201,8 @@
    "url": "https://toss.shopping/_m/Nk6ZVVFh",
    "heat": 1,
    "registered": "2026-12-22T12:20:22+09:00",
-   "expires_at": "2026-12-23T12:20:22+09:00"
+   "expires_at": "2026-12-23T12:20:22+09:00",
+   "price_as_of": "12/22 오후 12:20 기준"
   },
   {
    "id": "b1bf712969",
@@ -202,7 +216,8 @@
    "list_price": "9,900원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "ae82349392",
@@ -214,7 +229,8 @@
    "url": "https://toss.shopping/_m/P190USgb",
    "heat": 1,
    "registered": "2026-12-22T11:41:06+09:00",
-   "expires_at": "2026-12-23T11:41:06+09:00"
+   "expires_at": "2026-12-23T11:41:06+09:00",
+   "price_as_of": "12/22 오전 11:41 기준"
   },
   {
    "id": "cd50af2b8d",
@@ -228,7 +244,8 @@
    "list_price": "4,900원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "a48ff197b1",
@@ -240,7 +257,8 @@
    "url": "https://toss.shopping/_m/TVXj3qip",
    "heat": 1,
    "registered": "2026-12-22T11:26:25+09:00",
-   "expires_at": "2026-12-23T11:26:25+09:00"
+   "expires_at": "2026-12-23T11:26:25+09:00",
+   "price_as_of": "12/22 오전 11:26 기준"
   },
   {
    "id": "7950b03ce7",
@@ -254,7 +272,8 @@
    "list_price": "12,500원",
    "checked": true,
    "registered": "2026-12-21T20:00:05+09:00",
-   "expires_at": "2026-12-22T20:00:05+09:00"
+   "expires_at": "2026-12-22T20:00:05+09:00",
+   "price_as_of": "12/21 오후 8:00 기준"
   },
   {
    "id": "3e3bf4bc58",
@@ -266,7 +285,8 @@
    "url": "https://toss.shopping/_m/nrtPbywg",
    "heat": 1,
    "registered": "2026-12-22T11:26:19+09:00",
-   "expires_at": "2026-12-23T11:26:19+09:00"
+   "expires_at": "2026-12-23T11:26:19+09:00",
+   "price_as_of": "12/22 오전 11:26 기준"
   },
   {
    "id": "4d179b3176",
@@ -280,7 +300,8 @@
    "list_price": "21,000원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "fa6878aa07",
@@ -293,7 +314,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-22T11:26:09+09:00",
-   "expires_at": "2026-12-23T11:26:09+09:00"
+   "expires_at": "2026-12-23T11:26:09+09:00",
+   "price_as_of": "12/22 오전 11:26 기준"
   },
   {
    "id": "03c3952453",
@@ -307,7 +329,8 @@
    "list_price": "22,500원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "fe1e7af4e4",
@@ -319,7 +342,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4387332890",
    "heat": 2,
    "registered": "2026-12-22T11:11:01+09:00",
-   "expires_at": "2026-12-23T11:11:01+09:00"
+   "expires_at": "2026-12-23T11:11:01+09:00",
+   "price_as_of": "12/22 오전 11:11 기준"
   },
   {
    "id": "0a859fd8bf",
@@ -333,7 +357,8 @@
    "list_price": "40,000원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "c200fcfbbd",
@@ -345,7 +370,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4281373613",
    "heat": 2,
    "registered": "2026-12-22T10:56:09+09:00",
-   "expires_at": "2026-12-23T10:56:09+09:00"
+   "expires_at": "2026-12-23T10:56:09+09:00",
+   "price_as_of": "12/22 오전 10:56 기준"
   },
   {
    "id": "e09fcef8ba",
@@ -359,7 +385,8 @@
    "list_price": "12,990원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "66bfe521ba",
@@ -372,7 +399,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-22T10:56:03+09:00",
-   "expires_at": "2026-12-23T10:56:03+09:00"
+   "expires_at": "2026-12-23T10:56:03+09:00",
+   "price_as_of": "12/22 오전 10:56 기준"
   },
   {
    "id": "b0faf1a589",
@@ -386,7 +414,8 @@
    "list_price": "18,900원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "d641d84532",
@@ -398,7 +427,8 @@
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9053772434",
    "heat": 2,
    "registered": "2026-12-22T10:40:59+09:00",
-   "expires_at": "2026-12-23T10:40:59+09:00"
+   "expires_at": "2026-12-23T10:40:59+09:00",
+   "price_as_of": "12/22 오전 10:40 기준"
   },
   {
    "id": "572df10ddc",
@@ -412,7 +442,8 @@
    "list_price": "15,900원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "2d53df1944",
@@ -425,7 +456,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-22T10:40:54+09:00",
-   "expires_at": "2026-12-23T10:40:54+09:00"
+   "expires_at": "2026-12-23T10:40:54+09:00",
+   "price_as_of": "12/22 오전 10:40 기준"
   },
   {
    "id": "f2c8432d12",
@@ -439,7 +471,8 @@
    "list_price": "17,900원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "96d8a90b3a",
@@ -451,7 +484,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3517254698",
    "heat": 2,
    "registered": "2026-12-22T10:26:03+09:00",
-   "expires_at": "2026-12-23T10:26:03+09:00"
+   "expires_at": "2026-12-23T10:26:03+09:00",
+   "price_as_of": "12/22 오전 10:26 기준"
   },
   {
    "id": "7dd52226b9",
@@ -465,7 +499,8 @@
    "list_price": "18,900원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "21b2e7a2a6",
@@ -478,7 +513,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-22T10:25:57+09:00",
-   "expires_at": "2026-12-23T10:25:57+09:00"
+   "expires_at": "2026-12-23T10:25:57+09:00",
+   "price_as_of": "12/22 오전 10:25 기준"
   },
   {
    "id": "a2a8d2c044",
@@ -492,7 +528,8 @@
    "list_price": "15,900원",
    "checked": true,
    "registered": "2026-12-21T19:57:21+09:00",
-   "expires_at": "2026-12-22T19:57:21+09:00"
+   "expires_at": "2026-12-22T19:57:21+09:00",
+   "price_as_of": "12/21 오후 7:57 기준"
   },
   {
    "id": "bc93190a0b",
@@ -504,7 +541,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4825519024",
    "heat": 2,
    "registered": "2026-12-22T10:16:11+09:00",
-   "expires_at": "2026-12-23T10:16:11+09:00"
+   "expires_at": "2026-12-23T10:16:11+09:00",
+   "price_as_of": "12/22 오전 10:16 기준"
   },
   {
    "id": "19ceee0031",
@@ -518,7 +556,8 @@
    "list_price": "20,900원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "5d42a54daf",
@@ -531,7 +570,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-22T10:15:56+09:00",
-   "expires_at": "2026-12-23T10:15:56+09:00"
+   "expires_at": "2026-12-23T10:15:56+09:00",
+   "price_as_of": "12/22 오전 10:15 기준"
   },
   {
    "id": "a3d88ea0d0",
@@ -545,7 +585,8 @@
    "list_price": "17,900원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "78867796f9",
@@ -557,7 +598,8 @@
    "url": "https://toss.shopping/_m/dS1O2Yv7",
    "heat": 1,
    "registered": "2026-12-22T09:20:38+09:00",
-   "expires_at": "2026-12-23T09:20:38+09:00"
+   "expires_at": "2026-12-23T09:20:38+09:00",
+   "price_as_of": "12/22 오전 9:20 기준"
   },
   {
    "id": "b0fa253653",
@@ -571,7 +613,8 @@
    "list_price": "49,000원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "32278a0ecc",
@@ -583,7 +626,8 @@
    "url": "https://toss.shopping/_m/jDkDsSob",
    "heat": 1,
    "registered": "2026-12-22T08:50:32+09:00",
-   "expires_at": "2026-12-23T08:50:32+09:00"
+   "expires_at": "2026-12-23T08:50:32+09:00",
+   "price_as_of": "12/22 오전 8:50 기준"
   },
   {
    "id": "00b310e1cc",
@@ -597,7 +641,8 @@
    "list_price": "29,300원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "4727f8b88a",
@@ -609,7 +654,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3997421728",
    "heat": 2,
    "registered": "2026-12-22T08:40:30+09:00",
-   "expires_at": "2026-12-23T08:40:30+09:00"
+   "expires_at": "2026-12-23T08:40:30+09:00",
+   "price_as_of": "12/22 오전 8:40 기준"
   },
   {
    "id": "e2472587a2",
@@ -623,7 +669,8 @@
    "list_price": "17,300원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "d53eadb359",
@@ -636,7 +683,8 @@
    "heat": 1,
    "drop": true,
    "registered": "2026-12-22T08:15:32+09:00",
-   "expires_at": "2026-12-23T08:15:32+09:00"
+   "expires_at": "2026-12-23T08:15:32+09:00",
+   "price_as_of": "12/22 오전 8:15 기준"
   },
   {
    "id": "ce9da3b692",
@@ -650,7 +698,8 @@
    "list_price": "12,000원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "b6390ff34d",
@@ -662,7 +711,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4946136618",
    "heat": 2,
    "registered": "2026-12-21T23:15:41+09:00",
-   "expires_at": "2026-12-22T23:15:41+09:00"
+   "expires_at": "2026-12-22T23:15:41+09:00",
+   "price_as_of": "12/21 오후 11:15 기준"
   },
   {
    "id": "89d0e9ddad",
@@ -676,7 +726,8 @@
    "list_price": "15,900원",
    "checked": true,
    "registered": "2026-12-21T19:54:41+09:00",
-   "expires_at": "2026-12-22T19:54:41+09:00"
+   "expires_at": "2026-12-22T19:54:41+09:00",
+   "price_as_of": "12/21 오후 7:54 기준"
   },
   {
    "id": "edd42d0c9a",
@@ -688,7 +739,8 @@
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9850070919",
    "heat": 2,
    "registered": "2026-12-21T22:35:23+09:00",
-   "expires_at": "2026-12-22T22:35:23+09:00"
+   "expires_at": "2026-12-22T22:35:23+09:00",
+   "price_as_of": "12/21 오후 10:35 기준"
   },
   {
    "id": "0d03f07ee4",
@@ -702,7 +754,8 @@
    "list_price": "27,198원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "d60f5d9547",
@@ -715,7 +768,8 @@
    "heat": 3,
    "drop": true,
    "registered": "2026-12-21T22:25:29+09:00",
-   "expires_at": "2026-12-22T22:25:29+09:00"
+   "expires_at": "2026-12-22T22:25:29+09:00",
+   "price_as_of": "12/21 오후 10:25 기준"
   },
   {
    "id": "fe9940f2ff",
@@ -729,7 +783,8 @@
    "list_price": "59,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "0383813121",
@@ -741,7 +796,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4895590904",
    "heat": 2,
    "registered": "2026-12-21T22:20:09+09:00",
-   "expires_at": "2026-12-22T22:20:09+09:00"
+   "expires_at": "2026-12-22T22:20:09+09:00",
+   "price_as_of": "12/21 오후 10:20 기준"
   },
   {
    "id": "d0a290c7ce",
@@ -755,7 +811,8 @@
    "list_price": "45,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "fe05abdf44",
@@ -767,7 +824,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4929404939",
    "heat": 2,
    "registered": "2026-12-21T22:15:27+09:00",
-   "expires_at": "2026-12-22T22:15:27+09:00"
+   "expires_at": "2026-12-22T22:15:27+09:00",
+   "price_as_of": "12/21 오후 10:15 기준"
   },
   {
    "id": "bb58313490",
@@ -781,7 +839,8 @@
    "list_price": "54,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "b07a98f2c8",
@@ -793,7 +852,8 @@
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8442683828",
    "heat": 2,
    "registered": "2026-12-21T22:05:32+09:00",
-   "expires_at": "2026-12-22T22:05:32+09:00"
+   "expires_at": "2026-12-22T22:05:32+09:00",
+   "price_as_of": "12/21 오후 10:05 기준"
   },
   {
    "id": "807a140d1b",
@@ -807,7 +867,8 @@
    "list_price": "45,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "dcc01d22e6",
@@ -819,7 +880,8 @@
    "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF674956292",
    "heat": 2,
    "registered": "2026-12-21T21:51:17+09:00",
-   "expires_at": "2026-12-22T21:51:17+09:00"
+   "expires_at": "2026-12-22T21:51:17+09:00",
+   "price_as_of": "12/21 오후 9:51 기준"
   },
   {
    "id": "e6d7eca835",
@@ -833,7 +895,8 @@
    "list_price": "16,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "5413a3d71a",
@@ -845,7 +908,8 @@
    "url": "https://toss.shopping/_m/DQUymYB7",
    "heat": 1,
    "registered": "2026-12-21T21:41:26+09:00",
-   "expires_at": "2026-12-22T21:41:26+09:00"
+   "expires_at": "2026-12-22T21:41:26+09:00",
+   "price_as_of": "12/21 오후 9:41 기준"
   },
   {
    "id": "bc022bd6a6",
@@ -859,7 +923,8 @@
    "list_price": "17,800원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "4a328a54be",
@@ -871,7 +936,8 @@
    "url": "https://toss.shopping/_m/XbBubr6n",
    "heat": 1,
    "registered": "2026-12-21T21:41:20+09:00",
-   "expires_at": "2026-12-22T21:41:20+09:00"
+   "expires_at": "2026-12-22T21:41:20+09:00",
+   "price_as_of": "12/21 오후 9:41 기준"
   },
   {
    "id": "4cd7271f53",
@@ -885,7 +951,8 @@
    "list_price": "39,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "7df9ad4e35",
@@ -897,7 +964,8 @@
    "url": "https://toss.shopping/_m/Z6VeaL53",
    "heat": 2,
    "registered": "2026-12-21T21:41:15+09:00",
-   "expires_at": "2026-12-22T21:41:15+09:00"
+   "expires_at": "2026-12-22T21:41:15+09:00",
+   "price_as_of": "12/21 오후 9:41 기준"
   },
   {
    "id": "72df9a5982",
@@ -911,7 +979,8 @@
    "list_price": "40,000원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "45a133541a",
@@ -923,7 +992,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4647520158",
    "heat": 2,
    "registered": "2026-12-21T21:21:23+09:00",
-   "expires_at": "2026-12-22T21:21:23+09:00"
+   "expires_at": "2026-12-22T21:21:23+09:00",
+   "price_as_of": "12/21 오후 9:21 기준"
   },
   {
    "id": "069ee09b57",
@@ -937,7 +1007,8 @@
    "list_price": "18,000원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "7a328423c5",
@@ -949,7 +1020,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4910341347",
    "heat": 2,
    "registered": "2026-12-21T21:21:13+09:00",
-   "expires_at": "2026-12-22T21:21:13+09:00"
+   "expires_at": "2026-12-22T21:21:13+09:00",
+   "price_as_of": "12/21 오후 9:21 기준"
   },
   {
    "id": "57094b1e65",
@@ -963,7 +1035,8 @@
    "list_price": "10,400원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "15761d8441",
@@ -975,7 +1048,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4617753148",
    "heat": 2,
    "registered": "2026-12-21T21:11:21+09:00",
-   "expires_at": "2026-12-22T21:11:21+09:00"
+   "expires_at": "2026-12-22T21:11:21+09:00",
+   "price_as_of": "12/21 오후 9:11 기준"
   },
   {
    "id": "c21b8f0fd1",
@@ -989,7 +1063,8 @@
    "list_price": "13,400원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "caa9d3e7d1",
@@ -1002,7 +1077,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-21T20:21:12+09:00",
-   "expires_at": "2026-12-22T20:21:12+09:00"
+   "expires_at": "2026-12-22T20:21:12+09:00",
+   "price_as_of": "12/21 오후 8:21 기준"
   },
   {
    "id": "0b2c43fbc5",
@@ -1016,7 +1092,8 @@
    "list_price": "42,800원",
    "checked": true,
    "registered": "2026-12-21T19:53:56+09:00",
-   "expires_at": "2026-12-22T19:53:56+09:00"
+   "expires_at": "2026-12-22T19:53:56+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "e6a1e433f0",
@@ -1029,7 +1106,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-21T20:21:07+09:00",
-   "expires_at": "2026-12-22T20:21:07+09:00"
+   "expires_at": "2026-12-22T20:21:07+09:00",
+   "price_as_of": "12/21 오후 8:21 기준"
   },
   {
    "id": "91354b9a50",
@@ -1043,7 +1121,8 @@
    "list_price": "18,280원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "ef4dc6fadc",
@@ -1054,7 +1133,8 @@
    "note": "",
    "url": "https://s.click.aliexpress.com/e/_c3gondgt",
    "registered": "2026-12-21T20:03:52+09:00",
-   "expires_at": "2026-12-22T20:03:52+09:00"
+   "expires_at": "2026-12-22T20:03:52+09:00",
+   "price_as_of": "12/21 오후 8:03 기준"
   },
   {
    "id": "616d85dc3c",
@@ -1068,7 +1148,8 @@
    "list_price": "4,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "188eb15dd8",
@@ -1079,7 +1160,8 @@
    "note": "",
    "url": "https://s.click.aliexpress.com/e/_c3uuEtKH",
    "registered": "2026-12-21T20:03:16+09:00",
-   "expires_at": "2026-12-22T20:03:16+09:00"
+   "expires_at": "2026-12-22T20:03:16+09:00",
+   "price_as_of": "12/21 오후 8:03 기준"
   },
   {
    "id": "e5bbd30b74",
@@ -1093,7 +1175,8 @@
    "list_price": "18,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "d4f55bc35b",
@@ -1105,7 +1188,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3026903351",
    "heat": 2,
    "registered": "2026-12-21T19:15:44+09:00",
-   "expires_at": "2026-12-22T19:15:44+09:00"
+   "expires_at": "2026-12-22T19:15:44+09:00",
+   "price_as_of": "12/21 오후 7:15 기준"
   },
   {
    "id": "27e47a14d0",
@@ -1119,7 +1203,8 @@
    "list_price": "32,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "b3a91fbf5e",
@@ -1131,7 +1216,8 @@
    "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6940516459",
    "heat": 2,
    "registered": "2026-12-21T18:35:31+09:00",
-   "expires_at": "2026-12-22T18:35:31+09:00"
+   "expires_at": "2026-12-22T18:35:31+09:00",
+   "price_as_of": "12/21 오후 6:35 기준"
   },
   {
    "id": "0fcaa76514",
@@ -1145,7 +1231,8 @@
    "list_price": "19,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "c267470fef",
@@ -1157,7 +1244,8 @@
    "url": "https://toss.shopping/_m/xWVKkNik",
    "heat": 1,
    "registered": "2026-12-21T16:55:08+09:00",
-   "expires_at": "2026-12-22T16:55:08+09:00"
+   "expires_at": "2026-12-22T16:55:08+09:00",
+   "price_as_of": "12/21 오후 4:55 기준"
   },
   {
    "id": "cf505f224f",
@@ -1171,7 +1259,8 @@
    "list_price": "49,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "5b997a9041",
@@ -1183,7 +1272,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4932010717",
    "heat": 2,
    "registered": "2026-12-21T16:30:48+09:00",
-   "expires_at": "2026-12-22T16:30:48+09:00"
+   "expires_at": "2026-12-22T16:30:48+09:00",
+   "price_as_of": "12/21 오후 4:30 기준"
   },
   {
    "id": "50f1f3da32",
@@ -1197,7 +1287,8 @@
    "list_price": "29,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "b8ec2a06ea",
@@ -1210,7 +1301,8 @@
    "heat": 2,
    "drop": true,
    "registered": "2026-12-21T16:25:08+09:00",
-   "expires_at": "2026-12-22T16:25:08+09:00"
+   "expires_at": "2026-12-22T16:25:08+09:00",
+   "price_as_of": "12/21 오후 4:25 기준"
   },
   {
    "id": "d367d5f555",
@@ -1224,7 +1316,8 @@
    "list_price": "27,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "64365801d8",
@@ -1236,7 +1329,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4481984384",
    "heat": 2,
    "registered": "2026-12-21T16:20:43+09:00",
-   "expires_at": "2026-12-22T16:20:43+09:00"
+   "expires_at": "2026-12-22T16:20:43+09:00",
+   "price_as_of": "12/21 오후 4:20 기준"
   },
   {
    "id": "9ca667d253",
@@ -1250,7 +1344,8 @@
    "list_price": "14,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "4ef62de149",
@@ -1262,7 +1357,8 @@
    "url": "https://toss.shopping/_m/lcTOiTzl",
    "heat": 1,
    "registered": "2026-12-21T15:55:11+09:00",
-   "expires_at": "2026-12-22T15:55:11+09:00"
+   "expires_at": "2026-12-22T15:55:11+09:00",
+   "price_as_of": "12/21 오후 3:55 기준"
   },
   {
    "id": "6d43271a97",
@@ -1276,7 +1372,8 @@
    "list_price": "11,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "570d633cf3",
@@ -1288,7 +1385,8 @@
    "url": "https://toss.shopping/_m/Pk8iO0ub",
    "heat": 1,
    "registered": "2026-12-21T15:05:08+09:00",
-   "expires_at": "2026-12-22T15:05:08+09:00"
+   "expires_at": "2026-12-22T15:05:08+09:00",
+   "price_as_of": "12/21 오후 3:05 기준"
   },
   {
    "id": "3bb56d875d",
@@ -1302,7 +1400,8 @@
    "list_price": "6,950원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "23841253e2",
@@ -1314,7 +1413,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2299611221",
    "heat": 2,
    "registered": "2026-12-21T15:00:36+09:00",
-   "expires_at": "2026-12-22T15:00:36+09:00"
+   "expires_at": "2026-12-22T15:00:36+09:00",
+   "price_as_of": "12/21 오후 3:00 기준"
   },
   {
    "id": "ddb53c9515",
@@ -1328,7 +1428,8 @@
    "list_price": "21,900원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "f07f2d79da",
@@ -1340,7 +1441,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3272124970",
    "heat": 2,
    "registered": "2026-12-21T14:55:12+09:00",
-   "expires_at": "2026-12-22T14:55:12+09:00"
+   "expires_at": "2026-12-22T14:55:12+09:00",
+   "price_as_of": "12/21 오후 2:55 기준"
   },
   {
    "id": "1281fc6426",
@@ -1354,7 +1456,8 @@
    "list_price": "17,100원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "854032659b",
@@ -1366,7 +1469,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4492514952",
    "heat": 2,
    "registered": "2026-12-21T14:35:08+09:00",
-   "expires_at": "2026-12-22T14:35:08+09:00"
+   "expires_at": "2026-12-22T14:35:08+09:00",
+   "price_as_of": "12/21 오후 2:35 기준"
   },
   {
    "id": "93cbe540ef",
@@ -1380,7 +1484,8 @@
    "list_price": "42,800원",
    "checked": true,
    "registered": "2026-12-21T19:53:02+09:00",
-   "expires_at": "2026-12-22T19:53:02+09:00"
+   "expires_at": "2026-12-22T19:53:02+09:00",
+   "price_as_of": "12/21 오후 7:53 기준"
   },
   {
    "id": "b435b001d4",
@@ -1392,7 +1497,8 @@
    "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4754547762",
    "heat": 2,
    "registered": "2026-12-21T14:25:08+09:00",
-   "expires_at": "2026-12-22T14:25:08+09:00"
+   "expires_at": "2026-12-22T14:25:08+09:00",
+   "price_as_of": "12/21 오후 2:25 기준"
   },
   {
    "id": "a8bb746464",
@@ -1406,20 +1512,8 @@
    "list_price": "12,960원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "cb7abff61f",
-   "shop": "토스",
-   "title": "동진 종이컵 6.5oz 1000개입 1박스",
-   "image": "https://shopping.toss.im/live/taca/ai/Mzk1NDkx/QUkyeEpvWEtIZWVNZFF1V1BieE5oeGNpOE1tUDlFODQ0Ykh3T1hIWHhKWWQ.png",
-   "price": "5,754원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jf73xiVh",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-21T14:10:38+09:00",
-   "expires_at": "2026-12-22T14:10:38+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "e6d7eb9399",
@@ -1433,20 +1527,8 @@
    "list_price": "10,000원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
-  },
-  {
-   "id": "3d33c2bf13",
-   "shop": "토스",
-   "title": "후디스 소화편한 우유 바나나, 190ml, 24개",
-   "image": "https://shopping.toss.im/live/temp/2026-10-13/1705a4aa-a1bb-46a6-a2b5-2b3cd4d07f0d.jpeg",
-   "price": "6,552원",
-   "note": "",
-   "url": "https://toss.shopping/_m/RQf8EXZd",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-21T14:05:08+09:00",
-   "expires_at": "2026-12-22T14:05:08+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "f0a8f2a9dd",
@@ -1460,7 +1542,8 @@
    "list_price": "59,990원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "128fb9ada9",
@@ -1474,7 +1557,8 @@
    "list_price": "47,700원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "891f5c7aaa",
@@ -1488,7 +1572,8 @@
    "list_price": "19,900원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "40dc1c7ac8",
@@ -1502,7 +1587,8 @@
    "list_price": "15,000원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "7d73a53bd7",
@@ -1516,7 +1602,8 @@
    "list_price": "8,900원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "54386a08e1",
@@ -1530,7 +1617,8 @@
    "list_price": "45,890원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "f68fb8df07",
@@ -1544,7 +1632,8 @@
    "list_price": "36,900원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "4adf19b292",
@@ -1558,7 +1647,8 @@
    "list_price": "18,900원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "d12a101954",
@@ -1572,7 +1662,8 @@
    "list_price": "20,000원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "4f4ad0c55e",
@@ -1586,7 +1677,8 @@
    "list_price": "55,600원",
    "checked": true,
    "registered": "2026-12-21T19:52:11+09:00",
-   "expires_at": "2026-12-22T19:52:11+09:00"
+   "expires_at": "2026-12-22T19:52:11+09:00",
+   "price_as_of": "12/21 오후 7:52 기준"
   },
   {
    "id": "a3104f83af",
@@ -1600,7 +1692,8 @@
    "list_price": "36,900원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "10ec6d4b87",
@@ -1614,7 +1707,8 @@
    "list_price": "10,200원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "16b4baeb38",
@@ -1628,7 +1722,8 @@
    "list_price": "32,160원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "eb47b302ed",
@@ -1642,7 +1737,8 @@
    "list_price": "48,000원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "eedcf4410a",
@@ -1656,7 +1752,8 @@
    "list_price": "44,000원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "66e7b7a3f5",
@@ -1670,7 +1767,8 @@
    "list_price": "41,400원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "e3b21d309e",
@@ -1684,7 +1782,8 @@
    "list_price": "9,980원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "c7f3a27c6d",
@@ -1698,7 +1797,8 @@
    "list_price": "17,400원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "45e7fc7c33",
@@ -1712,7 +1812,8 @@
    "list_price": "18,400원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "34f6c73fa9",
@@ -1726,7 +1827,8 @@
    "list_price": "6,290원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "a97d765948",
@@ -1740,7 +1842,8 @@
    "list_price": "14,990원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "fd7bb72efb",
@@ -1754,7 +1857,8 @@
    "list_price": "15,900원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "1b1c609402",
@@ -1768,7 +1872,8 @@
    "list_price": "13,200원",
    "checked": true,
    "registered": "2026-12-21T19:48:26+09:00",
-   "expires_at": "2026-12-22T19:48:26+09:00"
+   "expires_at": "2026-12-22T19:48:26+09:00",
+   "price_as_of": "12/21 오후 7:48 기준"
   },
   {
    "id": "7d91e693ae",
@@ -1782,7 +1887,8 @@
    "list_price": "43,000원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "11445140ac",
@@ -1796,7 +1902,8 @@
    "list_price": "31,200원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "773fd89276",
@@ -1810,7 +1917,8 @@
    "list_price": "34,590원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "be9ffafeee",
@@ -1824,7 +1932,8 @@
    "list_price": "47,000원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "13ccad0448",
@@ -1838,7 +1947,8 @@
    "list_price": "17,980원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "4bf9708332",
@@ -1852,7 +1962,8 @@
    "list_price": "21,480원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "d8313ca683",
@@ -1866,7 +1977,8 @@
    "list_price": "63,000원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "0dc343ea11",
@@ -1880,7 +1992,8 @@
    "list_price": "51,000원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "051e967da4",
@@ -1894,7 +2007,8 @@
    "list_price": "20,160원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "2ffe992e92",
@@ -1908,7 +2022,8 @@
    "list_price": "17,500원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "a17c94e89f",
@@ -1922,7 +2037,8 @@
    "list_price": "35,000원",
    "checked": true,
    "registered": "2026-12-21T19:47:26+09:00",
-   "expires_at": "2026-12-22T19:47:26+09:00"
+   "expires_at": "2026-12-22T19:47:26+09:00",
+   "price_as_of": "12/21 오후 7:47 기준"
   },
   {
    "id": "862be972e0",
@@ -1936,7 +2052,8 @@
    "list_price": "36,900원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "8646ff8b11",
@@ -1950,7 +2067,8 @@
    "list_price": "7,360원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "263a8b46ef",
@@ -1964,7 +2082,8 @@
    "list_price": "4,580원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "ccb4a5cad6",
@@ -1978,7 +2097,8 @@
    "list_price": "3,480원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "7ef154654a",
@@ -1992,7 +2112,8 @@
    "list_price": "6,480원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "51ac1472ec",
@@ -2006,7 +2127,8 @@
    "list_price": "3,680원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "6174cc1b97",
@@ -2020,7 +2142,8 @@
    "list_price": "78,900원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "4faff7dc96",
@@ -2034,7 +2157,8 @@
    "list_price": "53,000원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "d7206a106a",
@@ -2048,7 +2172,8 @@
    "list_price": "5,000원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "3882e9a6c5",
@@ -2062,7 +2187,8 @@
    "list_price": "5,300원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "24ee743925",
@@ -2076,7 +2202,8 @@
    "list_price": "21,700원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "80dfda1366",
@@ -2090,7 +2217,8 @@
    "list_price": "6,150원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "9086fd2d16",
@@ -2104,7 +2232,8 @@
    "list_price": "135,000원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "c7c8072d81",
@@ -2118,7 +2247,8 @@
    "list_price": "39,400원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "37a0cc8206",
@@ -2132,7 +2262,8 @@
    "list_price": "45,000원",
    "checked": true,
    "registered": "2026-12-21T19:45:16+09:00",
-   "expires_at": "2026-12-22T19:45:16+09:00"
+   "expires_at": "2026-12-22T19:45:16+09:00",
+   "price_as_of": "12/21 오후 7:45 기준"
   },
   {
    "id": "7b462eb5dc",
@@ -2146,7 +2277,8 @@
    "list_price": "54,000원",
    "checked": true,
    "registered": "2026-12-21T19:41:32+09:00",
-   "expires_at": "2026-12-22T19:41:32+09:00"
+   "expires_at": "2026-12-22T19:41:32+09:00",
+   "price_as_of": "12/21 오후 7:41 기준"
   },
   {
    "id": "39aa0633a0",
@@ -2160,7 +2292,8 @@
    "list_price": "37,500원",
    "checked": true,
    "registered": "2026-12-21T19:41:32+09:00",
-   "expires_at": "2026-12-22T19:41:32+09:00"
+   "expires_at": "2026-12-22T19:41:32+09:00",
+   "price_as_of": "12/21 오후 7:41 기준"
   },
   {
    "id": "30939a6d7f",
@@ -2174,7 +2307,8 @@
    "list_price": "6,200원",
    "checked": true,
    "registered": "2026-12-21T19:41:32+09:00",
-   "expires_at": "2026-12-22T19:41:32+09:00"
+   "expires_at": "2026-12-22T19:41:32+09:00",
+   "price_as_of": "12/21 오후 7:41 기준"
   }
  ]
 }
