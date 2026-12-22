@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T20:25:02+09:00",
+ "updated_at": "2026-12-22T21:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 21,
  "deals": [
   {
    "id": "d7d538acac",
@@ -170,30 +170,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-05-20/cd8c9328-da99-40ea-a335-e890e3270a29.png",
    "url": "https://toss.shopping/_m/TMSvrWLB",
    "expires_at": "2026-12-23T08:15:32+09:00"
-  },
-  {
-   "id": "5413a3d71a",
-   "title": "건국우유에 반했다쿠 2종 혼합구성, 초코 24팩 + 바나나 24팩, 190ml, 48팩",
-   "price": "21,500원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-27/0cfae730-8b0f-443c-b15d-7ce5190a0554.jpeg",
-   "url": "https://toss.shopping/_m/DQUymYB7",
-   "expires_at": "2026-12-22T21:41:26+09:00"
-  },
-  {
-   "id": "4a328a54be",
-   "title": "닥터오트커 리스토란테 모짜렐라 피자, 355g, 1판",
-   "price": "5,480원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-14/3c6f6f18-517c-4165-ad90-9dbc52f0398a.jpg",
-   "url": "https://toss.shopping/_m/XbBubr6n",
-   "expires_at": "2026-12-22T21:41:20+09:00"
-  },
-  {
-   "id": "7df9ad4e35",
-   "title": "고래사어묵 떡볶이",
-   "price": "5,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-09/ea795a71-1ce8-4475-b723-88c24b0767b6.jpg",
-   "url": "https://toss.shopping/_m/Z6VeaL53",
-   "expires_at": "2026-12-22T21:41:15+09:00"
   }
  ]
 }
