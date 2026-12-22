@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T08:25:02+09:00",
+ "updated_at": "2026-12-23T08:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 21,
  "deals": [
   {
    "id": "581248d7c2",
@@ -170,14 +170,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-27/42922625-c908-4c31-944e-a0c17fdfb5fc.png",
    "url": "https://toss.shopping/_m/dS1O2Yv7",
    "expires_at": "2026-12-23T09:20:38+09:00"
-  },
-  {
-   "id": "32278a0ecc",
-   "title": "한돈 뒷고기 1+등급 500g 2개",
-   "price": "10,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/MGY1MTI4/Y2tCRXBpa3lqeURKTEUzMlMxQjR5V0I4ZHRNdU55OFBYN1loTlpEbWkzYz0.png",
-   "url": "https://toss.shopping/_m/jDkDsSob",
-   "expires_at": "2026-12-23T08:50:32+09:00"
   }
  ]
 }
