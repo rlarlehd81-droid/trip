@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:15:02+09:00",
+ "updated_at": "2026-12-22T20:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "토스",
   "옥션"
  ],
- "total": 158,
+ "total": 156,
  "deals": [
   {
    "id": "ad11cd92dd",
@@ -1693,20 +1693,6 @@
    "price_as_of": "12/22 오후 2:40 기준"
   },
   {
-   "id": "caa9d3e7d1",
-   "shop": "토스",
-   "title": "던킨 미니도넛, 딸기 듬뿍 250g 1팩 + 바바리안 250g 1팩 + 글레이즈드 150g 1팩, 3팩",
-   "image": "https://shopping.toss.im/live/temp/2026-09-08/f23cdba2-f0bb-4800-84f5-7e04cafdfbd4.png",
-   "price": "14,860원",
-   "note": "",
-   "url": "https://toss.shopping/_m/nDmdxsk6",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-21T20:21:12+09:00",
-   "expires_at": "2026-12-22T20:21:12+09:00",
-   "price_as_of": "12/21 오후 8:21 기준"
-  },
-  {
    "id": "baea3b97d5",
    "shop": "쿠팡",
    "title": "스너글 초고농축 섬유유연제 허거블 코튼, 2.6L, 2개",
@@ -1720,20 +1706,6 @@
    "registered": "2026-12-22T14:40:43+09:00",
    "expires_at": "2026-12-23T14:40:43+09:00",
    "price_as_of": "12/22 오후 2:40 기준"
-  },
-  {
-   "id": "e6a1e433f0",
-   "shop": "토스",
-   "title": "대용량 대패 삼겹살, 1kg, 2팩",
-   "image": "https://shopping.toss.im/live/temp/2026-11-05/3cd7c5e0-917e-495e-8b45-c6c2510c1bb6.jpeg",
-   "price": "17,680원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jrKDrPyz",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-21T20:21:07+09:00",
-   "expires_at": "2026-12-22T20:21:07+09:00",
-   "price_as_of": "12/21 오후 8:21 기준"
   },
   {
    "id": "ae4983be6a",
