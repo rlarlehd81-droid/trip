@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-22T16:05:02+09:00",
+ "updated_at": "2026-12-22T16:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 21,
  "deals": [
+  {
+   "id": "a813539faf",
+   "title": "유한락스 욕실청소용, 900ml, 4개",
+   "price": "17,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-11/8f6e06b7-b390-46d9-b174-e3289f831235.jpeg",
+   "url": "https://toss.shopping/_m/jMNgVuZn",
+   "expires_at": "2026-12-23T16:11:12+09:00"
+  },
+  {
+   "id": "135ed0720a",
+   "title": "숨 프리미엄 물티슈, 캡형, 100매, 10팩",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTYzZjc1/ZjU2YmJtTmhNc3haT2RsalR3d2ViL2sxMmJQTkxHNW10cXl4Sm1ueDVwaz0.png",
+   "url": "https://toss.shopping/_m/1vBjXjzq",
+   "expires_at": "2026-12-23T16:11:06+09:00"
+  },
   {
    "id": "be56411558",
    "title": "리퀴드 고농축 라벤더 세탁세제, 2.5L, 4개",
