@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:03:25+09:00",
+ "updated_at": "2026-12-22T20:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "11번가",
   "옥션"
  ],
- "total": 158,
+ "total": 157,
  "deals": [
   {
    "id": "ad11cd92dd",
@@ -1721,18 +1721,6 @@
    "registered": "2026-12-22T14:40:43+09:00",
    "expires_at": "2026-12-23T14:40:43+09:00",
    "price_as_of": "12/22 오후 2:40 기준"
-  },
-  {
-   "id": "ef4dc6fadc",
-   "shop": "알리익스프레스",
-   "title": "베이스어스 65W USB C 충전기 GaN 휴대용 고속 충전기",
-   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc63b0e27533436da25d2db82f2ce5d9D.jpg",
-   "price": "31,000원",
-   "note": "",
-   "url": "https://s.click.aliexpress.com/e/_c3gondgt",
-   "registered": "2026-12-21T20:03:52+09:00",
-   "expires_at": "2026-12-22T20:03:52+09:00",
-   "price_as_of": "12/21 오후 8:03 기준"
   },
   {
    "id": "ae4983be6a",
