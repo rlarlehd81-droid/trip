@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T03:55:02+09:00",
+ "updated_at": "2026-12-24T04:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 20,
+ "total": 21,
  "deals": [
+  {
+   "id": "dd0722fccc",
+   "title": "이뮨코어 글루타치온 콜라겐 퓨어, 120정, 5개",
+   "price": "32,250원",
+   "image": "https://shopping.toss.im/live/temp/2025-04-18/82a6c6f8-369d-41fe-be44-645cee7f70c5.png",
+   "url": "https://toss.shopping/_m/3BkdtLrb",
+   "expires_at": "2026-12-25T04:10:20+09:00"
+  },
   {
    "id": "e842b4565d",
    "title": "GnP 호환용 5중날 면도기, 면도날 36개입, 4개입, 9세트",
