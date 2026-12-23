@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:15:01+09:00",
+ "updated_at": "2026-12-23T22:25:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "11번가"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "86c7674b9a",
@@ -1328,20 +1328,6 @@
    "registered": "2026-12-23T19:05:20+09:00",
    "expires_at": "2026-12-24T19:05:20+09:00",
    "price_as_of": "12/23 오후 7:05 기준"
-  },
-  {
-   "id": "7476de30ce",
-   "shop": "토스",
-   "title": "토브리빙 질레트 호환용 면도날 프로글라이드 5중 블랙 36개입 + 스윙면도기 1개",
-   "image": "https://shopping.toss.im/live/taca/ai/NzI0MTdm/QU9vODByUGJveGFEWG9OYkw2d0RyRXduVkN0QkwwR3VnUytCcXFwUi9sSCs.png",
-   "price": "17,500원",
-   "note": "",
-   "url": "https://toss.shopping/_m/JZoaIgu1",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-22T22:16:17+09:00",
-   "expires_at": "2026-12-23T22:16:17+09:00",
-   "price_as_of": "12/22 오후 10:16 기준"
   },
   {
    "id": "af7c9af74e",
