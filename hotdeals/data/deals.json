@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:05:01+09:00",
+ "updated_at": "2026-12-23T20:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "86c7674b9a",
@@ -1329,19 +1329,6 @@
    "registered": "2026-12-23T19:05:20+09:00",
    "expires_at": "2026-12-24T19:05:20+09:00",
    "price_as_of": "12/23 오후 7:05 기준"
-  },
-  {
-   "id": "0dd8ce89c2",
-   "shop": "11번가",
-   "title": "롯데 위즐 아이스크림 아몬드쿠키 3개",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8679540727/B.webp",
-   "price": "11,970원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8679540727",
-   "heat": 2,
-   "registered": "2026-12-22T20:05:42+09:00",
-   "expires_at": "2026-12-23T20:05:42+09:00",
-   "price_as_of": "12/22 오후 8:05 기준"
   },
   {
    "id": "af7c9af74e",
