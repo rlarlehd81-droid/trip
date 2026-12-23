@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-24T06:05:01+09:00",
+ "updated_at": "2026-12-24T06:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 33,
+ "total": 36,
  "deals": [
+  {
+   "id": "e26b7365fb",
+   "title": "네이처바이 비타민 에센스 마스크팩, 100개입, 1세트",
+   "price": "17,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-02-04/cef12b9b-7ec6-41f6-9818-33de476ec5a1.jpeg",
+   "url": "https://toss.shopping/_m/P9bE9puA",
+   "expires_at": "2026-12-25T06:10:52+09:00"
+  },
+  {
+   "id": "d8b9bb635f",
+   "title": "이롬 황성주박사의 국산콩 두유, 검은콩 고칼슘, 190ml, 32개",
+   "price": "16,300원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YzdlNzVk/QU5rLzBodXROTlpvdkMxcHROYlB2Y2ZqY2ZMeDJjRnhpOWlVcHd1bkVRNTI.png",
+   "url": "https://toss.shopping/_m/3vDtxGEb",
+   "expires_at": "2026-12-25T06:10:47+09:00"
+  },
+  {
+   "id": "b2086377ee",
+   "title": "스파클 생수, 무라벨, 2L, 30개",
+   "price": "15,980원",
+   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
+   "url": "https://toss.shopping/_m/jrFxyqg5",
+   "expires_at": "2026-12-25T06:10:36+09:00"
+  },
   {
    "id": "67c454fcb5",
    "title": "흙사랑농원 생마, 파지(산마, 장마 혼합), 2kg, 1개",
