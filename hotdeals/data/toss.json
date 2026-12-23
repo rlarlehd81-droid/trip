@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T12:25:03+09:00",
+ "updated_at": "2026-12-23T12:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 18,
  "deals": [
   {
    "id": "90e6994f8c",
@@ -146,14 +146,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-03-07/24519ddb-8968-4c30-a060-82f45f764398.jpeg",
    "url": "https://toss.shopping/_m/RUZD91I6",
    "expires_at": "2026-12-23T15:05:49+09:00"
-  },
-  {
-   "id": "9f0a30868c",
-   "title": "동원샘물 유라벨 2L 18개",
-   "price": "9,680원",
-   "image": "https://shopping.toss.im/live/temp/2026-04-13/f74a8d54-b8f8-4ac7-826f-da123b78b814.jpeg",
-   "url": "https://toss.shopping/_m/JVvLSBXx",
-   "expires_at": "2026-12-23T12:35:09+09:00"
   }
  ]
 }
