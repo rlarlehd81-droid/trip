@@ -1,7 +1,15 @@
 {
  "date": "2026-12-22",
- "total": 19,
+ "total": 20,
  "deals": [
+  {
+   "id": "a82b551e67",
+   "shop": "G마켓",
+   "title": "사파이어 RX 9070 GRE PULSE OC 12GB",
+   "price": "779,210원",
+   "registered": "2026-12-22T12:25:12+09:00",
+   "expires_at": "2026-12-23T12:25:12+09:00"
+  },
   {
    "id": "f785195e8c",
    "shop": "토스",

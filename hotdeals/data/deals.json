@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T12:25:03+09:00",
+ "updated_at": "2026-12-23T12:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 209,
+ "total": 208,
  "deals": [
   {
    "id": "4cd982db43",
@@ -1464,19 +1464,6 @@
    "registered": "2026-12-23T07:58:45+09:00",
    "expires_at": "2026-12-24T07:58:45+09:00",
    "price_as_of": "12/23 오전 7:58 기준"
-  },
-  {
-   "id": "a82b551e67",
-   "shop": "G마켓",
-   "title": "사파이어 RX 9070 GRE PULSE OC 12GB",
-   "image": "https://gdimg.gmarket.co.kr/4822040447/still/600",
-   "price": "779,210원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4822040447",
-   "heat": 2,
-   "registered": "2026-12-22T12:25:12+09:00",
-   "expires_at": "2026-12-23T12:25:12+09:00",
-   "price_as_of": "12/22 오후 12:25 기준"
   },
   {
    "id": "e5715a7837",
