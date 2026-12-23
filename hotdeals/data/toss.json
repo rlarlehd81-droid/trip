@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T03:25:02+09:00",
+ "updated_at": "2026-12-24T03:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 17,
+ "total": 18,
  "deals": [
+  {
+   "id": "1be76ae5fa",
+   "title": "소소락 닭다리 순살 닭강정, 양념 500g 2개 + 마늘간장 500g 2개, 1세트",
+   "price": "22,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
+   "url": "https://toss.shopping/_m/fKiMeQpk",
+   "expires_at": "2026-12-25T03:40:14+09:00"
+  },
   {
    "id": "9227a91814",
    "title": "한입 오다리, 70-80미, 300g, 1개",
