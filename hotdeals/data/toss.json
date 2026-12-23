@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T06:25:01+09:00",
+ "updated_at": "2026-12-24T06:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 37,
+ "total": 39,
  "deals": [
+  {
+   "id": "b87788a2b0",
+   "title": "클리오 덴티메이트 오리지널 초극세모, 10개입, 3개",
+   "price": "9,100원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTlkNTg1/Y1F2bllTMGNoR1B5RFNabmQreWNMN09oNWhYQTVMbStVUk5lRkVIV00vbz0.png",
+   "url": "https://toss.shopping/_m/nD3oc9D2",
+   "expires_at": "2026-12-25T06:25:48+09:00"
+  },
+  {
+   "id": "4e49b2b5cd",
+   "title": "괄사 마사지 3종, 전신, 1개 + 문어, 1개 + 하트, 1개, 1세트",
+   "price": "5,490원",
+   "image": "https://shopping.toss.im/live/taca/ai/YmI1NGJk/QUpobU9jOXRzYlNac25uSVpEbW03Wm1lVTF0TXkweFlNekR6VXNubkhLY00.png",
+   "url": "https://toss.shopping/_m/N41PONev",
+   "expires_at": "2026-12-25T06:25:43+09:00"
+  },
   {
    "id": "9e96464a80",
    "title": "건달마토 스테비아 방울토마토, 500g, 4팩",
