@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:45:04+09:00",
+ "updated_at": "2026-12-23T14:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 205,
+ "total": 204,
  "deals": [
   {
    "id": "4cd982db43",
@@ -1348,21 +1348,6 @@
    "registered": "2026-12-23T07:58:45+09:00",
    "expires_at": "2026-12-24T07:58:45+09:00",
    "price_as_of": "12/23 오전 7:58 기준"
-  },
-  {
-   "id": "5dc7239613",
-   "shop": "G마켓",
-   "title": "두메산골 당일손질 국내산 냉장 닭다리살(순살정육) 1kg+1kg",
-   "image": "https://gdimg.gmarket.co.kr/4563707592/still/600",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4563707592",
-   "list_off": 25,
-   "list_price": "24,000원",
-   "heat": 2,
-   "registered": "2026-12-22T13:55:26+09:00",
-   "expires_at": "2026-12-23T13:55:26+09:00",
-   "price_as_of": "12/22 오후 1:55 기준"
   },
   {
    "id": "7bc4aaf169",
