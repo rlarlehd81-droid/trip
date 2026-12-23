@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T11:25:02+09:00",
+ "updated_at": "2026-12-23T11:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 21,
+ "total": 20,
  "deals": [
+  {
+   "id": "b6b45c0984",
+   "title": "최씨네 소고기 모듬 한판세트, 1.1kg, 1세트",
+   "price": "24,890원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-19/84c9e8c1-d325-40ef-af3e-507171cfc100.png",
+   "url": "https://toss.shopping/_m/7HLJONxB",
+   "expires_at": "2026-12-24T11:31:25+09:00"
+  },
   {
    "id": "ab66c46207",
    "title": "올리 프리미엄 워싱소다 3kg, 3개",
@@ -154,22 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-23/dc74dc72-8655-4aff-a73c-2927826aa51d.jpeg",
    "url": "https://toss.shopping/_m/P190USgb",
    "expires_at": "2026-12-23T11:41:06+09:00"
-  },
-  {
-   "id": "a48ff197b1",
-   "title": "머그바 마늘 근위볶음, 250g, 5팩",
-   "price": "15,160원",
-   "image": "https://shopping.toss.im/live/taca/ai/MDVjODhk/ZVFMQ05FaHRMc01UL2pOSmJwRnRPMnZRZXBidWdPT1ppd1BqRUtWSGhHTT0.png",
-   "url": "https://toss.shopping/_m/TVXj3qip",
-   "expires_at": "2026-12-23T11:26:25+09:00"
-  },
-  {
-   "id": "3e3bf4bc58",
-   "title": "HBAF 하루견과 맛보기 세트, 고소믹스, 바삭믹스, 그레인믹스, 베리믹스, 20g, 20봉",
-   "price": "9,060원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-27/1d0e053d-ec21-4130-be2e-d0a42ee065c6.jpeg",
-   "url": "https://toss.shopping/_m/nrtPbywg",
-   "expires_at": "2026-12-23T11:26:19+09:00"
   }
  ]
 }
