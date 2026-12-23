@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T17:45:02+09:00",
+ "updated_at": "2026-12-23T18:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 16,
  "deals": [
+  {
+   "id": "15b9ca9fd6",
+   "title": "손질 통오징어, 260g, 2미, 1개",
+   "price": "5,750원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-22/9255afd3-0be3-45b3-8fb2-da9a4e12cb20.jpg",
+   "url": "https://toss.shopping/_m/jUlEQkVB",
+   "expires_at": "2026-12-24T17:55:13+09:00"
+  },
   {
    "id": "eca274e025",
    "title": "칸타타 아이스 커피 헤이즐넛 190ml 20개",
