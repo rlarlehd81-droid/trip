@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T23:45:02+09:00",
+ "updated_at": "2026-12-24T03:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 16,
+ "total": 17,
  "deals": [
+  {
+   "id": "9227a91814",
+   "title": "한입 오다리, 70-80미, 300g, 1개",
+   "price": "12,246원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-16/7c4fe7ac-de44-4a73-87cc-a8964f1bf216.jpeg",
+   "url": "https://toss.shopping/_m/PWIyI2Ap",
+   "expires_at": "2026-12-25T03:20:16+09:00"
+  },
   {
    "id": "56c98c4ee4",
    "title": "스파클 생수 무라벨, 500ml, 40병",
