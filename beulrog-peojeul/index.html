@@ -530,8 +530,9 @@ function comboMult(){ /* 연속 삭제 배율, 최대 x4 */
   return Math.min(4, 1 + (comboStreak-1)*0.5);
 }
 function linePoints(lines){
-  var base=[0,1000,2500,4500,7000,10000][Math.min(lines,5)];
-  if(lines>5) base+= (lines-5)*3500;
+  /* 2026-12-23 점수 수정: 배치 점수 없음, 줄 삭제만 점수.
+     1줄 100, 2줄 300, 3줄 600, 4줄 1000, 5줄 1500 (50*n*(n+1)) */
+  var base=50*lines*(lines+1);
   return Math.round(base*comboMult());
 }
 function findFullLines(){
@@ -554,8 +555,7 @@ function placePiece(index, r, c){
   placed.forEach(function(p){ board[p[0]][p[1]]=piece.color; });
   tray[index]=null;
 
-  var placePts=shape.cells.length*20; /* 조각 배치 점수 */
-  score+=placePts;
+  /* 조각 배치만으로는 점수 없음. 한 칸도 안 지우면 0점. */
   sPlace(); buzz(18);
 
   var rect=boardEl.getBoundingClientRect(), bc=boardCellPx();
@@ -592,7 +592,6 @@ function placePiece(index, r, c){
   }else{
     comboStreak=0; /* 중간에 못 지우면 콤보 끊김, 점수는 계속 누적 */
     renderBoard(placed); renderTray(); renderScore();
-    scorePopup(cx,cy,"+"+placePts,22);
     setBubble(emptyCount()<18 ? "공간을 잘 살펴봐!" : "줄을 완성해봐!");
     afterTurn();
   }
