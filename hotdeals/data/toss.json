@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-24T05:25:02+09:00",
+ "updated_at": "2026-12-24T05:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 27,
+ "total": 31,
  "deals": [
+  {
+   "id": "488be0800b",
+   "title": "신통방통 크림, 120ml, 2개",
+   "price": "18,890원",
+   "image": "https://shopping.toss.im/live/temp/2025-05-23/bdfc8892-42f3-4cb5-90fc-413e2d0e06da.jpeg",
+   "url": "https://toss.shopping/_m/nUq6C2f4",
+   "expires_at": "2026-12-25T05:40:32+09:00"
+  },
+  {
+   "id": "779edeb481",
+   "title": "라오메뜨 전설의패치 프리미엄 준대형 패치, 40매, 2개",
+   "price": "16,200원",
+   "image": "https://shopping.toss.im/live/taca/ai/NzdiOTgx/QU0vcEEzN1pOdDJzck96TjlLeUZ2NExadXVKNnNqdmV5TjltVVJMb2lXN3Q.png",
+   "url": "https://toss.shopping/_m/l8MH3zgz",
+   "expires_at": "2026-12-25T05:35:43+09:00"
+  },
+  {
+   "id": "20000e3d1f",
+   "title": "유한메디카 바나바 엔 탑 혈당케어, 60정, 3개",
+   "price": "13,510원",
+   "image": "https://shopping.toss.im/live/taca/ai/YmJkZGI3/UENRY2FkdTBQaHZZSmFaUzJoYmsrQnloZXp4ZUpaeW12SHhqaHFIU0hVaz0.png",
+   "url": "https://toss.shopping/_m/XL6LTNpu",
+   "expires_at": "2026-12-25T05:35:38+09:00"
+  },
+  {
+   "id": "8af70a2e85",
+   "title": "매일야채 고농축 토마토의 힘, 125ml, 24개",
+   "price": "16,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-07-09/4281aa1d-8205-4843-b2ee-2ef8d1520ec9.jpeg",
+   "url": "https://toss.shopping/_m/tnIxDoFq",
+   "expires_at": "2026-12-25T05:35:32+09:00"
+  },
   {
    "id": "54de4aae3d",
    "title": "진성 고춧가루, 보통맛, 1kg, 5개",
