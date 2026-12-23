@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:25:01+09:00",
+ "updated_at": "2026-12-23T19:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "86c7674b9a",
@@ -1329,19 +1329,6 @@
    "registered": "2026-12-23T19:05:20+09:00",
    "expires_at": "2026-12-24T19:05:20+09:00",
    "price_as_of": "12/23 오후 7:05 기준"
-  },
-  {
-   "id": "55bbc8b63d",
-   "shop": "G마켓",
-   "title": "NEPA 남녀공용 고어텍스 칸네토 트레킹화",
-   "image": "https://gdimg.gmarket.co.kr/4745226224/still/600",
-   "price": "79,870원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4745226224",
-   "heat": 2,
-   "registered": "2026-12-22T19:35:38+09:00",
-   "expires_at": "2026-12-23T19:35:38+09:00",
-   "price_as_of": "12/22 오후 7:35 기준"
   },
   {
    "id": "af7c9af74e",
