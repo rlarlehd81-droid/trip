@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T05:45:02+09:00",
+ "updated_at": "2026-12-24T06:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 31,
+ "total": 33,
  "deals": [
+  {
+   "id": "67c454fcb5",
+   "title": "흙사랑농원 생마, 파지(산마, 장마 혼합), 2kg, 1개",
+   "price": "14,890원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NTY2Mjk4/TnB4ZzI3Sk1uV3paN2VUYkhObTI1a2xrc21adHNkc2pwenhObTlDd1BQZz0.png",
+   "url": "https://toss.shopping/_m/NjBMu6e5",
+   "expires_at": "2026-12-25T05:55:42+09:00"
+  },
+  {
+   "id": "d42e053551",
+   "title": "앙쥬 메모아르 오드퍼퓸, 이터널블리스, 50ml, 1개",
+   "price": "9,490원",
+   "image": "https://shopping.toss.im/live/temp/2025-11-26/b1fffbbb-3b55-4c0d-8daf-76adba252c01.jpeg",
+   "url": "https://toss.shopping/_m/Zi0TCxu1",
+   "expires_at": "2026-12-25T05:55:37+09:00"
+  },
   {
    "id": "488be0800b",
    "title": "신통방통 크림, 120ml, 2개",
