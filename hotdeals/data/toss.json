@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T03:45:02+09:00",
+ "updated_at": "2026-12-24T03:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 18,
+ "total": 20,
  "deals": [
+  {
+   "id": "e842b4565d",
+   "title": "GnP 호환용 5중날 면도기, 면도날 36개입, 4개입, 9세트",
+   "price": "15,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/35ec3f57-9728-4075-af0f-ce704d1ab18c.png",
+   "url": "https://toss.shopping/_m/XjQRo72s",
+   "expires_at": "2026-12-25T03:50:20+09:00"
+  },
+  {
+   "id": "ae08ddfb46",
+   "title": "그린토마토 NMN 포어 리프팅 앰플 산리오 에디션, 40ml, 2개입, 1세트",
+   "price": "17,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-18/36cc9601-25c8-4b0a-99b9-8e0d538f76ed.jpeg",
+   "url": "https://toss.shopping/_m/zJ3w0Zsp",
+   "expires_at": "2026-12-25T03:50:14+09:00"
+  },
   {
    "id": "1be76ae5fa",
    "title": "소소락 닭다리 순살 닭강정, 양념 500g 2개 + 마늘간장 500g 2개, 1세트",
