@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T11:35:02+09:00",
+ "updated_at": "2026-12-23T11:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 20,
  "deals": [
+  {
+   "id": "90e6994f8c",
+   "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
+   "price": "11,070원",
+   "image": "https://shopping.toss.im/live/taca/ai/MDAyOTEz/Y2h0MjNQSndtV3NOanZHMDlNdUdTdzQwT1R1YnpzYUVaUXM1ZTVwMDVwUT0.png",
+   "url": "https://toss.shopping/_m/nTafwRlv",
+   "expires_at": "2026-12-24T11:36:15+09:00"
+  },
   {
    "id": "b6b45c0984",
    "title": "최씨네 소고기 모듬 한판세트, 1.1kg, 1세트",
@@ -154,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-20/8b57f9f3-dcee-4119-88f2-1ba9574c049c.jpeg",
    "url": "https://toss.shopping/_m/Nk6ZVVFh",
    "expires_at": "2026-12-23T12:20:22+09:00"
-  },
-  {
-   "id": "ae82349392",
-   "title": "종근당건강 락토핏 골드, 50포, 3개 + 락토핏 골드, 30포, 1개",
-   "price": "26,380원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/dc74dc72-8655-4aff-a73c-2927826aa51d.jpeg",
-   "url": "https://toss.shopping/_m/P190USgb",
-   "expires_at": "2026-12-23T11:41:06+09:00"
   }
  ]
 }
