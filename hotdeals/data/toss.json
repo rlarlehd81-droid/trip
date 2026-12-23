@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T10:25:02+09:00",
+ "updated_at": "2026-12-23T10:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 20,
  "deals": [
+  {
+   "id": "ddf8a595de",
+   "title": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
+   "price": "11,725원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/N2FmZWQ1/SkpZaGpqN0NwSER6WFZNT1ljNjRaWVptY3lQVWtlYTNpeG9IRURzL00vQT0.png",
+   "url": "https://toss.shopping/_m/b8kYYczv",
+   "expires_at": "2026-12-24T10:26:05+09:00"
+  },
   {
    "id": "71a90791ad",
    "title": "해남 호박고구마 3kg 특상",
@@ -154,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-31/38428f50-d551-41c5-a496-ff8064f8278e.jpeg",
    "url": "https://toss.shopping/_m/VpZW52Jw",
    "expires_at": "2026-12-23T10:40:54+09:00"
-  },
-  {
-   "id": "21b2e7a2a6",
-   "title": "레이즈 클래식 미니 감자칩, 42.5g, 12개",
-   "price": "10,560원",
-   "image": "https://shopping.toss.im/live/temp/2026-06-08/58143e75-1c1e-4550-b944-7c65a952e2a5.png",
-   "url": "https://toss.shopping/_m/hla1aQKs",
-   "expires_at": "2026-12-23T10:25:57+09:00"
   }
  ]
 }
