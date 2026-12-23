@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T10:15:02+09:00",
+ "updated_at": "2026-12-23T10:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 21,
+ "total": 20,
  "deals": [
   {
    "id": "71a90791ad",
@@ -162,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-06-08/58143e75-1c1e-4550-b944-7c65a952e2a5.png",
    "url": "https://toss.shopping/_m/hla1aQKs",
    "expires_at": "2026-12-23T10:25:57+09:00"
-  },
-  {
-   "id": "5d42a54daf",
-   "title": "스파클 생수 무라벨 1L 24개",
-   "price": "7,060원",
-   "image": "https://shopping.toss.im/live/temp/2026-03-09/ea1e9597-f8e7-4ba2-8811-35b1e338fafa.jpeg",
-   "url": "https://toss.shopping/_m/7Gj42FIg",
-   "expires_at": "2026-12-23T10:15:56+09:00"
   }
  ]
 }
