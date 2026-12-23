@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T09:25:02+09:00",
+ "updated_at": "2026-12-23T10:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 20,
+ "total": 21,
  "deals": [
+  {
+   "id": "71a90791ad",
+   "title": "해남 호박고구마 3kg 특상",
+   "price": "10,050원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-13/6ff654c4-8003-4df0-ac2e-50a14a3243cb.png",
+   "url": "https://toss.shopping/_m/TBoFEkZc",
+   "expires_at": "2026-12-24T10:06:11+09:00"
+  },
   {
    "id": "581248d7c2",
    "title": "한예지 클린터치 위생장갑, 도톰형, 200매, 2팩",
