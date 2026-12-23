@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T04:45:02+09:00",
+ "updated_at": "2026-12-24T04:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 25,
  "deals": [
+  {
+   "id": "5346312270",
+   "title": "휴스톰 싸이클론 무선 청소기, HV-1000, 블랙, 1개",
+   "price": "62,300원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-11/b2b9d74c-b8d7-4edf-954f-16dcc1c5bb77.jpeg",
+   "url": "https://toss.shopping/_m/9FR7Q7Dm",
+   "expires_at": "2026-12-25T04:50:23+09:00"
+  },
   {
    "id": "4266e9247e",
    "title": "맛팜 한방 족발편육, 200g, 5개",
