@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-23T11:05:02+09:00",
+ "updated_at": "2026-12-23T11:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 21,
  "deals": [
+  {
+   "id": "ab66c46207",
+   "title": "올리 프리미엄 워싱소다 3kg, 3개",
+   "price": "9,580원",
+   "image": "https://shopping.toss.im/live/temp/2026-01-14/580c2164-b5f3-4c45-8411-155af221528f.jpeg",
+   "url": "https://toss.shopping/_m/7kmdT5M6",
+   "expires_at": "2026-12-24T11:21:19+09:00"
+  },
+  {
+   "id": "99a1677af6",
+   "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+   "price": "9,774원",
+   "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
+   "url": "https://toss.shopping/_m/hwHYGjKA",
+   "expires_at": "2026-12-24T11:21:13+09:00"
+  },
   {
    "id": "0346f7386c",
    "title": "해담옥 한우 한돈 돼지국밥, 530g, 5팩",
