@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T04:15:02+09:00",
+ "updated_at": "2026-12-24T04:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 21,
+ "total": 22,
  "deals": [
+  {
+   "id": "4a2e4e42fe",
+   "title": "핫한일 전자파차단 워셔블 탄소 카본 매트 전기매트, S, 블루, 1개",
+   "price": "34,500원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-21/4080a1e3-e1ca-4b64-a70b-2fa994cffbab.jpeg",
+   "url": "https://toss.shopping/_m/5YAAvRQr",
+   "expires_at": "2026-12-25T04:20:16+09:00"
+  },
   {
    "id": "dd0722fccc",
    "title": "이뮨코어 글루타치온 콜라겐 퓨어, 120정, 5개",
