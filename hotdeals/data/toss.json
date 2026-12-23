@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T04:55:02+09:00",
+ "updated_at": "2026-12-24T05:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 27,
  "deals": [
+  {
+   "id": "54de4aae3d",
+   "title": "진성 고춧가루, 보통맛, 1kg, 5개",
+   "price": "99,000원",
+   "image": "https://shopping.toss.im/live/temp/2025-12-05/1d279881-9cb1-483a-9dcf-a590fd763c95.jpeg",
+   "url": "https://toss.shopping/_m/bxzDD5v6",
+   "expires_at": "2026-12-25T05:20:32+09:00"
+  },
+  {
+   "id": "62fe168716",
+   "title": "모나리자 하이엔드, 40m, 30롤, 2팩",
+   "price": "37,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjkyY2Rh/QU1aTG0xNmZpMldrY3VldE9udEwwbU90c2V5bEhGUnRoOVAwMHFGZFZCMWU.png",
+   "url": "https://toss.shopping/_m/FiF7PyI2",
+   "expires_at": "2026-12-25T05:20:26+09:00"
+  },
   {
    "id": "5346312270",
    "title": "휴스톰 싸이클론 무선 청소기, HV-1000, 블랙, 1개",
