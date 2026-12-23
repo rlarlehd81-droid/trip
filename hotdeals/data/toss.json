@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T15:15:02+09:00",
+ "updated_at": "2026-12-23T15:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 17,
+ "total": 18,
  "deals": [
+  {
+   "id": "0489cb27aa",
+   "title": "앤커 사운드코어 P31i 노이즈캔슬링 무선이어폰",
+   "price": "32,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-07-20/52792163-9618-4ab6-8097-3663c598f1b1.jpeg",
+   "url": "https://toss.shopping/_m/felkicm4",
+   "expires_at": "2026-12-24T15:51:04+09:00"
+  },
   {
    "id": "90e6994f8c",
    "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
