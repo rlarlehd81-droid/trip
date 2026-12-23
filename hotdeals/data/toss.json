@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T16:15:02+09:00",
+ "updated_at": "2026-12-23T16:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 16,
+ "total": 15,
  "deals": [
+  {
+   "id": "a26267f15b",
+   "title": "하림펫푸드 밥이보약 CAT 알맞은 체중, 닭, 3.4kg, 1개",
+   "price": "27,911원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MDc5YmNj/TnZ0NlRXcTg0N2VkWkMzcGJVUVNGbktiN2NtUHE4bWtVUFF6ZS8xQTNNUT0.png",
+   "url": "https://toss.shopping/_m/pxLpc7Jh",
+   "expires_at": "2026-12-24T16:41:10+09:00"
+  },
   {
    "id": "0489cb27aa",
    "title": "앤커 사운드코어 P31i 노이즈캔슬링 무선이어폰",
@@ -114,22 +122,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-21/a16fd541-e18a-4061-8781-28ec36a955d3.png",
    "url": "https://toss.shopping/_m/lANwJlG1",
    "expires_at": "2026-12-23T16:56:04+09:00"
-  },
-  {
-   "id": "afe88abeac",
-   "title": "크리넥스 마이비데 클린케어 46매 12팩",
-   "price": "14,600원",
-   "image": "https://shopping.toss.im/live/taca/ai/OTE2ODdj/QVBLMDVtYmpreHk2UWJxYzZhd2NtTzIrTTNubGxNa3BoRXRPRWxMa3RnMHA.png",
-   "url": "https://toss.shopping/_m/9wZv6lq6",
-   "expires_at": "2026-12-23T16:41:12+09:00"
-  },
-  {
-   "id": "6f637a1d6b",
-   "title": "26년산 햅쌀 고시히카리 10kg 상등급",
-   "price": "31,800원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-28/a7552fc0-8973-46de-84cf-1a82a46edf20.jpeg",
-   "url": "https://toss.shopping/_m/Zogh2pYs",
-   "expires_at": "2026-12-23T16:41:06+09:00"
   }
  ]
 }
