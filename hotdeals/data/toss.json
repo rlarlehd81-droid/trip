@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T10:35:02+09:00",
+ "updated_at": "2026-12-23T10:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 20,
  "deals": [
+  {
+   "id": "0346f7386c",
+   "title": "해담옥 한우 한돈 돼지국밥, 530g, 5팩",
+   "price": "14,840원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-02/9d204aa6-560f-43e3-a7b0-df54a2893eda.png",
+   "url": "https://toss.shopping/_m/ttl4o7q",
+   "expires_at": "2026-12-24T10:36:02+09:00"
+  },
   {
    "id": "ddf8a595de",
    "title": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
@@ -154,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-07/6da1c0aa-8f18-42ab-8ad5-acaa1410c211.jpeg",
    "url": "https://toss.shopping/_m/zE2wQuAu",
    "expires_at": "2026-12-23T10:56:03+09:00"
-  },
-  {
-   "id": "2d53df1944",
-   "title": "클리어 대나무 3겹 키친타월, 100매, 9팩",
-   "price": "6,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-31/38428f50-d551-41c5-a496-ff8064f8278e.jpeg",
-   "url": "https://toss.shopping/_m/VpZW52Jw",
-   "expires_at": "2026-12-23T10:40:54+09:00"
   }
  ]
 }
