@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T18:05:01+09:00",
+ "updated_at": "2026-12-23T18:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 16,
+ "total": 14,
  "deals": [
   {
    "id": "15b9ca9fd6",
@@ -114,22 +114,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/NzI0MTdm/QU9vODByUGJveGFEWG9OYkw2d0RyRXduVkN0QkwwR3VnUytCcXFwUi9sSCs.png",
    "url": "https://toss.shopping/_m/JZoaIgu1",
    "expires_at": "2026-12-23T22:16:17+09:00"
-  },
-  {
-   "id": "d7d538acac",
-   "title": "제이닭 통 닭가슴살 3종 100g 18팩",
-   "price": "24,600원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-21/215b9bfc-2885-442d-b842-d130a160fb86.png",
-   "url": "https://toss.shopping/_m/HrveLJrv",
-   "expires_at": "2026-12-23T18:35:35+09:00"
-  },
-  {
-   "id": "030ea30063",
-   "title": "자연향기 하동녹차 명란김, 6g, 16봉",
-   "price": "10,920원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NzRiOWI2/VFlwMGNNSkUydmtpYktiQm1KdEgrazJEMlRRaDVuWkprMFRKcDFwdVZWVT0.png",
-   "url": "https://toss.shopping/_m/XJjFOeB7",
-   "expires_at": "2026-12-23T18:35:25+09:00"
   }
  ]
 }
