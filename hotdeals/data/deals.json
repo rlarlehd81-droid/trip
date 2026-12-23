@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:45:02+09:00",
+ "updated_at": "2026-12-23T11:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 210,
+ "total": 208,
  "deals": [
   {
    "id": "4cd982db43",
@@ -1466,19 +1466,6 @@
    "price_as_of": "12/23 오전 7:58 기준"
   },
   {
-   "id": "c200fcfbbd",
-   "shop": "G마켓",
-   "title": "AMD 라이젠 정품 그래니트릿지 R7 9800X3D CPU (멀티팩)",
-   "image": "https://gdimg.gmarket.co.kr/4281373613/still/600",
-   "price": "479,040원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4281373613",
-   "heat": 2,
-   "registered": "2026-12-22T10:56:09+09:00",
-   "expires_at": "2026-12-23T10:56:09+09:00",
-   "price_as_of": "12/22 오전 10:56 기준"
-  },
-  {
    "id": "e5715a7837",
    "shop": "쿠팡",
    "title": "건국유업 건국우유 멸균우유 200ml, 72개",
@@ -1492,20 +1479,6 @@
    "registered": "2026-12-23T07:58:45+09:00",
    "expires_at": "2026-12-24T07:58:45+09:00",
    "price_as_of": "12/23 오전 7:58 기준"
-  },
-  {
-   "id": "66bfe521ba",
-   "shop": "토스",
-   "title": "포켓몬 모션 센서 무드등 메타몽 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-07/6da1c0aa-8f18-42ab-8ad5-acaa1410c211.jpeg",
-   "price": "11,790원",
-   "note": "",
-   "url": "https://toss.shopping/_m/zE2wQuAu",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-22T10:56:03+09:00",
-   "expires_at": "2026-12-23T10:56:03+09:00",
-   "price_as_of": "12/22 오전 10:56 기준"
   },
   {
    "id": "88af96918f",
