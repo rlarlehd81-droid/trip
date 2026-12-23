@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:35:01+09:00",
+ "updated_at": "2026-12-23T17:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 146,
+ "total": 145,
  "deals": [
   {
    "id": "4cd982db43",
@@ -1322,19 +1322,6 @@
    "registered": "2026-12-23T07:58:45+09:00",
    "expires_at": "2026-12-24T07:58:45+09:00",
    "price_as_of": "12/23 오전 7:58 기준"
-  },
-  {
-   "id": "3d11ec30b2",
-   "shop": "토스",
-   "title": "광천파도김 들기름으로 구워 더욱 고소한 광천김, 4g, 32개",
-   "image": "https://shopping.toss.im/live/taca/ai/YWEzYzA2/QUpadDNrN25OazdKNWpPNThSak9aSTl5Vzk4czd6UnllOGZRc3JhUDFFdlI.png",
-   "price": "8,750원",
-   "note": "",
-   "url": "https://toss.shopping/_m/h4U83Jtk",
-   "heat": 1,
-   "registered": "2026-12-22T17:36:26+09:00",
-   "expires_at": "2026-12-23T17:36:26+09:00",
-   "price_as_of": "12/22 오후 5:36 기준"
   },
   {
    "id": "59a61f435e",
