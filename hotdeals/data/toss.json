@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-23T17:05:04+09:00",
+ "updated_at": "2026-12-23T17:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 16,
  "deals": [
+  {
+   "id": "eca274e025",
+   "title": "칸타타 아이스 커피 헤이즐넛 190ml 20개",
+   "price": "8,840원",
+   "image": "https://shopping.toss.im/live/temp/2025-07-07/821d7458-0bc5-4755-be45-eb0485958d8e.jpeg",
+   "url": "https://toss.shopping/_m/JE1AR748",
+   "expires_at": "2026-12-24T17:30:17+09:00"
+  },
   {
    "id": "541c5559e0",
    "title": "코카콜라 제로 레몬라임, 350ml, 24개",
