@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:55:02+09:00",
+ "updated_at": "2026-12-23T16:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -9,7 +9,7 @@
   "옥션",
   "알리익스프레스"
  ],
- "total": 151,
+ "total": 149,
  "deals": [
   {
    "id": "4cd982db43",
@@ -1434,19 +1434,6 @@
    "price_as_of": "12/23 오전 7:58 기준"
   },
   {
-   "id": "a813539faf",
-   "shop": "토스",
-   "title": "유한락스 욕실청소용, 900ml, 4개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-11/8f6e06b7-b390-46d9-b174-e3289f831235.jpeg",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jMNgVuZn",
-   "heat": 1,
-   "registered": "2026-12-22T16:11:12+09:00",
-   "expires_at": "2026-12-23T16:11:12+09:00",
-   "price_as_of": "12/22 오후 4:11 기준"
-  },
-  {
    "id": "534a61c094",
    "shop": "쿠팡",
    "title": "롯데웰푸드 칙촉, 168g, 2개",
@@ -1460,19 +1447,6 @@
    "registered": "2026-12-23T07:58:45+09:00",
    "expires_at": "2026-12-24T07:58:45+09:00",
    "price_as_of": "12/23 오전 7:58 기준"
-  },
-  {
-   "id": "135ed0720a",
-   "shop": "토스",
-   "title": "숨 프리미엄 물티슈, 캡형, 100매, 10팩",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTYzZjc1/ZjU2YmJtTmhNc3haT2RsalR3d2ViL2sxMmJQTkxHNW10cXl4Sm1ueDVwaz0.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/1vBjXjzq",
-   "heat": 1,
-   "registered": "2026-12-22T16:11:06+09:00",
-   "expires_at": "2026-12-23T16:11:06+09:00",
-   "price_as_of": "12/22 오후 4:11 기준"
   },
   {
    "id": "e5715a7837",
