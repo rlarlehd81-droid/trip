@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T17:45:03+09:00",
+ "updated_at": "2026-12-24T18:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 39,
  "deals": [
+  {
+   "id": "99be39ba52",
+   "title": "모란카노 GaN PD 3.0 25W C타입 고속 충전기, HY-014-25WC1, 화이트, 3개",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-24/9761c53f-5ae2-4168-bf1d-878921f062f0.png",
+   "url": "https://toss.shopping/_m/FSRBbgvm",
+   "expires_at": "2026-12-25T17:55:45+09:00"
+  },
   {
    "id": "c00705be9d",
    "title": "THE 가벼운 플랫 EVA 욕실화, 블랙 270 1개 + 블랙 250 1개, 2개",
@@ -306,14 +314,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-02-04/0fd96d39-ee59-494a-9f2b-6e8d177c2ef8.jpeg",
    "url": "https://toss.shopping/_m/3RAjkUmp",
    "expires_at": "2026-12-24T19:05:24+09:00"
-  },
-  {
-   "id": "15b9ca9fd6",
-   "title": "손질 통오징어, 260g, 2미, 1개",
-   "price": "5,750원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-22/9255afd3-0be3-45b3-8fb2-da9a4e12cb20.jpg",
-   "url": "https://toss.shopping/_m/jUlEQkVB",
-   "expires_at": "2026-12-24T17:55:13+09:00"
   }
  ]
 }
