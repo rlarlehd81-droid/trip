@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:45:02+09:00",
+ "updated_at": "2026-12-24T11:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 187,
+ "total": 186,
  "deals": [
   {
    "id": "9739c81467",
@@ -2088,19 +2088,6 @@
    "registered": "2026-12-24T07:38:43+09:00",
    "expires_at": "2026-12-25T07:38:43+09:00",
    "price_as_of": "12/24 오전 7:38 기준"
-  },
-  {
-   "id": "be2c334d9d",
-   "shop": "G마켓",
-   "title": "2026년산 특등급 친들미 20kg 단일품종",
-   "image": "https://gdimg.gmarket.co.kr/4579085770/still/600",
-   "price": "55,920원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4579085770",
-   "heat": 2,
-   "registered": "2026-12-23T11:11:21+09:00",
-   "expires_at": "2026-12-24T11:11:21+09:00",
-   "price_as_of": "12/23 오전 11:11 기준"
   },
   {
    "id": "af7988ebda",
