@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T11:45:02+09:00",
+ "updated_at": "2026-12-24T13:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 38,
+ "total": 39,
  "deals": [
+  {
+   "id": "c2675813dd",
+   "title": "코카콜라 오리지널, 190ml, 30개",
+   "price": "16,580원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/86d477cd-961c-4b7e-bc3e-4add21687d65.jpeg",
+   "url": "https://toss.shopping/_m/D8pX3NNv",
+   "expires_at": "2026-12-25T13:36:01+09:00"
+  },
   {
    "id": "c0da19231c",
    "title": "브라운 전기면도기 시리즈3 300s, 블랙, 1개",

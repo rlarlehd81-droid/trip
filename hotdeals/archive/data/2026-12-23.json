@@ -1,7 +1,15 @@
 {
  "date": "2026-12-23",
- "total": 40,
+ "total": 41,
  "deals": [
+  {
+   "id": "e84976ce47",
+   "shop": "G마켓",
+   "title": "MSI MAG QD OLED 27인치 240Hz QHD 가성비 OLED 모니터",
+   "price": "436,300원",
+   "registered": "2026-12-23T13:35:43+09:00",
+   "expires_at": "2026-12-24T13:35:43+09:00"
+  },
   {
    "id": "9fcfc57284",
    "shop": "G마켓",
