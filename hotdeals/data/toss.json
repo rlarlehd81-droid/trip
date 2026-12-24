@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T10:35:02+09:00",
+ "updated_at": "2026-12-24T10:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 40,
  "deals": [
+  {
+   "id": "7dbfddd7e2",
+   "title": "코카콜라 제로슈거, 190ml, 30캔",
+   "price": "10,056원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/5d8f3fd5-2598-441f-9c2f-f57294de2a20.jpeg",
+   "url": "https://toss.shopping/_m/39Y79SZr",
+   "expires_at": "2026-12-25T10:40:25+09:00"
+  },
   {
    "id": "0b2024f802",
    "title": "파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트",
@@ -314,14 +322,6 @@
    "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
    "url": "https://toss.shopping/_m/hwHYGjKA",
    "expires_at": "2026-12-24T11:21:13+09:00"
-  },
-  {
-   "id": "0346f7386c",
-   "title": "해담옥 한우 한돈 돼지국밥, 530g, 5팩",
-   "price": "14,840원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-02/9d204aa6-560f-43e3-a7b0-df54a2893eda.png",
-   "url": "https://toss.shopping/_m/ttl4o7q",
-   "expires_at": "2026-12-24T10:36:02+09:00"
   }
  ]
 }
