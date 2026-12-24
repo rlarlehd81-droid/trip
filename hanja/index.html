@@ -1,0 +1,1708 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>한자능력시험 8급~특급</title>
+<style>
+/* ─────────────────────────────────────────────────────────────
+   한자 월드 v2 — 밝고 말랑말랑한 보물섬 그림책 톤
+   크림(#FFFDF6) · 하늘(#EBF7FF) · 버터옐로(#FFE99D) · 틸(#1D6F8A) · 코랄(#E4524F)
+   둥근 카드(20px+) · 또렷한 그림자 · Jua/Pretendard · 다크 모드 대비 ≥4.5:1
+   ───────────────────────────────────────────────────────────── */
+:root {
+  --bg: #FFFDF6;
+  --bg-2: #EBF7FF;
+  --bg-3: #FFF3D6;
+  --card: #FFFFFF;
+  --card-2: #FFF9E8;
+  --card-3: #F1F9FE;
+  --ink: #1F2E36;
+  --ink-2: #4C606C;
+  --teal: #1D6F8A;
+  --teal-ink: #14566C;
+  --teal-soft: #DDF2FA;
+  --teal-fill: #1D6F8A;
+  --on-teal: #FFFFFF;
+  --teal-shadow: #134A5C;
+  --coral: #E4524F;
+  --coral-fill: #CC3735;
+  --on-coral: #FFFFFF;
+  --coral-shadow: #8F2321;
+  --coral-soft: #FFE5E2;
+  --coral-ink: #A62B29;
+  --yellow: #FFE99D;
+  --yellow-ink: #5B4300;
+  --yellow-deep: #D9A92B;
+  --mint: #DCF5EA;
+  --mint-ink: #17725A;
+  --mint-fill: #1E7A5C;
+  --on-mint: #FFFFFF;
+  --mint-shadow: #12513D;
+  --pink: #FFE3EE;
+  --pink-ink: #A32C5D;
+  --pink-line: #F5A8C6;
+  --hl: #FFE36E;
+  --line: #F3E4BE;
+  --line-strong: #E6C97E;
+  --shadow: 0 4px 0 rgba(170, 130, 50, .18);
+  --shadow-pop: 0 6px 0 rgba(170, 130, 50, .22);
+  --focus: #14566C;
+  --overlay: rgba(24, 38, 48, .55);
+  --glyph-dark: #22323B;
+  --f-ui: Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --f-disp: Jua, Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  --f-han: Hahmlet, "Apple SD Gothic Neo", Batang, "Noto Serif KR", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111A20;
+    --bg-2: #16262F;
+    --bg-3: #1F2D22;
+    --card: #1B2A33;
+    --card-2: #22333E;
+    --card-3: #172530;
+    --ink: #F2F7FA;
+    --ink-2: #B9CCD6;
+    --teal: #7FD3E8;
+    --teal-ink: #A8E2F0;
+    --teal-soft: #1D3A48;
+    --teal-fill: #7FD3E8;
+    --on-teal: #0B2833;
+    --teal-shadow: #3F8CA3;
+    --coral: #FF9A93;
+    --coral-fill: #FF9A93;
+    --on-coral: #2B0D0C;
+    --coral-shadow: #9A4A46;
+    --coral-soft: #4A2220;
+    --coral-ink: #FFBEBA;
+    --yellow: #6B551A;
+    --yellow-ink: #FFE99D;
+    --yellow-deep: #8A6E1F;
+    --mint: #1E3B31;
+    --mint-ink: #8CE5C0;
+    --mint-fill: #7FE0B8;
+    --on-mint: #0A2B1E;
+    --mint-shadow: #3E8E6E;
+    --pink: #4A2438;
+    --pink-ink: #FFC2DA;
+    --pink-line: #8A4466;
+    --hl: #7A611E;
+    --line: #31434F;
+    --line-strong: #4A6273;
+    --shadow: 0 4px 0 rgba(0, 0, 0, .45);
+    --shadow-pop: 0 6px 0 rgba(0, 0, 0, .5);
+    --focus: #8FE0F5;
+    --overlay: rgba(4, 10, 14, .68);
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(180deg, var(--bg-2) 0, var(--bg) 220px),
+    radial-gradient(rgba(255, 220, 120, .22) 2px, transparent 2.4px),
+    radial-gradient(rgba(150, 210, 235, .22) 2px, transparent 2.4px);
+  background-size: 100% 260px, 28px 28px, 40px 40px;
+  background-position: 0 0, 0 0, 14px 17px;
+  background-repeat: no-repeat, repeat, repeat;
+  color: var(--ink);
+  font-family: var(--f-ui);
+  font-size: 16px;
+  line-height: 1.45;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+body.modal-open { overflow: hidden; }
+button {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0;
+  cursor: pointer; touch-action: manipulation;
+}
+button:focus-visible, [role="button"]:focus-visible, a:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 2px;
+}
+a { color: inherit; }
+mark.hl { background: linear-gradient(180deg, transparent 42%, var(--hl) 42%); color: inherit; padding: 0 2px; font-weight: 700; }
+
+/* ── HUD ─────────────────────────────────────────────── */
+.hud { max-width: 920px; margin: 0 auto; padding: 12px 14px 4px; }
+.hud-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.seal {
+  flex: none; width: 50px; height: 50px; display: grid; place-items: center;
+  background-color: #C13835; background-image: linear-gradient(160deg, #C8403A, #A82A27); color: #FFF8EC;
+  border: 2px solid #FFF1C7; border-radius: 16px;
+  font-family: var(--f-han); font-weight: 800; font-size: 28px; line-height: 1;
+  box-shadow: 0 4px 0 #8A211F; transform: rotate(-4deg);
+}
+.brand-text { min-width: 0; }
+.brand-text h1 { margin: 0; font-family: var(--f-disp); font-weight: 400; font-size: 24px; line-height: 1.1; letter-spacing: -0.01em; }
+.brand-text p { margin: 2px 0 0; font-size: 12px; color: var(--ink-2); }
+.pills { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; flex: none; }
+.pill {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 28px; padding: 2px 11px;
+  border-radius: 999px; background: var(--card); border: 2px solid var(--line-strong);
+  font-family: var(--f-disp); font-size: 13px; white-space: nowrap; color: var(--ink);
+}
+.pill.sky { background: var(--teal-soft); border-color: var(--teal); color: var(--teal-ink); }
+.pill.gold { background: var(--yellow); border-color: var(--yellow-deep); color: var(--yellow-ink); }
+.rank { margin-top: 10px; }
+.rank-line { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--ink-2); }
+.rank-line b { color: var(--ink); font-size: 13px; }
+.rank-bar { margin-top: 4px; height: 10px; border-radius: 99px; background: var(--card-3); border: 2px solid var(--line); overflow: hidden; }
+.rank-bar i { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, var(--yellow-deep), var(--coral)); border-radius: 99px; transition: width .35s ease; }
+
+/* ── MAIN ────────────────────────────────────────────── */
+main { max-width: 920px; margin: 0 auto; padding: 8px 14px calc(104px + env(safe-area-inset-bottom)); }
+.screen { display: flex; flex-direction: column; gap: 14px; }
+h2 { margin: 0; font-family: var(--f-disp); font-weight: 400; font-size: 22px; line-height: 1.2; }
+.section-head p { margin: 4px 0 0; font-size: 13px; color: var(--ink-2); }
+.fineprint { margin: 2px 2px 0; font-size: 12px; color: var(--ink-2); line-height: 1.5; }
+
+/* ── today card ──────────────────────────────────────── */
+.today-card {
+  display: flex; gap: 12px; align-items: center;
+  background: linear-gradient(150deg, var(--card) 55%, var(--yellow) 160%);
+  border: 3px solid var(--line-strong); border-radius: 24px; padding: 12px;
+  box-shadow: var(--shadow-pop);
+}
+.today-char-btn {
+  flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 94px;
+  min-height: 44px; padding: 4px; border-radius: 18px; background: var(--card-2);
+  border: 2px dashed var(--line-strong);
+}
+.today-char-btn:active { transform: translateY(2px); }
+.today-tag { font-family: var(--f-disp); font-size: 12px; color: var(--on-coral); background: var(--coral-fill); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.today-char { font-family: var(--f-han); font-weight: 800; font-size: 54px; line-height: 1.05; color: var(--ink); }
+.today-body { min-width: 0; flex: 1; }
+.today-body b { display: block; font-family: var(--f-disp); font-weight: 400; font-size: 19px; }
+.today-body p { margin: 3px 0 8px; font-size: 13px; color: var(--ink-2); }
+.today-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ── level map ───────────────────────────────────────── */
+.level-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.lv-card {
+  width: 100%; min-height: 88px; display: flex; align-items: stretch; gap: 12px; text-align: left;
+  background: var(--card); border: 3px solid var(--line-strong); border-radius: 22px;
+  padding: 10px 12px 10px 10px; box-shadow: var(--shadow);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.lv-card:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(170, 130, 50, .18); }
+.lv-badge {
+  flex: none; width: 68px; border-radius: 16px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; color: #FFFDF6; font-family: var(--f-disp); padding: 6px 2px;
+}
+.lv-badge b { font-weight: 400; font-size: 20px; line-height: 1.1; white-space: nowrap; }
+.lv-badge i { font-style: normal; font-size: 11px; opacity: .92; margin-top: 2px; }
+.t1 { background: #1E7A5C; }
+.t2 { background: #1D6F8A; }
+.t3 { background: #A05A0C; }
+.t4 { background: #B23A6C; }
+.t5 { background: #9C2A28; }
+.lv-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.lv-title { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 7px; }
+.lv-title strong { font-size: 15px; }
+.lv-add { font-size: 11px; font-weight: 700; color: var(--coral-ink); background: var(--coral-soft); border-radius: 99px; padding: 1px 8px; }
+.lv-tag { font-size: 11px; font-weight: 700; color: var(--yellow-ink); background: var(--yellow); border-radius: 99px; padding: 1px 8px; }
+.lv-line { font-size: 13px; color: var(--ink-2); }
+.lv-bar { height: 9px; border-radius: 99px; background: var(--card-3); border: 1px solid var(--line); overflow: hidden; margin-top: 1px; }
+.lv-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--mint-fill), var(--teal-fill)); border-radius: 99px; }
+.lv-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; font-size: 12px; color: var(--ink-2); }
+.stamp-mini {
+  display: inline-block; font-family: var(--f-disp); font-size: 12px; color: var(--coral-ink);
+  border: 2px solid var(--coral); border-radius: 8px; padding: 0 6px; transform: rotate(-5deg);
+  letter-spacing: .04em; background: transparent;
+}
+.stamp-mini.off { color: var(--ink-2); border-color: var(--line-strong); opacity: .8; }
+
+/* ── cards ───────────────────────────────────────────── */
+.mode-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.lv-chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 8px 14px;
+  border-radius: 16px; background: var(--teal-fill); color: var(--on-teal);
+  font-family: var(--f-disp); font-size: 16px; box-shadow: 0 4px 0 var(--teal-shadow);
+}
+.lv-chip::after { content: "▾"; font-size: 12px; opacity: .9; }
+.count { font-family: var(--f-disp); font-size: 15px; color: var(--ink-2); white-space: nowrap; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+  min-height: 44px; padding: 6px 15px; border-radius: 999px; border: 2px solid var(--line-strong);
+  background: var(--card); font-size: 14px; color: var(--ink-2);
+}
+.chip.on { background: var(--coral-fill); border-color: var(--coral-fill); color: var(--on-coral); font-weight: 700; }
+.card-stage { display: flex; justify-content: center; }
+.flip-card {
+  width: 100%; max-width: 460px; height: clamp(380px, 48vh, 480px);
+  perspective: 1400px; cursor: pointer; user-select: none; -webkit-user-select: none;
+}
+.flip-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.flip-card.flipped .flip-inner { transform: rotateY(180deg); }
+.face {
+  position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: var(--card); border: 3px solid var(--line-strong); border-radius: 26px;
+  box-shadow: var(--shadow-pop); overflow: hidden; display: flex; flex-direction: column;
+}
+.face.back { transform: rotateY(180deg); background: var(--card-2); }
+.front {
+  align-items: center; justify-content: center; padding: 16px;
+  background-image: radial-gradient(circle at 50% 44%, var(--card) 0 46%, var(--bg-2) 100%);
+}
+.front::before {
+  content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, var(--yellow) 0 60%, transparent 62%); opacity: .75; top: 50%; left: 50%;
+  transform: translate(-50%, -52%);
+}
+.front > * { position: relative; }
+.front-top { position: absolute; top: 12px; left: 16px; right: 16px; display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-2); font-family: var(--f-disp); }
+.front-hanja { font-family: var(--f-han); font-weight: 800; font-size: clamp(120px, 36vw, 200px); line-height: 1; color: var(--ink); text-shadow: 0 4px 0 rgba(255, 255, 255, .6); }
+.front-hint { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; font-size: 12px; color: var(--ink-2); }
+.back-scroll { height: 100%; overflow-y: auto; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 11px; }
+.back-top { display: flex; align-items: center; gap: 12px; }
+.back-char {
+  flex: none; width: 70px; height: 70px; display: grid; place-items: center;
+  font-family: var(--f-han); font-weight: 800; font-size: 46px; line-height: 1;
+  background: var(--card); border: 3px solid var(--line-strong); border-radius: 18px;
+}
+.back-hun { font-family: var(--f-disp); font-size: 24px; line-height: 1.15; }
+.back-meta { font-size: 12px; color: var(--ink-2); margin-top: 3px; }
+.story { background: var(--yellow); border: 2px solid var(--yellow-deep); border-radius: 18px; padding: 10px 12px; }
+.story-title { display: inline-block; font-family: var(--f-disp); font-size: 13px; color: var(--on-coral); background: var(--coral-fill); border-radius: 99px; padding: 2px 10px; margin-bottom: 5px; }
+.story p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.words { display: flex; flex-direction: column; gap: 7px; }
+.word { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: 8px 11px; }
+.word b { font-family: var(--f-han); font-weight: 700; font-size: 19px; }
+.word span { font-family: var(--f-disp); font-size: 15px; color: var(--coral-ink); }
+.word em { font-style: normal; font-size: 13px; color: var(--ink-2); flex-basis: 100%; }
+.empty-note { text-align: center; padding: 30px 18px; color: var(--ink-2); font-size: 15px; }
+.empty-note b { display: block; font-family: var(--f-disp); font-weight: 400; font-size: 19px; color: var(--ink); margin-bottom: 6px; }
+.card-actions { display: grid; grid-template-columns: 1fr 1.25fr; gap: 10px; max-width: 460px; width: 100%; margin: 0 auto; }
+.origin-open-row { max-width: 460px; width: 100%; margin: 0 auto; }
+.origin-open-row .btn { width: 100%; }
+.card-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; max-width: 460px; width: 100%; margin: 0 auto; }
+.card-nav .hint { font-size: 12px; color: var(--ink-2); text-align: center; }
+
+/* ── buttons ─────────────────────────────────────────── */
+.btn {
+  min-height: 48px; border-radius: 16px; padding: 10px 16px;
+  font-family: var(--f-disp); font-size: 17px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  transition: transform .1s ease, box-shadow .1s ease;
+}
+.btn:active { transform: translateY(2px); }
+.btn.primary { background: var(--coral-fill); color: var(--on-coral); box-shadow: 0 4px 0 var(--coral-shadow); }
+.btn.primary:active { box-shadow: 0 2px 0 var(--coral-shadow); }
+.btn.teal { background: var(--teal-fill); color: var(--on-teal); box-shadow: 0 4px 0 var(--teal-shadow); }
+.btn.teal:active { box-shadow: 0 2px 0 var(--teal-shadow); }
+.btn.ghost { background: var(--card); color: var(--ink); border: 2px solid var(--line-strong); box-shadow: var(--shadow); }
+.btn.flat { background: var(--card-2); color: var(--ink); border: 2px solid var(--line-strong); }
+.btn.big { min-height: 58px; font-size: 20px; border-radius: 20px; }
+.btn.sm { min-height: 44px; font-size: 14px; padding: 6px 12px; border-radius: 14px; }
+.btn[disabled] { opacity: .5; }
+.btn.known { background: var(--mint-fill); color: var(--on-mint); box-shadow: 0 4px 0 var(--mint-shadow); }
+
+/* ── quiz ────────────────────────────────────────────── */
+.panel {
+  background: var(--card); border: 3px solid var(--line-strong); border-radius: 24px;
+  padding: 16px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px;
+}
+.quiz-start { align-items: stretch; text-align: center; }
+.quiz-start .lv-chip { align-self: center; }
+.quiz-start h2 { font-size: 25px; }
+.quiz-start p { margin: 0; font-size: 14px; color: var(--ink-2); }
+.quiz-best { font-size: 14px; color: var(--ink-2); }
+.quiz-best b { color: var(--coral-ink); font-family: var(--f-disp); font-weight: 400; }
+.q-top { display: flex; align-items: center; justify-content: space-between; }
+.q-num { font-family: var(--f-disp); font-size: 15px; color: var(--ink-2); }
+.combo { font-family: var(--f-disp); font-size: 15px; color: var(--on-coral); background: var(--coral-fill); border-radius: 999px; padding: 3px 12px; animation: pop .25s ease; }
+@keyframes pop { 0% { transform: scale(.7); } 70% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.q-bar { height: 11px; border-radius: 99px; background: var(--card-3); border: 1px solid var(--line); overflow: hidden; }
+.q-bar i { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, var(--yellow-deep), var(--coral)); border-radius: 99px; transition: width .3s ease; }
+.q-prompt { text-align: center; font-size: 15px; color: var(--ink-2); }
+.q-main { text-align: center; min-height: 120px; display: flex; align-items: center; justify-content: center; }
+.q-hanja { font-family: var(--f-han); font-weight: 800; font-size: 118px; line-height: 1; }
+.q-hun { font-family: var(--f-disp); font-size: 42px; line-height: 1.2; color: var(--ink); }
+.q-word { font-family: var(--f-han); font-weight: 800; font-size: 66px; line-height: 1.1; }
+.q-word em { font-style: normal; display: inline-grid; place-items: center; width: 1.15em; height: 1.15em; border: 3px dashed var(--coral); border-radius: 16px; color: var(--coral-ink); vertical-align: baseline; font-size: .9em; }
+.q-sub { text-align: center; font-size: 15px; color: var(--ink-2); margin-top: -6px; min-height: 20px; }
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.opt {
+  min-height: 62px; border-radius: 18px; border: 2.5px solid var(--line-strong); background: var(--card-2);
+  font-family: var(--f-disp); font-size: 18px; padding: 8px 10px; color: var(--ink); line-height: 1.2;
+  box-shadow: var(--shadow); transition: transform .1s ease, background .15s ease;
+}
+.opt.char { font-family: var(--f-han); font-weight: 800; font-size: 34px; }
+.opt:active:not([disabled]) { transform: translateY(2px); }
+.opt.right { background: var(--mint-fill); border-color: var(--mint-fill); color: var(--on-mint); }
+.opt.wrong { background: var(--coral-soft); border-color: var(--coral); color: var(--coral-ink); animation: shake .3s ease; }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.feedback { border-radius: 16px; padding: 11px 13px; font-size: 15px; display: flex; flex-direction: column; gap: 8px; }
+.feedback.ok { background: var(--mint); border: 2px solid var(--mint-fill); color: var(--mint-ink); font-weight: 700; }
+.feedback.bad { background: var(--coral-soft); border: 2px solid var(--coral); color: var(--coral-ink); }
+.feedback .fb-story { font-weight: 400; color: var(--ink); background: var(--card); border-radius: 12px; padding: 8px 10px; font-size: 14px; }
+.feedback .fb-story b { font-family: var(--f-disp); font-weight: 400; color: var(--coral-ink); margin-right: 4px; }
+.result { align-items: center; text-align: center; }
+.stamp-big {
+  width: 122px; height: 122px; display: grid; place-items: center; border: 5px solid var(--coral); border-radius: 26px;
+  color: var(--coral-ink); font-family: var(--f-disp); font-size: 30px; transform: rotate(-9deg); letter-spacing: .06em;
+  animation: stampIn .45s cubic-bezier(.2, 1.4, .4, 1) both; background: var(--card);
+}
+.stamp-big.fail { border-color: var(--line-strong); color: var(--ink-2); font-size: 22px; letter-spacing: 0; }
+@keyframes stampIn {
+  0% { transform: rotate(-9deg) scale(2.4); opacity: 0; }
+  60% { transform: rotate(-9deg) scale(.92); opacity: 1; }
+  100% { transform: rotate(-9deg) scale(1); opacity: 1; }
+}
+.stars { display: flex; gap: 6px; font-size: 34px; line-height: 1; }
+.star { color: var(--line-strong); }
+.star.on { color: var(--yellow-deep); text-shadow: 0 2px 0 rgba(120, 90, 10, .25); }
+@media (prefers-color-scheme: dark) { .star.on { color: #FFD75E; } }
+.result h3 { margin: 0; font-family: var(--f-disp); font-weight: 400; font-size: 22px; }
+.result-score { font-size: 15px; color: var(--ink-2); margin: 0; }
+.result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+
+/* ── lab ─────────────────────────────────────────────── */
+.lab-head p { margin: 4px 0 0; font-size: 13px; color: var(--ink-2); }
+.bench {
+  display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--card);
+  border: 3px solid var(--line-strong); border-radius: 24px; padding: 14px 10px; box-shadow: var(--shadow);
+}
+.bench.shake { animation: shake .3s ease; }
+.op { font-family: var(--f-disp); font-size: 24px; color: var(--ink-2); flex: none; }
+.slot {
+  position: relative; width: 78px; height: 92px; border: 3px dashed var(--line-strong); border-radius: 18px;
+  background: var(--card-2); display: grid; place-items: center;
+}
+.slot .slot-char { font-family: var(--f-han); font-weight: 800; font-size: 42px; line-height: 1; color: var(--ink); }
+.slot .slot-char.blank { color: var(--line-strong); font-size: 30px; }
+.slot .slot-tag { position: absolute; top: -11px; left: 50%; transform: translateX(-50%); font-size: 10px; background: var(--yellow); color: var(--yellow-ink); padding: 0 7px; border-radius: 99px; white-space: nowrap; border: 1px solid var(--yellow-deep); }
+.slot.filled { border-style: solid; border-color: var(--teal); }
+.slot.result { border: 3px solid var(--line-strong); border-style: solid; width: 86px; height: 100px; background: var(--card-3); }
+.slot.result.done { border-color: var(--mint-fill); background: var(--mint); animation: pop .3s ease; }
+.slot.result .slot-char { font-size: 48px; }
+.lab-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.lab-count { font-family: var(--f-disp); font-size: 16px; }
+.lab-hint-text { font-size: 13px; color: var(--yellow-ink); background: var(--yellow); border-radius: 14px; padding: 8px 12px; border: 2px solid var(--yellow-deep); }
+.tray { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.block {
+  min-height: 64px; border-radius: 16px; border: 2px solid var(--line-strong); background: var(--card);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 4px 2px;
+  box-shadow: var(--shadow); transition: transform .1s ease;
+}
+.block:active { transform: translateY(2px); }
+.block b { font-family: var(--f-han); font-weight: 800; font-size: 27px; line-height: 1.05; }
+.block span { font-size: 10px; color: var(--ink-2); line-height: 1.15; text-align: center; }
+.found-title { font-size: 13px; color: var(--ink-2); margin-top: 2px; }
+.found-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.found-chip {
+  display: inline-flex; align-items: center; gap: 5px; font-size: 13px; padding: 4px 10px; border-radius: 99px;
+  border: 2px solid var(--line-strong); background: var(--card); color: var(--ink-2);
+}
+.found-chip b { font-family: var(--f-han); font-size: 17px; color: var(--ink); }
+.found-chip.got { border-color: var(--coral-fill); color: var(--coral-ink); background: var(--coral-soft); }
+.found-chip.got b { color: var(--coral-ink); }
+
+/* ── videos ──────────────────────────────────────────── */
+.vid-head { gap: 10px; }
+.vid-head-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.vid-count { font-family: var(--f-disp); font-size: 14px; color: var(--yellow-ink); background: var(--yellow); border: 2px solid var(--yellow-deep); border-radius: 999px; padding: 2px 12px; white-space: nowrap; }
+.vid-head > p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.5; }
+.vid-note { margin: 0 !important; font-size: 13px !important; color: var(--teal-ink) !important; background: var(--teal-soft); border: 1.5px solid var(--teal); border-radius: 14px; padding: 8px 11px; }
+.vid-list { display: flex; flex-direction: column; gap: 12px; }
+.vid {
+  display: block; text-decoration: none; color: inherit; background: var(--card);
+  border: 3px solid var(--line-strong); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow);
+  transition: transform .12s ease;
+}
+.vid:active { transform: translateY(2px); }
+.vid-thumb { position: relative; height: 112px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.vid[data-cat="마법천자문"] .vid-thumb { background: linear-gradient(135deg, #FFB36B, #E4524F); }
+.vid[data-cat="한자왕국"] .vid-thumb { background: linear-gradient(135deg, #7FD3E8, #1D6F8A); }
+.vid[data-cat="한자대모험"] .vid-thumb { background: linear-gradient(135deg, #8BE3C0, #1E7A5C); }
+.vid[data-cat="스토리·만화"] .vid-thumb { background: linear-gradient(135deg, #FFD75E, #D08A10); }
+.vid[data-cat="한자송"] .vid-thumb { background: linear-gradient(135deg, #FFA3C8, #9C4FC0); }
+.vid-thumb::before, .vid-thumb::after {
+  content: ""; position: absolute; border-radius: 50%; background: rgba(255, 255, 255, .16);
+}
+.vid-thumb::before { width: 160px; height: 160px; left: -40px; top: -60px; }
+.vid-thumb::after { width: 120px; height: 120px; right: -30px; bottom: -50px; }
+.vid-symbol { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-size: 46px; line-height: 1; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .15)); }
+.vid-bigchar { position: absolute; right: 18px; top: 50%; transform: translateY(-50%) rotate(-6deg); font-family: var(--f-han); font-weight: 800; font-size: 64px; line-height: 1; color: rgba(255, 255, 255, .40); text-shadow: 0 2px 0 rgba(0, 0, 0, .12); }
+.vid-bigchar::before { content: attr(data-big); }
+.vid-play {
+  position: relative; z-index: 1; width: 58px; height: 58px; border-radius: 50%; background: rgba(255, 255, 255, .95);
+  display: grid; place-items: center; box-shadow: 0 4px 0 rgba(0, 0, 0, .2);
+}
+.vid-play svg { width: 24px; height: 24px; display: block; }
+.vid-dur { position: absolute; right: 10px; bottom: 8px; z-index: 1; background: rgba(12, 18, 22, .78); color: #FFFFFF; font-size: 12px; padding: 2px 8px; border-radius: 8px; }
+.vid-cat { position: absolute; left: 10px; top: 10px; z-index: 1; background: rgba(255, 255, 255, .95); color: #22323B; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; }
+.vid-info { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; }
+.vid-title { font-family: var(--f-disp); font-size: 17px; line-height: 1.32; color: var(--ink); }
+.vid-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.vid-ch { min-width: 0; }
+.vid-go { color: var(--teal-ink); font-weight: 700; white-space: nowrap; }
+
+/* ── tab bar ─────────────────────────────────────────── */
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  background: var(--card); border-top: 3px solid var(--line-strong);
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  box-shadow: 0 -4px 16px rgba(120, 90, 30, .14);
+}
+.tabbtn {
+  min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  border-radius: 16px; color: var(--ink-2); padding: 2px 0;
+}
+.tabglyph { width: 34px; height: 34px; display: grid; place-items: center; font-size: 19px; line-height: 1; border-radius: 12px; background: var(--card-3); border: 2px solid var(--line); }
+.tablabel { font-family: var(--f-disp); font-size: 11.5px; white-space: nowrap; }
+.tabbtn.on { color: var(--coral-ink); }
+.tabbtn.on .tabglyph { background: var(--coral-fill); border-color: var(--coral-fill); color: var(--on-coral); }
+
+/* ── overlays ────────────────────────────────────────── */
+.overlay { position: fixed; inset: 0; z-index: 50; background: var(--overlay); display: flex; align-items: flex-end; justify-content: center; }
+.overlay.center { align-items: center; padding: 18px; }
+.sheet {
+  width: 100%; max-width: 720px; max-height: 78vh; overflow-y: auto; background: var(--bg);
+  border-radius: 26px 26px 0 0; border: 3px solid var(--line-strong); border-bottom: 0;
+  padding: 14px 14px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px;
+  animation: sheetUp .25s ease;
+}
+@keyframes sheetUp { from { transform: translateY(30px); opacity: .6; } to { transform: none; opacity: 1; } }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sheet-head h2 { font-size: 20px; }
+.sheet-close { min-height: 44px; min-width: 44px; border: 2px solid var(--line-strong); border-radius: 14px; font-family: var(--f-disp); font-size: 15px; background: var(--card); padding: 0 12px; }
+.pick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.pick { min-height: 62px; border-radius: 16px; border: 2px solid var(--line-strong); background: var(--card); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; }
+.pick b { font-family: var(--f-disp); font-weight: 400; font-size: 17px; }
+.pick span { font-size: 11px; color: var(--ink-2); }
+.pick.on { border-color: var(--coral-fill); background: var(--coral-soft); }
+.pick.on b { color: var(--coral-ink); }
+.grid-hint { margin: 0; font-size: 13px; color: var(--ink-2); }
+.char-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.cg-cell {
+  min-height: 64px; border-radius: 16px; border: 2px solid var(--line-strong); background: var(--card);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; padding: 4px 2px;
+  box-shadow: var(--shadow);
+}
+.cg-cell b { font-family: var(--f-han); font-weight: 800; font-size: 30px; line-height: 1.05; color: var(--ink); }
+.cg-cell span { font-size: 10px; color: var(--ink-2); line-height: 1.1; text-align: center; }
+.cg-cell.m { border-color: var(--mint-fill); background: var(--mint); }
+.cg-cell.h { border-color: var(--coral); background: var(--coral-soft); }
+.modal-card {
+  width: 100%; max-width: 360px; background: var(--card); border: 3px solid var(--line-strong); border-radius: 26px;
+  padding: 18px; box-shadow: var(--shadow-pop); display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
+  animation: pop .28s ease;
+}
+.modal-new { font-family: var(--f-disp); font-size: 13px; color: var(--on-coral); background: var(--coral-fill); border-radius: 99px; padding: 2px 10px; }
+.modal-new.old { background: var(--line-strong); color: var(--ink); }
+.modal-char { font-family: var(--f-han); font-weight: 800; font-size: 96px; line-height: 1; color: var(--ink); }
+.modal-hun { font-family: var(--f-disp); font-size: 25px; }
+.modal-story { font-size: 15px; line-height: 1.5; background: var(--yellow); border-radius: 14px; padding: 10px 12px; border: 2px solid var(--yellow-deep); }
+.modal-card .btn { width: 100%; margin-top: 4px; }
+
+/* ── origin detail sheet ─────────────────────────────── */
+.origin-overlay { z-index: 70; align-items: stretch; }
+.origin-sheet {
+  width: 100%; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column;
+  background-color: var(--bg); background-image: linear-gradient(180deg, var(--bg-2) 0, var(--bg) 38%);
+  border-left: 3px solid var(--line-strong); border-right: 3px solid var(--line-strong);
+}
+.origin-bar {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: calc(10px + env(safe-area-inset-top)) 14px 8px;
+  background: var(--card-3); border-bottom: 3px solid var(--line-strong);
+}
+.origin-bar h2 { font-size: 17px; line-height: 1.25; }
+.origin-x { flex: none; min-width: 46px; min-height: 46px; border-radius: 50%; background: var(--card); border: 2px solid var(--line-strong); font-size: 19px; font-family: var(--f-disp); box-shadow: var(--shadow); }
+.origin-body { flex: 1; overflow-y: auto; padding: 12px 12px calc(22px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 0; -webkit-overflow-scrolling: touch; }
+.o-head {
+  display: flex; align-items: center; gap: 12px; background: var(--card);
+  border: 3px solid #9AD6EA; border-radius: 26px; padding: 10px 14px; box-shadow: var(--shadow-pop);
+}
+@media (prefers-color-scheme: dark) { .o-head { border-color: var(--teal); } }
+.o-han { flex: none; font-family: var(--f-han); font-weight: 800; font-size: 96px; line-height: 1; color: var(--ink); }
+.o-div { width: 3px; align-self: stretch; border-radius: 2px; background: var(--line-strong); flex: none; }
+.o-badges { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.o-brow { display: flex; align-items: center; gap: 9px; font-family: var(--f-disp); font-size: 27px; line-height: 1.15; color: var(--ink); }
+.o-badge { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; font-family: var(--f-disp); font-size: 20px; }
+.o-badge.eum { background: var(--coral-fill); color: var(--on-coral); }
+.o-badge.hun { background: var(--teal-fill); color: var(--on-teal); }
+.o-pic-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.o-emoji {
+  flex: none; width: 94px; height: 94px; display: grid; place-items: center; font-size: 52px; line-height: 1;
+  background: var(--yellow); border: 3px solid var(--yellow-deep); border-radius: 26px; box-shadow: var(--shadow);
+}
+.o-bubble {
+  position: relative; flex: 1; min-width: 0; background: var(--card); border: 3px solid var(--teal);
+  border-radius: 22px; padding: 11px 13px; font-family: var(--f-disp); font-size: 17px; line-height: 1.4;
+  color: var(--ink); box-shadow: var(--shadow);
+}
+.o-bubble::before {
+  content: ""; position: absolute; left: -11px; top: 50%; width: 16px; height: 16px; background: var(--card);
+  border-left: 3px solid var(--teal); border-bottom: 3px solid var(--teal);
+  transform: translateY(-50%) rotate(45deg);
+}
+.o-tag {
+  align-self: flex-start; display: inline-block; margin: 16px 0 8px; background: var(--yellow); color: var(--yellow-ink);
+  font-family: var(--f-disp); font-size: 15px; padding: 4px 13px; border-radius: 999px; border: 2px solid var(--yellow-deep);
+}
+.o-steps { display: grid; grid-template-columns: 1fr 14px 1fr 14px 1fr; align-items: stretch; gap: 2px; }
+.step {
+  min-width: 0; background: var(--card); border: 3px solid var(--line-strong); border-radius: 22px; padding: 7px 4px 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px; text-align: center;
+  box-shadow: var(--shadow);
+}
+.step small { font-family: var(--f-disp); font-size: 12px; color: var(--ink); line-height: 1.15; }
+.step-cap { font-size: 10.5px; color: var(--ink-2); line-height: 1.2; overflow-wrap: anywhere; }
+.step-pic { font-size: 34px; line-height: 1.1; margin-top: 2px; }
+.step-big { font-family: var(--f-han); font-weight: 800; font-size: 46px; line-height: 1; color: var(--ink); }
+.step-chars { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px; margin-top: 2px; }
+.step-chip {
+  display: inline-grid; place-items: center; min-width: 28px; height: 28px; padding: 0 3px;
+  font-family: var(--f-han); font-weight: 800; font-size: 21px; line-height: 1;
+  background: var(--teal-soft); border: 2px solid var(--teal); border-radius: 9px; color: var(--ink);
+}
+.step-plus { font-family: var(--f-disp); font-size: 13px; color: var(--ink-2); }
+.step-arrow { display: grid; place-items: center; color: var(--coral-ink); font-size: 15px; }
+.o-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; }
+.o-part {
+  display: flex; align-items: center; gap: 9px; background: var(--card); border: 2.5px solid var(--line-strong);
+  border-radius: 20px; padding: 8px 10px; box-shadow: var(--shadow); min-width: 0;
+}
+.o-part.whole { grid-column: 1 / -1; }
+.o-part-char {
+  flex: none; width: 48px; height: 48px; display: grid; place-items: center;
+  background: var(--teal-soft); border: 2.5px solid var(--teal); border-radius: 14px;
+  font-family: var(--f-han); font-weight: 800; font-size: 30px; line-height: 1; color: var(--ink);
+}
+.o-part-body { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; }
+.o-part-name { font-family: var(--f-disp); font-size: 16px; line-height: 1.15; color: var(--ink); }
+.o-role { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 9px; border-radius: 999px; border: 2px solid currentColor; line-height: 1.4; }
+.o-role.dd { color: var(--teal-ink); }
+.o-role.ss { color: var(--coral-ink); }
+.o-role.whole-role { color: var(--yellow-ink); background: var(--yellow); border-color: var(--yellow-deep); }
+.o-ety { background: var(--pink); border: 3px solid var(--pink-line); border-radius: 24px; padding: 12px 14px; box-shadow: var(--shadow); margin-top: 2px; }
+.o-ety-tag { display: inline-block; background: var(--card); border: 2px solid var(--pink-line); color: var(--pink-ink); font-family: var(--f-disp); font-size: 14px; padding: 2px 11px; border-radius: 999px; margin-bottom: 7px; }
+.o-ety p { margin: 0; font-size: 16px; line-height: 1.58; color: var(--ink); }
+.o-rel { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.o-relchip {
+  min-height: 44px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 13px; border-radius: 999px;
+  background: var(--card); border: 2px solid var(--pink-line); font-size: 13px; color: var(--ink-2);
+}
+button.o-relchip { font-family: var(--f-ui); box-shadow: 0 3px 0 rgba(170, 130, 50, .18); }
+button.o-relchip:active { transform: translateY(2px); }
+.o-relchip b { font-family: var(--f-han); font-weight: 800; font-size: 22px; line-height: 1; color: var(--ink); }
+.o-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+.o-chip { display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px; border-radius: 999px; background: var(--card); border: 2px solid var(--line-strong); font-size: 13px; color: var(--ink-2); }
+.o-chip b { font-family: var(--f-han); font-weight: 800; font-size: 16px; color: var(--ink); }
+.o-learn {
+  width: 100%; min-height: 60px; margin-top: 12px; border-radius: 20px; font-family: var(--f-disp); font-size: 20px;
+  background: var(--teal-fill); color: var(--on-teal); box-shadow: 0 5px 0 var(--teal-shadow);
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 12px;
+}
+.o-learn:active { transform: translateY(2px); box-shadow: 0 3px 0 var(--teal-shadow); }
+.o-learn.on { background: var(--mint-fill); color: var(--on-mint); box-shadow: 0 5px 0 var(--mint-shadow); }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 90;
+  transform: translateX(-50%) translateY(8px); background: var(--ink); color: var(--bg);
+  padding: 10px 16px; border-radius: 999px; font-size: 14px; max-width: calc(100vw - 36px); text-align: center;
+  opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease;
+}
+.toast.show { opacity: .97; transform: translateX(-50%) translateY(0); }
+
+/* ── wide screens ────────────────────────────────────── */
+@media (min-width: 760px) {
+  .hud { padding-top: 18px; }
+  .level-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }
+  .flip-card { height: clamp(420px, 50vh, 500px); }
+  .tabbar { left: 50%; right: auto; transform: translateX(-50%); width: min(720px, 100%); border: 3px solid var(--line-strong); border-bottom: 0; border-radius: 24px 24px 0 0; }
+  .toast { bottom: calc(100px + env(safe-area-inset-bottom)); }
+  .origin-sheet { margin: 16px auto; border-radius: 28px; border: 3px solid var(--line-strong); overflow: hidden; max-height: calc(100vh - 32px); }
+  .vid-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="hud">
+  <div class="hud-top">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">漢</span>
+      <div class="brand-text">
+        <h1>한자 월드</h1>
+        <p>100일 보물섬 · 한국어문회 8급~특급</p>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill sky" id="pillStreak" aria-label="연속 학습 일수">🔥 연속 0일</span>
+      <span class="pill gold" id="pillXp" aria-label="경험치">⭐ XP 0</span>
+    </div>
+  </div>
+  <div class="rank">
+    <div class="rank-line"><b id="rankName">서당 새싹</b><span id="rankNext"></span></div>
+    <div class="rank-bar" aria-hidden="true"><i id="rankBar"></i></div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ① 보물지도 -->
+  <section id="screen-map" class="screen" aria-label="보물지도">
+    <div class="today-card" id="todayCard">
+      <button class="today-char-btn" id="todayOpen" type="button" aria-label="오늘의 한자 유래 카드 열기">
+        <span class="today-tag">오늘의 한자</span>
+        <span class="today-char" id="todayChar">木</span>
+      </button>
+      <div class="today-body">
+        <b id="todayHun">나무 목</b>
+        <p id="todayStory"></p>
+        <div class="today-btns">
+          <button id="todayOrigin" class="btn teal sm" type="button">🖼 유래 카드</button>
+          <button id="todayGo" class="btn flat sm" type="button">이 급수 카드</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>🗺️ 한자 보물섬 지도 · 15단계</h2>
+      <p>8급 50자 전체 수록 · 상위 급수는 핵심 대표 한자 엄선. 급수를 누르면 바로 카드 학습이 시작돼요.</p>
+    </div>
+
+    <ol id="levelList" class="level-list"></ol>
+
+    <p class="fineprint" id="fineprint"></p>
+  </section>
+
+  <!-- ② 카드·유래 -->
+  <section id="screen-cards" class="screen" aria-label="카드·유래" hidden>
+    <div class="mode-head">
+      <button id="cardLevelBtn" class="lv-chip" type="button">8급 · 50자</button>
+      <span class="count" id="cardCount">1 / 50</span>
+    </div>
+    <div class="filters" role="group" aria-label="카드 고르기">
+      <button class="chip on" type="button" data-filter="all">전체</button>
+      <button class="chip" type="button" data-filter="todo">안 외운 한자</button>
+      <button class="chip" type="button" data-filter="hard">헷갈리는 한자</button>
+      <button class="chip" type="button" id="gridOpen">🔤 한자 그리드</button>
+    </div>
+
+    <div class="card-stage">
+      <div id="flipCard" class="flip-card" role="button" tabindex="0" aria-label="카드를 눌러 뒤집기">
+        <div class="flip-inner">
+          <div class="face front" id="cardFront"></div>
+          <div class="face back" id="cardBack"><div class="back-scroll" id="cardBackInner"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-actions">
+      <button id="btnConfused" class="btn ghost" type="button">헷갈려요</button>
+      <button id="btnKnown" class="btn known" type="button">외웠어요 ★</button>
+    </div>
+    <div class="origin-open-row">
+      <button id="cardOriginBtn" class="btn teal" type="button">🖼 이 한자, 원래 어떤 그림이었을까?</button>
+    </div>
+    <div class="card-nav">
+      <button id="btnPrev" class="btn flat sm" type="button" aria-label="이전 카드">◀ 이전</button>
+      <span class="hint" id="cardHint">카드를 누르면 뒤집혀요</span>
+      <button id="btnNext" class="btn flat sm" type="button" aria-label="다음 카드">다음 ▶</button>
+    </div>
+  </section>
+
+  <!-- ③ 한자 퀴즈 배틀 -->
+  <section id="screen-quiz" class="screen" aria-label="한자 퀴즈 배틀" hidden>
+    <div id="quizStart" class="panel quiz-start">
+      <button id="quizLevelBtn" class="lv-chip" type="button">8급 · 50자</button>
+      <h2>⚔️ 한자 퀴즈 배틀</h2>
+      <p>10문제 · 4지선다 · 콤보를 이어가면 별이 쏟아져요!</p>
+      <div class="quiz-best" id="quizBest"></div>
+      <button id="quizStartBtn" class="btn primary big" type="button">퀴즈 시작!</button>
+    </div>
+
+    <div id="quizPlay" class="panel" hidden>
+      <div class="q-top">
+        <span class="q-num" id="qNum">1 / 10</span>
+        <span class="combo" id="qCombo" hidden>2 콤보!</span>
+      </div>
+      <div class="q-bar" aria-hidden="true"><i id="qBar"></i></div>
+      <div class="q-prompt" id="qPrompt"></div>
+      <div class="q-main" id="qMain"></div>
+      <div class="q-sub" id="qSub"></div>
+      <div class="opts" id="qOpts"></div>
+      <div class="feedback" id="qFeedback" hidden></div>
+      <button id="qNext" class="btn primary" type="button" hidden>다음 문제</button>
+    </div>
+
+    <div id="quizResult" class="panel result" hidden>
+      <div class="stamp-big" id="resStamp">합격</div>
+      <div class="stars" id="resStars" aria-label="별점"></div>
+      <h3 id="resTitle">참 잘했어요!</h3>
+      <p class="result-score" id="resScore">0 / 10</p>
+      <div class="result-actions">
+        <button id="quizAgain" class="btn ghost" type="button">한 번 더</button>
+        <button id="quizToMap" class="btn primary" type="button">지도 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 한자 조립 연구소 -->
+  <section id="screen-lab" class="screen" aria-label="한자 조립 연구소" hidden>
+    <div class="lab-head">
+      <h2>🧩 한자 조립 연구소</h2>
+      <p>블록 두 개를 골라 조합하면 새 한자가 짠! 하고 태어나요.</p>
+    </div>
+
+    <div class="bench" id="labBench">
+      <button class="slot" id="slotA" type="button" aria-label="첫 번째 블록 (누르면 비움)"><span class="slot-tag">첫째</span><span class="slot-char blank">?</span></button>
+      <span class="op" aria-hidden="true">+</span>
+      <button class="slot" id="slotB" type="button" aria-label="두 번째 블록 (누르면 비움)"><span class="slot-tag">둘째</span><span class="slot-char blank">?</span></button>
+      <span class="op" aria-hidden="true">=</span>
+      <div class="slot result" id="slotR" aria-live="polite"><span class="slot-tag">결과</span><span class="slot-char blank">?</span></div>
+    </div>
+
+    <div class="lab-bar">
+      <span class="lab-count" id="labCount">발견 0 / 19</span>
+      <button id="labHint" class="btn flat sm" type="button">힌트 보기</button>
+    </div>
+    <div class="lab-hint-text" id="labHintText" hidden></div>
+
+    <div class="tray" id="blockTray"></div>
+
+    <div class="found-title">발견한 조합 <span id="labFoundNum">0</span> / <span id="labTotal">19</span></div>
+    <div class="found-list" id="foundList"></div>
+  </section>
+
+  <!-- ⑤ 재미 영상 -->
+  <section id="screen-videos" class="screen" aria-label="재미용 한자 영상" hidden>
+    <div class="panel vid-head">
+      <div class="vid-head-top">
+        <h2>🔥 재미용 한자 영상</h2>
+        <span class="vid-count" id="vidCount"></span>
+      </div>
+      <p>마법천자문·한자왕국처럼 이야기로 재미있게 보는 한자 애니메이션만 모았어요. 모든 영상은 실제로 열어 제목과 채널을 확인했어요.</p>
+      <div class="filters" id="vidFilters" role="group" aria-label="영상 분류">
+        <button class="chip on" type="button" data-cat="전체">전체</button>
+        <button class="chip" type="button" data-cat="마법천자문">마법천자문</button>
+        <button class="chip" type="button" data-cat="한자왕국">한자왕국</button>
+        <button class="chip" type="button" data-cat="한자대모험">한자대모험</button>
+        <button class="chip" type="button" data-cat="스토리·만화">스토리·만화</button>
+        <button class="chip" type="button" data-cat="한자송">한자송</button>
+      </div>
+      <p class="vid-note" id="vidNote">📺 누르면 유튜브 앱에서 바로 열려요</p>
+    </div>
+    <div id="vidList" class="vid-list"></div>
+  </section>
+
+</main>
+
+<nav class="tabbar" aria-label="학습 모드">
+  <button class="tabbtn on" type="button" data-tab="map"><span class="tabglyph" aria-hidden="true">🗺️</span><span class="tablabel">보물지도</span></button>
+  <button class="tabbtn" type="button" data-tab="cards"><span class="tabglyph" aria-hidden="true">🃏</span><span class="tablabel">카드·유래</span></button>
+  <button class="tabbtn" type="button" data-tab="quiz"><span class="tabglyph" aria-hidden="true">⚔️</span><span class="tablabel">퀴즈 배틀</span></button>
+  <button class="tabbtn" type="button" data-tab="lab"><span class="tabglyph" aria-hidden="true">🧩</span><span class="tablabel">조립 연구소</span></button>
+  <button class="tabbtn" type="button" data-tab="videos"><span class="tabglyph" aria-hidden="true">📺</span><span class="tablabel">재미 영상</span></button>
+</nav>
+
+<!-- 급수 고르기 sheet -->
+<div id="sheet" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h2 id="sheetTitle">급수 고르기</h2>
+      <button class="sheet-close" id="sheetClose" type="button">닫기</button>
+    </div>
+    <div class="pick-grid" id="pickGrid"></div>
+  </div>
+</div>
+
+<!-- 급수 한자 그리드 sheet -->
+<div id="gridSheet" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="gridTitle">
+    <div class="sheet-head">
+      <h2 id="gridTitle">한자 그리드</h2>
+      <button class="sheet-close" id="gridClose" type="button">닫기</button>
+    </div>
+    <p class="grid-hint">한자를 누르면 유래 카드가 열려요 🖼</p>
+    <div class="char-grid" id="charGrid"></div>
+  </div>
+</div>
+
+<!-- 조립 결과 modal -->
+<div id="labModal" class="overlay center" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="labResHun">
+    <span class="modal-new" id="labResNew">새로 발견!</span>
+    <span class="modal-char" id="labResChar">休</span>
+    <span class="modal-hun" id="labResHun">쉴 휴</span>
+    <div class="modal-story" id="labResStory"></div>
+    <button class="btn primary" id="labContinue" type="button">계속 탐험하기</button>
+  </div>
+</div>
+
+<!-- 한자 유래·변신 상세 카드 -->
+<div id="originModal" class="overlay origin-overlay" hidden>
+  <div class="origin-sheet" role="dialog" aria-modal="true" aria-labelledby="originTitle">
+    <div class="origin-bar">
+      <h2 id="originTitle">이 한자, 원래 어떤 그림이었을까?</h2>
+      <button id="originClose" class="origin-x" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="origin-body" id="originBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── 0. data ──────────────────────────────────────── */
+  var LEVELS = [{"name": "8급", "cum": 50, "add": 50, "tag": "첫걸음", "line": "기초 50자 · 쓰기 없음!", "tier": 1}, {"name": "7급II", "cum": 100, "add": 50, "tag": "기초", "line": "숫자·방향·가족 완성!", "tier": 1}, {"name": "7급", "cum": 150, "add": 50, "tag": "기초", "line": "생활 한자 150자!", "tier": 1}, {"name": "6급II", "cum": 225, "add": 75, "tag": "쑥쑥", "line": "225자 · 쓰기 50자 시작!", "tier": 2}, {"name": "6급", "cum": 300, "add": 75, "tag": "쑥쑥", "line": "300자 · 일상 단어 풍부!", "tier": 2}, {"name": "5급II", "cum": 400, "add": 100, "tag": "도전", "line": "400자 도전!", "tier": 2}, {"name": "5급", "cum": 500, "add": 100, "tag": "도전", "line": "500자 · 사자성어 입문!", "tier": 2}, {"name": "4급II", "cum": 750, "add": 250, "tag": "실력", "line": "750자 · 250자 한 번에!", "tier": 3}, {"name": "4급", "cum": 1000, "add": 250, "tag": "실력", "line": "1,000자 돌파!", "tier": 3}, {"name": "3급II", "cum": 1500, "add": 500, "tag": "고비", "line": "3급II 500자 점프 고비!", "tier": 4}, {"name": "3급", "cum": 1817, "add": 317, "tag": "고수", "line": "1,817자 · 한자 능력의 분기점!", "tier": 4}, {"name": "2급", "cum": 2355, "add": 538, "tag": "달인", "line": "2,355자 달인 구간!", "tier": 5}, {"name": "1급", "cum": 3500, "add": 1145, "tag": "대가", "line": "3,500자 · 1,145자 폭풍!", "tier": 5}, {"name": "특급II", "cum": 4918, "add": 1418, "tag": "전설", "line": "4,918자 전설 구간!", "tier": 5}, {"name": "특급", "cum": 5978, "add": 1060, "tag": "최강 보스", "line": "특급 · 최강 보스!", "tier": 5}];
+  var DATA = [{"c": "校", "h": "학교 교", "b": "木", "n": 10, "s": "나무(木)로 울타리를 친 곳에서 글을 배워요 → 학교!", "w": [["學校", "학교", "가르치고 배우는 곳"], ["校門", "교문", "학교의 문"]], "lv": 0}, {"c": "敎", "h": "가르칠 교", "b": "攴", "n": 11, "s": "어른(孝)이 아이에게 손(攴)으로 가리키며 가르쳐요!", "w": [["敎室", "교실", "수업하는 방"], ["敎師", "교사", "가르치는 사람·선생"]], "lv": 0}, {"c": "九", "h": "아홉 구", "b": "乙", "n": 2, "s": "팔을 구부(乙)린 모양! 아홉까지 세다 손가락이 꺾였어요.", "w": [["九月", "구월", "한 해의 아홉째 달"], ["九十", "구십", "아흔"]], "lv": 0}, {"c": "國", "h": "나라 국", "b": "囗", "n": 11, "s": "울타리(囗) 안에서 창(戈)으로 지키는 소중한 땅 → 나라!", "w": [["韓國", "한국", "우리나라"], ["外國", "외국", "다른 나라"]], "lv": 0}, {"c": "軍", "h": "군사 군", "b": "車", "n": 9, "s": "수레(車)를 둘러싸고 모인 사람들 → 군사!", "w": [["軍人", "군인", "군대에 속한 사람"], ["軍服", "군복", "군인이 입는 옷"]], "lv": 0}, {"c": "金", "h": "쇠 금", "b": "金", "n": 8, "s": "흙(土) 속에서 반짝이는 쇠붙이 두 조각 → 쇠! 성씨 '김'으로도 써요.", "w": [["黃金", "황금", "누르고 빛나는 금"], ["金貨", "금화", "금으로 만든 돈"]], "lv": 0}, {"c": "南", "h": "남녘 남", "b": "十", "n": 9, "s": "따뜻해서 풀(十)이 무성한 쪽 → 해가 잘 드는 남쪽!", "w": [["南山", "남산", "서울 남쪽의 산"], ["南門", "남문", "성의 남쪽 문"]], "lv": 0}, {"c": "女", "h": "여자 녀", "b": "女", "n": 3, "s": "두 손을 모으고 앉은 여인의 모습 → 여자!", "w": [["女子", "여자", "여자인 사람"], ["女神", "여신", "여자 신"]], "lv": 0}, {"c": "年", "h": "해 년", "b": "干", "n": 6, "s": "벼(禾)를 한 번 거두면 해가 바뀌어요 → 해!", "w": [["今年", "금년", "올해"], ["昨年", "작년", "지난해"]], "lv": 0}, {"c": "大", "h": "큰 대", "b": "大", "n": 3, "s": "두 팔을 벌리고 다리를 쩍 벌린 사람 → 큰!", "w": [["大學", "대학", "배움의 큰 집"], ["大門", "대문", "큰 문"]], "lv": 0}, {"c": "東", "h": "동녘 동", "b": "木", "n": 8, "s": "해(日)가 나무(木) 뒤로 떠오르는 쪽 → 동녘!", "w": [["東海", "동해", "우리나라 동쪽의 바다"], ["東門", "동문", "동쪽 문"]], "lv": 0}, {"c": "六", "h": "여섯 륙", "b": "八", "n": 4, "s": "지붕(亠) 아래로 여섯 갈래가 뻗은 모양 → 여섯!", "w": [["六月", "유월", "한 해의 여섯째 달"], ["六十", "육십", "예순"]], "lv": 0}, {"c": "萬", "h": "일만 만", "b": "艸", "n": 13, "s": "풀(艸)이 한 해에 만 번씩 자란다 해서 → 일만!", "w": [["萬一", "만일", "혹시 그럴 경우"], ["萬歲", "만세", "크게 외치는 환호"]], "lv": 0}, {"c": "母", "h": "어머니 모", "b": "毋", "n": 5, "s": "가슴에 점 두 개를 찍어 아기에게 젖을 먹이는 모습 → 어머니!", "w": [["母親", "모친", "어머니"], ["母校", "모교", "다닌 학교"]], "lv": 0}, {"c": "木", "h": "나무 목", "b": "木", "n": 4, "s": "뿌리·줄기·가지가 쫙 뻗은 나무 모양!", "w": [["樹木", "수목", "나무"], ["木工", "목공", "나무로 물건 만드는 일"]], "lv": 0}, {"c": "門", "h": "문 문", "b": "門", "n": 8, "s": "양쪽 문짝이 활짝 열린 모양 → 문!", "w": [["校門", "교문", "학교의 문"], ["正門", "정문", "바로 앞의 큰 문"]], "lv": 0}, {"c": "民", "h": "백성 민", "b": "氏", "n": 5, "s": "자손이 줄줄이 이어져 모인 사람들 → 백성!", "w": [["國民", "국민", "한 나라의 백성"], ["民主", "민주", "백성이 주인"]], "lv": 0}, {"c": "白", "h": "흰 백", "b": "白", "n": 5, "s": "해(日) 위에 빛을 살짝 얹은 눈부신 색 → 흰!", "w": [["白髮", "백발", "하얗게 센 머리카락"], ["白米", "백미", "흰 쌀"]], "lv": 0}, {"c": "父", "h": "아버지 부", "b": "父", "n": 4, "s": "손에 도끼를 들고 온 가족을 지키는 사람 → 아버지!", "w": [["父親", "부친", "아버지"], ["父母", "부모", "아버지와 어머니"]], "lv": 0}, {"c": "北", "h": "북녘 북", "b": "匕", "n": 5, "s": "두 사람이 등지고 서 있어요 → 등지다가 추운 북쪽!", "w": [["北門", "북문", "북쪽 문"], ["北極", "북극", "지구의 맨 북쪽"]], "lv": 0}, {"c": "四", "h": "넉 사", "b": "囗", "n": 5, "s": "담장(囗) 안에 네모나게 둘러놓은 모양 → 넉!", "w": [["四月", "사월", "한 해의 넷째 달"], ["四季", "사계", "봄·여름·가을·겨울"]], "lv": 0}, {"c": "山", "h": "메 산", "b": "山", "n": 3, "s": "뾰족한 봉우리 세 개가 우뚝 솟은 모양 → 메!", "w": [["登山", "등산", "산에 오름"], ["山脈", "산맥", "줄지어 이어진 산"]], "lv": 0}, {"c": "三", "h": "석 삼", "b": "一", "n": 3, "s": "가로줄 세 개를 나란히 쌓으면 → 셋!", "w": [["三月", "삼월", "한 해의 셋째 달"], ["三層", "삼층", "세 층"]], "lv": 0}, {"c": "生", "h": "날 생", "b": "生", "n": 5, "s": "흙(土) 위로 새싹이 쑥 올라오는 모습 → 날·태어날!", "w": [["生活", "생활", "살아가는 모습"], ["先生", "선생", "먼저 태어난 스승"]], "lv": 0}, {"c": "西", "h": "서녘 서", "b": "襾", "n": 6, "s": "새가 둥지에 앉아 해가 지는 쪽을 바라봐요 → 서녘!", "w": [["西門", "서문", "서쪽 문"], ["西洋", "서양", "서쪽 나라들"]], "lv": 0}, {"c": "先", "h": "먼저 선", "b": "儿", "n": 6, "s": "사람(儿)이 앞서 걸어가며 이끌어요 → 먼저!", "w": [["先生", "선생", "먼저 태어난 스승"], ["先頭", "선두", "맨 앞"]], "lv": 0}, {"c": "小", "h": "작을 소", "b": "小", "n": 3, "s": "가운데 점 양옆으로 작은 점 둘 → 작을!", "w": [["大小", "대소", "큰 것과 작은 것"], ["小型", "소형", "작은 크기"]], "lv": 0}, {"c": "水", "h": "물 수", "b": "水", "n": 4, "s": "가운데 시내와 양옆 물방울이 흐르는 모양 → 물!", "w": [["水道", "수도", "물이 흐르는 길"], ["水泳", "수영", "물에서 헤엄침"]], "lv": 0}, {"c": "室", "h": "집 실", "b": "宀", "n": 9, "s": "지붕(宀) 아래 사람(至)이 머무는 방 → 집!", "w": [["敎室", "교실", "수업하는 방"], ["居室", "거실", "집에서 함께 쓰는 방"]], "lv": 0}, {"c": "十", "h": "열 십", "b": "十", "n": 2, "s": "가로·세로가 완벽하게 교차 → 열에서 딱 맞는 십자!", "w": [["十月", "시월", "한 해의 열째 달"], ["十分", "십분", "아주 충분히"]], "lv": 0}, {"c": "五", "h": "다섯 오", "b": "二", "n": 4, "s": "위아래 두 줄(二) 사이에 X자를 그어 다섯 방향 → 다섯!", "w": [["五月", "오월", "한 해의 다섯째 달"], ["五色", "오색", "다섯 가지 빛깔"]], "lv": 0}, {"c": "王", "h": "임금 왕", "b": "玉", "n": 4, "s": "세 가로줄을 세로줄 하나로 꿰어 모든 땅을 이은 사람 → 임금!", "w": [["王子", "왕자", "임금의 아들"], ["王國", "왕국", "임금이 다스리는 나라"]], "lv": 0}, {"c": "外", "h": "바깥 외", "b": "夕", "n": 5, "s": "저녁(夕)에 점을 찍어 문 밖으로 나가요 → 바깥!", "w": [["外國", "외국", "다른 나라"], ["內外", "내외", "안과 밖"]], "lv": 0}, {"c": "月", "h": "달 월", "b": "月", "n": 4, "s": "초승달처럼 찌그러진 모양 → 달!", "w": [["月光", "월광", "달빛"], ["一月", "일월", "한 해의 첫째 달"]], "lv": 0}, {"c": "二", "h": "두 이", "b": "二", "n": 2, "s": "가로줄 두 개를 나란히 → 둘!", "w": [["二月", "이월", "한 해의 둘째 달"], ["二十", "이십", "스물"]], "lv": 0}, {"c": "人", "h": "사람 인", "b": "人", "n": 2, "s": "두 다리를 벌리고 서 있는 사람 옆모습 → 사람!", "w": [["軍人", "군인", "군대에 속한 사람"], ["人生", "인생", "사람이 살아가는 동안"]], "lv": 0}, {"c": "一", "h": "한 일", "b": "一", "n": 1, "s": "가로줄 하나 → 숫자 '하나'의 시작!", "w": [["一月", "일월", "한 해의 첫째 달"], ["一定", "일정", "정해진 것"]], "lv": 0}, {"c": "日", "h": "날 일", "b": "日", "n": 4, "s": "둥근 해 속에 점 하나 → 해·날!", "w": [["生日", "생일", "태어난 날"], ["今日", "금일", "오늘"]], "lv": 0}, {"c": "長", "h": "긴 장", "b": "長", "n": 8, "s": "머리카락을 길게 늘어뜨린 노인 → 길다!", "w": [["長點", "장점", "좋은 점"], ["校長", "교장", "학교의 우두머리"]], "lv": 0}, {"c": "弟", "h": "아우 제", "b": "弓", "n": 7, "s": "활(弓)에 감긴 줄처럼 차례로 이어지는 아우 → 아우!", "w": [["兄弟", "형제", "형과 아우"], ["弟子", "제자", "스승을 따르는 사람"]], "lv": 0}, {"c": "中", "h": "가운데 중", "b": "丨", "n": 4, "s": "과녁 한가운데를 세로로 꿰뚫은 모양 → 가운데!", "w": [["中央", "중앙", "가운데"], ["中間", "중간", "사이"]], "lv": 0}, {"c": "靑", "h": "푸를 청", "b": "靑", "n": 8, "s": "새싹이 파랗게 돋아난 흙 위의 모습 → 푸를!", "w": [["靑山", "청산", "푸른 산"], ["靑春", "청춘", "젊은 시절"]], "lv": 0}, {"c": "寸", "h": "마디 촌", "b": "寸", "n": 3, "s": "손목에서 한 마디 떨어진 곳에 점을 찍어 → 마디!", "w": [["三寸", "삼촌", "아버지의 형제"], ["一寸", "일촌", "한 마디·아주 가까운 사이"]], "lv": 0}, {"c": "七", "h": "일곱 칠", "b": "一", "n": 2, "s": "십자(十)를 그리다 한 획을 꺾어요 → 일곱!", "w": [["七月", "칠월", "한 해의 일곱째 달"], ["七夕", "칠석", "음력 7월 7일"]], "lv": 0}, {"c": "土", "h": "흙 토", "b": "土", "n": 3, "s": "흙더미 두 겹 위에 싹이 트는 모양 → 흙!", "w": [["土地", "토지", "땅"], ["國土", "국토", "나라의 땅"]], "lv": 0}, {"c": "八", "h": "여덟 팔", "b": "八", "n": 2, "s": "둘로 갈라지며 양쪽으로 벌어진 모양 → 여덟!", "w": [["八月", "팔월", "한 해의 여덟째 달"], ["八道", "팔도", "우리나라 여덟 도"]], "lv": 0}, {"c": "學", "h": "배울 학", "b": "子", "n": 16, "s": "지붕(宀) 아래 아이(子)가 두 손으로 글자를 배워요 → 배울!", "w": [["學校", "학교", "가르치고 배우는 곳"], ["學生", "학생", "배우는 사람"]], "lv": 0}, {"c": "韓", "h": "한국 한", "b": "韋", "n": 17, "s": "옛 나라 '한'의 이름 → 한국!", "w": [["韓國", "한국", "우리나라"], ["韓文", "한문", "한자로 쓴 글"]], "lv": 0}, {"c": "兄", "h": "형 형", "b": "儿", "n": 5, "s": "입(口)으로 말 잘하는 사람 아래 다리(儿) → 큰 형!", "w": [["兄弟", "형제", "형과 아우"], ["兄嫂", "형수", "형의 아내"]], "lv": 0}, {"c": "火", "h": "불 화", "b": "火", "n": 4, "s": "활활 타오르는 불꽃과 불똥 → 불!", "w": [["火曜日", "화요일", "한 주의 셋째 날"], ["火山", "화산", "불을 뿜는 산"]], "lv": 0}, {"c": "家", "h": "집 가", "b": "宀", "n": 10, "s": "지붕(宀) 아래 돼지(豕)를 기르며 사는 곳 → 집!", "w": [["家族", "가족", "한집안 사람들"], ["國家", "국가", "나라"]], "lv": 1}, {"c": "間", "h": "사이 간", "b": "門", "n": 12, "s": "문(門) 틈으로 해(日)가 비쳐 보여요 → 사이!", "w": [["時間", "시간", "흐르는 때"], ["人間", "인간", "사람"]], "lv": 1}, {"c": "江", "h": "강 강", "b": "水", "n": 6, "s": "물(氵)이 넓게 흐르는 긴 길 → 강!", "w": [["漢江", "한강", "서울을 가로지르는 강"], ["江南", "강남", "강의 남쪽"]], "lv": 1}, {"c": "空", "h": "빌 공", "b": "穴", "n": 8, "s": "구멍(穴)처럼 텅 비어 하늘까지 뻥 뚫린 → 빌!", "w": [["空氣", "공기", "우리를 둘러싼 기운"], ["空中", "공중", "하늘 위 공간"]], "lv": 1}, {"c": "氣", "h": "기운 기", "b": "气", "n": 10, "s": "밥(米)을 짓는 김이 모락모락 → 기운!", "w": [["空氣", "공기", "우리를 둘러싼 기운"], ["元氣", "원기", "싱싱한 기운"]], "lv": 1}, {"c": "記", "h": "기록할 기", "b": "言", "n": 10, "s": "말(言)로 이미(己) 해 둔 일을 적어요 → 기록할!", "w": [["日記", "일기", "날마다 쓰는 기록"], ["記號", "기호", "약속한 표시"]], "lv": 1}, {"c": "男", "h": "사내 남", "b": "田", "n": 7, "s": "밭(田)에서 힘(力)을 쓰는 사람 → 사내!", "w": [["男子", "남자", "남자인 사람"], ["男女", "남녀", "남자와 여자"]], "lv": 1}, {"c": "農", "h": "농사 농", "b": "辰", "n": 13, "s": "아침 별(辰)이 뜰 때부터 흙을 일구는 일 → 농사!", "w": [["農事", "농사", "곡식을 기르는 일"], ["農夫", "농부", "농사짓는 사람"]], "lv": 1}, {"c": "道", "h": "길 도", "b": "辵", "n": 13, "s": "머리(首)로 이끌며 걸어가는 길(辵) → 길!", "w": [["道路", "도로", "사람이 다니는 길"], ["道場", "도장", "글을 배우는 곳"]], "lv": 1}, {"c": "力", "h": "힘 력", "b": "力", "n": 2, "s": "팔에 힘을 불끈 주어 굽힌 모양 → 힘!", "w": [["實力", "실력", "실제로 지닌 힘"], ["能力", "능력", "할 수 있는 힘"]], "lv": 1}, {"c": "名", "h": "이름 명", "b": "口", "n": 6, "s": "저녁(夕) 어둠 속에서 이름을 부르면 입(口)이 대답해요 → 이름!", "w": [["姓名", "성명", "성과 이름"], ["名門", "명문", "이름난 집안"]], "lv": 1}, {"c": "物", "h": "물건 물", "b": "牛", "n": 8, "s": "소(牛) 같은 짐승도 모두 물건으로 셌어요 → 물건!", "w": [["動物", "동물", "움직이는 생물"], ["物件", "물건", "쓸 만한 물체"]], "lv": 1}, {"c": "時", "h": "때 시", "b": "日", "n": 10, "s": "해(日)가 절(寺)의 종을 울리는 순간 → 때!", "w": [["時間", "시간", "흐르는 때"], ["時計", "시계", "때를 재는 기계"]], "lv": 1}, {"c": "食", "h": "밥 식", "b": "食", "n": 9, "s": "김이 오르는 밥그릇 위에 뚜껑(亼) → 밥·먹을!", "w": [["食堂", "식당", "밥 먹는 집"], ["食事", "식사", "끼니로 먹는 일"]], "lv": 1}, {"c": "安", "h": "편안 안", "b": "宀", "n": 6, "s": "지붕(宀) 아래 여자(女)가 아기를 품으면 마음이 놓여요 → 편안!", "w": [["安全", "안전", "다치지 않고 편안"], ["安心", "안심", "마음을 놓음"]], "lv": 1}, {"c": "場", "h": "마당 장", "b": "土", "n": 12, "s": "흙(土)을 펴고 해(日) 아래에서 어울리는 넓은 곳 → 마당!", "w": [["廣場", "광장", "넓은 마당"], ["場所", "장소", "어떤 곳"]], "lv": 1}, {"c": "電", "h": "번개 전", "b": "雨", "n": 13, "s": "비구름(雨)에서 번쩍하고 번개가 내려쳐요 → 번개·전기!", "w": [["電話", "전화", "전기로 소리를 주고받음"], ["電力", "전력", "전기의 힘"]], "lv": 1}, {"c": "海", "h": "바다 해", "b": "水", "n": 10, "s": "물(氵)이 매(每) 순간 밀려오는 곳 → 바다!", "w": [["海水", "해수", "바닷물"], ["海岸", "해안", "바다 가장자리"]], "lv": 1}, {"c": "話", "h": "말씀 화", "b": "言", "n": 13, "s": "말(言)로 혀(舌)를 놀려 주고받아요 → 말씀!", "w": [["會話", "회화", "마주 앉아 말함"], ["電話", "전화", "전기로 소리를 주고받음"]], "lv": 1}, {"c": "孝", "h": "효도 효", "b": "子", "n": 7, "s": "늙은이(耂)를 아이(子)가 업고 모시는 모습 → 효도!", "w": [["孝道", "효도", "부모를 섬기는 도리"], ["孝子", "효자", "효도하는 아들"]], "lv": 1}, {"c": "口", "h": "입 구", "b": "口", "n": 3, "s": "벌린 입 모양 → 입!", "w": [["入口", "입구", "들어가는 곳"], ["出口", "출구", "나가는 곳"]], "lv": 2}, {"c": "冬", "h": "겨울 동", "b": "冫", "n": 5, "s": "얼음(冫) 위에 발을 모으고 꽁꽁 언 계절 → 겨울!", "w": [["冬至", "동지", "밤이 가장 긴 날"], ["冬眠", "동면", "겨울잠"]], "lv": 2}, {"c": "來", "h": "올 래", "b": "人", "n": 8, "s": "밀 이삭처럼 사람(人)이 두 팔 벌려 오는 모습 → 올!", "w": [["未來", "미래", "앞으로 올 때"], ["來日", "내일", "오는 날"]], "lv": 2}, {"c": "林", "h": "수풀 림", "b": "木", "n": 8, "s": "나무(木) 두 그루가 나란히 → 수풀!", "w": [["山林", "산림", "산속 수풀"], ["森林", "삼림", "나무가 우거진 숲"]], "lv": 2}, {"c": "面", "h": "낯 면", "b": "面", "n": 9, "s": "얼굴 전체를 감싼 테두리 속의 눈 → 낯!", "w": [["表面", "표면", "겉면"], ["面接", "면접", "마주 보고 하는 시험"]], "lv": 2}, {"c": "文", "h": "글월 문", "b": "文", "n": 4, "s": "사람 가슴에 새긴 무늬 → 글월!", "w": [["文章", "문장", "글의 마디"], ["文化", "문화", "글로 이룬 생활"]], "lv": 2}, {"c": "問", "h": "물을 문", "b": "口", "n": 11, "s": "문(門)을 열고 입(口)으로 물어봐요 → 물을!", "w": [["質問", "질문", "묻는 말"], ["問題", "문제", "풀어야 할 일"]], "lv": 2}, {"c": "百", "h": "일백 백", "b": "白", "n": 6, "s": "흰(白) 자리에 가로줄 하나를 얹어 → 일백!", "w": [["百姓", "백성", "나라의 사람들"], ["百年", "백년", "백 해"]], "lv": 2}, {"c": "算", "h": "셈 산", "b": "竹", "n": 14, "s": "대나무(竹)로 만든 셈판 위에서 눈(目)으로 셈해요 → 셈!", "w": [["計算", "계산", "수를 셈"], ["算數", "산수", "셈하는 학문"]], "lv": 2}, {"c": "色", "h": "빛 색", "b": "色", "n": 6, "s": "사람이 빛을 받아 나타나는 빛깔 → 빛!", "w": [["色彩", "색채", "여러 빛깔"], ["特色", "특색", "특별한 빛깔"]], "lv": 2}, {"c": "夕", "h": "저녁 석", "b": "夕", "n": 3, "s": "반쯤 남은 달 조각 → 저녁!", "w": [["朝夕", "조석", "아침과 저녁"], ["夕陽", "석양", "저녁 해"]], "lv": 2}, {"c": "心", "h": "마음 심", "b": "心", "n": 4, "s": "심장 모양 위에 점 세 개 → 마음!", "w": [["安心", "안심", "마음을 놓음"], ["中心", "중심", "한가운데"]], "lv": 2}, {"c": "語", "h": "말씀 어", "b": "言", "n": 14, "s": "말(言)과 말(言)이 함께, 내(吾)가 하는 말 → 말씀!", "w": [["國語", "국어", "나라의 말"], ["英語", "영어", "영국의 말"]], "lv": 2}, {"c": "字", "h": "글자 자", "b": "子", "n": 6, "s": "지붕(宀) 아래 아이(子)가 글자를 써요 → 글자!", "w": [["數字", "숫자", "수를 나타내는 글자"], ["文字", "문자", "글자"]], "lv": 2}, {"c": "重", "h": "무거울 중", "b": "里", "n": 9, "s": "사람이 짐을 묶어 무겁게 지고 가요 → 무거울!", "w": [["重要", "중요", "꼭 필요하고 무거움"], ["重量", "중량", "무거운 정도"]], "lv": 2}, {"c": "天", "h": "하늘 천", "b": "大", "n": 4, "s": "큰(大) 사람 위에 한 줄(一)을 그으면 → 하늘!", "w": [["天下", "천하", "하늘 아래 온 땅"], ["天國", "천국", "하늘나라"]], "lv": 2}, {"c": "川", "h": "내 천", "b": "巛", "n": 3, "s": "물이 세 갈래로 흐르는 모양 → 내!", "w": [["山川", "산천", "산과 내"], ["河川", "하천", "큰 물줄기"]], "lv": 2}, {"c": "春", "h": "봄 춘", "b": "日", "n": 9, "s": "해(日) 아래 싹이 돋고 풀이 올라와요 → 봄!", "w": [["立春", "입춘", "봄이 시작되는 날"], ["春雨", "춘우", "봄비"]], "lv": 2}, {"c": "花", "h": "꽃 화", "b": "艸", "n": 8, "s": "풀(艸) 위에 변(化)하는 빛깔 → 꽃!", "w": [["花壇", "화단", "꽃을 심은 밭"], ["無窮花", "무궁화", "한국의 나라꽃"]], "lv": 2}, {"c": "休", "h": "쉴 휴", "b": "人", "n": 6, "s": "사람(亻)이 나무(木)에 기대어 쉬는 모습!", "w": [["休息", "휴식", "쉬는 일"], ["休日", "휴일", "쉬는 날"]], "lv": 2}, {"c": "各", "h": "각각 각", "b": "口", "n": 6, "s": "발(夂)이 각기 다른 입(口)으로 들어가요 → 각각!", "w": [["各自", "각자", "저마다"], ["各國", "각국", "각 나라"]], "lv": 3}, {"c": "界", "h": "지경 계", "b": "田", "n": 9, "s": "밭(田)을 갈라놓는 경계(介) → 지경!", "w": [["世界", "세계", "온 나라"], ["境界", "경계", "가르는 선"]], "lv": 3}, {"c": "計", "h": "셀 계", "b": "言", "n": 9, "s": "말(言)로 열(十)을 세며 헤아려요 → 셀!", "w": [["計算", "계산", "수를 셈"], ["時計", "시계", "때를 재는 기계"]], "lv": 3}, {"c": "高", "h": "높을 고", "b": "高", "n": 10, "s": "높이 솟은 누각과 탑돌이 → 높을!", "w": [["最高", "최고", "가장 높음"], ["高等", "고등", "높은 등급"]], "lv": 3}, {"c": "果", "h": "실과 과", "b": "木", "n": 8, "s": "나무(木) 위에 열린 동그란 열매(田) → 실과!", "w": [["結果", "결과", "맺음"], ["果實", "과실", "열매"]], "lv": 3}, {"c": "光", "h": "빛 광", "b": "儿", "n": 6, "s": "머리 위 불꽃(火) 같은 빛이 뻗어 나와요 → 빛!", "w": [["光線", "광선", "빛줄기"], ["觀光", "관광", "빛을 보러 다님"]], "lv": 3}, {"c": "球", "h": "공 구", "b": "玉", "n": 11, "s": "둥글게 다듬은 옥돌(玉) → 공!", "w": [["野球", "야구", "들판에서 하는 공놀이"], ["地球", "지구", "우리가 사는 공"]], "lv": 3}, {"c": "對", "h": "대할 대", "b": "寸", "n": 14, "s": "손(寸)으로 마주 대한 상대 → 대할!", "w": [["對答", "대답", "마주 대하여 답함"], ["反對", "반대", "맞서는 것"]], "lv": 3}, {"c": "圖", "h": "그림 도", "b": "囗", "n": 14, "s": "울타리(囗) 안에 그려 놓은 그림 → 그림!", "w": [["地圖", "지도", "땅의 그림"], ["圖書館", "도서관", "책을 모아 둔 곳"]], "lv": 3}, {"c": "童", "h": "아이 동", "b": "立", "n": 12, "s": "대(立) 위에 선 아이 → 아이!", "w": [["兒童", "아동", "어린이"], ["童話", "동화", "아이를 위한 이야기"]], "lv": 3}, {"c": "樂", "h": "즐길 락", "b": "木", "n": 15, "s": "나무(木) 위에 북과 실이 어우러져 즐거워요 → 즐길 락·노래 악!", "w": [["音樂", "음악", "소리를 다스린 예술"], ["快樂", "쾌락", "즐거움"]], "lv": 3}, {"c": "明", "h": "밝을 명", "b": "日", "n": 8, "s": "해(日)와 달(月)이 같이 떠서 환해요 → 밝을!", "w": [["明日", "명일", "내일"], ["說明", "설명", "밝게 풀어 말함"]], "lv": 3}, {"c": "聞", "h": "들을 문", "b": "耳", "n": 14, "s": "귀(耳)를 문(門) 쪽으로 기울여 들어요 → 들을!", "w": [["新聞", "신문", "새 소식"], ["見聞", "견문", "보고 들은 것"]], "lv": 3}, {"c": "雪", "h": "눈 설", "b": "雨", "n": 11, "s": "비(雨)가 얼어 하얗게 내려요 → 눈!", "w": [["白雪", "백설", "흰 눈"], ["雪景", "설경", "눈 내린 경치"]], "lv": 3}, {"c": "新", "h": "새 신", "b": "斤", "n": 13, "s": "도끼(斤)로 나무를 베어 새로 지어요 → 새!", "w": [["新聞", "신문", "새 소식"], ["最新", "최신", "가장 새로움"]], "lv": 3}, {"c": "藥", "h": "약 약", "b": "艸", "n": 19, "s": "풀(艸)과 나무로 만든 약, 즐거워 낫게 해요 → 약!", "w": [["藥局", "약국", "약을 파는 곳"], ["藥草", "약초", "약이 되는 풀"]], "lv": 3}, {"c": "戰", "h": "싸움 전", "b": "戈", "n": 16, "s": "창(戈)을 들고 맞서 싸워요 → 싸움!", "w": [["戰爭", "전쟁", "나라끼리 싸움"], ["戰士", "전사", "싸우는 병사"]], "lv": 3}, {"c": "集", "h": "모을 집", "b": "隹", "n": 12, "s": "새(隹)들이 나무(木) 위에 모여 앉아요 → 모을!", "w": [["集合", "집합", "모임"], ["編集", "편집", "고쳐 모음"]], "lv": 3}, {"c": "風", "h": "바람 풍", "b": "風", "n": 9, "s": "벌레(虫)가 바람을 타고 날아요 → 바람!", "w": [["風景", "풍경", "바람과 경치"], ["風向", "풍향", "바람 부는 방향"]], "lv": 3}, {"c": "會", "h": "모일 회", "b": "曰", "n": 13, "s": "지붕 아래 사람들이 모여 말(曰)해요 → 모일!", "w": [["會話", "회화", "마주 모여 말함"], ["學生會", "학생회", "학생들의 모임"]], "lv": 3}, {"c": "感", "h": "느낄 감", "b": "心", "n": 13, "s": "모두(咸) 마음(心)에 느껴요 → 느낄!", "w": [["感謝", "감사", "고마워함"], ["感情", "감정", "느낌"]], "lv": 4}, {"c": "強", "h": "강할 강", "b": "弓", "n": 11, "s": "활(弓)을 힘껏 당겨 굳세요 → 강할!", "w": [["強力", "강력", "힘셈"], ["最強", "최강", "가장 셈"]], "lv": 4}, {"c": "開", "h": "열 개", "b": "門", "n": 12, "s": "문(門)의 빗장을 두 손으로 열어요 → 열!", "w": [["開校", "개교", "학교 문을 엶"], ["開花", "개화", "꽃이 핌"]], "lv": 4}, {"c": "近", "h": "가까울 근", "b": "辵", "n": 8, "s": "길(辵) 위에서 도끼(斤) 자리까지 가까워요 → 가까울!", "w": [["最近", "최근", "가장 가까운 때"], ["近處", "근처", "가까운 곳"]], "lv": 4}, {"c": "級", "h": "등급 급", "b": "糸", "n": 10, "s": "실(糸)로 매긴 등급의 차례 → 등급!", "w": [["等級", "등급", "높낮이 차례"], ["下級", "하급", "아래 등급"]], "lv": 4}, {"c": "多", "h": "많을 다", "b": "夕", "n": 6, "s": "저녁(夕)마다 둘이 겹쳐 많아요 → 많을!", "w": [["多數", "다수", "많은 수"], ["多樣", "다양", "여러 모양으로 다름"]], "lv": 4}, {"c": "頭", "h": "머리 두", "b": "頁", "n": 16, "s": "머리(頁)를 크게 그린 머리 → 머리!", "w": [["頭痛", "두통", "머리 아픔"], ["頭腦", "두뇌", "머리와 골"]], "lv": 4}, {"c": "禮", "h": "예도 례", "b": "示", "n": 18, "s": "제사(示) 지내며 예를 갖춰 굽혀 절해요 → 예도!", "w": [["禮節", "예절", "바른 예"], ["禮物", "예물", "예로 주는 물건"]], "lv": 4}, {"c": "路", "h": "길 로", "b": "足", "n": 13, "s": "발(足)과 발(各)이 지나는 길 → 길!", "w": [["道路", "도로", "사람이 다니는 길"], ["通路", "통로", "다니는 길"]], "lv": 4}, {"c": "美", "h": "아름다울 미", "b": "羊", "n": 9, "s": "큰 양(羊)이 아름다워요 → 아름다울!", "w": [["美容", "미용", "아름답게 꾸밈"], ["美術", "미술", "아름다움을 그리는 기술"]], "lv": 4}, {"c": "病", "h": "병 병", "b": "疒", "n": 10, "s": "병(丙)에 눕게 되는 탓 → 병!", "w": [["病院", "병원", "병을 고치는 곳"], ["疾病", "질병", "앓는 병"]], "lv": 4}, {"c": "本", "h": "근본 본", "b": "木", "n": 5, "s": "나무(木) 밑동에 한 줄을 그어 뿌리 → 근본!", "w": [["根本", "근본", "뿌리"], ["日本", "일본", "해 뜨는 근본 쪽 나라"]], "lv": 4}, {"c": "愛", "h": "사랑 애", "b": "心", "n": 13, "s": "마음(心)으로 받아 품는 사랑 → 사랑!", "w": [["愛國", "애국", "나라를 사랑함"], ["愛好", "애호", "사랑하고 좋아함"]], "lv": 4}, {"c": "溫", "h": "따뜻할 온", "b": "水", "n": 13, "s": "그릇(皿)에 담긴 물(氵)이 따뜻해요 → 따뜻할!", "w": [["溫暖", "온난", "따뜻함"], ["氣溫", "기온", "공기의 온도"]], "lv": 4}, {"c": "遠", "h": "멀 원", "b": "辵", "n": 14, "s": "길(辵)과 옷을 챙겨 멀리 떠나요 → 멀!", "w": [["遠近", "원근", "멀고 가까움"], ["永遠", "영원", "끝없이 멂"]], "lv": 4}, {"c": "醫", "h": "의원 의", "b": "酉", "n": 18, "s": "술(酉)과 화살(矢)로 병을 고쳐요 → 의원!", "w": [["醫院", "의원", "병을 고치는 집"], ["醫師", "의사", "병을 고치는 스승"]], "lv": 4}, {"c": "朝", "h": "아침 조", "b": "月", "n": 12, "s": "해(日)가 뜨고 달(月)이 남은 때 → 아침!", "w": [["朝夕", "조석", "아침저녁"], ["朝鮮", "조선", "우리 옛 나라 이름"]], "lv": 4}, {"c": "特", "h": "특별할 특", "b": "牛", "n": 10, "s": "소(牛) 가운데 유난히 다른 것 → 특별할!", "w": [["特色", "특색", "특별한 빛깔"], ["特別", "특별", "유난히 다름"]], "lv": 4}, {"c": "行", "h": "다닐 행", "b": "行", "n": 6, "s": "왼발·오른발(彳)이 번갈아 걷는 모양 → 다닐!", "w": [["行動", "행동", "몸을 움직임"], ["銀行", "은행", "돈을 맡는 곳"]], "lv": 4}, {"c": "訓", "h": "가르칠 훈", "b": "言", "n": 10, "s": "말(言)로 내(川) 뜻을 가르쳐요 → 가르칠!", "w": [["訓練", "훈련", "가르쳐 익힘"], ["敎訓", "교훈", "가르치는 말"]], "lv": 4}, {"c": "價", "h": "값 가", "b": "人", "n": 15, "s": "사람(亻)이 물건의 값을 매겨요 → 값!", "w": [["價格", "가격", "물건의 값"], ["評價", "평가", "값을 매김"]], "lv": 5}, {"c": "見", "h": "볼 견", "b": "見", "n": 7, "s": "눈(目)을 크게 뜨고 다리(儿)로 서서 봐요 → 볼!", "w": [["意見", "의견", "마음에 든 생각"], ["所見", "소견", "보고 느낀 생각"]], "lv": 5}, {"c": "結", "h": "맺을 결", "b": "糸", "n": 12, "s": "실(糸)을 길(吉)하게 매어요 → 맺을!", "w": [["結果", "결과", "맺음"], ["結婚", "결혼", "인연을 맺음"]], "lv": 5}, {"c": "決", "h": "결단할 결", "b": "水", "n": 7, "s": "물(氵)이 터져 나가듯 결단해요 → 결단할!", "w": [["決定", "결정", "정함"], ["解決", "해결", "풀어냄"]], "lv": 5}, {"c": "敬", "h": "공경 경", "b": "攴", "n": 13, "s": "풀처럼 공손히 꿇어 앉아 절해요 → 공경!", "w": [["尊敬", "존경", "높여 공경"], ["敬語", "경어", "높이는 말"]], "lv": 5}, {"c": "觀", "h": "볼 관", "b": "見", "n": 25, "s": "황새처럼 눈(見)으로 멀리 봐요 → 볼!", "w": [["觀察", "관찰", "자세히 봄"], ["觀光", "관광", "빛을 보러 다님"]], "lv": 5}, {"c": "關", "h": "관계할 관", "b": "門", "n": 19, "s": "문(門)에 빗장을 걸어 닫아요 → 관계할!", "w": [["關係", "관계", "이어진 사이"], ["關心", "관심", "마음을 씀"]], "lv": 5}, {"c": "廣", "h": "넓을 광", "b": "广", "n": 15, "s": "집(广)을 넓게 펴고 누런 흙까지 → 넓을!", "w": [["廣場", "광장", "넓은 마당"], ["廣告", "광고", "널리 알림"]], "lv": 5}, {"c": "基", "h": "터 기", "b": "土", "n": 11, "s": "흙(土)을 튼튼히 쌓은 터 → 터!", "w": [["基本", "기본", "바탕"], ["基礎", "기초", "바탕이 되는 터"]], "lv": 5}, {"c": "能", "h": "능할 능", "b": "肉", "n": 10, "s": "곰처럼 힘과 재주가 있어요 → 능할!", "w": [["能力", "능력", "할 수 있는 힘"], ["可能", "가능", "할 수 있음"]], "lv": 5}, {"c": "當", "h": "마땅 당", "b": "田", "n": 13, "s": "마땅한 밭(田)을 골라 세워요 → 마땅!", "w": [["當然", "당연", "마땅히 그러함"], ["當場", "당장", "바로 그 자리"]], "lv": 5}, {"c": "德", "h": "큰 덕", "b": "彳", "n": 15, "s": "곧은 눈(目)과 마음(心)으로 쌓은 덕 → 큰 덕!", "w": [["道德", "도덕", "사람이 지킬 바른 길"], ["美德", "미덕", "아름다운 덕"]], "lv": 5}, {"c": "獨", "h": "홀로 독", "b": "犬", "n": 16, "s": "개(犬) 한 마리가 홀로 서 있어요 → 홀로!", "w": [["獨立", "독립", "혼자 섬"], ["獨特", "독특", "홀로 다름"]], "lv": 5}, {"c": "旅", "h": "나그네 려", "b": "方", "n": 10, "s": "사람들이 깃발(方) 아래 모여 떠나요 → 나그네!", "w": [["旅行", "여행", "떠돌아다님"], ["旅館", "여관", "나그네가 묵는 집"]], "lv": 5}, {"c": "變", "h": "변할 변", "b": "言", "n": 23, "s": "말(言)과 실(糸)이 뒤엉켜 바뀌어요 → 변할!", "w": [["變化", "변화", "바뀜"], ["急變", "급변", "빨리 바뀜"]], "lv": 5}, {"c": "福", "h": "복 복", "b": "示", "n": 14, "s": "제단(示)에 술병을 올려 복을 빌어요 → 복!", "w": [["幸福", "행복", "복된 삶"], ["祝福", "축복", "복을 빎"]], "lv": 5}, {"c": "約", "h": "맺을 약", "b": "糸", "n": 9, "s": "실(糸)로 맺은 약속 → 맺을!", "w": [["約束", "약속", "맺은 말"], ["節約", "절약", "아껴 씀"]], "lv": 5}, {"c": "雨", "h": "비 우", "b": "雨", "n": 8, "s": "하늘에서 빗방울이 콩콩 내려요 → 비!", "w": [["雨傘", "우산", "비를 막는 물건"], ["雨水", "우수", "빗물"]], "lv": 5}, {"c": "加", "h": "더할 가", "b": "力", "n": 5, "s": "힘(力)과 입(口)이 더해져요 → 더할!", "w": [["增加", "증가", "늘어남"], ["加入", "가입", "더 들어감"]], "lv": 6}, {"c": "可", "h": "옳을 가", "b": "口", "n": 5, "s": "입(口)으로 옳다고 말해요 → 옳을!", "w": [["可能", "가능", "할 수 있음"], ["許可", "허가", "해도 좋다 함"]], "lv": 6}, {"c": "改", "h": "고칠 개", "b": "攴", "n": 7, "s": "자기(己)를 채찍질(攴)해 고쳐요 → 고칠!", "w": [["改善", "개선", "고쳐 나아짐"], ["改正", "개정", "고쳐 바름"]], "lv": 6}, {"c": "建", "h": "세울 건", "b": "廴", "n": 9, "s": "붓(聿)으로 세울(廴) 계획을 그어요 → 세울!", "w": [["建設", "건설", "지어 세움"], ["建築", "건축", "집을 지어 올림"]], "lv": 6}, {"c": "輕", "h": "가벼울 경", "b": "車", "n": 14, "s": "수레(車)가 가볍게 달려요 → 가벼울!", "w": [["輕微", "경미", "가벼움"], ["輕視", "경시", "가볍게 봄"]], "lv": 6}, {"c": "景", "h": "볕 경", "b": "日", "n": 12, "s": "해(日)가 서울(京) 위에 비치는 볼거리 → 볕·경치!", "w": [["風景", "풍경", "바람과 경치"], ["背景", "배경", "뒤의 경치"]], "lv": 6}, {"c": "橋", "h": "다리 교", "b": "木", "n": 16, "s": "나무(木)를 높이(喬) 걸어 놓은 다리 → 다리!", "w": [["大橋", "대교", "큰 다리"], ["石橋", "석교", "돌다리"]], "lv": 6}, {"c": "貴", "h": "귀할 귀", "b": "貝", "n": 12, "s": "돈(貝)이 겹쳐 귀해요 → 귀할!", "w": [["貴重", "귀중", "귀하고 소중함"], ["貴族", "귀족", "귀한 집안"]], "lv": 6}, {"c": "規", "h": "법 규", "b": "見", "n": 11, "s": "어른(夫)이 본보기(見)를 정해요 → 법!", "w": [["規則", "규칙", "정한 법"], ["規模", "규모", "크고 작은 틀"]], "lv": 6}, {"c": "給", "h": "줄 급", "b": "糸", "n": 12, "s": "실(糸)을 합(合)쳐 고르게 나눠 줘요 → 줄!", "w": [["供給", "공급", "대어 줌"], ["給食", "급식", "밥을 줌"]], "lv": 6}, {"c": "期", "h": "기약할 기", "b": "月", "n": 12, "s": "달(月)로 정한 기한(其) → 기약!", "w": [["時期", "시기", "때"], ["期間", "기간", "사이의 때"]], "lv": 6}, {"c": "談", "h": "말씀 담", "b": "言", "n": 15, "s": "불(炎)처럼 뜨겁게 말(言)을 주고받아요 → 말씀!", "w": [["會談", "회담", "마주 앉아 말함"], ["相談", "상담", "서로 물어 도움"]], "lv": 6}, {"c": "島", "h": "섬 도", "b": "山", "n": 10, "s": "새(鳥)가 앉을 수 없을 만큼 바다에 홀로 솟은 산(山) → 섬!", "w": [["半島", "반도", "반쯤 섬"], ["孤島", "고도", "외딴 섬"]], "lv": 6}, {"c": "買", "h": "살 매", "b": "貝", "n": 12, "s": "그물(网)로 돈(貝)을 벌어 물건을 사요 → 살!", "w": [["買入", "매입", "사들임"], ["購買", "구매", "사들임"]], "lv": 6}, {"c": "賣", "h": "팔 매", "b": "貝", "n": 15, "s": "더 많이 팔아요 → 팔!", "w": [["賣出", "매출", "팔아 냄"], ["販賣", "판매", "팔아 넘김"]], "lv": 6}, {"c": "無", "h": "없을 무", "b": "火", "n": 12, "s": "불(火)과 나무가 다 타 없어져요 → 없을!", "w": [["無心", "무심", "마음 없음"], ["無限", "무한", "끝이 없음"]], "lv": 6}, {"c": "思", "h": "생각 사", "b": "心", "n": 9, "s": "밭(田)처럼 넓은 마음(心)으로 생각해요 → 생각!", "w": [["思考", "사고", "생각하고 헤아림"], ["思想", "사상", "생각의 흐름"]], "lv": 6}, {"c": "善", "h": "착할 선", "b": "口", "n": 12, "s": "양(羊)처럼 착하고 말(口)도 곱게 → 착할!", "w": [["善良", "선량", "착함"], ["改善", "개선", "고쳐 나아짐"]], "lv": 6}, {"c": "假", "h": "거짓 가", "b": "人", "n": 11, "s": "사람(亻)이 빌린(叚) 잠깐의 시간 → 거짓!", "w": [["假定", "가정", "임시로 정함"], ["休假", "휴가", "쉬는 날"]], "lv": 7}, {"c": "街", "h": "거리 가", "b": "行", "n": 12, "s": "길(行) 위로 흙(圭)을 깐 번화가 → 거리!", "w": [["街路", "가로", "거리"], ["街頭", "가두", "거리 어귀"]], "lv": 7}, {"c": "康", "h": "편안 강", "b": "广", "n": 11, "s": "집(广) 아래 곡식이 넉넉해 편안해요 → 편안!", "w": [["健康", "건강", "몸과 마음이 튼튼함"], ["小康", "소강", "조금 편안함"]], "lv": 7}, {"c": "檢", "h": "검사할 검", "b": "木", "n": 17, "s": "나무(木)로 만든 패에 모두(僉) 확인해요 → 검사할!", "w": [["檢査", "검사", "확인해 봄"], ["點檢", "점검", "하나씩 확인"]], "lv": 7}, {"c": "境", "h": "지경 경", "b": "土", "n": 14, "s": "흙(土)으로 나눈 끝(竟) 지경 → 지경!", "w": [["環境", "환경", "둘러싼 곳"], ["境界", "경계", "가르는 선"]], "lv": 7}, {"c": "經", "h": "지날 경", "b": "糸", "n": 13, "s": "실(糸)이 처음부터 건너(巠) 이어 지나요 → 지날·글!", "w": [["經驗", "경험", "겪어 봄"], ["經濟", "경제", "살림살이"]], "lv": 7}, {"c": "權", "h": "권세 권", "b": "木", "n": 22, "s": "나무(木)로 만든 저울처럼 권세를 달아요 → 권세!", "w": [["權利", "권리", "마땅히 누리는 것"], ["權力", "권력", "남을 누르는 힘"]], "lv": 7}, {"c": "極", "h": "다할 극", "b": "木", "n": 13, "s": "나무(木) 기둥이 끝에 닿아요 → 다할·극진할!", "w": [["極限", "극한", "끝"], ["北極", "북극", "맨 북쪽"]], "lv": 7}, {"c": "器", "h": "그릇 기", "b": "口", "n": 16, "s": "입 네 개(口)로 담긴 그릇, 개(犬)가 지켜요 → 그릇!", "w": [["器具", "기구", "쓰는 도구"], ["機器", "기기", "기계 도구"]], "lv": 7}, {"c": "難", "h": "어려울 난", "b": "隹", "n": 19, "s": "어려워서 우는 새(隹)가 있어요 → 어려울!", "w": [["困難", "곤란", "어려움"], ["災難", "재난", "어려운 재앙"]], "lv": 7}, {"c": "達", "h": "통달할 달", "b": "辵", "n": 13, "s": "길(辵)을 거침없이 뻗어 양(羊)처럼 나아가요 → 통달할!", "w": [["發達", "발달", "자라 나아짐"], ["速達", "속달", "빨리 닿음"]], "lv": 7}, {"c": "導", "h": "인도할 도", "b": "寸", "n": 16, "s": "손(寸)으로 길(道)을 이끌어요 → 인도할!", "w": [["指導", "지도", "가리켜 이끎"], ["引導", "인도", "이끎"]], "lv": 7}, {"c": "律", "h": "법칙 률", "b": "彳", "n": 9, "s": "길(彳)을 따라 붓(聿)으로 새긴 법 → 법칙!", "w": [["法律", "법률", "나라의 법"], ["音律", "음률", "소리의 법칙"]], "lv": 7}, {"c": "博", "h": "넓을 박", "b": "十", "n": 12, "s": "열(十) 가지를 넓게 펴 안아요 → 넓을!", "w": [["博士", "박사", "가장 높은 학위"], ["博物館", "박물관", "물건을 모아 둔 곳"]], "lv": 7}, {"c": "覺", "h": "깨달을 각", "b": "見", "n": 20, "s": "배울(學) 때 눈(見)이 활짝 열려 깨달아요 → 깨달을!", "w": [["感覺", "감각", "느낌"], ["自覺", "자각", "스스로 깨달음"]], "lv": 8}, {"c": "簡", "h": "대쪽 간", "b": "竹", "n": 18, "s": "대쪽(竹)에 사이(間)를 띄워 간단히 적어요 → 대쪽·간략할!", "w": [["簡單", "간단", "간략함"], ["竹簡", "죽간", "대쪽에 쓴 글"]], "lv": 8}, {"c": "甘", "h": "달 감", "b": "甘", "n": 5, "s": "입(口)에 단맛을 머금어요 → 달!", "w": [["甘味", "감미", "단맛"], ["甘酒", "감주", "단 술"]], "lv": 8}, {"c": "甲", "h": "갑옷 갑", "b": "田", "n": 5, "s": "단단한 껍질을 얹은 갑옷 → 갑옷!", "w": [["甲冑", "갑주", "갑옷과 투구"], ["甲板", "갑판", "배의 마룻바닥"]], "lv": 8}, {"c": "居", "h": "살 거", "b": "尸", "n": 8, "s": "몸(尸)을 집(古)에 두고 살아요 → 살!", "w": [["居住", "거주", "살아 머묾"], ["居室", "거실", "함께 사는 방"]], "lv": 8}, {"c": "巨", "h": "클 거", "b": "工", "n": 5, "s": "사람이 자를 크게 벌리고 서 있어요 → 클!", "w": [["巨大", "거대", "아주 큼"], ["巨人", "거인", "큰 사람"]], "lv": 8}, {"c": "擊", "h": "칠 격", "b": "手", "n": 17, "s": "손(手)으로 수레(車)와 도끼(殳)를 쳐요 → 칠!", "w": [["攻擊", "공격", "쳐 들어감"], ["衝擊", "충격", "세게 부딪힘"]], "lv": 8}, {"c": "犬", "h": "개 견", "b": "犬", "n": 4, "s": "개가 다리를 뻗고 앉아 있어요 → 개!", "w": [["愛犬", "애견", "사랑하는 개"], ["犬齒", "견치", "송곳니"]], "lv": 8}, {"c": "鏡", "h": "거울 경", "b": "金", "n": 19, "s": "쇠(金)로 닦은 거울(竟) → 거울!", "w": [["眼鏡", "안경", "눈에 쓰는 거울"], ["望遠鏡", "망원경", "멀리 보는 거울"]], "lv": 8}, {"c": "鷄", "h": "닭 계", "b": "鳥", "n": 21, "s": "발톱(又)과 새(鳥)로 된 닭 → 닭!", "w": [["鷄卵", "계란", "닭알"], ["養鷄", "양계", "닭을 기름"]], "lv": 8}, {"c": "骨", "h": "뼈 골", "b": "骨", "n": 10, "s": "머리(冖) 아래 뼈마디가 줄줄이 → 뼈!", "w": [["骨格", "골격", "뼈대"], ["筋骨", "근골", "힘줄과 뼈"]], "lv": 8}, {"c": "群", "h": "무리 군", "b": "羊", "n": 13, "s": "양(羊) 무리가 모여 군(君)처럼 있어요 → 무리!", "w": [["群集", "군집", "무리 지어 모임"], ["大群", "대군", "큰 무리"]], "lv": 8}, {"c": "機", "h": "틀 기", "b": "木", "n": 16, "s": "나무(木)로 만든 베틀과 몇(幾) 갈래 실 → 틀·기계!", "w": [["機械", "기계", "돌아가는 틀"], ["機會", "기회", "만날 때"]], "lv": 8}, {"c": "龍", "h": "용 룡", "b": "龍", "n": 16, "s": "뿔과 긴 몸을 가진 용이 구름을 타요 → 용!", "w": [["龍宮", "용궁", "용왕의 궁"], ["恐龍", "공룡", "무서운 용"]], "lv": 8}, {"c": "佳", "h": "아름다울 가", "b": "人", "n": 8, "s": "사람(亻)이 흙(圭) 위에 바르게 서서 아름다워요 → 아름다울!", "w": [["佳人", "가인", "아름다운 사람"], ["佳作", "가작", "뛰어난 작품"]], "lv": 9}, {"c": "架", "h": "시렁 가", "b": "木", "n": 9, "s": "나무(木)로 시렁을 얹고 더해(加)요 → 시렁!", "w": [["書架", "서가", "책시렁"], ["十字架", "십자가", "십자 모양 틀"]], "lv": 9}, {"c": "閣", "h": "집 각", "b": "門", "n": 14, "s": "문(門) 안에 각(各) 마루를 둔 높은 집 → 집!", "w": [["閣下", "각하", "높은 어른"], ["內閣", "내각", "나라의 중심 회의"]], "lv": 9}, {"c": "肝", "h": "간 간", "b": "肉", "n": 7, "s": "몸(肉) 속에 마른(干) 간 → 간!", "w": [["肝臟", "간장", "간"], ["肝膽", "간담", "간과 쓸개"]], "lv": 9}, {"c": "鑑", "h": "거울 감", "b": "金", "n": 22, "s": "쇠(金)로 만든 거울에 비춰 봐요 → 거울!", "w": [["鑑定", "감정", "값을 매김"], ["圖鑑", "도감", "그림으로 엮은 책"]], "lv": 9}, {"c": "鋼", "h": "강철 강", "b": "金", "n": 16, "s": "쇠(金)를 굳게(岡) 만든 강철 → 강철!", "w": [["鋼鐵", "강철", "무쇠"], ["製鋼", "제강", "강철을 만듦"]], "lv": 9}, {"c": "劍", "h": "칼 검", "b": "刀", "n": 15, "s": "칼(刀)과 함께(僉) 쥐는 무기 → 칼!", "w": [["劍道", "검도", "칼 쓰는 길"], ["寶劍", "보검", "보배로운 칼"]], "lv": 9}, {"c": "謙", "h": "겸손할 겸", "b": "言", "n": 17, "s": "말(言)을 겸손(兼)하게 해요 → 겸손할!", "w": [["謙遜", "겸손", "자기를 낮춤"], ["謙讓", "겸양", "양보함"]], "lv": 9}, {"c": "耕", "h": "밭갈 경", "b": "耒", "n": 10, "s": "쟁기(耒)로 밭(井)을 갈아요 → 밭갈!", "w": [["耕作", "경작", "밭을 갊"], ["農耕", "농경", "농사로 밭을 갊"]], "lv": 9}, {"c": "鼓", "h": "북 고", "b": "鼓", "n": 13, "s": "북(鼓)을 손으로 두드려 소리 내요 → 북!", "w": [["鼓動", "고동", "북처럼 두근거림"], ["太鼓", "태고", "큰 북"]], "lv": 9}, {"c": "館", "h": "집 관", "b": "食", "n": 17, "s": "밥(食)을 내어 주는 집(官) → 집!", "w": [["圖書館", "도서관", "책을 모아 둔 집"], ["映畫館", "영화관", "영화 보는 집"]], "lv": 9}, {"c": "冠", "h": "갓 관", "b": "冖", "n": 9, "s": "머리(冖) 위에 얹은 갓 → 갓!", "w": [["王冠", "왕관", "임금의 관"], ["冠帽", "관모", "갓과 모자"]], "lv": 9}, {"c": "菊", "h": "국화 국", "b": "艸", "n": 12, "s": "풀(艸) 가운데 국화를 모아 쥐어요 → 국화!", "w": [["菊花", "국화", "가을에 피는 꽃"], ["黃菊", "황국", "노란 국화"]], "lv": 9}, {"c": "琴", "h": "거문고 금", "b": "玉", "n": 12, "s": "옥(玉) 두 개를 얹고 줄을 매요 → 거문고!", "w": [["琴聲", "금성", "거문고 소리"], ["古琴", "고금", "옛 거문고"]], "lv": 9}, {"c": "渴", "h": "목마를 갈", "b": "水", "n": 12, "s": "물(氵)이 마르고 갈증(曷)이 나요 → 목마를!", "w": [["渴望", "갈망", "목마르게 바람"], ["飢渴", "기갈", "주리고 목마름"]], "lv": 10}, {"c": "皆", "h": "다 개", "b": "白", "n": 9, "s": "비(比)처럼 둘이 함께 → 다!", "w": [["皆勤", "개근", "하루도 빠짐없이 다님"], ["皆無", "개무", "아주 없음"]], "lv": 10}, {"c": "肩", "h": "어깨 견", "b": "肉", "n": 8, "s": "몸(肉) 위에 어깨(戶) → 어깨!", "w": [["肩章", "견장", "어깨에 다는 장식"], ["双肩", "쌍견", "두 어깨"]], "lv": 10}, {"c": "顧", "h": "돌아볼 고", "b": "頁", "n": 21, "s": "머리(頁)를 돌려 자주 살펴봐요 → 돌아볼!", "w": [["顧問", "고문", "돌보아 묻는 사람"], ["回顧", "회고", "뒤돌아봄"]], "lv": 10}, {"c": "驅", "h": "몰 구", "b": "馬", "n": 21, "s": "말(馬)을 몰고 달려요 → 몰!", "w": [["驅逐", "구축", "몰아냄"], ["先驅", "선구", "앞에서 몲"]], "lv": 10}, {"c": "狗", "h": "개 구", "b": "犬", "n": 8, "s": "개(犬) 중에 한 마리 → 개!", "w": [["狗肉", "구육", "개고기"], ["走狗", "주구", "사냥개처럼 부림받는 사람"]], "lv": 10}, {"c": "謹", "h": "삼갈 근", "b": "言", "n": 18, "s": "말(言)을 삼가고 신중(堇)해요 → 삼갈!", "w": [["謹慎", "근신", "삼가 조심"], ["謹賀", "근하", "삼가 축하"]], "lv": 10}, {"c": "棄", "h": "버릴 기", "b": "木", "n": 12, "s": "아이를 거꾸로 담은 바구니를 버려요 → 버릴!", "w": [["抛棄", "포기", "던져 버림"], ["棄權", "기권", "권리를 버림"]], "lv": 10}, {"c": "暮", "h": "저물 모", "b": "日", "n": 15, "s": "해(日)가 풀(艸) 아래로 지는 때 → 저물!", "w": [["日暮", "일모", "해가 저묾"], ["暮色", "모색", "저물 녘 빛"]], "lv": 10}, {"c": "鹿", "h": "사슴 록", "b": "鹿", "n": 11, "s": "뿔과 네 다리를 가진 사슴 → 사슴!", "w": [["鹿茸", "녹용", "사슴 뿔"], ["梅花鹿", "매화록", "점박이 사슴"]], "lv": 10}, {"c": "霧", "h": "안개 무", "b": "雨", "n": 19, "s": "비(雨)와 안개가 뭉게뭉게 → 안개!", "w": [["霧散", "무산", "안개처럼 흩어짐"], ["大霧", "대무", "짙은 안개"]], "lv": 10}, {"c": "蜜", "h": "꿀 밀", "b": "虫", "n": 14, "s": "벌레(虫)가 모은 단 꿀 → 꿀!", "w": [["蜂蜜", "봉밀", "꿀"], ["蜜月", "밀월", "꿀처럼 달콤한 달"]], "lv": 10}, {"c": "憩", "h": "쉴 게", "b": "心", "n": 16, "s": "혀(舌)와 코(自)와 마음(心)이 쉬어요 → 쉴!", "w": [["休憩", "휴게", "쉬어 감"], ["休憩所", "휴게소", "쉬어 가는 곳"]], "lv": 11}, {"c": "雇", "h": "품팔 고", "b": "隹", "n": 12, "s": "새(隹)처럼 사람(戶)이 품팔이를 해요 → 품팔!", "w": [["雇傭", "고용", "돈을 주고 사람을 씀"], ["雇主", "고주", "일을 주는 사람"]], "lv": 11}, {"c": "瓜", "h": "외 과", "b": "瓜", "n": 5, "s": "덩굴에 매달린 오이 모양 → 외!", "w": [["西瓜", "수박", "서쪽에서 온 외"], ["瓜分", "과분", "외처럼 쪼갬"]], "lv": 11}, {"c": "購", "h": "살 구", "b": "貝", "n": 17, "s": "돈(貝)을 모아(冓) 사요 → 살!", "w": [["購入", "구입", "사들임"], ["購買", "구매", "사들임"]], "lv": 11}, {"c": "掘", "h": "팔 굴", "b": "手", "n": 11, "s": "손(手)으로 굴(屈)을 파요 → 팔!", "w": [["發掘", "발굴", "파내어 찾음"], ["掘削", "굴삭", "파고 깎음"]], "lv": 11}, {"c": "棋", "h": "바둑 기", "b": "木", "n": 12, "s": "나무(木)로 만든 바둑판의 돌(其) → 바둑!", "w": [["棋院", "기원", "바둑 두는 집"], ["圍棋", "위기", "둘러싸는 바둑"]], "lv": 11}, {"c": "濃", "h": "짙을 농", "b": "水", "n": 16, "s": "물(氵)과 농사(農)처럼 진해요 → 짙을!", "w": [["濃度", "농도", "진한 정도"], ["濃厚", "농후", "아주 진함"]], "lv": 11}, {"c": "鍛", "h": "쇠불릴 단", "b": "金", "n": 17, "s": "쇠(金)를 두드려(段) 단단하게 → 쇠불릴!", "w": [["鍛鍊", "단련", "쇠를 불려 단단히 함"], ["鍛造", "단조", "쇠를 두드려 만듦"]], "lv": 11}, {"c": "膽", "h": "쓸개 담", "b": "肉", "n": 17, "s": "몸(肉) 속의 큰(詹) 쓸개 → 쓸개!", "w": [["膽力", "담력", "겁 없는 배짱"], ["大膽", "대담", "배짱이 큼"]], "lv": 11}, {"c": "魔", "h": "마귀 마", "b": "鬼", "n": 21, "s": "마귀(鬼)와 나무(麻)가 합쳐진 마귀 → 마귀!", "w": [["魔法", "마법", "마귀의 법"], ["惡魔", "악마", "나쁜 마귀"]], "lv": 11}, {"c": "網", "h": "그물 망", "b": "糸", "n": 14, "s": "실(糸)로 그물코를 엮어요 → 그물!", "w": [["網羅", "망라", "그물처럼 다 모음"], ["通信網", "통신망", "이어진 통신 그물"]], "lv": 11}, {"c": "傘", "h": "우산 산", "b": "人", "n": 12, "s": "사람(人) 여럿이 지붕처럼 펴는 우산 → 우산!", "w": [["雨傘", "우산", "비를 막는 우산"], ["傘下", "산하", "우산 아래"]], "lv": 11}, {"c": "嫁", "h": "시집갈 가", "b": "女", "n": 13, "s": "여자(女)가 집(家)으로 시집가요 → 시집갈!", "w": [["出嫁", "출가", "시집감"], ["嫁娶", "가취", "시집가고 장가듦"]], "lv": 12}, {"c": "稼", "h": "심을 가", "b": "禾", "n": 15, "s": "벼(禾)를 집(家)에서 기르는 일 → 심을!", "w": [["農稼", "농가", "농사짓기"], ["稼穡", "가색", "심고 거두는 농사"]], "lv": 12}, {"c": "殼", "h": "껍질 각", "b": "殳", "n": 12, "s": "껍질을 벗겨 내는 껍질 → 껍질!", "w": [["貝殼", "패각", "조개껍질"], ["外殼", "외각", "겉껍질"]], "lv": 12}, {"c": "諫", "h": "간할 간", "b": "言", "n": 16, "s": "말(言)로 간(柬)하게 충고해요 → 간할!", "w": [["諫言", "간언", "윗사람을 깨우치는 말"], ["忠諫", "충간", "충성스레 간함"]], "lv": 12}, {"c": "堪", "h": "견딜 감", "b": "土", "n": 12, "s": "흙(土)을 견뎌(甚) 낼 수 있어요 → 견딜!", "w": [["堪能", "감능", "능히 해냄"], ["不堪", "불감", "견딜 수 없음"]], "lv": 12}, {"c": "柑", "h": "귤 감", "b": "木", "n": 9, "s": "나무(木)에 달린 귤(甘) → 귤!", "w": [["柑橘", "감귤", "귤"], ["蜜柑", "밀감", "귤"]], "lv": 12}, {"c": "薑", "h": "생강 강", "b": "艸", "n": 17, "s": "풀(艸) 가운데 매운 생강(畺) → 생강!", "w": [["生薑", "생강", "맵고 향긋한 뿌리"], ["乾薑", "건강", "말린 생강"]], "lv": 12}, {"c": "羹", "h": "국 갱", "b": "羊", "n": 19, "s": "양(羊)과 고기(美)로 끓인 국물 → 국!", "w": [["羹湯", "갱탕", "국물"], ["肉羹", "육갱", "고기 국"]], "lv": 12}, {"c": "怯", "h": "겁낼 겁", "b": "心", "n": 8, "s": "마음(心)이 겁이 나 무서워해요 → 겁낼!", "w": [["怯弱", "겁약", "겁이 많음"], ["卑怯", "비겁", "겁 많고 옹졸함"]], "lv": 12}, {"c": "鯨", "h": "고래 경", "b": "魚", "n": 19, "s": "물고기(魚) 가운데 가장 큰(京) 고래 → 고래!", "w": [["鯨肉", "경육", "고래고기"], ["捕鯨", "포경", "고래 잡이"]], "lv": 12}, {"c": "頸", "h": "목 경", "b": "頁", "n": 16, "s": "목(巠)과 머리(頁) 사이 → 목!", "w": [["頸部", "경부", "목 부분"], ["頸椎", "경추", "목뼈"]], "lv": 12}, {"c": "敲", "h": "두드릴 고", "b": "攴", "n": 14, "s": "높은(高) 곳을 손이나 도구로 두드려요 → 두드릴!", "w": [["敲打", "고타", "두드림"], ["敲門", "고문", "문을 두드림"]], "lv": 12}, {"c": "蟬", "h": "매미 선", "b": "虫", "n": 18, "s": "벌레(虫)가 홀로(單) 나무에 붙어 울어요 → 매미!", "w": [["蟬聲", "선성", "매미 우는 소리"], ["寒蟬", "한선", "가을 매미"]], "lv": 13}, {"c": "鬚", "h": "수염 수", "b": "髟", "n": 22, "s": "머리털(髟) 아래 기다란 수염 → 수염!", "w": [["鬚髥", "수렴", "수염"], ["鬚髮", "수발", "수염과 머리털"]], "lv": 13}, {"c": "漱", "h": "양치할 수", "b": "水", "n": 14, "s": "물(氵)로 입안을 씻어 양치해요 → 양치할!", "w": [["漱口", "수구", "입을 씻음"], ["洗漱", "세수", "세수하고 양치함"]], "lv": 13}, {"c": "嶽", "h": "큰산 악", "b": "山", "n": 17, "s": "산(山) 위에 큰 산이 겹친 높은 산 → 큰산!", "w": [["山嶽", "산악", "높고 험한 산"], ["五嶽", "오악", "다섯 큰 산"]], "lv": 13}, {"c": "鵝", "h": "거위 아", "b": "鳥", "n": 18, "s": "새(鳥) 가운데 내(我)처럼 울며 걸어요 → 거위!", "w": [["天鵝", "천아", "고니·백조"], ["鵝卵", "아란", "거위 알"]], "lv": 13}, {"c": "蛾", "h": "누에나방 아", "b": "虫", "n": 13, "s": "벌레(虫)가 나(我)처럼 불빛에 날아들어요 → 누에나방!", "w": [["蛾眉", "아미", "나방 더듬이 같은 고운 눈썹"], ["飛蛾", "비아", "날아드는 나방"]], "lv": 13}, {"c": "翅", "h": "날개 시", "b": "羽", "n": 10, "s": "날개(羽)를 지(支)처럼 펴요 → 날개!", "w": [["翅果", "시과", "날개 달린 열매"], ["翅脈", "시맥", "날개의 핏줄"]], "lv": 13}, {"c": "溯", "h": "거슬러올라갈 소", "b": "水", "n": 13, "s": "물(氵)을 거슬러(朔) 올라가요 → 거슬러올라갈!", "w": [["溯及", "소급", "거슬러 올라가 미침"], ["回溯", "회소", "지난 일을 거슬러 살핌"]], "lv": 13}, {"c": "猩", "h": "성성이 성", "b": "犬", "n": 12, "s": "짐승(犬) 중 붉고 별(星)처럼 큰 원숭이 → 성성이!", "w": [["猩猩", "성성", "성성이"], ["猩紅", "성홍", "성성이 피 같은 새빨강"]], "lv": 13}, {"c": "鎧", "h": "갑옷 개", "b": "金", "n": 18, "s": "쇠(金)로 만든 갑옷(豈) → 갑옷!", "w": [["鎧甲", "개갑", "갑옷"], ["鐵鎧", "철개", "쇠 갑옷"]], "lv": 13}, {"c": "鋸", "h": "톱 거", "b": "金", "n": 16, "s": "쇠(金)로 만든 톱, 날이 촘촘해요 → 톱!", "w": [["鋸齒", "거치", "톱니"], ["電鋸", "전거", "전기톱"]], "lv": 13}, {"c": "稽", "h": "머무를 계", "b": "禾", "n": 15, "s": "벼(禾)를 늘어놓고 머물며 헤아려요 → 머무를!", "w": [["稽首", "계수", "머리 숙여 절함"], ["滑稽", "골계", "재미있고 우스움"]], "lv": 13}, {"c": "婿", "h": "사위 서", "b": "女", "n": 12, "s": "여자(女) 곁에 사위가 서요 → 사위!", "w": [["女婿", "여서", "사위"], ["令婿", "영서", "남의 사위를 높여 부름"]], "lv": 14}, {"c": "噬", "h": "씹을 서", "b": "口", "n": 16, "s": "입(口)으로 깨물어 씹어요 → 씹을!", "w": [["吞噬", "탄서", "통째로 삼켜 먹음"], ["噬臍", "서제", "배꼽을 물음·몹시 후회함"]], "lv": 14}, {"c": "轡", "h": "고삐 비", "b": "車", "n": 22, "s": "수레(車)와 실(糸)로 만든 고삐 → 고삐!", "w": [["鞍轡", "안비", "안장과 고삐"], ["轡頭", "비두", "고삐"]], "lv": 14}, {"c": "霏", "h": "눈펄펄내릴 비", "b": "雨", "n": 16, "s": "비(雨)와 가랑비(非)가 펄펄 내려요 → 눈펄펄내릴!", "w": [["霏霏", "비비", "눈·비가 펄펄 내리는 모양"], ["霏雪", "비설", "펄펄 내리는 눈"]], "lv": 14}, {"c": "羆", "h": "곰 비", "b": "网", "n": 19, "s": "그물(网)처럼 큰 곰 → 곰!", "w": [["熊羆", "웅비", "곰과 불곰"], ["羆皮", "비피", "곰 가죽"]], "lv": 14}, {"c": "鬢", "h": "살쩍 빈", "b": "髟", "n": 24, "s": "머리털(髟)이 손님(賓)처럼 드리운 살쩍 → 살쩍!", "w": [["鬢髮", "빈발", "귀밑머리"], ["霜鬢", "상빈", "서리 같은 흰 귀밑머리"]], "lv": 14}, {"c": "螫", "h": "쏠 석", "b": "虫", "n": 17, "s": "벌레(虫)가 침으로 쏠 때 → 쏠!", "w": [["蜂螫", "봉석", "벌에 쏘임"], ["螫毒", "석독", "쏘는 독"]], "lv": 14}, {"c": "榭", "h": "정자 사", "b": "木", "n": 14, "s": "나무(木)로 높이 세운 정자 → 정자!", "w": [["亭榭", "정사", "정자"], ["樓榭", "누사", "다락 정자"]], "lv": 14}, {"c": "簑", "h": "도롱이 사", "b": "竹", "n": 16, "s": "대(竹)를 엮어 만든 도롱이 → 도롱이!", "w": [["簑笠", "사립", "도롱이와 삿갓"], ["簑衣", "사의", "도롱이 옷"]], "lv": 14}, {"c": "鏗", "h": "금석소리 갱", "b": "金", "n": 19, "s": "쇠(金)와 굳을(堅) 소리가 쨍그랑 → 금석소리!", "w": [["鏗鏘", "갱장", "쇠와 돌이 울리는 소리"], ["鏗然", "갱연", "쇠북 울리는 소리"]], "lv": 14}, {"c": "蟋", "h": "귀뚜라미 실", "b": "虫", "n": 17, "s": "벌레(虫)가 가을(悉)에 우는 귀뚜라미 → 귀뚜라미!", "w": [["蟋蟀", "실솔", "귀뚜라미"], ["蟋蟀聲", "실솔성", "귀뚜라미 우는 소리"]], "lv": 14}, {"c": "醞", "h": "술빚을 온", "b": "酉", "n": 17, "s": "술독(酉) 안에서 술이 무르익어요 → 술빚을!", "w": [["醞釀", "온양", "술을 빚음·일이 무르익음"], ["醞造", "온조", "술을 빚어 만듦"]], "lv": 14}];
+  var COMBOS = [{"a": "亻", "b": "木", "r": "休", "h": "쉴 휴", "s": "사람(亻)이 나무(木)에 기대어 쉬는 모습!"}, {"a": "日", "b": "月", "r": "明", "h": "밝을 명", "s": "해(日)와 달(月)이 같이 떠서 환해요!"}, {"a": "女", "b": "子", "r": "好", "h": "좋을 호", "s": "여자(女)와 아이(子)가 함께 있으면 좋아요!"}, {"a": "木", "b": "木", "r": "林", "h": "수풀 림", "s": "나무(木) 두 그루가 나란히 서면 수풀!"}, {"a": "林", "b": "木", "r": "森", "h": "수풀 삼", "s": "수풀(林)에 나무(木)가 하나 더! 나무 세 그루면 깊은 숲!"}, {"a": "口", "b": "鳥", "r": "鳴", "h": "울 명", "s": "새(鳥)가 입(口)을 열고 울어요!"}, {"a": "田", "b": "力", "r": "男", "h": "사내 남", "s": "밭(田)에서 힘(力)을 쓰는 사람 → 사내!"}, {"a": "火", "b": "火", "r": "炎", "h": "불꽃 염", "s": "불(火) 두 개가 겹치면 더 활활 타는 불꽃!"}, {"a": "一", "b": "大", "r": "天", "h": "하늘 천", "s": "큰(大) 사람 위에 한 줄(一)을 그으면 하늘!"}, {"a": "小", "b": "大", "r": "尖", "h": "뾰족할 첨", "s": "작은(小) 것이 큰(大) 것 위에 올라가 뾰족!"}, {"a": "白", "b": "水", "r": "泉", "h": "샘 천", "s": "하얀(白) 물(水)이 솟아나는 샘!"}, {"a": "日", "b": "生", "r": "星", "h": "별 성", "s": "해(日)가 낳은(生) 빛나는 별!"}, {"a": "木", "b": "目", "r": "相", "h": "서로 상", "s": "나무(木)를 눈(目)으로 바라보며 서로 살펴요!"}, {"a": "禾", "b": "火", "r": "秋", "h": "가을 추", "s": "벼(禾)가 불(火)처럼 잘 익는 계절 → 가을!"}, {"a": "亻", "b": "言", "r": "信", "h": "믿을 신", "s": "사람(亻)의 말(言)은 믿을 만해요!"}, {"a": "氵", "b": "工", "r": "江", "h": "강 강", "s": "물(氵)이 길(工)처럼 길게 흐르는 강!"}, {"a": "亻", "b": "山", "r": "仙", "h": "신선 선", "s": "산(山)에 사는 사람(亻)은 신선!"}, {"a": "木", "b": "寸", "r": "村", "h": "마을 촌", "s": "나무(木)와 마디(寸)가 모인 마을!"}, {"a": "人", "b": "人", "r": "从", "h": "좇을 종", "s": "사람(人)이 사람(人) 뒤를 따라가요!"}];
+  var BLOCKS = [{"c": "亻", "n": "사람 인(변)"}, {"c": "木", "n": "나무 목"}, {"c": "日", "n": "날 일"}, {"c": "月", "n": "달 월"}, {"c": "女", "n": "여자 녀"}, {"c": "子", "n": "아들 자"}, {"c": "林", "n": "수풀 림"}, {"c": "口", "n": "입 구"}, {"c": "鳥", "n": "새 조"}, {"c": "田", "n": "밭 전"}, {"c": "力", "n": "힘 력"}, {"c": "火", "n": "불 화"}, {"c": "一", "n": "한 일"}, {"c": "大", "n": "큰 대"}, {"c": "小", "n": "작을 소"}, {"c": "白", "n": "흰 백"}, {"c": "水", "n": "물 수"}, {"c": "生", "n": "날 생"}, {"c": "目", "n": "눈 목"}, {"c": "禾", "n": "벼 화"}, {"c": "人", "n": "사람 인"}, {"c": "言", "n": "말씀 언"}, {"c": "工", "n": "장인 공"}, {"c": "山", "n": "메 산"}, {"c": "寸", "n": "마디 촌"}, {"c": "氵", "n": "물 수(변)"}];
+  var ORIGIN = {"校": {"em": "🏫", "pic": "나무 울타리 안 글방", "say": "나무(木) 울타리 안에서 글을 배우는 곳이에요!", "parts": [["木", "나무", "뜻"], ["交", "사귈 교", "소리"]], "kind": "상형", "ety": "나무(木)로 울타리를 친 곳에서 [글을 배워요]. 소리 '교'를 가진 交와 합쳐져 '학교'가 되었어요.", "rel": [["敎", "짝 · 가르치다"], ["室", "짝 · 교실"]]}, "敎": {"em": "🧑‍🏫", "pic": "어른이 아이를 가리키며 가르침", "say": "어른이 아이에게 손으로 가리키며 가르쳐요!", "parts": [["孝", "효도 효", "뜻"], ["攴", "손으로 칠 복", "뜻"]], "kind": "상형", "ety": "윗사람(孝)이 [손(攴)으로 가리키며] 아이에게 가르치는 모습이에요.", "rel": [["校", "짝 · 학교"], ["學", "짝 · 배우다"]]}, "九": {"em": "✋", "pic": "팔을 구부린 모양", "say": "팔을 꺾어 구부린 모양이에요!", "parts": [], "kind": "상형", "ety": "팔을 [구부(乙)린 모양]에서 '아홉'이 되었어요. 손가락을 세다가 하나가 꺾이는 모습이랍니다.", "rel": [["八", "앞 숫자"], ["十", "뒤 숫자"]]}, "國": {"em": "🏰", "pic": "울타리로 지킨 땅", "say": "울타리(囗) 안을 창으로 지키는 소중한 땅이에요!", "parts": [["囗", "에운 담", "뜻"], ["或", "땅과 창(혹)", "뜻"]], "kind": "상형", "ety": "울타리(囗) 안에 [땅과 창(或)을 두어 지키는 곳]이 나라예요.", "rel": [["韓", "짝 · 한국"], ["外", "반대 · 바깥"]]}, "軍": {"em": "🛡️", "pic": "수레를 둘러싼 군사들", "say": "수레(車)를 둘러싸고 모인 사람들이에요!", "parts": [["冖", "덮개", "뜻"], ["車", "수레", "뜻"]], "kind": "상형", "ety": "수레(車) 주위를 덮개(冖)처럼 [빙 둘러싸고 모인 사람들]이 군사예요.", "rel": [["國", "짝 · 나라"], ["力", "짝 · 힘"]]}, "金": {"em": "🪙", "pic": "흙 속 반짝이는 쇠붙이", "say": "흙 속에서 반짝이는 쇠붙이 조각이에요!", "parts": [], "kind": "상형", "ety": "흙(土) 속에서 [반짝이는 쇠붙이 두 조각]을 그린 그림이에요. 성씨 '김'으로도 써요.", "rel": [["土", "짝 · 흙"]]}, "南": {"em": "🌞", "pic": "해가 잘 드는 따뜻한 쪽", "say": "따뜻해서 해가 오래 비치는 쪽이에요!", "parts": [], "kind": "상형", "ety": "따뜻한 [남쪽을 가리키는 그림]에서 왔어요. 반대는 '북녘 북(北)'!", "rel": [["北", "반대 · 북"], ["東", "이웃 · 동"], ["西", "이웃 · 서"]]}, "女": {"em": "👩", "pic": "두 손 모으고 앉은 여인", "say": "두 손을 모으고 얌전히 앉아 있는 여인이에요!", "parts": [], "kind": "상형", "ety": "두 손을 모으고 [얌전히 앉은 여인의 모습]을 본뜬 글자예요.", "rel": [["母", "짝 · 어머니"], ["父", "짝 · 아버지"]]}, "年": {"em": "🌾", "pic": "벼를 한 번 거두는 동안", "say": "벼(禾)를 한 번 거두면 해가 바뀌어요!", "parts": [["禾", "벼", "뜻"], ["千", "일천 천", "소리"]], "kind": "상형", "ety": "벼(禾)를 한 해에 한 번 거두는 [농사의 한 바퀴]가 '해'가 되었어요.", "rel": [["日", "짝 · 날"], ["月", "짝 · 달"]]}, "大": {"em": "🙆", "pic": "팔 벌리고 선 사람", "say": "두 팔과 다리를 쩍 벌린 사람이에요!", "parts": [], "kind": "상형", "ety": "두 팔을 벌리고 [다리를 쩍 벌린 사람]의 모습에서 '크다'가 되었어요.", "rel": [["小", "반대 · 작다"]]}, "東": {"em": "🌅", "pic": "나무 뒤로 떠오르는 해", "say": "해(日)가 나무(木) 뒤로 떠오르는 쪽이에요!", "parts": [["日", "해", "뜻"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "해(日)가 나무(木) 사이로 [떠오르는 쪽]이 동녘이에요.", "rel": [["西", "반대 · 서"], ["南", "이웃 · 남"], ["北", "이웃 · 북"]]}, "六": {"em": "✋☝️", "pic": "지붕 아래 여섯 갈래", "say": "지붕(亠) 아래로 여섯 갈래가 뻗었어요!", "parts": [], "kind": "상형", "ety": "지붕 아래로 [여섯 갈래가 뻗은 모양]에서 '여섯'이 되었어요.", "rel": [["五", "앞 숫자"], ["七", "뒤 숫자"]]}, "萬": {"em": "🦂", "pic": "옛날 전갈 그림", "say": "원래는 꼬마 전갈 모양이었어요!", "parts": [], "kind": "상형", "ety": "원래는 [전갈 모양]을 그린 글자인데, '아주 많다'는 뜻으로 바뀌어 '일만'이 되었어요.", "rel": [["千", "앞 숫자"], ["百", "앞 숫자"]]}, "母": {"em": "🤱", "pic": "아기에게 젖 먹이는 어머니", "say": "가슴에 점 두 개가 젖을 나타내요!", "parts": [], "kind": "상형", "ety": "아기에게 [젖을 먹이는 여인]의 모습이에요. 가슴의 점 두 개가 젖이랍니다.", "rel": [["女", "짝 · 여자"], ["父", "짝 · 아버지"]]}, "木": {"em": "🌳", "pic": "가지 뻗은 나무", "say": "뿌리와 줄기, 가지가 쫙 뻗은 나무예요!", "parts": [], "kind": "상형", "ety": "뿌리·줄기·[가지가 쫙 뻗은 나무]를 그대로 본떴어요.", "rel": [["林", "짝 · 수풀"], ["山", "이웃 · 산"]]}, "門": {"em": "🚪", "pic": "활짝 열린 두 문짝", "say": "양쪽 문짝이 활짝 열린 모양이에요!", "parts": [], "kind": "상형", "ety": "양쪽 문짝이 [활짝 열린 모양]을 본뜬 글자예요.", "rel": [["問", "짝 · 묻다"], ["聞", "짝 · 듣다"]]}, "民": {"em": "👨‍👩‍👧‍👦", "pic": "줄줄이 이어진 사람들", "say": "자손이 줄줄이 이어져 모인 사람들이에요!", "parts": [], "kind": "상형", "ety": "사람들이 [줄줄이 이어져 모인 모습]에서 '백성'이 되었어요.", "rel": [["國", "짝 · 나라"], ["王", "짝 · 임금"]]}, "白": {"em": "⚪", "pic": "해 위에 빛을 얹은 모양", "say": "해(日) 위에 빛을 살짝 얹어 눈부셔요!", "parts": [], "kind": "상형", "ety": "해(日) 위에 [빛을 살짝 얹은 모양]에서 '희다'가 되었어요.", "rel": [["日", "짝 · 해"], ["靑", "반대 · 푸르다"]]}, "父": {"em": "👨‍👧", "pic": "도끼를 든 손", "say": "손에 도끼를 들고 가족을 지키는 사람이에요!", "parts": [], "kind": "상형", "ety": "손에 [도끼를 들고 가족을 지키는 사람]의 모습이에요.", "rel": [["母", "짝 · 어머니"], ["兄", "짝 · 형"]]}, "北": {"em": "🧍‍♂️🧍", "pic": "등지고 선 두 사람", "say": "두 사람이 등을 맞대고 서 있어요!", "parts": [], "kind": "회의", "ety": "두 사람이 [등을 맞대고 서 있는 모습]에서 '등지다' → 추운 '북쪽'이 되었어요.", "rel": [["南", "반대 · 남"], ["東", "이웃 · 동"], ["西", "이웃 · 서"]]}, "四": {"em": "4️⃣", "pic": "담장 안에 네모", "say": "담장(囗) 안에 네모나게 둘러놓았어요!", "parts": [], "kind": "상형", "ety": "담장(囗) 안에 [네 방향을 둘러놓은 모양]에서 '넷'이 되었어요.", "rel": [["三", "앞 숫자"], ["五", "뒤 숫자"]]}, "山": {"em": "⛰️", "pic": "뾰족한 봉우리 셋", "say": "뾰족한 봉우리 세 개가 우뚝 솟았어요!", "parts": [], "kind": "상형", "ety": "뾰족한 [봉우리 세 개가 나란히 솟은 모양]이에요.", "rel": [["川", "짝 · 내"], ["水", "짝 · 물"]]}, "三": {"em": "3️⃣", "pic": "가로줄 세 개", "say": "가로줄 세 개를 나란히 쌓았어요!", "parts": [], "kind": "지시", "ety": "가로줄 [세 개를 나란히 그어] '셋'을 가리켜요.", "rel": [["二", "앞 숫자"], ["四", "뒤 숫자"]]}, "生": {"em": "🌱", "pic": "흙 위로 올라온 싹", "say": "흙(土) 위로 새싹이 쑥 올라와요!", "parts": [], "kind": "상형", "ety": "흙 위로 [새싹이 쑥 올라오는 모습]에서 '나다·태어나다'가 되었어요.", "rel": []}, "西": {"em": "🌇", "pic": "둥지에 앉은 새", "say": "새가 둥지에 앉아 해가 지는 쪽을 봐요!", "parts": [], "kind": "상형", "ety": "해가 지는 쪽, [새가 둥지에 앉은 모양]에서 '서쪽'이 되었어요.", "rel": [["東", "반대 · 동"], ["南", "이웃 · 남"], ["北", "이웃 · 북"]]}, "先": {"em": "👣", "pic": "앞서 걷는 사람", "say": "사람(儿)이 앞서 걸어가며 이끌어요!", "parts": [["儿", "사람", "뜻"], ["之", "걸음", "뜻"]], "kind": "상형", "ety": "사람(儿)이 [앞서 걸어가며] 뒤에 오는 사람을 이끌어요.", "rel": [["後", "반대 · 뒤"]]}, "小": {"em": "🔹", "pic": "작은 점 셋", "say": "가운데 점 양옆에 작은 점이 두 개예요!", "parts": [], "kind": "상형", "ety": "가운데 점 양옆에 [작은 점 두 개]를 찍어 '작다'를 나타냈어요.", "rel": [["大", "반대 · 크다"]]}, "水": {"em": "💧", "pic": "흐르는 시내와 물방울", "say": "가운데 시내 양옆으로 물방울이 흘러요!", "parts": [], "kind": "상형", "ety": "가운데 시내와 [양옆의 물방울]이 흐르는 모양이에요.", "rel": [["火", "반대 · 불"], ["山", "짝 · 산"]]}, "室": {"em": "🏠", "pic": "지붕 아래 머무는 방", "say": "지붕(宀) 아래 이르러(至) 머무는 방이에요!", "parts": [["宀", "지붕", "뜻"], ["至", "이를 지", "소리"]], "kind": "상형", "ety": "지붕(宀) 아래 [이르러(至) 머무는 방]이에요.", "rel": [["校", "짝 · 학교"], ["家", "짝 · 집"]]}, "十": {"em": "➕", "pic": "가로세로 십자", "say": "가로와 세로가 딱 맞게 교차해요!", "parts": [], "kind": "지시", "ety": "가로·세로가 [완벽하게 교차하는 십자]로 '열'을 나타내요.", "rel": [["九", "앞 숫자"], ["百", "뒤 숫자"]]}, "五": {"em": "5️⃣", "pic": "위아래 줄 사이에 X자", "say": "두 줄 사이에 X자를 그어 다섯 방향을 나타내요!", "parts": [], "kind": "지시", "ety": "위아래 두 줄(二) 사이에 [X자를 그어] 다섯을 나타냈어요.", "rel": [["四", "앞 숫자"], ["六", "뒤 숫자"]]}, "王": {"em": "👑", "pic": "세 줄을 세로로 꿰어 이은 사람", "say": "하늘·사람·땅을 세로줄로 꿰어 이은 임금이에요!", "parts": [["三", "하늘·사람·땅", "뜻"], ["丨", "세로줄", "뜻"]], "kind": "상형", "ety": "하늘·사람·땅(三)을 [세로줄 하나로 꿰어] 모든 땅을 이은 사람이 임금이에요.", "rel": [["民", "짝 · 백성"], ["國", "짝 · 나라"]]}, "外": {"em": "🌙", "pic": "저녁에 문 밖으로", "say": "저녁(夕)에 점(卜)을 찍어 문 밖으로 나가요!", "parts": [["夕", "저녁", "뜻"], ["卜", "점", "뜻"]], "kind": "상형", "ety": "저녁(夕)에 점(卜)을 쳐서 [문 밖]을 알았어요 → 바깥!", "rel": [["國", "짝 · 나라"]]}, "月": {"em": "🌙", "pic": "초승달", "say": "초승달처럼 찌그러진 모양이에요!", "parts": [], "kind": "상형", "ety": "초승달처럼 [찌그러진 달]을 본뜬 글자예요.", "rel": [["日", "짝 · 해"]]}, "二": {"em": "2️⃣", "pic": "가로줄 두 개", "say": "가로줄 두 개를 나란히 그었어요!", "parts": [], "kind": "지시", "ety": "가로줄 [두 개]를 나란히 그어 '둘'을 가리켜요.", "rel": [["一", "앞 숫자"], ["三", "뒤 숫자"]]}, "人": {"em": "🚶", "pic": "다리 벌리고 선 사람", "say": "두 다리를 벌리고 서 있는 사람의 옆모습이에요!", "parts": [], "kind": "상형", "ety": "두 다리를 벌리고 [서 있는 사람의 옆모습]이에요.", "rel": [["大", "짝 · 크다"]]}, "一": {"em": "1️⃣", "pic": "가로줄 하나", "say": "가로줄 하나, 숫자 '하나'의 시작이에요!", "parts": [], "kind": "지시", "ety": "가로줄 [하나]로 '하나'를 가리켜요. 모든 숫자의 시작이에요!", "rel": [["二", "뒤 숫자"], ["十", "짝 · 열"]]}, "日": {"em": "☀️", "pic": "점 하나 든 해", "say": "둥근 해 속에 점 하나가 있어요!", "parts": [], "kind": "상형", "ety": "둥근 해 속에 [점 하나]를 찍어 해를 그렸어요.", "rel": [["月", "짝 · 달"]]}, "長": {"em": "👴", "pic": "머리카락 긴 노인", "say": "머리카락을 길게 늘어뜨린 노인이에요!", "parts": [], "kind": "상형", "ety": "머리카락을 [길게 늘어뜨린 노인]의 모습에서 '길다'가 되었어요.", "rel": []}, "弟": {"em": "🧒", "pic": "활에 감긴 줄", "say": "활(弓)에 감긴 줄처럼 차례로 이어지는 아우예요!", "parts": [], "kind": "회의", "ety": "활(弓)에 [실을 차례로 감는 모양]에서 순서대로 이어지는 '아우'가 되었어요.", "rel": [["兄", "반대 · 형"]]}, "中": {"em": "🎯", "pic": "과녁 한복판을 꿰뚫은 화살", "say": "과녁 한가운데를 세로로 꿰뚫었어요!", "parts": [], "kind": "지시", "ety": "과녁 한가운데를 [세로로 꿰뚫은 모양]에서 '가운데'가 되었어요.", "rel": [["外", "반대 · 바깥"]]}, "靑": {"em": "🌿", "pic": "싹이 난 푸른 흙", "say": "새싹이 파랗게 돋아난 흙 위의 모습이에요!", "parts": [], "kind": "상형", "ety": "흙 위로 [새싹이 파랗게 돋아난 모습]에서 '푸르다'가 되었어요.", "rel": [["白", "반대 · 희다"]]}, "寸": {"em": "🤏", "pic": "손목에서 한 마디", "say": "손목에서 한 마디 떨어진 곳에 점을 찍었어요!", "parts": [], "kind": "지시", "ety": "손목에서 [한 마디 떨어진 곳]에 점을 찍어 '마디'를 나타냈어요.", "rel": []}, "七": {"em": "7️⃣", "pic": "십자를 꺾은 모양", "say": "십자(十)를 그리다 한 획을 꺾었어요!", "parts": [], "kind": "지시", "ety": "십자(十)를 그리다 [한 획을 꺾어] '일곱'을 나타냈어요.", "rel": [["六", "앞 숫자"], ["八", "뒤 숫자"]]}, "土": {"em": "🟤", "pic": "흙더미 위에 싹", "say": "흙더미 두 겹 위에 싹이 트는 모양이에요!", "parts": [], "kind": "상형", "ety": "흙더미 두 겹 위에 [싹이 트는 모양]에서 '흙'이 되었어요.", "rel": [["山", "짝 · 산"], ["水", "짝 · 물"]]}, "八": {"em": "8️⃣", "pic": "둘로 갈라지는 모양", "say": "둘로 갈라지며 양쪽으로 벌어졌어요!", "parts": [], "kind": "지시", "ety": "둘로 갈라지며 [양쪽으로 벌어진 모양]에서 '여덟'이 되었어요.", "rel": [["七", "앞 숫자"], ["九", "뒤 숫자"]]}, "學": {"em": "📚", "pic": "지붕 아래 두 손과 아이", "say": "지붕(冖) 아래 아이(子)가 두 손으로 글자를 배워요!", "parts": [["臼", "두 손", "뜻"], ["爻", "괘 글자", "뜻"], ["冖", "지붕", "뜻"], ["子", "아이", "뜻"]], "kind": "상형", "ety": "지붕 아래에서 아이가 [두 손으로 글자를 익히는 모습]이에요.", "rel": [["校", "짝 · 학교"], ["敎", "짝 · 가르치다"]]}, "韓": {"em": "🇰🇷", "pic": "옛 나라 '한'의 이름", "say": "옛 나라 '한'의 이름을 가리켜요!", "parts": [["倝", "해 돋을 간", "소리"], ["韋", "가죽 위", "뜻"]], "kind": "상형", "ety": "옛 나라 '한'의 이름에서 왔어요. [우리나라를 가리키는 글자]로 써요.", "rel": [["國", "짝 · 나라"]]}, "兄": {"em": "🧑", "pic": "입으로 말하는 사람", "say": "입(口)으로 말 잘하는 사람 아래 다리(儿)가 있어요!", "parts": [["口", "입", "뜻"], ["儿", "사람 다리", "뜻"]], "kind": "상형", "ety": "입(口)으로 동생을 [잘 이끄는 큰 사람]이 형이에요.", "rel": [["弟", "반대 · 아우"]]}, "火": {"em": "🔥", "pic": "활활 타오르는 불꽃", "say": "활활 타오르는 불꽃과 불똥이에요!", "parts": [], "kind": "상형", "ety": "활활 타오르는 [불꽃과 불똥]을 그대로 그렸어요.", "rel": [["水", "반대 · 물"]]}, "家": {"em": "🏠", "pic": "지붕 아래 돼지", "say": "지붕(宀) 아래 돼지(豕)를 기르며 사는 집이에요!", "parts": [["宀", "지붕", "뜻"], ["豕", "돼지", "뜻"]], "kind": "상형", "ety": "지붕(宀) 아래 [돼지(豕)를 기르며 사는 곳]이 집이에요.", "rel": [["室", "짝 · 방"], ["安", "짝 · 편안"]]}, "間": {"em": "🚪", "pic": "문 틈 사이로 해", "say": "문(門) 틈으로 해(日)가 비쳐 보여요", "parts": [["門", "문", "뜻"], ["日", "해", "뜻"]], "kind": "상형", "ety": "[문(門) 틈으로 해(日)가 비쳐 보여요] → 사이!", "rel": []}, "江": {"em": "🌊", "pic": "물이 길게 흐르는 강", "say": "물(氵)이 길(工)처럼 길게 흐르는 강이에요!", "parts": [["氵", "물", "뜻"], ["工", "장인 공", "소리"]], "kind": "상형", "ety": "물(氵)이 [길(工)처럼 길게 흐르는 곳]이 강이에요.", "rel": [["海", "짝 · 바다"], ["川", "짝 · 내"]]}, "空": {"em": "☁️", "pic": "구멍처럼 뻥 뚫린 하늘", "say": "구멍(穴)처럼 텅 비어 하늘까지 뻥 뚫린!", "parts": [["穴", "구멍", "뜻"], ["工", "장인 공", "소리"]], "kind": "상형", "ety": "[구멍(穴)처럼 텅 비어 하늘까지 뻥 뚫린] → 빌!", "rel": []}, "氣": {"em": "💨", "pic": "밥 짓는 김이 모락모락", "say": "밥(米)을 짓는 김이 모락모락!", "parts": [["气", "김", "뜻"], ["米", "쌀", "뜻"]], "kind": "상형", "ety": "[밥(米)을 짓는 김이 모락모락] → 기운!", "rel": []}, "記": {"em": "📝", "pic": "말로 적어 두다", "say": "말(言)로 이미(己) 해 둔 일을 적어요", "parts": [["言", "말씀", "뜻"], ["己", "몸 기", "소리"]], "kind": "상형", "ety": "[말(言)로 이미(己) 해 둔 일을 적어요] → 기록할!", "rel": []}, "男": {"em": "👨", "pic": "밭에서 힘 쓰는 사람", "say": "밭(田)에서 힘(力)을 쓰는 사람이에요!", "parts": [["田", "밭", "뜻"], ["力", "힘", "뜻"]], "kind": "상형", "ety": "밭(田)에서 [힘(力)을 쓰며 일하는 사람]이 사내예요.", "rel": [["女", "반대 · 여자"], ["力", "짝 · 힘"]]}, "農": {"em": "🌾", "pic": "아침 별 뜰 때부터 흙을 일구다", "say": "아침 별(辰)이 뜰 때부터 흙을 일구는 일!", "parts": [["曲", "밭이랑", "뜻"], ["辰", "아침 별", "뜻"]], "kind": "상형", "ety": "[아침 별(辰)이 뜰 때부터 흙을 일구는 일] → 농사!", "rel": []}, "道": {"em": "🛣️", "pic": "머리로 이끌며 걷는 길", "say": "머리(首)로 이끌며 걸어(辶) 가는 길이에요!", "parts": [["辶", "걸어갈", "뜻"], ["首", "머리", "뜻"]], "kind": "상형", "ety": "머리(首)로 이끌며 [걸어(辶) 가는 곳]이 길이에요.", "rel": [["路", "짝 · 길"]]}, "力": {"em": "💪", "pic": "팔에 힘을 불끈", "say": "팔에 힘을 불끈 주어 굽힌 모양!", "parts": [], "kind": "상형", "ety": "[팔에 힘을 불끈 주어 굽힌 모양] → 힘!", "rel": []}, "名": {"em": "🏷️", "pic": "저녁 어둠 속 입으로 이름을 부르다", "say": "저녁(夕) 어둠 속에서 입(口)으로 이름을 불러요!", "parts": [["夕", "저녁", "뜻"], ["口", "입", "뜻"]], "kind": "상형", "ety": "저녁(夕) 어둠 속에서 [입(口)으로 이름을 불러] 알아보는 모습이에요.", "rel": [["夕", "짝 · 저녁"], ["口", "짝 · 입"]]}, "物": {"em": "📦", "pic": "소 같은 짐승까지 물건", "say": "소(牛) 같은 짐승도 모두 물건으로 셌어요", "parts": [["牛", "소", "뜻"], ["勿", "말 물", "소리"]], "kind": "상형", "ety": "[소(牛) 같은 짐승도 모두 물건으로 셌어요] → 물건!", "rel": []}, "時": {"em": "⏰", "pic": "해가 절 종을 울리는 순간", "say": "해(日)가 절(寺)의 종을 울리는 순간이에요!", "parts": [["日", "해", "뜻"], ["寺", "절 사", "소리"]], "kind": "상형", "ety": "해(日)가 [절(寺)의 종을 울리는 그 순간]이 '때'예요.", "rel": [["日", "짝 · 해"], ["年", "짝 · 해"]]}, "食": {"em": "🍚", "pic": "사람이 밥을 먹다", "say": "김이 오르는 밥그릇 위에 뚜껑(亼)!", "parts": [["人", "사람", "뜻"], ["良", "밥그릇", "뜻"]], "kind": "상형", "ety": "[김이 오르는 밥그릇 위에 뚜껑(亼)] → 밥·먹을!", "rel": []}, "安": {"em": "🛋️", "pic": "지붕 아래 여자가 편안히", "say": "지붕(宀) 아래 여자(女)가 아기를 품으면 마음이 놓여요", "parts": [["宀", "지붕", "뜻"], ["女", "여자", "뜻"]], "kind": "상형", "ety": "[지붕(宀) 아래 여자(女)가 아기를 품으면 마음이 놓여요] → 편안!", "rel": []}, "場": {"em": "🏟️", "pic": "흙이 볕 아래 넓게 펼쳐진 곳", "say": "흙(土)을 펴고 해(日) 아래에서 어울리는 넓은 곳!", "parts": [["土", "흙", "뜻"], ["昜", "볕 양", "소리"]], "kind": "상형", "ety": "[흙(土)을 펴고 해(日) 아래에서 어울리는 넓은 곳] → 마당!", "rel": []}, "電": {"em": "⚡", "pic": "비구름 속 번개", "say": "비구름(雨)에서 번쩍하고 번개가 내려쳐요", "parts": [["雨", "비", "뜻"], ["电", "번개 전", "소리"]], "kind": "상형", "ety": "[비구름(雨)에서 번쩍하고 번개가 내려쳐요] → 번개·전기!", "rel": []}, "海": {"em": "🌊", "pic": "물이 매양 모여든 바다", "say": "물(氵)이 매(每) 순간 밀려오는 곳!", "parts": [["氵", "물", "뜻"], ["每", "매양 매", "소리"]], "kind": "상형", "ety": "[물(氵)이 매(每) 순간 밀려오는 곳] → 바다!", "rel": []}, "話": {"em": "💬", "pic": "말과 혀로 하는 이야기", "say": "말(言)로 혀(舌)를 놀려 주고받아요", "parts": [["言", "말씀", "뜻"], ["舌", "혀 설", "소리"]], "kind": "상형", "ety": "[말(言)로 혀(舌)를 놀려 주고받아요] → 말씀!", "rel": []}, "孝": {"em": "🙇", "pic": "늙은이를 아이가 받들다", "say": "늙은이(耂)를 아이(子)가 업고 모시는 모습!", "parts": [["耂", "늙을 노", "뜻"], ["子", "아이", "뜻"]], "kind": "상형", "ety": "[늙은이(耂)를 아이(子)가 업고 모시는 모습] → 효도!", "rel": []}, "口": {"em": "👄", "pic": "벌린 입", "say": "벌린 입 모양!", "parts": [], "kind": "상형", "ety": "[벌린 입 모양] → 입!", "rel": []}, "冬": {"em": "❄️", "pic": "발이 얼음에 닿는 겨울", "say": "얼음(冫) 위에 발을 모으고 꽁꽁 언 계절!", "parts": [["夂", "발", "뜻"], ["冫", "얼음", "뜻"]], "kind": "상형", "ety": "[얼음(冫) 위에 발을 모으고 꽁꽁 언 계절] → 겨울!", "rel": []}, "來": {"em": "🌾", "pic": "보리가 익어 오다", "say": "밀 이삭처럼 사람(人)이 두 팔 벌려 오는 모습!", "parts": [], "kind": "상형", "ety": "[밀 이삭처럼 사람(人)이 두 팔 벌려 오는 모습] → 올!", "rel": []}, "林": {"em": "🌲", "pic": "나무 두 그루", "say": "나무(木) 두 그루가 나란히 서면 수풀이에요!", "parts": [["木", "나무", "뜻"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "나무(木) 두 그루가 [나란히 서면 수풀]! 세 그루면 '숲 삼(森)'이에요.", "rel": [["木", "짝 · 나무"], ["休", "짝 · 木이 든 글자"]]}, "面": {"em": "😊", "pic": "얼굴", "say": "얼굴 전체를 감싼 테두리 속의 눈!", "parts": [], "kind": "상형", "ety": "[얼굴 전체를 감싼 테두리 속의 눈] → 낯!", "rel": []}, "文": {"em": "✍️", "pic": "가슴에 새긴 무늬·글자", "say": "사람 가슴에 새긴 무늬!", "parts": [], "kind": "상형", "ety": "[사람 가슴에 새긴 무늬] → 글월!", "rel": []}, "問": {"em": "❓", "pic": "문에서 입으로 묻다", "say": "문(門) 안에서 입(口)으로 물어요!", "parts": [["門", "문", "뜻"], ["口", "입", "뜻"]], "kind": "상형", "ety": "문(門) 밖에서 [입(口)으로 묻는 모습]이에요. 문 안에 귀(耳)가 있으면 '들을 문(聞)'!", "rel": [["聞", "닮은 글자 · 듣다"], ["門", "짝 · 문"]]}, "百": {"em": "💯", "pic": "한 일 + 흰 백", "say": "흰(白) 자리에 가로줄 하나를 얹어!", "parts": [["一", "한", "뜻"], ["白", "흰 백", "소리"]], "kind": "상형", "ety": "[흰(白) 자리에 가로줄 하나를 얹어] → 일백!", "rel": []}, "算": {"em": "🧮", "pic": "대 막대와 눈으로 셈하다", "say": "대나무(竹)로 만든 셈판 위에서 눈(目)으로 셈해요", "parts": [["竹", "대", "뜻"], ["目", "눈", "뜻"], ["廾", "두 손", "뜻"]], "kind": "상형", "ety": "[대나무(竹)로 만든 셈판 위에서 눈(目)으로 셈해요] → 셈!", "rel": []}, "色": {"em": "🎨", "pic": "빛깔", "say": "사람이 빛을 받아 나타나는 빛깔!", "parts": [], "kind": "상형", "ety": "[사람이 빛을 받아 나타나는 빛깔] → 빛!", "rel": []}, "夕": {"em": "🌆", "pic": "저녁", "say": "반쯤 남은 달 조각!", "parts": [], "kind": "상형", "ety": "[반쯤 남은 달 조각] → 저녁!", "rel": []}, "心": {"em": "❤️", "pic": "심장·마음", "say": "심장 모양 위에 점 세 개!", "parts": [], "kind": "상형", "ety": "[심장 모양 위에 점 세 개] → 마음!", "rel": []}, "語": {"em": "🗣️", "pic": "말과 나의 이야기", "say": "말(言)과 말(言)이 함께, 내(吾)가 하는 말!", "parts": [["言", "말씀", "뜻"], ["吾", "나 오", "소리"]], "kind": "상형", "ety": "[말(言)과 말(言)이 함께, 내(吾)가 하는 말] → 말씀!", "rel": []}, "字": {"em": "🔤", "pic": "지붕 아래 아이가 글자를", "say": "지붕(宀) 아래 아이(子)가 글자를 써요", "parts": [["宀", "지붕", "뜻"], ["子", "아이", "소리"]], "kind": "상형", "ety": "[지붕(宀) 아래 아이(子)가 글자를 써요] → 글자!", "rel": []}, "重": {"em": "🎒", "pic": "무거운 짐을 진 사람", "say": "사람이 짐을 묶어 무겁게 지고 가요", "parts": [], "kind": "회의", "ety": "[사람이 짐을 묶어 무겁게 지고 가요] → 무거울!", "rel": []}, "天": {"em": "🌌", "pic": "큰 사람 위에 한 줄", "say": "큰(大) 사람 위에 한 줄(一)을 그으면!", "parts": [["一", "하늘", "뜻"], ["大", "큰", "뜻"]], "kind": "상형", "ety": "[큰(大) 사람 위에 한 줄(一)을 그으면] → 하늘!", "rel": []}, "川": {"em": "🏞️", "pic": "흐르는 물 세 줄기", "say": "물이 세 갈래로 흐르는 모양!", "parts": [], "kind": "상형", "ety": "[물이 세 갈래로 흐르는 모양] → 내!", "rel": []}, "春": {"em": "🌸", "pic": "봄 싹과 해", "say": "해 아래 풀싹이 돋아나는 봄이에요!", "parts": [], "kind": "회의", "ety": "해(日) 아래 [풀싹이 돋아나는 계절]이 봄이에요. 반대는 '가을 추(秋)'!", "rel": [["花", "짝 · 꽃"], ["日", "짝 · 해"]]}, "花": {"em": "🌷", "pic": "풀과 될 화", "say": "풀(艹)이 될(化)처럼 피어나는 꽃이에요!", "parts": [["艹", "풀", "뜻"], ["化", "될 화", "소리"]], "kind": "상형", "ety": "풀(艹)이 [변해(化) 피어나는 꽃]이에요.", "rel": [["春", "짝 · 봄"], ["木", "짝 · 나무"]]}, "休": {"em": "😌", "pic": "사람이 나무에 기대어 쉬다", "say": "사람(亻)이 나무(木)에 기대어 쉬어요!", "parts": [["亻", "사람", "뜻"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "사람(亻)이 [나무(木)에 기대어 쉬는 모습]이에요. 그래서 '쉴 휴'!", "rel": [["木", "짝 · 나무"], ["林", "짝 · 木이 든 글자"]]}, "各": {"em": "👣", "pic": "발과 입으로 저마다", "say": "발(夂)이 각기 다른 입(口)으로 들어가요", "parts": [["夂", "발", "뜻"], ["口", "입", "뜻"]], "kind": "상형", "ety": "[발(夂)이 각기 다른 입(口)으로 들어가요] → 각각!", "rel": []}, "界": {"em": "🗺️", "pic": "밭 사이의 경계", "say": "밭(田)을 갈라놓는 경계(介)!", "parts": [["田", "밭", "뜻"], ["介", "낄 개", "소리"]], "kind": "상형", "ety": "[밭(田)을 갈라놓는 경계(介)] → 지경!", "rel": []}, "計": {"em": "🧮", "pic": "말로 헤아려 세다", "say": "말(言)로 열(十)을 세며 헤아려요", "parts": [["言", "말씀", "뜻"], ["十", "열", "소리"]], "kind": "상형", "ety": "[말(言)로 열(十)을 세며 헤아려요] → 셀!", "rel": []}, "高": {"em": "🏔️", "pic": "높은 망루", "say": "높이 솟은 누각과 탑돌이!", "parts": [], "kind": "상형", "ety": "[높이 솟은 누각과 탑돌이] → 높을!", "rel": []}, "果": {"em": "🍎", "pic": "나무 위의 열매", "say": "나무(木) 위에 열린 동그란 열매(田)!", "parts": [["田", "열매", "뜻"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "[나무(木) 위에 열린 동그란 열매(田)] → 실과!", "rel": []}, "光": {"em": "✨", "pic": "사람 머리 위 불꽃 빛", "say": "머리 위 불꽃(火) 같은 빛이 뻗어 나와요", "parts": [], "kind": "상형", "ety": "[머리 위 불꽃(火) 같은 빛이 뻗어 나와요] → 빛!", "rel": []}, "球": {"em": "⚽", "pic": "구슬 공", "say": "둥글게 다듬은 옥돌(玉)!", "parts": [["王", "구슬", "뜻"], ["求", "구할 구", "소리"]], "kind": "상형", "ety": "[둥글게 다듬은 옥돌(玉)] → 공!", "rel": []}, "對": {"em": "🆚", "pic": "마주 대하다", "say": "손(寸)으로 마주 대한 상대!", "parts": [], "kind": "회의", "ety": "[손(寸)으로 마주 대한 상대] → 대할!", "rel": []}, "圖": {"em": "🗺️", "pic": "담 안에 그린 지도", "say": "울타리(囗) 안에 그려 놓은 그림!", "parts": [], "kind": "회의", "ety": "[울타리(囗) 안에 그려 놓은 그림] → 그림!", "rel": []}, "童": {"em": "🧒", "pic": "아이", "say": "대(立) 위에 선 아이!", "parts": [["立", "설", "뜻"], ["里", "마을", "뜻"]], "kind": "상형", "ety": "[대(立) 위에 선 아이] → 아이!", "rel": []}, "樂": {"em": "🎵", "pic": "나무 받침 위의 악기", "say": "나무(木) 위에 북과 실이 어우러져 즐거워요", "parts": [], "kind": "회의", "ety": "[나무(木) 위에 북과 실이 어우러져 즐거워요] → 즐길 락·노래 악!", "rel": []}, "明": {"em": "🌞", "pic": "해와 달이 함께", "say": "해(日)와 달(月)이 같이 떠서 환해요!", "parts": [["日", "해", "뜻"], ["月", "달", "뜻"]], "kind": "상형", "ety": "해(日)와 달(月)이 [나란히 빛나 세상이 환해요]. 반대는 '어두울 암(暗)'!", "rel": [["日", "짝 · 해"], ["月", "짝 · 달"]]}, "聞": {"em": "👂", "pic": "문에서 귀로 듣다", "say": "문(門) 안에서 귀(耳)로 들어요!", "parts": [["門", "문", "뜻"], ["耳", "귀", "뜻"]], "kind": "상형", "ety": "문(門) 사이로 [귀(耳)를 기울여 듣는 모습]이에요. 문 안에 입(口)이면 '물을 문(問)'!", "rel": [["問", "닮은 글자 · 묻다"], ["門", "짝 · 문"]]}, "雪": {"em": "❄️", "pic": "비가 빗자루로 쌓인 눈", "say": "비(雨)가 빗자루(彐)로 쓸어 쌓인 눈이에요!", "parts": [["雨", "비", "뜻"], ["彐", "빗자루", "뜻"]], "kind": "상형", "ety": "하늘(雨)에서 [빗자루(彐)로 쓸 수 있을 만큼] 소복이 내린 게 눈이에요.", "rel": [["雨", "짝 · 비"], ["冬", "짝 · 겨울"]]}, "新": {"em": "🌱", "pic": "나무를 도끼로 베어 새로", "say": "도끼(斤)로 나무를 베어 새로 지어요", "parts": [["立", "설", "뜻"], ["木", "나무", "뜻"], ["斤", "도끼", "뜻"]], "kind": "상형", "ety": "[도끼(斤)로 나무를 베어 새로 지어요] → 새!", "rel": []}, "藥": {"em": "💊", "pic": "풀에서 나온 약", "say": "풀(艸)과 나무로 만든 약, 즐거워 낫게 해요", "parts": [["艹", "풀", "뜻"], ["樂", "즐길 락", "소리"]], "kind": "상형", "ety": "[풀(艸)과 나무로 만든 약, 즐거워 낫게 해요] → 약!", "rel": []}, "戰": {"em": "⚔️", "pic": "홀로 된 창으로 싸우다", "say": "창(戈)을 들고 맞서 싸워요", "parts": [["單", "홑 단", "뜻"], ["戈", "창", "뜻"]], "kind": "상형", "ety": "[창(戈)을 들고 맞서 싸워요] → 싸움!", "rel": []}, "集": {"em": "🐦", "pic": "새가 나무에 모이다", "say": "새(隹)들이 나무(木) 위에 모여 앉아요", "parts": [["隹", "새", "뜻"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "[새(隹)들이 나무(木) 위에 모여 앉아요] → 모을!", "rel": []}, "風": {"em": "🌬️", "pic": "바람", "say": "벌레(虫)가 바람을 타고 날아요", "parts": [], "kind": "회의", "ety": "[벌레(虫)가 바람을 타고 날아요] → 바람!", "rel": []}, "會": {"em": "🤝", "pic": "사람들이 한데 모이다", "say": "지붕 아래 사람들이 모여 말(曰)해요", "parts": [], "kind": "회의", "ety": "[지붕 아래 사람들이 모여 말(曰)해요] → 모일!", "rel": []}, "感": {"em": "💗", "pic": "마음이 느끼다", "say": "모두(咸) 마음(心)에 느껴요", "parts": [["咸", "모두 함", "소리"], ["心", "마음", "뜻"]], "kind": "상형", "ety": "[모두(咸) 마음(心)에 느껴요] → 느낄!", "rel": []}, "強": {"em": "💪", "pic": "활시위가 굳세다", "say": "활(弓)을 힘껏 당겨 굳세요", "parts": [["弓", "활", "뜻"], ["口", "입", "뜻"], ["虫", "벌레", "뜻"]], "kind": "상형", "ety": "[활(弓)을 힘껏 당겨 굳세요] → 강할!", "rel": []}, "開": {"em": "🔓", "pic": "문을 활짝 열다", "say": "문(門)의 빗장을 두 손으로 열어요", "parts": [["門", "문", "뜻"], ["幵", "열다", "뜻"]], "kind": "상형", "ety": "[문(門)의 빗장을 두 손으로 열어요] → 열!", "rel": []}, "近": {"em": "🚶", "pic": "도끼 들고 가까이", "say": "길(辵) 위에서 도끼(斤) 자리까지 가까워요", "parts": [["辶", "걸어갈", "뜻"], ["斤", "도끼 근", "소리"]], "kind": "상형", "ety": "[길(辵) 위에서 도끼(斤) 자리까지 가까워요] → 가까울!", "rel": []}, "級": {"em": "🪜", "pic": "실로 매긴 등급", "say": "실(糸)로 매긴 등급의 차례!", "parts": [["糸", "실", "뜻"], ["及", "미칠 급", "소리"]], "kind": "상형", "ety": "[실(糸)로 매긴 등급의 차례] → 등급!", "rel": []}, "多": {"em": "➕", "pic": "저녁이 겹겹", "say": "저녁(夕)마다 둘이 겹쳐 많아요", "parts": [["夕", "저녁", "뜻"], ["夕", "저녁", "뜻"]], "kind": "상형", "ety": "[저녁(夕)마다 둘이 겹쳐 많아요] → 많을!", "rel": []}, "頭": {"em": "🙂", "pic": "머리", "say": "머리(頁)를 크게 그린 머리!", "parts": [["豆", "콩 두", "소리"], ["頁", "머리", "뜻"]], "kind": "상형", "ety": "[머리(頁)를 크게 그린 머리] → 머리!", "rel": []}, "禮": {"em": "🙏", "pic": "제사로 예를 갖추다", "say": "제사(示) 지내며 예를 갖춰 굽혀 절해요", "parts": [["礻", "제사", "뜻"], ["豊", "예도 례", "소리"]], "kind": "상형", "ety": "[제사(示) 지내며 예를 갖춰 굽혀 절해요] → 예도!", "rel": []}, "路": {"em": "🛤️", "pic": "발로 걷는 길", "say": "발(足)과 발(各)이 지나는 길!", "parts": [["足", "발", "뜻"], ["各", "각", "소리"]], "kind": "상형", "ety": "[발(足)과 발(各)이 지나는 길] → 길!", "rel": []}, "美": {"em": "💖", "pic": "양이 크면 아름답다", "say": "큰 양(羊)이 아름다워요", "parts": [["羊", "양", "뜻"], ["大", "큰", "뜻"]], "kind": "상형", "ety": "[큰 양(羊)이 아름다워요] → 아름다울!", "rel": []}, "病": {"em": "🤒", "pic": "병이 들다", "say": "병(丙)에 눕게 되는 탓!", "parts": [["疒", "병들", "뜻"], ["丙", "셋째 천간", "소리"]], "kind": "상형", "ety": "[병(丙)에 눕게 되는 탓] → 병!", "rel": []}, "本": {"em": "🌳", "pic": "나무의 뿌리", "say": "나무(木) 밑동에 한 줄을 그어 뿌리!", "parts": [["木", "나무", "뜻"], ["一", "뿌리", "뜻"]], "kind": "상형", "ety": "[나무(木) 밑동에 한 줄을 그어 뿌리] → 근본!", "rel": []}, "愛": {"em": "💞", "pic": "손과 발로 마음을 주다", "say": "손(爫)과 발(夂)로 마음(心)을 주는 사랑이에요!", "parts": [["爫", "손", "뜻"], ["心", "마음", "뜻"], ["夂", "발", "뜻"]], "kind": "상형", "ety": "손과 발로 [마음(心)을 감싸 주는 모습]이 사랑이에요.", "rel": [["心", "짝 · 마음"]]}, "溫": {"em": "♨️", "pic": "물이 따뜻하다", "say": "그릇(皿)에 담긴 물(氵)이 따뜻해요", "parts": [["氵", "물", "뜻"], ["昷", "따뜻할 온", "소리"]], "kind": "상형", "ety": "[그릇(皿)에 담긴 물(氵)이 따뜻해요] → 따뜻할!", "rel": []}, "遠": {"em": "🏔️", "pic": "길이 멀다", "say": "길(辵)과 옷을 챙겨 멀리 떠나요", "parts": [["辶", "걸어갈", "뜻"], ["袁", "길 원", "소리"]], "kind": "상형", "ety": "[길(辵)과 옷을 챙겨 멀리 떠나요] → 멀!", "rel": []}, "醫": {"em": "🩺", "pic": "술그릇과 창으로 병을 고치다", "say": "술(酉)과 화살(矢)로 병을 고쳐요", "parts": [["医", "화살 상자", "뜻"], ["殳", "창", "뜻"], ["酉", "술", "뜻"]], "kind": "상형", "ety": "[술(酉)과 화살(矢)로 병을 고쳐요] → 의원!", "rel": []}, "朝": {"em": "🌅", "pic": "아침 해와 달", "say": "아침 해와 달이 함께 있는 아침이에요!", "parts": [["倝", "아침 해", "뜻"], ["月", "달", "뜻"]], "kind": "상형", "ety": "아침 해와 [달(月)이 아직 남아 있는 때]가 아침이에요.", "rel": [["月", "짝 · 달"], ["日", "짝 · 해"]]}, "特": {"em": "⭐", "pic": "소와 절 - 특별히", "say": "소(牛) 가운데 유난히 다른 것!", "parts": [["牛", "소", "뜻"], ["寺", "절 사", "소리"]], "kind": "상형", "ety": "[소(牛) 가운데 유난히 다른 것] → 특별할!", "rel": []}, "行": {"em": "🚶", "pic": "걸어가다", "say": "왼발·오른발(彳)이 번갈아 걷는 모양!", "parts": [["彳", "걸음", "뜻"], ["亍", "걸음", "뜻"]], "kind": "상형", "ety": "[왼발·오른발(彳)이 번갈아 걷는 모양] → 다닐!", "rel": []}, "訓": {"em": "📖", "pic": "말과 내로 가르치다", "say": "말(言)로 내(川) 뜻을 가르쳐요", "parts": [["言", "말씀", "뜻"], ["川", "내 천", "소리"]], "kind": "상형", "ety": "[말(言)로 내(川) 뜻을 가르쳐요] → 가르칠!", "rel": []}, "價": {"em": "🏷️", "pic": "사람이 매기는 값", "say": "사람(亻)이 물건의 값을 매겨요", "parts": [["亻", "사람", "뜻"], ["賈", "값 가", "소리"]], "kind": "상형", "ety": "[사람(亻)이 물건의 값을 매겨요] → 값!", "rel": []}, "見": {"em": "👀", "pic": "눈과 다리로 보다", "say": "눈(目)을 크게 뜨고 다리(儿)로 서서 봐요", "parts": [["目", "눈", "뜻"], ["儿", "다리", "뜻"]], "kind": "상형", "ety": "[눈(目)을 크게 뜨고 다리(儿)로 서서 봐요] → 볼!", "rel": []}, "結": {"em": "🎀", "pic": "실로 길하게 맺다", "say": "실(糸)을 길(吉)하게 매어요", "parts": [["糸", "실", "뜻"], ["吉", "길할 길", "소리"]], "kind": "상형", "ety": "[실(糸)을 길(吉)하게 매어요] → 맺을!", "rel": []}, "決": {"em": "💦", "pic": "물이 터져 결단하다", "say": "물(氵)이 터져 나가듯 결단해요", "parts": [["氵", "물", "뜻"], ["夬", "가를 쾌", "소리"]], "kind": "상형", "ety": "[물(氵)이 터져 나가듯 결단해요] → 결단할!", "rel": []}, "敬": {"em": "🙇", "pic": "손으로 공경하다", "say": "풀처럼 공손히 꿇어 앉아 절해요", "parts": [["苟", "삼갈 구", "소리"], ["攵", "칠", "뜻"]], "kind": "상형", "ety": "[풀처럼 공손히 꿇어 앉아 절해요] → 공경!", "rel": []}, "觀": {"em": "🔭", "pic": "황새 눈으로 멀리 보다", "say": "황새처럼 눈(見)으로 멀리 봐요", "parts": [["雚", "황새 관", "소리"], ["見", "볼", "뜻"]], "kind": "상형", "ety": "[황새처럼 눈(見)으로 멀리 봐요] → 볼!", "rel": []}, "關": {"em": "🚪", "pic": "문을 걸어 잠그다", "say": "문(門)에 빗장을 걸어 닫아요", "parts": [["門", "문", "뜻"], ["糸", "실", "뜻"]], "kind": "상형", "ety": "[문(門)에 빗장을 걸어 닫아요] → 관계할!", "rel": []}, "廣": {"em": "🏞️", "pic": "집이 넓다", "say": "집(广)을 넓게 펴고 누런 흙까지!", "parts": [["广", "집", "뜻"], ["黃", "누를 황", "소리"]], "kind": "상형", "ety": "[집(广)을 넓게 펴고 누런 흙까지] → 넓을!", "rel": []}, "基": {"em": "🧱", "pic": "흙 위의 터", "say": "흙(土)을 튼튼히 쌓은 터!", "parts": [["其", "그 기", "소리"], ["土", "흙", "뜻"]], "kind": "상형", "ety": "[흙(土)을 튼튼히 쌓은 터] → 터!", "rel": []}, "能": {"em": "🐻", "pic": "곰의 힘", "say": "곰처럼 힘과 재주가 있어요", "parts": [], "kind": "상형", "ety": "[곰처럼 힘과 재주가 있어요] → 능할!", "rel": []}, "當": {"em": "🎯", "pic": "밭에 마땅하다", "say": "마땅한 밭(田)을 골라 세워요", "parts": [["尚", "오히려 상", "소리"], ["田", "밭", "뜻"]], "kind": "상형", "ety": "[마땅한 밭(田)을 골라 세워요] → 마땅!", "rel": []}, "德": {"em": "💎", "pic": "곧은 마음으로 걷다", "say": "곧은 눈(目)과 마음(心)으로 쌓은 덕!", "parts": [["彳", "걸음", "뜻"], ["直", "곧을", "뜻"], ["心", "마음", "뜻"]], "kind": "상형", "ety": "[곧은 눈(目)과 마음(心)으로 쌓은 덕] → 큰 덕!", "rel": []}, "獨": {"em": "🐕", "pic": "개가 홀로", "say": "개(犬) 한 마리가 홀로 서 있어요", "parts": [["犭", "개", "뜻"], ["蜀", "벌레 독", "소리"]], "kind": "상형", "ety": "[개(犬) 한 마리가 홀로 서 있어요] → 홀로!", "rel": []}, "旅": {"em": "🎒", "pic": "깃발 아래 군사들이 떠나다", "say": "사람들이 깃발(方) 아래 모여 떠나요", "parts": [], "kind": "회의", "ety": "[사람들이 깃발(方) 아래 모여 떠나요] → 나그네!", "rel": []}, "變": {"em": "🔄", "pic": "말과 실이 바뀌다", "say": "말(言)과 실(糸)이 뒤엉켜 바뀌어요", "parts": [["言", "말", "뜻"], ["糸", "실", "뜻"], ["攵", "칠", "뜻"]], "kind": "상형", "ety": "[말(言)과 실(糸)이 뒤엉켜 바뀌어요] → 변할!", "rel": []}, "福": {"em": "🍀", "pic": "제사로 복을 빌다", "say": "제단(示)에 술병을 올려 복을 빌어요", "parts": [["礻", "제사", "뜻"], ["畐", "가득할 복", "소리"]], "kind": "상형", "ety": "[제단(示)에 술병을 올려 복을 빌어요] → 복!", "rel": []}, "約": {"em": "🤝", "pic": "실로 묶어 약속", "say": "실(糸)로 맺은 약속!", "parts": [["糸", "실", "뜻"], ["勺", "구기 작", "소리"]], "kind": "상형", "ety": "[실(糸)로 맺은 약속] → 맺을!", "rel": []}, "雨": {"em": "🌧️", "pic": "하늘에서 떨어지는 빗방울", "say": "하늘에서 빗방울이 콩콩 내려요", "parts": [], "kind": "상형", "ety": "[하늘에서 빗방울이 콩콩 내려요] → 비!", "rel": []}, "加": {"em": "➕", "pic": "힘과 입 - 더하다", "say": "힘(力)과 입(口)이 더해져요", "parts": [["力", "힘", "뜻"], ["口", "입", "뜻"]], "kind": "상형", "ety": "[힘(力)과 입(口)이 더해져요] → 더할!", "rel": []}, "可": {"em": "👌", "pic": "입으로 옳다고 하다", "say": "입(口)으로 옳다고 말해요", "parts": [["口", "입", "뜻"], ["丂", "공교할 교", "소리"]], "kind": "상형", "ety": "[입(口)으로 옳다고 말해요] → 옳을!", "rel": []}, "改": {"em": "🔄", "pic": "몸을 고쳐 치다", "say": "자기(己)를 채찍질(攴)해 고쳐요", "parts": [["己", "몸", "뜻"], ["攵", "칠", "뜻"]], "kind": "상형", "ety": "[자기(己)를 채찍질(攴)해 고쳐요] → 고칠!", "rel": []}, "建": {"em": "🏗️", "pic": "붓으로 세우다", "say": "붓(聿)으로 세울(廴) 계획을 그어요", "parts": [["廴", "이을", "뜻"], ["聿", "붓 률", "소리"]], "kind": "상형", "ety": "[붓(聿)으로 세울(廴) 계획을 그어요] → 세울!", "rel": []}, "輕": {"em": "🪶", "pic": "수레가 가볍다", "say": "수레(車)가 가볍게 달려요", "parts": [["車", "수레", "뜻"], ["巠", "가로될 경", "소리"]], "kind": "상형", "ety": "[수레(車)가 가볍게 달려요] → 가벼울!", "rel": []}, "景": {"em": "🌄", "pic": "해와 서울 - 볕", "say": "해(日)가 서울(京) 위에 비치는 볼거리!", "parts": [["日", "해", "뜻"], ["京", "서울 경", "소리"]], "kind": "상형", "ety": "[해(日)가 서울(京) 위에 비치는 볼거리] → 볕·경치!", "rel": []}, "橋": {"em": "🌉", "pic": "높은 나무다리", "say": "나무(木)를 높이(喬) 걸어 놓은 다리!", "parts": [["木", "나무", "뜻"], ["喬", "높을 교", "소리"]], "kind": "상형", "ety": "[나무(木)를 높이(喬) 걸어 놓은 다리] → 다리!", "rel": []}, "貴": {"em": "💎", "pic": "재물이 귀하다", "say": "돈(貝)이 겹쳐 귀해요", "parts": [["貝", "조개", "뜻"], ["中", "가운데", "뜻"], ["一", "하늘", "뜻"]], "kind": "상형", "ety": "[돈(貝)이 겹쳐 귀해요] → 귀할!", "rel": []}, "規": {"em": "📏", "pic": "사내가 보는 규칙", "say": "어른(夫)이 본보기(見)를 정해요", "parts": [["夫", "사내", "뜻"], ["見", "볼", "뜻"]], "kind": "상형", "ety": "[어른(夫)이 본보기(見)를 정해요] → 법!", "rel": []}, "給": {"em": "🎁", "pic": "실을 합해 주다", "say": "실(糸)을 합(合)쳐 고르게 나눠 줘요", "parts": [["糸", "실", "뜻"], ["合", "합할 합", "소리"]], "kind": "상형", "ety": "[실(糸)을 합(合)쳐 고르게 나눠 줘요] → 줄!", "rel": []}, "期": {"em": "📅", "pic": "기약한 달", "say": "달(月)로 정한 기한(其)!", "parts": [["其", "그 기", "소리"], ["月", "달", "뜻"]], "kind": "상형", "ety": "[달(月)로 정한 기한(其)] → 기약!", "rel": []}, "談": {"em": "💭", "pic": "말이 불꽃처럼", "say": "불(炎)처럼 뜨겁게 말(言)을 주고받아요", "parts": [["言", "말", "뜻"], ["炎", "불꽃 염", "소리"]], "kind": "상형", "ety": "[불(炎)처럼 뜨겁게 말(言)을 주고받아요] → 말씀!", "rel": []}, "島": {"em": "🏝️", "pic": "산 위의 새 - 섬", "say": "새(鳥)가 앉을 수 없을 만큼 바다에 홀로 솟은 산(山)!", "parts": [["鳥", "새", "소리"], ["山", "산", "뜻"]], "kind": "상형", "ety": "[새(鳥)가 앉을 수 없을 만큼 바다에 홀로 솟은 산(山)] → 섬!", "rel": []}, "買": {"em": "🛒", "pic": "그물로 조개를 사다", "say": "그물(网)로 돈(貝)을 벌어 물건을 사요", "parts": [["罒", "그물", "뜻"], ["貝", "조개", "뜻"]], "kind": "상형", "ety": "[그물(网)로 돈(貝)을 벌어 물건을 사요] → 살!", "rel": []}, "賣": {"em": "💰", "pic": "조개를 팔다", "say": "더 많이 팔아요", "parts": [["士", "선비", "뜻"], ["罒", "그물", "뜻"], ["貝", "조개", "뜻"]], "kind": "상형", "ety": "[더 많이 팔아요] → 팔!", "rel": []}, "無": {"em": "🚫", "pic": "없다", "say": "불(火)과 나무가 다 타 없어져요", "parts": [], "kind": "상형", "ety": "[불(火)과 나무가 다 타 없어져요] → 없을!", "rel": []}, "思": {"em": "🤔", "pic": "밭 위의 마음 - 생각", "say": "밭(田)처럼 넓은 마음(心)으로 생각해요", "parts": [["田", "밭", "뜻"], ["心", "마음", "뜻"]], "kind": "상형", "ety": "[밭(田)처럼 넓은 마음(心)으로 생각해요] → 생각!", "rel": []}, "善": {"em": "😇", "pic": "양과 말 - 착하다", "say": "양(羊)처럼 착하고 말(口)도 곱게!", "parts": [["羊", "양", "뜻"], ["言", "말", "뜻"]], "kind": "상형", "ety": "[양(羊)처럼 착하고 말(口)도 곱게] → 착할!", "rel": []}, "假": {"em": "🎭", "pic": "사람이 빌리다", "say": "사람(亻)이 빌린(叚) 잠깐의 시간!", "parts": [["亻", "사람", "뜻"], ["叚", "빌릴 가", "소리"]], "kind": "상형", "ety": "[사람(亻)이 빌린(叚) 잠깐의 시간] → 거짓!", "rel": []}, "街": {"em": "🏙️", "pic": "다니는 거리", "say": "길(行) 위로 흙(圭)을 깐 번화가!", "parts": [["行", "다닐", "뜻"], ["圭", "홀 규", "소리"]], "kind": "상형", "ety": "[길(行) 위로 흙(圭)을 깐 번화가] → 거리!", "rel": []}, "康": {"em": "🛌", "pic": "집에서 편안히 건강", "say": "집(广) 아래 곡식이 넉넉해 편안해요", "parts": [["广", "집", "뜻"], ["庚", "별 경", "소리"]], "kind": "상형", "ety": "[집(广) 아래 곡식이 넉넉해 편안해요] → 편안!", "rel": []}, "檢": {"em": "🔍", "pic": "나무로 검사하다", "say": "나무(木)로 만든 패에 모두(僉) 확인해요", "parts": [["木", "나무", "뜻"], ["僉", "다 첨", "소리"]], "kind": "상형", "ety": "[나무(木)로 만든 패에 모두(僉) 확인해요] → 검사할!", "rel": []}, "境": {"em": "🌍", "pic": "흙의 경계", "say": "흙(土)으로 나눈 끝(竟) 지경!", "parts": [["土", "흙", "뜻"], ["竟", "마침내 경", "소리"]], "kind": "상형", "ety": "[흙(土)으로 나눈 끝(竟) 지경] → 지경!", "rel": []}, "經": {"em": "🧵", "pic": "실로 세로로 잇다", "say": "실(糸)이 처음부터 건너(巠) 이어 지나요", "parts": [["糸", "실", "뜻"], ["巠", "가로될 경", "소리"]], "kind": "상형", "ety": "[실(糸)이 처음부터 건너(巠) 이어 지나요] → 지날·글!", "rel": []}, "權": {"em": "⚖️", "pic": "저울대 - 권세", "say": "나무(木)로 만든 저울처럼 권세를 달아요", "parts": [["木", "나무", "뜻"], ["雚", "황새 관", "소리"]], "kind": "상형", "ety": "[나무(木)로 만든 저울처럼 권세를 달아요] → 권세!", "rel": []}, "極": {"em": "🌐", "pic": "나무 끝 - 극", "say": "나무(木) 기둥이 끝에 닿아요", "parts": [["木", "나무", "뜻"], ["亟", "빠를 극", "소리"]], "kind": "상형", "ety": "[나무(木) 기둥이 끝에 닿아요] → 다할·극진할!", "rel": []}, "器": {"em": "🍽️", "pic": "그릇 네 개와 개", "say": "입 네 개(口)로 담긴 그릇, 개(犬)가 지켜요", "parts": [["口", "그릇", "뜻"], ["口", "그릇", "뜻"], ["犬", "개", "뜻"]], "kind": "상형", "ety": "[입 네 개(口)로 담긴 그릇, 개(犬)가 지켜요] → 그릇!", "rel": []}, "難": {"em": "😥", "pic": "어렵다", "say": "어려워서 우는 새(隹)가 있어요", "parts": [["堇", "진흙", "뜻"], ["隹", "새", "뜻"]], "kind": "상형", "ety": "[어려워서 우는 새(隹)가 있어요] → 어려울!", "rel": []}, "達": {"em": "🏁", "pic": "양이 길을 통달", "say": "길(辵)을 거침없이 뻗어 양(羊)처럼 나아가요", "parts": [["辶", "걸어갈", "뜻"], ["羊", "양", "뜻"]], "kind": "상형", "ety": "[길(辵)을 거침없이 뻗어 양(羊)처럼 나아가요] → 통달할!", "rel": []}, "導": {"em": "🧭", "pic": "길을 손으로 이끌다", "say": "손(寸)으로 길(道)을 이끌어요", "parts": [["道", "길", "뜻"], ["寸", "손", "뜻"]], "kind": "상형", "ety": "[손(寸)으로 길(道)을 이끌어요] → 인도할!", "rel": []}, "律": {"em": "⚖️", "pic": "붓으로 법을 세우다", "say": "길(彳)을 따라 붓(聿)으로 새긴 법!", "parts": [["彳", "걸음", "뜻"], ["聿", "붓 률", "소리"]], "kind": "상형", "ety": "[길(彳)을 따라 붓(聿)으로 새긴 법] → 법칙!", "rel": []}, "博": {"em": "📚", "pic": "열십자로 넓게 펴다", "say": "열(十) 가지를 넓게 펴 안아요", "parts": [["十", "열", "뜻"], ["尃", "펼 부", "소리"]], "kind": "상형", "ety": "[열(十) 가지를 넓게 펴 안아요] → 넓을!", "rel": []}, "覺": {"em": "💡", "pic": "배움의 눈으로 깨닫다", "say": "배울(學) 때 눈(見)이 활짝 열려 깨달아요", "parts": [["見", "볼", "뜻"], ["爻", "괘", "뜻"], ["冖", "덮을", "뜻"]], "kind": "상형", "ety": "[배울(學) 때 눈(見)이 활짝 열려 깨달아요] → 깨달을!", "rel": []}, "簡": {"em": "📄", "pic": "대나무 쪽지 사이", "say": "대쪽(竹)에 사이(間)를 띄워 간단히 적어요", "parts": [["竹", "대", "뜻"], ["間", "사이 간", "소리"]], "kind": "상형", "ety": "[대쪽(竹)에 사이(間)를 띄워 간단히 적어요] → 대쪽·간략할!", "rel": []}, "甘": {"em": "🍯", "pic": "입에 단맛", "say": "입(口)에 단맛을 머금어요", "parts": [], "kind": "상형", "ety": "[입(口)에 단맛을 머금어요] → 달!", "rel": []}, "甲": {"em": "🛡️", "pic": "껍질·갑옷", "say": "단단한 껍질을 얹은 갑옷!", "parts": [], "kind": "상형", "ety": "[단단한 껍질을 얹은 갑옷] → 갑옷!", "rel": []}, "居": {"em": "🏡", "pic": "몸을 굽혀 옛 집에 살다", "say": "몸(尸)을 집(古)에 두고 살아요", "parts": [["尸", "몸", "뜻"], ["古", "옛 고", "소리"]], "kind": "상형", "ety": "[몸(尸)을 집(古)에 두고 살아요] → 살!", "rel": []}, "巨": {"em": "📐", "pic": "목수의 큰 곡자", "say": "사람이 자를 크게 벌리고 서 있어요", "parts": [], "kind": "상형", "ety": "[사람이 자를 크게 벌리고 서 있어요] → 클!", "rel": []}, "擊": {"em": "🥊", "pic": "수레와 손으로 치다", "say": "손(手)으로 수레(車)와 도끼(殳)를 쳐요", "parts": [["車", "수레", "뜻"], ["殳", "창", "뜻"], ["手", "손", "뜻"]], "kind": "상형", "ety": "[손(手)으로 수레(車)와 도끼(殳)를 쳐요] → 칠!", "rel": []}, "犬": {"em": "🐕", "pic": "개", "say": "개가 다리를 뻗고 앉아 있어요", "parts": [], "kind": "상형", "ety": "[개가 다리를 뻗고 앉아 있어요] → 개!", "rel": []}, "鏡": {"em": "🪞", "pic": "쇠 거울", "say": "쇠(金)로 닦은 거울(竟)!", "parts": [["金", "쇠", "뜻"], ["竟", "마침내 경", "소리"]], "kind": "상형", "ety": "[쇠(金)로 닦은 거울(竟)] → 거울!", "rel": []}, "鷄": {"em": "🐓", "pic": "새 닭", "say": "발톱(又)과 새(鳥)로 된 닭!", "parts": [["奚", "어찌 해", "소리"], ["隹", "새", "뜻"]], "kind": "상형", "ety": "[발톱(又)과 새(鳥)로 된 닭] → 닭!", "rel": []}, "骨": {"em": "🦴", "pic": "뼈", "say": "머리(冖) 아래 뼈마디가 줄줄이!", "parts": [], "kind": "상형", "ety": "[머리(冖) 아래 뼈마디가 줄줄이] → 뼈!", "rel": []}, "群": {"em": "🐑", "pic": "양 떼 무리", "say": "양(羊) 무리가 모여 군(君)처럼 있어요", "parts": [["君", "임금 군", "소리"], ["羊", "양", "뜻"]], "kind": "상형", "ety": "[양(羊) 무리가 모여 군(君)처럼 있어요] → 무리!", "rel": []}, "機": {"em": "⚙️", "pic": "나무 틀 - 기계", "say": "나무(木)로 만든 베틀과 몇(幾) 갈래 실!", "parts": [["木", "나무", "뜻"], ["幾", "얼마 기", "소리"]], "kind": "상형", "ety": "[나무(木)로 만든 베틀과 몇(幾) 갈래 실] → 틀·기계!", "rel": []}, "龍": {"em": "🐉", "pic": "용", "say": "뿔과 긴 몸을 가진 용이 구름을 타요", "parts": [], "kind": "상형", "ety": "[뿔과 긴 몸을 가진 용이 구름을 타요] → 용!", "rel": []}, "佳": {"em": "✨", "pic": "사람이 아름답다", "say": "사람(亻)이 흙(圭) 위에 바르게 서서 아름다워요", "parts": [["亻", "사람", "뜻"], ["圭", "홀 규", "소리"]], "kind": "상형", "ety": "[사람(亻)이 흙(圭) 위에 바르게 서서 아름다워요] → 아름다울!", "rel": []}, "架": {"em": "🪜", "pic": "더해진 시렁", "say": "나무(木)로 시렁을 얹고 더해(加)요", "parts": [["加", "더할 가", "소리"], ["木", "나무", "뜻"]], "kind": "상형", "ety": "[나무(木)로 시렁을 얹고 더해(加)요] → 시렁!", "rel": []}, "閣": {"em": "🏯", "pic": "문 안의 높은 집", "say": "문(門) 안에 각(各) 마루를 둔 높은 집!", "parts": [["門", "문", "뜻"], ["各", "각", "소리"]], "kind": "상형", "ety": "[문(門) 안에 각(各) 마루를 둔 높은 집] → 집!", "rel": []}, "肝": {"em": "🫀", "pic": "몸 속의 간", "say": "몸(肉) 속에 마른(干) 간!", "parts": [["月", "몸", "뜻"], ["干", "방패 간", "소리"]], "kind": "상형", "ety": "[몸(肉) 속에 마른(干) 간] → 간!", "rel": []}, "鑑": {"em": "🔍", "pic": "쇠로 만든 거울", "say": "쇠(金)로 만든 거울에 비춰 봐요", "parts": [["金", "쇠", "뜻"], ["監", "볼 감", "소리"]], "kind": "상형", "ety": "[쇠(金)로 만든 거울에 비춰 봐요] → 거울!", "rel": []}, "鋼": {"em": "🔩", "pic": "쇠로 된 강철", "say": "쇠(金)를 굳게(岡) 만든 강철!", "parts": [["金", "쇠", "뜻"], ["岡", "산등성 강", "소리"]], "kind": "상형", "ety": "[쇠(金)를 굳게(岡) 만든 강철] → 강철!", "rel": []}, "劍": {"em": "⚔️", "pic": "칼", "say": "칼(刀)과 함께(僉) 쥐는 무기!", "parts": [["僉", "다 첨", "소리"], ["刀", "칼", "뜻"]], "kind": "상형", "ety": "[칼(刀)과 함께(僉) 쥐는 무기] → 칼!", "rel": []}, "謙": {"em": "🙏", "pic": "말이 겸손하다", "say": "말(言)을 겸손(兼)하게 해요", "parts": [["言", "말", "뜻"], ["兼", "겸할 겸", "소리"]], "kind": "상형", "ety": "[말(言)을 겸손(兼)하게 해요] → 겸손할!", "rel": []}, "耕": {"em": "🚜", "pic": "쟁기로 밭을 갈다", "say": "쟁기(耒)로 밭(井)을 갈아요", "parts": [["耒", "쟁기", "뜻"], ["井", "우물 정", "소리"]], "kind": "상형", "ety": "[쟁기(耒)로 밭(井)을 갈아요] → 밭갈!", "rel": []}, "鼓": {"em": "🥁", "pic": "북을 치다", "say": "북(鼓)을 손으로 두드려 소리 내요", "parts": [["壴", "북", "뜻"], ["支", "칠", "뜻"]], "kind": "상형", "ety": "[북(鼓)을 손으로 두드려 소리 내요] → 북!", "rel": []}, "館": {"em": "🏨", "pic": "밥을 내주는 집", "say": "밥(食)을 내어 주는 집(官)!", "parts": [["食", "밥", "뜻"], ["官", "벼슬 관", "소리"]], "kind": "상형", "ety": "[밥(食)을 내어 주는 집(官)] → 집!", "rel": []}, "冠": {"em": "👑", "pic": "손으로 덮어쓴 갓", "say": "머리(冖) 위에 얹은 갓!", "parts": [["冖", "덮개", "뜻"], ["元", "으뜸", "뜻"], ["寸", "손", "뜻"]], "kind": "상형", "ety": "[머리(冖) 위에 얹은 갓] → 갓!", "rel": []}, "菊": {"em": "🌼", "pic": "풀 중의 국화", "say": "풀(艸) 가운데 국화를 모아 쥐어요", "parts": [["艹", "풀", "뜻"], ["匊", "쥘 국", "소리"]], "kind": "상형", "ety": "[풀(艸) 가운데 국화를 모아 쥐어요] → 국화!", "rel": []}, "琴": {"em": "🎹", "pic": "구슬과 금 - 거문고", "say": "옥(玉) 두 개를 얹고 줄을 매요", "parts": [["玨", "구슬", "뜻"], ["今", "이제 금", "소리"]], "kind": "상형", "ety": "[옥(玉) 두 개를 얹고 줄을 매요] → 거문고!", "rel": []}, "渴": {"em": "🥵", "pic": "물이 없어 목마르다", "say": "물(氵)이 마르고 갈증(曷)이 나요", "parts": [["氵", "물", "뜻"], ["曷", "어찌 갈", "소리"]], "kind": "상형", "ety": "[물(氵)이 마르고 갈증(曷)이 나요] → 목마를!", "rel": []}, "皆": {"em": "👥", "pic": "견주어 모두", "say": "비(比)처럼 둘이 함께!", "parts": [["比", "견줄", "뜻"], ["白", "흰", "뜻"]], "kind": "상형", "ety": "[비(比)처럼 둘이 함께] → 다!", "rel": []}, "肩": {"em": "🙋", "pic": "어깨", "say": "몸(肉) 위에 어깨(戶)!", "parts": [["戶", "문", "뜻"], ["月", "살", "뜻"]], "kind": "상형", "ety": "[몸(肉) 위에 어깨(戶)] → 어깨!", "rel": []}, "顧": {"em": "👀", "pic": "머리로 돌아보다", "say": "머리(頁)를 돌려 자주 살펴봐요", "parts": [["雇", "돌아볼 고", "소리"], ["頁", "머리", "뜻"]], "kind": "상형", "ety": "[머리(頁)를 돌려 자주 살펴봐요] → 돌아볼!", "rel": []}, "驅": {"em": "🐎", "pic": "말을 몰다", "say": "말(馬)을 몰고 달려요", "parts": [["馬", "말", "뜻"], ["區", "구분 구", "소리"]], "kind": "상형", "ety": "[말(馬)을 몰고 달려요] → 몰!", "rel": []}, "狗": {"em": "🐶", "pic": "개", "say": "개(犬) 중에 한 마리!", "parts": [["犭", "개", "뜻"], ["句", "글귀 구", "소리"]], "kind": "상형", "ety": "[개(犬) 중에 한 마리] → 개!", "rel": []}, "謹": {"em": "🤐", "pic": "말이 조심스럽다", "say": "말(言)을 삼가고 신중(堇)해요", "parts": [["言", "말", "뜻"], ["堇", "진흙 근", "소리"]], "kind": "상형", "ety": "[말(言)을 삼가고 신중(堇)해요] → 삼갈!", "rel": []}, "棄": {"em": "🗑️", "pic": "나무를 버리다", "say": "아이를 거꾸로 담은 바구니를 버려요", "parts": [["木", "나무", "뜻"], ["世", "세상", "뜻"]], "kind": "상형", "ety": "[아이를 거꾸로 담은 바구니를 버려요] → 버릴!", "rel": []}, "暮": {"em": "🌆", "pic": "해가 질 무렵", "say": "해(日)가 풀(艸) 아래로 지는 때!", "parts": [["莫", "없을 막", "소리"], ["日", "해", "뜻"]], "kind": "상형", "ety": "[해(日)가 풀(艸) 아래로 지는 때] → 저물!", "rel": []}, "鹿": {"em": "🦌", "pic": "사슴", "say": "뿔과 네 다리를 가진 사슴!", "parts": [], "kind": "상형", "ety": "[뿔과 네 다리를 가진 사슴] → 사슴!", "rel": []}, "霧": {"em": "🌫️", "pic": "비가 힘쓰듯 덮은 안개", "say": "비(雨)와 안개가 뭉게뭉게!", "parts": [["雨", "비", "뜻"], ["務", "힘쓸 무", "소리"]], "kind": "상형", "ety": "[비(雨)와 안개가 뭉게뭉게] → 안개!", "rel": []}, "蜜": {"em": "🍯", "pic": "지붕 아래 벌레 - 꿀", "say": "벌레(虫)가 모은 단 꿀!", "parts": [["宀", "지붕", "뜻"], ["必", "반드시", "뜻"], ["虫", "벌레", "뜻"]], "kind": "상형", "ety": "[벌레(虫)가 모은 단 꿀] → 꿀!", "rel": []}, "憩": {"em": "😴", "pic": "혀와 쉼 - 쉬다", "say": "혀(舌)와 코(自)와 마음(心)이 쉬어요", "parts": [["舌", "혀", "뜻"], ["息", "쉴 식", "뜻"]], "kind": "상형", "ety": "[혀(舌)와 코(自)와 마음(心)이 쉬어요] → 쉴!", "rel": []}, "雇": {"em": "🐦", "pic": "문 앞의 새 - 품팔이", "say": "새(隹)처럼 사람(戶)이 품팔이를 해요", "parts": [["戶", "문", "뜻"], ["隹", "새", "뜻"]], "kind": "상형", "ety": "[새(隹)처럼 사람(戶)이 품팔이를 해요] → 품팔!", "rel": []}, "瓜": {"em": "🍈", "pic": "오이·참외", "say": "덩굴에 매달린 오이 모양!", "parts": [], "kind": "상형", "ety": "[덩굴에 매달린 오이 모양] → 외!", "rel": []}, "購": {"em": "🛍️", "pic": "재물로 사다", "say": "돈(貝)을 모아(冓) 사요", "parts": [["貝", "재물", "뜻"], ["冓", "구조 구", "소리"]], "kind": "상형", "ety": "[돈(貝)을 모아(冓) 사요] → 살!", "rel": []}, "掘": {"em": "⛏️", "pic": "손으로 파다", "say": "손(手)으로 굴(屈)을 파요", "parts": [["扌", "손", "뜻"], ["屈", "굽힐 굴", "소리"]], "kind": "상형", "ety": "[손(手)으로 굴(屈)을 파요] → 팔!", "rel": []}, "棋": {"em": "♟️", "pic": "나무 바둑판", "say": "나무(木)로 만든 바둑판의 돌(其)!", "parts": [["木", "나무", "뜻"], ["其", "그 기", "소리"]], "kind": "상형", "ety": "[나무(木)로 만든 바둑판의 돌(其)] → 바둑!", "rel": []}, "濃": {"em": "☕", "pic": "물이 짙다", "say": "물(氵)과 농사(農)처럼 진해요", "parts": [["氵", "물", "뜻"], ["農", "농사 농", "소리"]], "kind": "상형", "ety": "[물(氵)과 농사(農)처럼 진해요] → 짙을!", "rel": []}, "鍛": {"em": "🔨", "pic": "쇠를 두드려 단련하다", "say": "쇠(金)를 두드려(段) 단단하게!", "parts": [["金", "쇠", "뜻"], ["段", "층계 단", "소리"]], "kind": "상형", "ety": "[쇠(金)를 두드려(段) 단단하게] → 쇠불릴!", "rel": []}, "膽": {"em": "💪", "pic": "몸 속 쓸개", "say": "몸(肉) 속의 큰(詹) 쓸개!", "parts": [["月", "몸", "뜻"], ["詹", "이를 첨", "소리"]], "kind": "상형", "ety": "[몸(肉) 속의 큰(詹) 쓸개] → 쓸개!", "rel": []}, "魔": {"em": "👹", "pic": "삼과 귀신 - 마귀", "say": "마귀(鬼)와 나무(麻)가 합쳐진 마귀!", "parts": [["麻", "삼 마", "소리"], ["鬼", "귀신", "뜻"]], "kind": "상형", "ety": "[마귀(鬼)와 나무(麻)가 합쳐진 마귀] → 마귀!", "rel": []}, "網": {"em": "🕸️", "pic": "실로 뜬 그물", "say": "실(糸)로 그물코를 엮어요", "parts": [["糸", "실", "뜻"], ["罔", "없을 망", "소리"]], "kind": "상형", "ety": "[실(糸)로 그물코를 엮어요] → 그물!", "rel": []}, "傘": {"em": "☂️", "pic": "우산", "say": "사람(人) 여럿이 지붕처럼 펴는 우산!", "parts": [], "kind": "상형", "ety": "[사람(人) 여럿이 지붕처럼 펴는 우산] → 우산!", "rel": []}, "嫁": {"em": "👰", "pic": "여자가 시집가다", "say": "여자(女)가 집(家)으로 시집가요", "parts": [["女", "여자", "뜻"], ["家", "집 가", "소리"]], "kind": "상형", "ety": "[여자(女)가 집(家)으로 시집가요] → 시집갈!", "rel": []}, "稼": {"em": "🌾", "pic": "벼를 심다", "say": "벼(禾)를 집(家)에서 기르는 일!", "parts": [["禾", "벼", "뜻"], ["家", "집 가", "소리"]], "kind": "상형", "ety": "[벼(禾)를 집(家)에서 기르는 일] → 심을!", "rel": []}, "殼": {"em": "🥚", "pic": "껍질", "say": "껍질을 벗겨 내는 껍질!", "parts": [["殳", "칼", "뜻"], ["壳", "껍질 각", "소리"]], "kind": "상형", "ety": "[껍질을 벗겨 내는 껍질] → 껍질!", "rel": []}, "諫": {"em": "🗣️", "pic": "말로 간하다", "say": "말(言)로 간(柬)하게 충고해요", "parts": [["言", "말", "뜻"], ["柬", "가릴 간", "소리"]], "kind": "상형", "ety": "[말(言)로 간(柬)하게 충고해요] → 간할!", "rel": []}, "堪": {"em": "🧱", "pic": "흙이 견디다", "say": "흙(土)을 견뎌(甚) 낼 수 있어요", "parts": [["土", "흙", "뜻"], ["甚", "심할 심", "소리"]], "kind": "상형", "ety": "[흙(土)을 견뎌(甚) 낼 수 있어요] → 견딜!", "rel": []}, "柑": {"em": "🍊", "pic": "나무의 단 귤", "say": "나무(木)에 달린 귤(甘)!", "parts": [["木", "나무", "뜻"], ["甘", "달 감", "소리"]], "kind": "상형", "ety": "[나무(木)에 달린 귤(甘)] → 귤!", "rel": []}, "薑": {"em": "🫚", "pic": "풀뿌리 생강", "say": "풀(艸) 가운데 매운 생강(畺)!", "parts": [["艹", "풀", "뜻"], ["畺", "경계 강", "소리"]], "kind": "상형", "ety": "[풀(艸) 가운데 매운 생강(畺)] → 생강!", "rel": []}, "羹": {"em": "🍲", "pic": "양고기 국", "say": "양(羊)과 고기(美)로 끓인 국물!", "parts": [["羔", "새끼 양", "뜻"], ["美", "맛있을", "뜻"]], "kind": "상형", "ety": "[양(羊)과 고기(美)로 끓인 국물] → 국!", "rel": []}, "怯": {"em": "😨", "pic": "마음이 겁나다", "say": "마음(心)이 겁이 나 무서워해요", "parts": [["忄", "마음", "뜻"], ["去", "갈 거", "소리"]], "kind": "상형", "ety": "[마음(心)이 겁이 나 무서워해요] → 겁낼!", "rel": []}, "鯨": {"em": "🐋", "pic": "물고기 고래", "say": "물고기(魚) 가운데 가장 큰(京) 고래!", "parts": [["魚", "물고기", "뜻"], ["京", "서울 경", "소리"]], "kind": "상형", "ety": "[물고기(魚) 가운데 가장 큰(京) 고래] → 고래!", "rel": []}, "頸": {"em": "🦒", "pic": "목", "say": "목(巠)과 머리(頁) 사이!", "parts": [["巠", "가로될 경", "소리"], ["頁", "목", "뜻"]], "kind": "상형", "ety": "[목(巠)과 머리(頁) 사이] → 목!", "rel": []}, "敲": {"em": "🔨", "pic": "높은 곳을 두드리다", "say": "높은(高) 곳을 손이나 도구로 두드려요", "parts": [["高", "높을 고", "소리"], ["攴", "칠", "뜻"]], "kind": "상형", "ety": "[높은(高) 곳을 손이나 도구로 두드려요] → 두드릴!", "rel": []}, "蟬": {"em": "🦗", "pic": "벌레 매미", "say": "벌레(虫)가 홀로(單) 나무에 붙어 울어요", "parts": [["虫", "벌레", "뜻"], ["單", "홑 단", "소리"]], "kind": "상형", "ety": "[벌레(虫)가 홀로(單) 나무에 붙어 울어요] → 매미!", "rel": []}, "鬚": {"em": "🧔", "pic": "긴 머리 수염", "say": "머리털(髟) 아래 기다란 수염!", "parts": [["髟", "긴 머리", "뜻"], ["須", "수염 수", "소리"]], "kind": "상형", "ety": "[머리털(髟) 아래 기다란 수염] → 수염!", "rel": []}, "漱": {"em": "🪥", "pic": "물로 입을 씻다", "say": "물(氵)로 입안을 씻어 양치해요", "parts": [["氵", "물", "뜻"], ["束", "묶을", "뜻"], ["欠", "하품", "뜻"]], "kind": "상형", "ety": "[물(氵)로 입안을 씻어 양치해요] → 양치할!", "rel": []}, "嶽": {"em": "🏔️", "pic": "산과 옥 - 큰 산", "say": "산(山) 위에 큰 산이 겹친 높은 산!", "parts": [["山", "산", "뜻"], ["獄", "옥 악", "소리"]], "kind": "상형", "ety": "[산(山) 위에 큰 산이 겹친 높은 산] → 큰산!", "rel": []}, "鵝": {"em": "🦢", "pic": "나와 새 - 거위", "say": "새(鳥) 가운데 내(我)처럼 울며 걸어요", "parts": [["我", "나 아", "소리"], ["鳥", "새", "뜻"]], "kind": "상형", "ety": "[새(鳥) 가운데 내(我)처럼 울며 걸어요] → 거위!", "rel": []}, "蛾": {"em": "🦋", "pic": "벌레 나방", "say": "벌레(虫)가 나(我)처럼 불빛에 날아들어요", "parts": [["虫", "벌레", "뜻"], ["我", "나 아", "소리"]], "kind": "상형", "ety": "[벌레(虫)가 나(我)처럼 불빛에 날아들어요] → 누에나방!", "rel": []}, "翅": {"em": "🪽", "pic": "깃 날개", "say": "날개(羽)를 지(支)처럼 펴요", "parts": [["支", "지탱할", "소리"], ["羽", "깃", "뜻"]], "kind": "상형", "ety": "[날개(羽)를 지(支)처럼 펴요] → 날개!", "rel": []}, "溯": {"em": "⬆️", "pic": "물을 거슬러 오르다", "say": "물(氵)을 거슬러(朔) 올라가요", "parts": [["氵", "물", "뜻"], ["朔", "초하루 삭", "소리"]], "kind": "상형", "ety": "[물(氵)을 거슬러(朔) 올라가요] → 거슬러올라갈!", "rel": []}, "猩": {"em": "🦧", "pic": "개와 별 - 오랑우탄", "say": "짐승(犬) 중 붉고 별(星)처럼 큰 원숭이!", "parts": [["犭", "개", "뜻"], ["星", "별 성", "소리"]], "kind": "상형", "ety": "[짐승(犬) 중 붉고 별(星)처럼 큰 원숭이] → 성성이!", "rel": []}, "鎧": {"em": "🛡️", "pic": "쇠 갑옷", "say": "쇠(金)로 만든 갑옷(豈)!", "parts": [["金", "쇠", "뜻"], ["豈", "어찌 개", "소리"]], "kind": "상형", "ety": "[쇠(金)로 만든 갑옷(豈)] → 갑옷!", "rel": []}, "鋸": {"em": "🪚", "pic": "쇠 톱", "say": "쇠(金)로 만든 톱, 날이 촘촘해요", "parts": [["金", "쇠", "뜻"], ["居", "살 거", "소리"]], "kind": "상형", "ety": "[쇠(金)로 만든 톱, 날이 촘촘해요] → 톱!", "rel": []}, "稽": {"em": "🙋", "pic": "벼와 맛 - 상고하다", "say": "벼(禾)를 늘어놓고 머물며 헤아려요", "parts": [["禾", "벼", "뜻"], ["旨", "뜻 지", "소리"]], "kind": "상형", "ety": "[벼(禾)를 늘어놓고 머물며 헤아려요] → 머무를!", "rel": []}, "婿": {"em": "🤵", "pic": "사위", "say": "여자(女) 곁에 사위가 서요", "parts": [["女", "여자", "뜻"], ["胥", "서로 서", "소리"]], "kind": "상형", "ety": "[여자(女) 곁에 사위가 서요] → 사위!", "rel": []}, "噬": {"em": "😬", "pic": "입으로 깨물다", "say": "입(口)으로 깨물어 씹어요", "parts": [["口", "입", "뜻"], ["筮", "점칠 서", "소리"]], "kind": "상형", "ety": "[입(口)으로 깨물어 씹어요] → 씹을!", "rel": []}, "轡": {"em": "🐴", "pic": "실과 수레 - 고삐", "say": "수레(車)와 실(糸)로 만든 고삐!", "parts": [["糸", "실", "뜻"], ["車", "수레", "뜻"], ["口", "입", "뜻"]], "kind": "상형", "ety": "[수레(車)와 실(糸)로 만든 고삐] → 고삐!", "rel": []}, "霏": {"em": "🌨️", "pic": "비와 아닐 - 눈보라", "say": "비(雨)와 가랑비(非)가 펄펄 내려요", "parts": [["雨", "비", "뜻"], ["非", "아닐 비", "소리"]], "kind": "상형", "ety": "[비(雨)와 가랑비(非)가 펄펄 내려요] → 눈펄펄내릴!", "rel": []}, "羆": {"em": "🐻", "pic": "그물과 곰 - 불곰", "say": "그물(网)처럼 큰 곰!", "parts": [["罒", "그물", "뜻"], ["熊", "곰 웅", "뜻"]], "kind": "상형", "ety": "[그물(网)처럼 큰 곰] → 곰!", "rel": []}, "鬢": {"em": "💈", "pic": "긴 머리와 손 - 귀밑머리", "say": "머리털(髟)이 손님(賓)처럼 드리운 살쩍!", "parts": [["髟", "긴 머리", "뜻"], ["賓", "손 빈", "소리"]], "kind": "상형", "ety": "[머리털(髟)이 손님(賓)처럼 드리운 살쩍] → 살쩍!", "rel": []}, "螫": {"em": "🐝", "pic": "벌레가 쏘다", "say": "벌레(虫)가 침으로 쏠 때!", "parts": [["虫", "벌레", "뜻"], ["敕", "조서 칙", "소리"]], "kind": "상형", "ety": "[벌레(虫)가 침으로 쏠 때] → 쏠!", "rel": []}, "榭": {"em": "🏛️", "pic": "나무와 쏠 - 정자", "say": "나무(木)로 높이 세운 정자!", "parts": [["木", "나무", "뜻"], ["射", "쏠 사", "소리"]], "kind": "상형", "ety": "[나무(木)로 높이 세운 정자] → 정자!", "rel": []}, "簑": {"em": "🧥", "pic": "대와 쇠함 - 도롱이", "say": "대(竹)를 엮어 만든 도롱이!", "parts": [["竹", "대", "뜻"], ["衰", "쇠할 쇠", "소리"]], "kind": "상형", "ety": "[대(竹)를 엮어 만든 도롱이] → 도롱이!", "rel": []}, "鏗": {"em": "🔔", "pic": "쇠와 굳을 - 쇳소리", "say": "쇠(金)와 굳을(堅) 소리가 쨍그랑!", "parts": [["金", "쇠", "뜻"], ["堅", "굳을 견", "소리"]], "kind": "상형", "ety": "[쇠(金)와 굳을(堅) 소리가 쨍그랑] → 금석소리!", "rel": []}, "蟋": {"em": "🦗", "pic": "벌레와 다 - 귀뚜라미", "say": "벌레(虫)가 가을(悉)에 우는 귀뚜라미!", "parts": [["虫", "벌레", "뜻"], ["悉", "다 실", "소리"]], "kind": "상형", "ety": "[벌레(虫)가 가을(悉)에 우는 귀뚜라미] → 귀뚜라미!", "rel": []}, "醞": {"em": "🍶", "pic": "술과 따뜻할 - 술 빚다", "say": "술독(酉) 안에서 술이 무르익어요", "parts": [["酉", "술", "뜻"], ["昷", "따뜻할 온", "소리"]], "kind": "상형", "ety": "[술독(酉) 안에서 술이 무르익어요] → 술빚을!", "rel": []}};
+  var VIDEOS = [{"id": "NtB3mGYW9qo", "cat": "마법천자문", "title": "마법천자문 시즌1 · 1화 화과산의 손오공과 타올라라 불 화(火)", "ch": "뚝딱맨TV", "dur": "23:46"}, {"id": "r8poOCEf8Ek", "cat": "마법천자문", "title": "마법천자문 시즌1 · 2화 혼세마왕의 공격과 내리쳐라 번개 전", "ch": "뚝딱맨TV", "dur": "23:31"}, {"id": "Ki6rHAecyac", "cat": "마법천자문", "title": "마법천자문 시즌1 · 5화 봉인된 근두운과 자라나라 나무 목", "ch": "뚝딱맨TV", "dur": "23:36"}, {"id": "iVLSXrg_Gco", "cat": "마법천자문", "title": "마법천자문 시즌1 · 7화 지옥의 생사부와 길어져라 길 장", "ch": "뚝딱맨TV", "dur": "23:46"}, {"id": "RulKh9AuT7c", "cat": "마법천자문", "title": "마법천자문 시즌1 · 8화 봉인 풀린 여의필과 얼어라 얼음 빙", "ch": "뚝딱맨TV", "dur": "23:46"}, {"id": "4_Bss8YOVOk", "cat": "마법천자문", "title": "마법천자문 시즌1 · 10화 지하 미궁의 마수와 찾아라 찾을 탐", "ch": "뚝딱맨TV", "dur": "23:48"}, {"id": "KFmBWinHmmQ", "cat": "마법천자문", "title": "마법천자문 시즌1 · 15화 신비의 마법 천자 패와 친구의 이름으로 벗 우", "ch": "뚝딱맨TV", "dur": "23:52"}, {"id": "Lj370NroiPA", "cat": "마법천자문", "title": "마법천자문 시즌1 · 20화 혼세마왕과 호킹의 대격돌과 터져라 터질 폭", "ch": "뚝딱맨TV", "dur": "23:45"}, {"id": "44wzKUn-qJY", "cat": "마법천자문", "title": "마법천자문 시즌1 · 26화 최후의 결전과 서로를 이어주는 마음, 사랑 애", "ch": "뚝딱맨TV", "dur": "24:01"}, {"id": "876sGEw_oko", "cat": "마법천자문", "title": "마법천자문 1화~3화 모아보기 · 손오공의 한자 대모험!", "ch": "뚝딱맨TV", "dur": "1:03:17"}, {"id": "LCdsFEA7RD8", "cat": "마법천자문", "title": "마법천자문 시즌1 특별편(상) · 60분 핵심 줄거리 하이라이트", "ch": "뚝딱맨TV", "dur": "1:01:37"}, {"id": "FMjX9YeDwtM", "cat": "한자왕국", "title": "스쿨랜드 한자왕국 · 엄마가 달라졌다!", "ch": "EBS 키즈", "dur": ""}, {"id": "gzddGUszbac", "cat": "한자왕국", "title": "스쿨랜드 한자왕국 · 반칙왕 축구시합", "ch": "EBS 키즈", "dur": ""}, {"id": "0HtanVPrjig", "cat": "한자왕국", "title": "스쿨랜드 한자왕국 · 전기 먹는 까마귀", "ch": "EBS 키즈", "dur": ""}, {"id": "iqNoXKhLHQ4", "cat": "한자왕국", "title": "스쿨랜드 한자왕국 · 지구 온난화를 막아라", "ch": "EBS 키즈", "dur": ""}, {"id": "iLteLBJVVZc", "cat": "한자왕국", "title": "스쿨랜드 한자왕국 · 방송국에 온 왕자", "ch": "EBS 키즈", "dur": ""}, {"id": "BnxeoxWHw8k", "cat": "한자대모험", "title": "한자대모험 1화 · 십이지신의 봉인", "ch": "깨비키즈", "dur": "8:10"}, {"id": "CSwmRhvlAxw", "cat": "한자대모험", "title": "한자대모험 2화 · 쥐의 신을 찾다", "ch": "깨비키즈", "dur": "12:22"}, {"id": "dsoIy0_UaWw", "cat": "한자대모험", "title": "한자대모험 3화 · 소의 신을 찾다", "ch": "깨비키즈", "dur": "12:58"}, {"id": "Wxa_7RiNxbY", "cat": "한자대모험", "title": "한자대모험 4화 · 호랑이 신을 찾다", "ch": "깨비키즈", "dur": "13:59"}, {"id": "8Eeus5J9qn8", "cat": "한자대모험", "title": "한자대모험 13화 · 돼지의 신을 찾다", "ch": "깨비키즈", "dur": "13:42"}, {"id": "fk-03abN1X0", "cat": "스토리·만화", "title": "까부리아 한자 마법 · 불 화(火) vs 물 수(水)", "ch": "KBSKids", "dur": "7:22"}, {"id": "s2HKTVIAf7w", "cat": "스토리·만화", "title": "까부리아 한자 마법 · 달 월(月) vs 날 일(日)", "ch": "KBSKids", "dur": "8:01"}, {"id": "zNgxSfGiiOI", "cat": "스토리·만화", "title": "까부리아 한자 마법 · 아비 부(父) vs 어미 모(母)", "ch": "KBSKids", "dur": "9:32"}, {"id": "r0Z2U2LNIJA", "cat": "스토리·만화", "title": "천하무적 한자 900 · EP01 일월(日月)", "ch": "EBS Learning", "dur": "5:15"}, {"id": "DruXldpsbC8", "cat": "스토리·만화", "title": "천하무적 한자 900 · 11회 부모", "ch": "EBS Learning", "dur": "4:56"}, {"id": "1u06mMkvcYA", "cat": "스토리·만화", "title": "천하무적 한자 900 · 48회 상하", "ch": "EBS Learning", "dur": "4:34"}, {"id": "uiZ0B1euiyw", "cat": "스토리·만화", "title": "개과천선 改過遷善 · 만화 고사성어", "ch": "헉깨비", "dur": "4:55"}, {"id": "c5dJcSg5byU", "cat": "스토리·만화", "title": "결초보은 結草報恩 · 만화 고사성어", "ch": "헉깨비", "dur": "4:33"}, {"id": "qWFXiNs7yIc", "cat": "스토리·만화", "title": "스토리로 들으며 익히는 급수 한자 · 생활 한자", "ch": "지니키즈", "dur": "19:52"}, {"id": "kZkMNd4zllM", "cat": "한자송", "title": "8급 한자 50자 [2026 개정판] 한자좋아좋아", "ch": "홍선생미술", "dur": "1:26"}, {"id": "onkDbbUEEjI", "cat": "한자송", "title": "한자 8급 · 한자 비밀 상자 열어주마", "ch": "홍선생미술", "dur": "1:23"}, {"id": "KdyIs-nDuoQ", "cat": "한자송", "title": "한자 7급 · 한자가 재미있어요", "ch": "홍선생미술", "dur": "2:47"}, {"id": "bmucw9XFFWg", "cat": "한자송", "title": "한자 8급송 · 따라만 해도 외워지네", "ch": "주니토니", "dur": "4:45"}, {"id": "qk6ofM_wwB0", "cat": "한자송", "title": "한자 7급송 · 따라만 해도 외워지네", "ch": "주니토니", "dur": "4:15"}, {"id": "pVRapRtXCGk", "cat": "한자송", "title": "한자송 모음 · 연속듣기", "ch": "톰토미", "dur": "9:03"}, {"id": "aPEOzNTQeZY", "cat": "한자송", "title": "한자숫자송 · 숫자를 한자로 배워보자", "ch": "톰토미", "dur": "2:46"}, {"id": "ihpyZCGwRP4", "cat": "한자송", "title": "비주얼 한자 25편 · 男(남자 남), 子(아들 자)", "ch": "스마트올TV", "dur": "1:46"}, {"id": "ZPzVei4jyOs", "cat": "한자송", "title": "[한자 50개] 기초한자 8급동요 모아듣기", "ch": "신비한자", "dur": "8:10"}];
+
+  var BY_LEVEL = LEVELS.map(function () { return []; });
+  var CHAR_BY_C = {};
+  DATA.forEach(function (d, i) { d.i = i; BY_LEVEL[d.lv].push(d); CHAR_BY_C[d.c] = d; });
+
+  var ALL_WORDS = {};
+  DATA.forEach(function (d) {
+    d.w.forEach(function (w) { if (Array.from(w[0]).length === 2) ALL_WORDS[w[0]] = true; });
+  });
+
+  /* ── 1. helpers & store ───────────────────────────── */
+  var PREFIX = 'hanja.v1.';
+  function get(k, d) { try { var v = localStorage.getItem(PREFIX + k); return v === null ? d : v; } catch (e) { return d; } }
+  function set(k, v) { try { localStorage.setItem(PREFIX + k, String(v)); } catch (e) {} }
+
+  function $(s) { return document.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+    });
+  }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function dateStr(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+  function todayStr() { return dateStr(new Date()); }
+  function yesterdayStr() { var d = new Date(); d.setDate(d.getDate() - 1); return dateStr(d); }
+  function fmtNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function hlText(s) {
+    var out = '', parts = String(s).split(/(\[[^\]]*\])/g);
+    parts.forEach(function (p) {
+      if (p.length > 2 && p.charAt(0) === '[' && p.charAt(p.length - 1) === ']') out += '<mark class="hl">' + esc(p.slice(1, -1)) + '</mark>';
+      else out += esc(p);
+    });
+    return out;
+  }
+  function sayHtml(s) {
+    if (String(s).indexOf('[') >= 0) return hlText(s);
+    var t = String(s);
+    var punct = '';
+    if (/[.!?]$/.test(t)) { punct = t.slice(-1); t = t.slice(0, -1); }
+    var idx = t.lastIndexOf(' ');
+    var hl = (idx > 1) ? t.slice(0, idx) : t;
+    var tail = (idx > 1) ? t.slice(idx) : '';
+    return '<mark class="hl">' + esc(hl) + '</mark>' + esc(tail + punct);
+  }
+  function hunEum(h) {
+    var t = String(h).trim().split(/\s+/);
+    if (t.length < 2) return { hun: String(h).trim(), eum: '' };
+    var eum = t.pop();
+    return { hun: t.join(' '), eum: eum };
+  }
+  function stateOf(c) { return get('ch.' + c, ''); }
+
+  /* ── 2. HUD: XP · streak · rank ───────────────────── */
+  var RANKS = [
+    [0, '서당 새싹'], [60, '글자 견습생'], [180, '한자 소학생'],
+    [400, '서당 훈장님'], [800, '백과 박사'], [1500, '한자 대장']
+  ];
+  function xpVal() { var n = parseInt(get('xp', '0'), 10); return isNaN(n) ? 0 : n; }
+  function streakVal() { try { var s = JSON.parse(get('streak', '{}')); return (s && s.n) ? s.n : 0; } catch (e) { return 0; } }
+  function touchStreak() {
+    var cur = { n: 0, last: '' };
+    try { cur = JSON.parse(get('streak', '{}')) || cur; } catch (e) {}
+    var t = todayStr();
+    if (cur.last === t) return cur;
+    cur.n = (cur.last === yesterdayStr()) ? ((cur.n || 0) + 1) : 1;
+    cur.last = t;
+    set('streak', JSON.stringify(cur));
+    renderHud();
+    return cur;
+  }
+  function addXp(n) { var nx = xpVal() + n; set('xp', String(nx)); renderHud(); return nx; }
+  function renderHud() {
+    var xp = xpVal();
+    $('#pillXp').textContent = '⭐ XP ' + fmtNum(xp);
+    $('#pillStreak').textContent = '🔥 연속 ' + streakVal() + '일';
+    var cur = RANKS[0], next = null;
+    for (var i = 0; i < RANKS.length; i++) { if (xp >= RANKS[i][0]) { cur = RANKS[i]; next = RANKS[i + 1] || null; } }
+    $('#rankName').textContent = cur[1];
+    if (next) {
+      $('#rankNext').textContent = '다음 칭호 ‘' + next[1] + '’까지 ' + (next[0] - xp) + ' XP';
+      var span = next[0] - cur[0];
+      var pct = Math.max(0, Math.min(100, Math.round((xp - cur[0]) / span * 100)));
+      $('#rankBar').style.width = pct + '%';
+    } else {
+      $('#rankNext').textContent = '가장 높은 칭호예요!';
+      $('#rankBar').style.width = '100%';
+    }
+  }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 1800);
+  }
+
+  /* ── 3. selected level & tab wiring ───────────────── */
+  var sel = parseInt(get('sel', '0'), 10);
+  if (isNaN(sel) || sel < 0 || sel >= LEVELS.length) sel = 0;
+  var tab = 'map';
+
+  function selectLevel(i) {
+    if (i < 0 || i >= LEVELS.length) return;
+    sel = i; set('sel', String(i));
+    syncLevelLabels(); cardDirty = true; cardPos = 0; renderQuizStart();
+  }
+  function syncLevelLabels() {
+    var L = LEVELS[sel];
+    var label = L.name + ' · ' + BY_LEVEL[sel].length + '자';
+    $('#cardLevelBtn').textContent = label;
+    $('#quizLevelBtn').textContent = label;
+  }
+  function showTab(name) {
+    tab = name;
+    ['map', 'cards', 'quiz', 'lab', 'videos'].forEach(function (n) { $('#screen-' + n).hidden = (n !== name); });
+    $$('.tabbtn').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === name); });
+    if (name === 'map') renderMap();
+    if (name === 'cards') renderCard();
+    if (name === 'quiz') renderQuizScreen();
+    if (name === 'lab') renderLab();
+    if (name === 'videos') renderVideos();
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+  $$('.tabbtn').forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.tab); }); });
+
+  /* ── 4. 보물지도 ───────────────────────────────────── */
+  function quizRec(i) {
+    try { var r = JSON.parse(get('quiz.' + i, 'null')); return (r && typeof r === 'object') ? r : null; }
+    catch (e) { return null; }
+  }
+  function starText(n) { var s = ''; for (var i = 0; i < 3; i++) s += (i < n ? '★' : '☆'); return s; }
+
+  function renderMap() {
+    var list = $('#levelList');
+    list.innerHTML = '';
+    LEVELS.forEach(function (L, i) {
+      var chars = BY_LEVEL[i];
+      var done = 0, hard = 0;
+      chars.forEach(function (c) { var st = stateOf(c.c); if (st === 'm') done++; else if (st === 'h') hard++; });
+      var qz = quizRec(i);
+      var stars = qz && qz.stars ? qz.stars : 0;
+      var pct = chars.length ? Math.round(done / chars.length * 100) : 0;
+
+      var li = document.createElement('li');
+      li.className = 'lv';
+      li.dataset.level = i;
+      var stampCls = stars >= 1 ? 'stamp-mini' : 'stamp-mini off';
+      var stampTxt = stars >= 1 ? '합격 ' + starText(stars) : '도장 없음';
+      li.innerHTML =
+        '<button class="lv-card" type="button" data-level="' + i + '" aria-label="' + esc(L.name) + ' — 누적 ' + fmtNum(L.cum) + '자, 신습 ' + fmtNum(L.add) + '자">' +
+          '<span class="lv-badge t' + L.tier + '"><b>' + esc(L.name) + '</b><i>' + (i + 1) + '단</i></span>' +
+          '<span class="lv-info">' +
+            '<span class="lv-title"><strong>누적 ' + fmtNum(L.cum) + '자</strong>' +
+              '<span class="lv-add">신습 +' + fmtNum(L.add) + '</span>' +
+              '<span class="lv-tag">' + esc(L.tag) + '</span></span>' +
+            '<span class="lv-line">' + esc(L.line) + '</span>' +
+            '<span class="lv-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
+            '<span class="lv-meta"><span>외운 한자 ' + done + '/' + chars.length + '</span>' +
+              (hard ? '<span>· 헷갈림 ' + hard + '</span>' : '') +
+              '<span class="' + stampCls + '">' + stampTxt + '</span></span>' +
+          '</span>' +
+        '</button>';
+      list.appendChild(li);
+    });
+
+    var total = DATA.length;
+    var mastered = DATA.filter(function (d) { return stateOf(d.c) === 'm'; }).length;
+    $('#fineprint').innerHTML =
+      '한국어문회 읽기 배정한자 기준 · <b>8급은 50자를 전부</b> 담았고, 상위 급수는 시험에 자주 나오는 <b>핵심 대표 한자</b>를 엄선했어요. ' +
+      '지금 보물섬에 담긴 한자는 모두 <b>' + total + '자</b>, 그중 <b>' + mastered + '자</b>를 배웠어요.';
+  }
+
+  $('#levelList').addEventListener('click', function (ev) {
+    var btn = ev.target.closest ? ev.target.closest('.lv-card') : null;
+    if (!btn) return;
+    selectLevel(parseInt(btn.dataset.level, 10));
+    cardFilter = 'all'; syncFilterChips(); showTab('cards');
+  });
+
+  /* 오늘의 한자 */
+  var todayChar = null;
+  function renderToday() {
+    var t = todayStr().replace(/-/g, '');
+    var seed = 0;
+    for (var i = 0; i < t.length; i++) seed = (seed * 31 + t.charCodeAt(i)) % 100003;
+    var friendly = DATA.filter(function (d) { return d.lv <= 4; });
+    todayChar = friendly[(seed * 7 + 13) % friendly.length];
+    $('#todayChar').textContent = todayChar.c;
+    $('#todayHun').textContent = todayChar.h;
+    $('#todayStory').textContent = todayChar.s;
+  }
+  function openTodayOrigin() { if (todayChar) openOrigin(todayChar.c); }
+  $('#todayOpen').addEventListener('click', openTodayOrigin);
+  $('#todayOrigin').addEventListener('click', openTodayOrigin);
+  $('#todayGo').addEventListener('click', function () {
+    if (!todayChar) return;
+    selectLevel(todayChar.lv);
+    cardFilter = 'all'; syncFilterChips(); cardDirty = true;
+    showTab('cards');
+    var found = -1;
+    for (var i = 0; i < cardOrder.length; i++) if (cardOrder[i].c === todayChar.c) { found = i; break; }
+    if (found >= 0) { cardPos = found; renderCard(); }
+  });
+
+  /* ── 5. 카드 학습 ──────────────────────────────────── */
+  var cardFilter = 'all';
+  var cardOrder = [];
+  var cardPos = 0;
+  var cardDirty = true;
+
+  function syncFilterChips() {
+    $$('.filters .chip[data-filter]').forEach(function (c) { c.classList.toggle('on', c.dataset.filter === cardFilter); });
+  }
+  $$('.filters .chip[data-filter]').forEach(function (c) {
+    c.addEventListener('click', function () { cardFilter = c.dataset.filter; syncFilterChips(); cardDirty = true; cardPos = 0; renderCard(); });
+  });
+
+  function rebuildCardOrder() {
+    cardOrder = BY_LEVEL[sel].filter(function (c) {
+      var st = stateOf(c.c);
+      if (cardFilter === 'todo') return st !== 'm';
+      if (cardFilter === 'hard') return st === 'h';
+      return true;
+    });
+    cardDirty = false;
+    if (cardPos >= cardOrder.length) cardPos = 0;
+  }
+
+  function renderCard() {
+    if (cardDirty) rebuildCardOrder();
+    var fc = $('#flipCard');
+    fc.classList.remove('flipped');
+    var front = $('#cardFront');
+    var back = $('#cardBackInner');
+
+    if (!cardOrder.length) {
+      var msg = cardFilter === 'hard'
+        ? '<b>헷갈리는 한자가 없어요!</b>아직 ‘헷갈려요’로 표시한 카드가 없어요.'
+        : '<b>이 급수는 다 외웠어요!</b>‘전체’를 눌러 한 번 더 복습해 봐요.';
+      front.innerHTML = '<div class="empty-note">' + msg + '</div>';
+      back.innerHTML = '';
+      $('#cardCount').textContent = '0 / 0';
+      $('#btnKnown').disabled = true;
+      $('#btnConfused').disabled = true;
+      $('#btnPrev').disabled = true;
+      $('#btnNext').disabled = true;
+      $('#cardOriginBtn').disabled = true;
+      fc.setAttribute('aria-label', '표시할 카드가 없어요');
+      $('#cardHint').textContent = '조건을 바꿔 보세요';
+      return;
+    }
+    if (cardPos < 0) cardPos = 0;
+    if (cardPos >= cardOrder.length) cardPos = cardOrder.length - 1;
+
+    $('#btnKnown').disabled = false; $('#btnConfused').disabled = false;
+    $('#btnPrev').disabled = false; $('#btnNext').disabled = false;
+    $('#cardOriginBtn').disabled = false;
+
+    var c = cardOrder[cardPos];
+    var st = stateOf(c.c);
+    var L = LEVELS[sel];
+    $('#cardCount').textContent = (cardPos + 1) + ' / ' + cardOrder.length;
+    $('#cardHint').textContent = st === 'm' ? '배운 한자예요 ★' : (st === 'h' ? '헷갈리는 한자로 표시했어요' : '카드를 누르면 뒤집혀요');
+    fc.setAttribute('aria-label', '카드 ' + c.c + ' ' + c.h + ' — 눌러서 뒤집기');
+
+    front.innerHTML =
+      '<div class="front-top"><span>' + esc(L.name) + ' · ' + (cardPos + 1) + '/' + cardOrder.length + '</span><span>' + (st === 'm' ? '★ 외움' : (st === 'h' ? '헷갈림' : '')) + '</span></div>' +
+      '<span class="front-hanja">' + esc(c.c) + '</span>' +
+      '<span class="front-hint">탭해서 기억 스토리 보기</span>';
+
+    var wHtml = '';
+    c.w.forEach(function (w) { wHtml += '<div class="word"><b>' + esc(w[0]) + '</b><span>' + esc(w[1]) + '</span><em>' + esc(w[2]) + '</em></div>'; });
+    back.innerHTML =
+      '<div class="back-top">' +
+        '<span class="back-char">' + esc(c.c) + '</span>' +
+        '<div><div class="back-hun">' + esc(c.h) + '</div>' +
+        '<div class="back-meta">부수 ' + esc(c.b) + ' · ' + c.n + '획 · ' + esc(L.name) + '</div></div>' +
+      '</div>' +
+      '<div class="story"><span class="story-title">기억에 쏙!</span><p>' + esc(c.s) + '</p></div>' +
+      '<div class="words">' + wHtml + '</div>';
+
+    $('#btnKnown').textContent = st === 'm' ? '외웠어요 ★ (완료)' : '외웠어요 ★';
+  }
+
+  function flipCardToggle() { if (!cardOrder.length) return; $('#flipCard').classList.toggle('flipped'); }
+  $('#flipCard').addEventListener('click', flipCardToggle);
+  $('#flipCard').addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); flipCardToggle(); }
+  });
+  $('#cardOriginBtn').addEventListener('click', function () {
+    if (!cardOrder.length) return;
+    openOrigin(cardOrder[cardPos].c);
+  });
+
+  function markCard(state) {
+    if (!cardOrder.length) return;
+    var c = cardOrder[cardPos];
+    var prev = stateOf(c.c);
+    set('ch.' + c.c, state);
+    touchStreak();
+    if (state === 'm') {
+      if (prev !== 'm') { addXp(2); toast('쏙! 외웠어요 · +2 XP'); }
+      else toast('이미 외운 한자예요 ★');
+      if (cardFilter === 'todo' || cardFilter === 'hard') { cardOrder.splice(cardPos, 1); if (cardPos >= cardOrder.length) cardPos = 0; }
+      else cardPos = (cardPos + 1) % cardOrder.length;
+    } else {
+      if (prev !== 'h') addXp(1);
+      toast('복습 목록에 담았어요');
+      cardPos = (cardPos + 1) % cardOrder.length;
+    }
+    renderCard();
+  }
+  $('#btnKnown').addEventListener('click', function () { markCard('m'); });
+  $('#btnConfused').addEventListener('click', function () { markCard('h'); });
+  $('#btnPrev').addEventListener('click', function () { if (!cardOrder.length) return; cardPos = (cardPos - 1 + cardOrder.length) % cardOrder.length; renderCard(); });
+  $('#btnNext').addEventListener('click', function () { if (!cardOrder.length) return; cardPos = (cardPos + 1) % cardOrder.length; renderCard(); });
+
+  /* ── 급수 고르기 sheet ─────────────────────────────── */
+  var sheetFor = 'cards';
+  function openSheet(forWhat) {
+    sheetFor = forWhat;
+    $('#sheetTitle').textContent = forWhat === 'quiz' ? '퀴즈 볼 급수 고르기' : '카드로 공부할 급수 고르기';
+    var grid = $('#pickGrid');
+    grid.innerHTML = '';
+    LEVELS.forEach(function (L, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pick' + (i === sel ? ' on' : ''); b.dataset.level = i;
+      b.innerHTML = '<b>' + esc(L.name) + '</b><span>누적 ' + fmtNum(L.cum) + '자</span>';
+      grid.appendChild(b);
+    });
+    $('#sheet').hidden = false;
+  }
+  function closeSheet() { $('#sheet').hidden = true; }
+  $('#sheetClose').addEventListener('click', closeSheet);
+  $('#sheet').addEventListener('click', function (ev) { if (ev.target === $('#sheet')) closeSheet(); });
+  $('#pickGrid').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('.pick') : null;
+    if (!b) return;
+    selectLevel(parseInt(b.dataset.level, 10));
+    closeSheet();
+    if (sheetFor === 'quiz') renderQuizStart();
+    else { cardFilter = 'all'; syncFilterChips(); cardDirty = true; renderCard(); }
+  });
+  $('#cardLevelBtn').addEventListener('click', function () { openSheet('cards'); });
+  $('#quizLevelBtn').addEventListener('click', function () { openSheet('quiz'); });
+
+  /* ── 급수 한자 그리드 sheet ────────────────────────── */
+  function syncScrollLock() {
+    var locked = !$('#originModal').hidden || !$('#gridSheet').hidden;
+    document.body.classList.toggle('modal-open', locked);
+  }
+  function openGrid() {
+    var L = LEVELS[sel];
+    $('#gridTitle').textContent = L.name + ' · 한자 그리드 (' + BY_LEVEL[sel].length + '자)';
+    var box = $('#charGrid');
+    box.innerHTML = '';
+    BY_LEVEL[sel].forEach(function (d) {
+      var st = stateOf(d.c);
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'cg-cell' + (st === 'm' ? ' m' : (st === 'h' ? ' h' : ''));
+      b.dataset.char = d.c;
+      b.setAttribute('aria-label', d.c + ' ' + d.h + ' — 유래 카드 열기');
+      b.innerHTML = '<b>' + esc(d.c) + '</b><span>' + esc(d.h) + '</span>';
+      box.appendChild(b);
+    });
+    $('#gridSheet').hidden = false;
+    syncScrollLock();
+  }
+  function closeGrid() { $('#gridSheet').hidden = true; syncScrollLock(); }
+  $('#gridOpen').addEventListener('click', openGrid);
+  $('#gridClose').addEventListener('click', closeGrid);
+  $('#gridSheet').addEventListener('click', function (ev) { if (ev.target === $('#gridSheet')) closeGrid(); });
+  $('#charGrid').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('.cg-cell') : null;
+    if (!b) return;
+    openOrigin(b.dataset.char);
+  });
+
+  /* ── 6. 한자 유래·변신 상세 카드 ───────────────────── */
+  var originChar = null;
+
+  function relHtml(o) {
+    if (!o.rel || !o.rel.length) return '';
+    var out = '<div class="o-rel">';
+    o.rel.forEach(function (r) {
+      var rc = r[0], label = r[1];
+      if (ORIGIN[rc]) {
+        out += '<button type="button" class="o-relchip" data-goto="' + esc(rc) + '" aria-label="' + esc(rc) + ' 유래 카드 열기"><b>' + esc(rc) + '</b>' + esc(label) + '</button>';
+      } else {
+        out += '<span class="o-relchip"><b>' + esc(rc) + '</b>' + esc(label) + '</span>';
+      }
+    });
+    return out + '</div>';
+  }
+
+  function renderOrigin(c) {
+    var o = ORIGIN[c];
+    var d = CHAR_BY_C[c];
+    if (!o || !d) return;
+    originChar = c;
+    var he = hunEum(d.h);
+    var learned = stateOf(c) === 'm';
+    var kindTxt = o.kind === '지시' ? '통째로 뜻을 가리키는 글자(지시)' : (o.kind === '회의' ? '두 그림이 합쳐진 글자(회의)' : '통째로 그림에서 온 글자(상형)');
+
+    var partsHtml = '';
+    if (o.parts && o.parts.length) {
+      o.parts.forEach(function (p) {
+        partsHtml += '<div class="o-part"><span class="o-part-char">' + esc(p[0]) + '</span><span class="o-part-body"><span class="o-part-name">' + esc(p[1]) + '</span><span class="o-role ' + (p[2] === '소리' ? 'ss' : 'dd') + '">' + esc(p[2]) + '</span></span></div>';
+      });
+    } else {
+      partsHtml = '<div class="o-part whole"><span class="o-part-char">' + esc(c) + '</span><span class="o-part-body"><span class="o-part-name">' + esc(kindTxt) + '</span><span class="o-role whole-role">통째로</span></span></div>';
+    }
+
+    var step2;
+    if (o.parts && o.parts.length) {
+      var chips = o.parts.map(function (p) { return '<span class="step-chip">' + esc(p[0]) + '</span>'; }).join('<span class="step-plus">+</span>');
+      step2 = '<div class="step"><small>옛 한자</small><span class="step-cap">(' + esc(o.parts.map(function (p) { return p[1]; }).join(' + ')) + ')</span><div class="step-chars">' + chips + '</div></div>';
+    } else {
+      step2 = '<div class="step"><small>옛 한자</small><span class="step-cap">(그림이 글자로)</span><div class="step-chars"><span class="step-chip">' + esc(c) + '</span></div></div>';
+    }
+
+    var words = d.w.map(function (w) { return '<span class="o-chip"><b>' + esc(w[0]) + '</b>' + esc(w[1]) + '</span>'; }).join('');
+
+    var body =
+      '<div class="o-head">' +
+        '<span class="o-han" aria-hidden="true">' + esc(c) + '</span>' +
+        '<span class="o-div" aria-hidden="true"></span>' +
+        '<div class="o-badges">' +
+          '<div class="o-brow"><span class="o-badge eum">음</span><span>' + esc(he.eum) + '</span></div>' +
+          '<div class="o-brow"><span class="o-badge hun">훈</span><span>' + esc(he.hun) + '</span></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="o-pic-row">' +
+        '<div class="o-emoji" aria-hidden="true">' + esc(o.em) + '</div>' +
+        '<div class="o-bubble">' + sayHtml(o.say) + '</div>' +
+      '</div>' +
+      '<div class="o-tag">한자의 모양이 변해 온 과정</div>' +
+      '<div class="o-steps">' +
+        '<div class="step"><small>옛 그림</small><span class="step-cap">(' + esc(o.pic) + ')</span><span class="step-pic" aria-hidden="true">' + esc(o.em) + '</span></div>' +
+        '<span class="step-arrow" aria-hidden="true">▶</span>' +
+        step2 +
+        '<span class="step-arrow" aria-hidden="true">▶</span>' +
+        '<div class="step"><small>지금의 한자</small><span class="step-cap">(' + esc(d.h) + ')</span><span class="step-big">' + esc(c) + '</span></div>' +
+      '</div>' +
+      '<div class="o-tag">이렇게 나뉘어요</div>' +
+      '<div class="o-parts">' + partsHtml + '</div>' +
+      '<div class="o-ety"><span class="o-ety-tag">이렇게 유래했어요!</span><p>' + hlText(o.ety) + '</p>' + relHtml(o) + '</div>' +
+      '<div class="o-chips"><span class="o-chip"><b>' + esc(d.b) + '</b>부수 · ' + d.n + '획</span>' + words + '</div>' +
+      '<button type="button" class="o-learn' + (learned ? ' on' : '') + '" id="oLearn" data-learn="' + esc(c) + '">' +
+        (learned ? '✓ 배웠어요! (누르면 풀려요)' : '✓ 배웠어요! (한 번 누르면 외워져요)') +
+      '</button>';
+
+    $('#originBody').innerHTML = body;
+    $('#originModal').hidden = false;
+    syncScrollLock();
+    try { $('#originBody').scrollTop = 0; } catch (e) {}
+  }
+
+  function openOrigin(c) {
+    if (!ORIGIN[c]) return;
+    renderOrigin(c);
+  }
+  function closeOrigin() {
+    $('#originModal').hidden = true;
+    syncScrollLock();
+    // 상태 바뀐 것을 뒤 화면에 반영
+    cardDirty = true;
+    if (tab === 'cards') renderCard();
+    if (tab === 'map') renderMap();
+  }
+  $('#originClose').addEventListener('click', closeOrigin);
+  $('#originModal').addEventListener('click', function (ev) { if (ev.target === $('#originModal')) closeOrigin(); });
+
+  $('#originBody').addEventListener('click', function (ev) {
+    var go = ev.target.closest ? ev.target.closest('[data-goto]') : null;
+    if (go) { openOrigin(go.dataset.goto); return; }
+    var lr = ev.target.closest ? ev.target.closest('[data-learn]') : null;
+    if (lr) {
+      var c = lr.dataset.learn;
+      var prev = stateOf(c);
+      var sc = $('#originBody').scrollTop;
+      if (prev === 'm') { set('ch.' + c, ''); toast('배움 표시를 풀었어요'); }
+      else { set('ch.' + c, 'm'); touchStreak(); addXp(2); toast('쏙! 배웠어요 · +2 XP'); }
+      renderOrigin(c);
+      try { $('#originBody').scrollTop = sc; } catch (e) {}
+    }
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    if (!$('#originModal').hidden) { closeOrigin(); return; }
+    if (!$('#gridSheet').hidden) { closeGrid(); return; }
+    if (!$('#sheet').hidden) { closeSheet(); return; }
+    if (!$('#labModal').hidden) { $('#labModal').hidden = true; }
+  });
+
+  /* ── 7. 퀴즈 배틀 ──────────────────────────────────── */
+  var qz = null;
+  var runSeq = 0;
+
+  function lastSyl(h) { var t = String(h).trim(); return t.slice(-1); }
+  function pickDistractors(ch, n, filterFn) {
+    var used = {}; used[ch.c] = true;
+    var out = [];
+    var pool = shuffle(DATA);
+    for (var i = 0; i < pool.length && out.length < n; i++) {
+      var o = pool[i];
+      if (used[o.c]) continue;
+      if (o.h === ch.h) continue;
+      if (lastSyl(o.h) === lastSyl(ch.h)) continue;
+      if (filterFn && !filterFn(o)) continue;
+      used[o.c] = true; out.push(o);
+    }
+    return out;
+  }
+  function makeQuestion(ch) {
+    var canC = ch.w.some(function (w) { return Array.from(w[0]).length === 2 && w[0].indexOf(ch.c) >= 0; });
+    var r = Math.random();
+    var type = r < 0.42 ? 'A' : (r < 0.8 || !canC ? 'B' : 'C');
+
+    if (type === 'C') {
+      var cands = ch.w.filter(function (w) { return Array.from(w[0]).length === 2 && w[0].indexOf(ch.c) >= 0; });
+      var w = cands[Math.floor(Math.random() * cands.length)];
+      var arr = Array.from(w[0]);
+      var pos = arr.indexOf(ch.c);
+      var other = arr[1 - pos];
+      var ds = pickDistractors(ch, 3, function (o) { return !ALL_WORDS[other + o.c] && !ALL_WORDS[o.c + other]; });
+      if (ds.length === 3) {
+        var optsC = shuffle([{ label: ch.c, ok: true }].concat(ds.map(function (o) { return { label: o.c, ok: false }; })));
+        return {
+          type: 'C', target: ch, optChar: true, prompt: '빈칸에 들어갈 한자는?',
+          main: '<span class="q-word">' + (pos === 0 ? '<em>□</em>' + esc(other) : esc(other) + '<em>□</em>') + '</span>',
+          sub: w[1] + ' · ' + w[2], opts: optsC
+        };
+      }
+      type = 'B';
+    }
+
+    if (type === 'A') {
+      var dsA = pickDistractors(ch, 3);
+      var optsA = shuffle([{ label: ch.h, ok: true }].concat(dsA.map(function (o) { return { label: o.h, ok: false }; })));
+      return { type: 'A', target: ch, optChar: false, prompt: '이 한자의 훈음은 무엇일까요?', main: '<span class="q-hanja">' + esc(ch.c) + '</span>', sub: '', opts: optsA };
+    }
+
+    var dsB = pickDistractors(ch, 3);
+    var optsB = shuffle([{ label: ch.c, ok: true }].concat(dsB.map(function (o) { return { label: o.c, ok: false }; })));
+    return { type: 'B', target: ch, optChar: true, prompt: '이 훈음에 맞는 한자는?', main: '<span class="q-hun">' + esc(ch.h) + '</span>', sub: '', opts: optsB };
+  }
+  function makeQuestions(levelIdx) {
+    var pool = BY_LEVEL[levelIdx];
+    var picked = shuffle(pool).slice(0, Math.min(10, pool.length));
+    return picked.map(makeQuestion);
+  }
+
+  function renderQuizStart() {
+    var rec = quizRec(sel);
+    var el = $('#quizBest');
+    if (rec && (rec.best || rec.stars)) el.innerHTML = '최고 기록 <b>' + rec.best + ' / 10</b> · 최고 별 <b>' + starText(rec.stars || 0) + '</b>';
+    else el.innerHTML = '아직 기록이 없어요. 첫 도장을 찍어 봐요!';
+    syncLevelLabels();
+  }
+  function renderQuizScreen() {
+    if (qz && qz.active) { $('#quizStart').hidden = true; $('#quizPlay').hidden = false; $('#quizResult').hidden = true; }
+    else { $('#quizStart').hidden = false; $('#quizPlay').hidden = true; $('#quizResult').hidden = true; renderQuizStart(); }
+  }
+
+  function startQuiz() {
+    runSeq++;
+    qz = { run: runSeq, list: makeQuestions(sel), i: 0, score: 0, combo: 0, maxCombo: 0, active: true, answered: false };
+    $('#quizStart').hidden = true; $('#quizResult').hidden = true; $('#quizPlay').hidden = false;
+    renderQuestion();
+  }
+  function comboBadge() {
+    var b = $('#qCombo');
+    if (qz && qz.combo >= 2) { b.hidden = false; b.textContent = qz.combo + ' 콤보!'; } else b.hidden = true;
+  }
+  function renderQuestion() {
+    var q = qz.list[qz.i];
+    qz.answered = false;
+    $('#qNum').textContent = (qz.i + 1) + ' / ' + qz.list.length;
+    $('#qBar').style.width = Math.round(qz.i / qz.list.length * 100) + '%';
+    $('#qPrompt').textContent = q.prompt;
+    $('#qMain').innerHTML = q.main;
+    $('#qSub').textContent = q.sub || '';
+    $('#qFeedback').hidden = true; $('#qFeedback').className = 'feedback'; $('#qFeedback').innerHTML = '';
+    $('#qNext').hidden = true;
+    comboBadge();
+    var wrap = $('#qOpts'); wrap.innerHTML = '';
+    q.opts.forEach(function (o, idx) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'opt' + (q.optChar ? ' char' : ''); b.textContent = o.label; b.dataset.idx = String(idx);
+      wrap.appendChild(b);
+    });
+  }
+  function answerOpt(idx) {
+    if (!qz || !qz.active || qz.answered) return;
+    qz.answered = true;
+    var q = qz.list[qz.i];
+    var chosen = q.opts[idx];
+    var btns = $$('#qOpts .opt');
+    btns.forEach(function (b, i) { b.disabled = true; if (q.opts[i].ok) b.classList.add('right'); });
+    var fb = $('#qFeedback');
+    if (chosen.ok) {
+      qz.score++; qz.combo++;
+      if (qz.combo > qz.maxCombo) qz.maxCombo = qz.combo;
+      addXp(2); touchStreak(); comboBadge();
+      fb.className = 'feedback ok';
+      fb.innerHTML = '<span>' + (qz.combo >= 2 ? '정답! ' + qz.combo + ' 콤보! +2 XP' : '정답! +2 XP') + '</span>';
+      fb.hidden = false;
+      var run = qz.run, qi = qz.i;
+      setTimeout(function () { if (!qz || qz.run !== run || qz.i !== qi) return; nextQuestion(); }, 900);
+    } else {
+      qz.combo = 0;
+      if (!btns[idx].classList.contains('right')) btns[idx].classList.add('wrong');
+      comboBadge();
+      fb.className = 'feedback bad';
+      fb.innerHTML =
+        '<span>아쉬워요! 정답은 <b>' + esc(q.target.c) + ' · ' + esc(q.target.h) + '</b></span>' +
+        '<span class="fb-story"><b>기억에 쏙!</b>' + esc(q.target.s) + '</span>';
+      fb.hidden = false;
+      $('#qNext').hidden = false;
+    }
+  }
+  function nextQuestion() {
+    if (!qz || !qz.active) return;
+    if (qz.i + 1 >= qz.list.length) { finishQuiz(); return; }
+    qz.i++; renderQuestion();
+  }
+  function finishQuiz() {
+    qz.active = false;
+    var total = qz.list.length;
+    var pct = total ? qz.score / total : 0;
+    var stars = pct >= 0.9 ? 3 : (pct >= 0.7 ? 2 : (pct >= 0.5 ? 1 : 0));
+    var prev = quizRec(sel) || { best: 0, stars: 0 };
+    var rec = { best: Math.max(prev.best || 0, qz.score), stars: Math.max(prev.stars || 0, stars) };
+    set('quiz.' + sel, JSON.stringify(rec));
+    orderDirty = true;
+    if (stars >= 1) addXp(5);
+
+    $('#quizPlay').hidden = true; $('#quizResult').hidden = false;
+    var stamp = $('#resStamp');
+    stamp.className = 'stamp-big' + (stars >= 1 ? '' : ' fail');
+    stamp.textContent = stars >= 1 ? '합격' : '다시 도전';
+    stamp.style.animation = 'none'; void stamp.offsetWidth; stamp.style.animation = '';
+
+    var sHtml = '';
+    for (var i = 0; i < 3; i++) sHtml += '<span class="star' + (i < stars ? ' on' : '') + '">★</span>';
+    $('#resStars').innerHTML = sHtml;
+    $('#resScore').textContent = LEVELS[sel].name + ' · ' + qz.score + ' / ' + total + ' 문제 정답 · 최다 ' + qz.maxCombo + ' 콤보';
+    var title = stars === 3 ? '한자 천재 등장!' : (stars === 2 ? '멋져요! 거의 다 왔어요!' : (stars === 1 ? '합격! 한 번 더 하면 별이 더 쌓여요' : '조금만 더! 스토리를 다시 읽어 봐요'));
+    $('#resTitle').textContent = title;
+  }
+  var orderDirty = true;
+
+  $('#quizStartBtn').addEventListener('click', startQuiz);
+  $('#quizAgain').addEventListener('click', startQuiz);
+  $('#quizToMap').addEventListener('click', function () { showTab('map'); });
+  $('#qOpts').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('.opt') : null;
+    if (!b || b.disabled) return;
+    answerOpt(parseInt(b.dataset.idx, 10));
+  });
+  $('#qNext').addEventListener('click', nextQuestion);
+
+  /* ── 8. 조립 연구소 ────────────────────────────────── */
+  var slotA = null, slotB = null, labBusy = false;
+
+  function combFound(i) { return get('comb.' + i, '0') === '1'; }
+  function foundCount() { var n = 0; for (var i = 0; i < COMBOS.length; i++) if (combFound(i)) n++; return n; }
+  function renderBench() {
+    function paint(el, v) {
+      el.classList.toggle('filled', !!v);
+      var chEl = el.querySelector('.slot-char');
+      chEl.textContent = v || '?';
+      chEl.classList.toggle('blank', !v);
+    }
+    paint($('#slotA'), slotA); paint($('#slotB'), slotB);
+    var r = $('#slotR');
+    r.classList.remove('done');
+    r.querySelector('.slot-char').textContent = '?';
+    r.querySelector('.slot-char').classList.add('blank');
+  }
+  function renderFound() {
+    var n = foundCount();
+    $('#labCount').textContent = '발견 ' + n + ' / ' + COMBOS.length;
+    $('#labFoundNum').textContent = String(n);
+    $('#labTotal').textContent = String(COMBOS.length);
+    var box = $('#foundList'); box.innerHTML = '';
+    COMBOS.forEach(function (c, i) {
+      var got = combFound(i);
+      var sp = document.createElement('span');
+      sp.className = 'found-chip' + (got ? ' got' : '');
+      sp.innerHTML = '<b>' + (got ? esc(c.r) : '?') + '</b>' + (got ? esc(c.h) : '미발견');
+      box.appendChild(sp);
+    });
+  }
+  function renderLab() {
+    var tray = $('#blockTray');
+    if (!tray.childElementCount) {
+      BLOCKS.forEach(function (b) {
+        var el = document.createElement('button');
+        el.type = 'button'; el.className = 'block'; el.dataset.ch = b.c;
+        el.setAttribute('aria-label', b.c + ' ' + b.n);
+        el.innerHTML = '<b>' + esc(b.c) + '</b><span>' + esc(b.n) + '</span>';
+        tray.appendChild(el);
+      });
+    }
+    renderBench(); renderFound();
+  }
+  $('#slotA').addEventListener('click', function () { if (labBusy) return; slotA = null; renderBench(); });
+  $('#slotB').addEventListener('click', function () { if (labBusy) return; slotB = null; renderBench(); });
+  $('#blockTray').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('.block') : null;
+    if (!b || labBusy) return;
+    var ch = b.dataset.ch;
+    if (slotA === null) slotA = ch; else if (slotB === null) slotB = ch; else { slotA = ch; slotB = null; }
+    $('#labHintText').hidden = true;
+    renderBench();
+    if (slotA !== null && slotB !== null) { labBusy = true; setTimeout(checkCombo, 280); }
+  });
+  function checkCombo() {
+    var found = -1;
+    for (var i = 0; i < COMBOS.length; i++) {
+      var c = COMBOS[i];
+      if ((c.a === slotA && c.b === slotB) || (c.a === slotB && c.b === slotA)) { found = i; break; }
+    }
+    var rEl = $('#slotR');
+    if (found >= 0) {
+      var cb = COMBOS[found];
+      var isNew = !combFound(found);
+      rEl.querySelector('.slot-char').textContent = cb.r;
+      rEl.querySelector('.slot-char').classList.remove('blank');
+      rEl.classList.add('done');
+      if (isNew) { set('comb.' + found, '1'); addXp(8); touchStreak(); toast('새 조합 발견! +8 XP'); }
+      renderFound();
+      labBusy = false;
+      $('#labResNew').textContent = isNew ? '새로 발견!' : '이미 발견한 조합';
+      $('#labResNew').className = 'modal-new' + (isNew ? '' : ' old');
+      $('#labResChar').textContent = cb.r;
+      $('#labResHun').textContent = cb.h;
+      $('#labResStory').textContent = cb.s;
+      $('#labModal').hidden = false;
+    } else {
+      var bench = $('#labBench');
+      bench.classList.add('shake');
+      toast('앗, 그 둘로는 아직 글자가 안 돼요! 다른 블록을 골라 봐요');
+      setTimeout(function () { bench.classList.remove('shake'); slotA = null; slotB = null; labBusy = false; renderBench(); }, 650);
+    }
+  }
+  function closeLabModal() { $('#labModal').hidden = true; slotA = null; slotB = null; renderBench(); }
+  $('#labContinue').addEventListener('click', closeLabModal);
+  $('#labModal').addEventListener('click', function (ev) { if (ev.target === $('#labModal')) closeLabModal(); });
+  $('#labHint').addEventListener('click', function () {
+    var box = $('#labHintText');
+    var idx = -1;
+    for (var i = 0; i < COMBOS.length; i++) if (!combFound(i)) { idx = i; break; }
+    if (idx < 0) { box.hidden = false; box.textContent = '모든 조합을 발견했어요! 조립 박사 등장!'; return; }
+    var c = COMBOS[idx];
+    box.hidden = false;
+    box.textContent = '힌트: ' + c.a + ' + ? → ' + c.r + ' (' + c.h + ')';
+  });
+
+  /* ── 9. 재미 영상 ──────────────────────────────────── */
+  var vidFilter = '전체';
+  var CAT_GLYPH = { '마법천자문': '🔥', '한자왕국': '👑', '한자대모험': '🗺️', '스토리·만화': '📖', '한자송': '🎵' };
+  var CAT_BIG = { '마법천자문': '魔', '한자왕국': '王', '한자대모험': '冒', '스토리·만화': '話', '한자송': '歌' };
+  var PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="#E4524F"/></svg>';
+
+  function renderVideos() {
+    var list = $('#vidList');
+    var items = VIDEOS.filter(function (v) { return vidFilter === '전체' || v.cat === vidFilter; });
+    $('#vidCount').textContent = VIDEOS.length + '개 · 검증 완료';
+    $('#vidNote').textContent = '📺 누르면 유튜브 앱에서 바로 열려요 · 지금 고른 영상 ' + items.length + '개';
+    list.innerHTML = '';
+    items.forEach(function (v) {
+      var a = document.createElement('a');
+      a.className = 'vid';
+      a.dataset.cat = v.cat;
+      a.href = 'https://www.youtube.com/watch?v=' + v.id;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.setAttribute('aria-label', v.title + ' — 유튜브에서 보기 (새 창)');
+      a.innerHTML =
+        '<span class="vid-thumb">' +
+          '<span class="vid-cat">' + esc(v.cat) + '</span>' +
+          '<span class="vid-symbol" aria-hidden="true">' + (CAT_GLYPH[v.cat] || '📺') + '</span>' +
+          '<span class="vid-play" aria-hidden="true">' + PLAY_SVG + '</span>' +
+          '<span class="vid-bigchar" aria-hidden="true" data-big="' + (CAT_BIG[v.cat] || '漢') + '"></span>' +
+          (v.dur ? '<span class="vid-dur">' + esc(v.dur) + '</span>' : '') +
+        '</span>' +
+        '<span class="vid-info">' +
+          '<span class="vid-title">' + esc(v.title) + '</span>' +
+          '<span class="vid-meta"><span class="vid-ch">📺 ' + esc(v.ch) + '</span><span class="vid-go">유튜브에서 보기 ↗</span></span>' +
+        '</span>';
+      list.appendChild(a);
+    });
+  }
+  $('#vidFilters').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('.chip') : null;
+    if (!b) return;
+    vidFilter = b.dataset.cat;
+    $$('#vidFilters .chip').forEach(function (c) { c.classList.toggle('on', c === b); });
+    renderVideos();
+  });
+
+  /* ── 10. init ──────────────────────────────────────── */
+  renderHud();
+  renderToday();
+  syncLevelLabels();
+  renderMap();
+  renderQuizStart();
+  renderLab();
+
+  window.__hanja = {
+    stats: function () {
+      return { total: DATA.length, levels: LEVELS.length, combos: COMBOS.length, blocks: BLOCKS.length, origin: Object.keys(ORIGIN).length, videos: VIDEOS.length };
+    },
+    openOrigin: openOrigin,
+    closeOrigin: closeOrigin,
+    openGrid: openGrid,
+    showTab: showTab,
+    videos: function () { return VIDEOS.slice(); }
+  };
+})();
+</script>
+</body>
+</html>
