@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:45:01+09:00",
+ "updated_at": "2026-12-24T09:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 188,
+ "total": 187,
  "deals": [
   {
    "id": "9739c81467",
@@ -2115,19 +2115,6 @@
    "registered": "2026-12-24T07:38:41+09:00",
    "expires_at": "2026-12-25T07:38:41+09:00",
    "price_as_of": "12/24 오전 7:38 기준"
-  },
-  {
-   "id": "0b73cd1fa1",
-   "shop": "G마켓",
-   "title": "프리미엄 칼집 갈매기살 1kg",
-   "image": "https://gdimg.gmarket.co.kr/4479637272/still/600",
-   "price": "14,280원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4479637272",
-   "heat": 2,
-   "registered": "2026-12-23T09:50:55+09:00",
-   "expires_at": "2026-12-24T09:50:55+09:00",
-   "price_as_of": "12/23 오전 9:50 기준"
   },
   {
    "id": "c913379bfe",
