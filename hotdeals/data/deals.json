@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:25:02+09:00",
+ "updated_at": "2026-12-24T21:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 218,
+ "total": 217,
  "deals": [
   {
    "id": "fee14a2923",
@@ -1774,19 +1774,6 @@
    "registered": "2026-12-24T18:46:43+09:00",
    "expires_at": "2026-12-25T18:46:43+09:00",
    "price_as_of": "12/24 오후 6:46 기준"
-  },
-  {
-   "id": "af06451605",
-   "shop": "G마켓",
-   "title": "아디다스 런닝화 갤럭시8 4종",
-   "image": "https://gdimg.gmarket.co.kr/4796141474/still/600",
-   "price": "43,950원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4796141474",
-   "heat": 2,
-   "registered": "2026-12-23T21:30:52+09:00",
-   "expires_at": "2026-12-24T21:30:52+09:00",
-   "price_as_of": "12/23 오후 9:30 기준"
   },
   {
    "id": "b4c80e4df2",
