@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T13:45:02+09:00",
+ "updated_at": "2026-12-24T15:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 39,
+ "total": 41,
  "deals": [
+  {
+   "id": "20da487d69",
+   "title": "광천김 3대째 달인 재래 도시락김, 4g, 40봉",
+   "price": "24,890원",
+   "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
+   "url": "https://toss.shopping/_m/3vroSZ35",
+   "expires_at": "2026-12-25T15:11:19+09:00"
+  },
+  {
+   "id": "f4e2b6e1db",
+   "title": "베베앙 로얄 물티슈, 70매, 10팩",
+   "price": "10,400원",
+   "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
+   "url": "https://toss.shopping/_m/dtloOrY3",
+   "expires_at": "2026-12-25T15:11:14+09:00"
+  },
   {
    "id": "c2675813dd",
    "title": "코카콜라 오리지널, 190ml, 30개",
