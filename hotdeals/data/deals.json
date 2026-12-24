@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:55:03+09:00",
+ "updated_at": "2026-12-24T16:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "G마켓"
  ],
- "total": 179,
+ "total": 177,
  "deals": [
   {
    "id": "9739c81467",
@@ -1848,19 +1848,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "f186306fc7",
-   "shop": "G마켓",
-   "title": "BIWIN Black Opal X570 PRO M.2 NVMe (4TB)",
-   "image": "https://gdimg.gmarket.co.kr/4763110198/still/600",
-   "price": "1,025,960원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4763110198",
-   "heat": 2,
-   "registered": "2026-12-23T16:41:15+09:00",
-   "expires_at": "2026-12-24T16:41:15+09:00",
-   "price_as_of": "12/23 오후 4:41 기준"
-  },
-  {
    "id": "bb97f54d74",
    "shop": "쿠팡",
    "title": "스테온 남성 빅사이즈 수면양말 3P",
@@ -1873,20 +1860,6 @@
    "registered": "2026-12-24T07:43:42+09:00",
    "expires_at": "2026-12-25T07:43:42+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "a26267f15b",
-   "shop": "토스",
-   "title": "하림펫푸드 밥이보약 CAT 알맞은 체중, 닭, 3.4kg, 1개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MDc5YmNj/TnZ0NlRXcTg0N2VkWkMzcGJVUVNGbktiN2NtUHE4bWtVUFF6ZS8xQTNNUT0.png",
-   "price": "27,911원",
-   "note": "",
-   "url": "https://toss.shopping/_m/pxLpc7Jh",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-23T16:41:10+09:00",
-   "expires_at": "2026-12-24T16:41:10+09:00",
-   "price_as_of": "12/23 오후 4:41 기준"
   },
   {
    "id": "7495ab2a0f",

@@ -1,7 +1,23 @@
 {
  "date": "2026-12-23",
- "total": 49,
+ "total": 51,
  "deals": [
+  {
+   "id": "f186306fc7",
+   "shop": "G마켓",
+   "title": "BIWIN Black Opal X570 PRO M.2 NVMe (4TB)",
+   "price": "1,025,960원",
+   "registered": "2026-12-23T16:41:15+09:00",
+   "expires_at": "2026-12-24T16:41:15+09:00"
+  },
+  {
+   "id": "a26267f15b",
+   "shop": "토스",
+   "title": "하림펫푸드 밥이보약 CAT 알맞은 체중, 닭, 3.4kg, 1개",
+   "price": "27,911원",
+   "registered": "2026-12-23T16:41:10+09:00",
+   "expires_at": "2026-12-24T16:41:10+09:00"
+  },
   {
    "id": "0489cb27aa",
    "shop": "토스",
