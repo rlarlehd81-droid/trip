@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T13:45:02+09:00",
+ "updated_at": "2026-12-24T14:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 183,
+ "total": 182,
  "deals": [
   {
    "id": "9739c81467",
@@ -1983,19 +1983,6 @@
    "registered": "2026-12-24T07:38:55+09:00",
    "expires_at": "2026-12-25T07:38:55+09:00",
    "price_as_of": "12/24 오전 7:38 기준"
-  },
-  {
-   "id": "9c7a60552d",
-   "shop": "G마켓",
-   "title": "스너글 초고농축 섬유유연제 오리지널 2L + 2.6L",
-   "image": "https://gdimg.gmarket.co.kr/1894144268/still/600",
-   "price": "14,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1894144268",
-   "heat": 2,
-   "registered": "2026-12-23T14:35:54+09:00",
-   "expires_at": "2026-12-24T14:35:54+09:00",
-   "price_as_of": "12/23 오후 2:35 기준"
   },
   {
    "id": "75527ef7ab",
