@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:45:02+09:00",
+ "updated_at": "2026-12-24T14:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 182,
+ "total": 181,
  "deals": [
   {
    "id": "9739c81467",
@@ -1957,19 +1957,6 @@
    "registered": "2026-12-24T07:43:35+09:00",
    "expires_at": "2026-12-25T07:43:35+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "793160f6be",
-   "shop": "G마켓",
-   "title": "센다이 자유여행 3일, 제주항공 직항+호텔",
-   "image": "https://gdimg.gmarket.co.kr/4936454705/still/600",
-   "price": "379,910원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936454705",
-   "heat": 2,
-   "registered": "2026-12-23T14:45:50+09:00",
-   "expires_at": "2026-12-24T14:45:50+09:00",
-   "price_as_of": "12/23 오후 2:45 기준"
   },
   {
    "id": "de96a71503",
