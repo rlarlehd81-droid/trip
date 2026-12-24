@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T19:15:02+09:00",
+ "updated_at": "2026-12-24T19:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 40,
+ "total": 39,
  "deals": [
   {
    "id": "a2c880bd1b",
@@ -314,14 +314,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
    "url": "https://toss.shopping/_m/HrMFksMA",
    "expires_at": "2026-12-24T23:36:14+09:00"
-  },
-  {
-   "id": "1b31d128f6",
-   "title": "앤커 졸로 22.5W 보조배터리 10000mAh",
-   "price": "24,560원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NWM4MmJj/VlF4cFc2cmtmd24xMDdpR2xxM1g5bjZjS3VtaFcvVUtBK3RxdnY5VWgrRT0.png",
-   "url": "https://toss.shopping/_m/LzeXHktz",
-   "expires_at": "2026-12-24T19:50:41+09:00"
   }
  ]
 }
