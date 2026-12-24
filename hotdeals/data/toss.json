@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T11:35:02+09:00",
+ "updated_at": "2026-12-24T11:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 37,
+ "total": 38,
  "deals": [
+  {
+   "id": "c0da19231c",
+   "title": "브라운 전기면도기 시리즈3 300s, 블랙, 1개",
+   "price": "43,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-21/d8fffba2-a0b9-4b2d-bdd2-e07204a61e90.jpeg",
+   "url": "https://toss.shopping/_m/pwIKA8Uc",
+   "expires_at": "2026-12-25T11:35:37+09:00"
+  },
+  {
+   "id": "4da432cbcb",
+   "title": "사무실 인기 과자 세트, 5종, 1세트",
+   "price": "15,900원",
+   "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
+   "url": "https://toss.shopping/_m/HmotR3E6",
+   "expires_at": "2026-12-25T11:35:32+09:00"
+  },
   {
    "id": "7dbfddd7e2",
    "title": "코카콜라 제로슈거, 190ml, 30캔",
@@ -290,14 +306,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-20/52792163-9618-4ab6-8097-3663c598f1b1.jpeg",
    "url": "https://toss.shopping/_m/felkicm4",
    "expires_at": "2026-12-24T15:51:04+09:00"
-  },
-  {
-   "id": "90e6994f8c",
-   "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
-   "price": "11,070원",
-   "image": "https://shopping.toss.im/live/taca/ai/MDAyOTEz/Y2h0MjNQSndtV3NOanZHMDlNdUdTdzQwT1R1YnpzYUVaUXM1ZTVwMDVwUT0.png",
-   "url": "https://toss.shopping/_m/nTafwRlv",
-   "expires_at": "2026-12-24T11:36:15+09:00"
   }
  ]
 }
