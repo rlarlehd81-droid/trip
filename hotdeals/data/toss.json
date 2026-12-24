@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T10:45:02+09:00",
+ "updated_at": "2026-12-24T11:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 40,
+ "total": 38,
  "deals": [
   {
    "id": "7dbfddd7e2",
@@ -306,22 +306,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-19/84c9e8c1-d325-40ef-af3e-507171cfc100.png",
    "url": "https://toss.shopping/_m/7HLJONxB",
    "expires_at": "2026-12-24T11:31:25+09:00"
-  },
-  {
-   "id": "ab66c46207",
-   "title": "올리 프리미엄 워싱소다 3kg, 3개",
-   "price": "9,580원",
-   "image": "https://shopping.toss.im/live/temp/2026-01-14/580c2164-b5f3-4c45-8411-155af221528f.jpeg",
-   "url": "https://toss.shopping/_m/7kmdT5M6",
-   "expires_at": "2026-12-24T11:21:19+09:00"
-  },
-  {
-   "id": "99a1677af6",
-   "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
-   "price": "9,774원",
-   "image": "https://shopping.toss.im/645/live/product/772075289/6456f0a9-2a8b-4d25-8d1f-5b6ab0e182dd.jpg",
-   "url": "https://toss.shopping/_m/hwHYGjKA",
-   "expires_at": "2026-12-24T11:21:13+09:00"
   }
  ]
 }
