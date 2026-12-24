@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-25T07:15:06+09:00",
+ "updated_at": "2026-12-25T07:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 17,
  "deals": [
+  {
+   "id": "cc36cfd4cf",
+   "title": "스파클 생수, 무라벨, 200ml, 60개",
+   "price": "16,200원",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/2626b663-c0b5-4029-9e78-8d5f7413f030.jpeg",
+   "url": "https://toss.shopping/_m/P4Ux3408",
+   "expires_at": "2026-12-26T07:25:39+09:00"
+  },
+  {
+   "id": "af96eeb952",
+   "title": "팬택 L자형 90도 C to C 패브릭 케이블, 2m, 블랙, 2개입",
+   "price": "6,800원",
+   "image": "https://shopping.toss.im/live/temp/2025-09-29/33c4bb7c-2e31-416b-8f3c-5059be6dfb97.jpeg",
+   "url": "https://toss.shopping/_m/TOU7k7J1",
+   "expires_at": "2026-12-26T07:25:34+09:00"
+  },
   {
    "id": "a2c880bd1b",
    "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커",
