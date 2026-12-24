@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T15:15:02+09:00",
+ "updated_at": "2026-12-24T15:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 41,
+ "total": 42,
  "deals": [
+  {
+   "id": "de9dc84d70",
+   "title": "브릭홈 프리미엄 골드 롤 화장지, 3겹, 30롤, 30m, 2팩",
+   "price": "19,800원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-24/f2e4929d-450d-407b-99c9-c48d80a6c3dc.jpeg",
+   "url": "https://toss.shopping/_m/R1j6W7Qw",
+   "expires_at": "2026-12-25T15:26:19+09:00"
+  },
   {
    "id": "20da487d69",
    "title": "광천김 3대째 달인 재래 도시락김, 4g, 40봉",
