@@ -1,15 +1,563 @@
 {
- "updated_at": "2026-12-24T18:45:02+09:00",
+ "updated_at": "2026-12-24T18:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
+  "G마켓",
   "11번가",
   "토스",
-  "G마켓",
   "옥션"
  ],
- "total": 172,
+ "total": 184,
  "deals": [
+  {
+   "id": "2d06839377",
+   "shop": "쿠팡",
+   "title": "코카콜라 오리지널 900ml 6개",
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/06/11/3/945ca35c-8ef0-4c9a-9256-b4c57ede68e8.jpg",
+   "price": "9,460원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZd9pqLEy",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:49+09:00",
+   "expires_at": "2026-12-25T18:46:49+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "bb707b6f33",
+   "shop": "G마켓",
+   "title": "호주산 양티본 스테이크 500g+500g",
+   "image": "https://gdimg.gmarket.co.kr/4947557214/still/600",
+   "price": "24,910원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4947557214",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:48:10+09:00",
+   "expires_at": "2026-12-25T18:48:10+09:00",
+   "price_as_of": "12/24 오후 6:48 기준"
+  },
+  {
+   "id": "dd5e7169f4",
+   "shop": "쿠팡",
+   "title": "파워에이드 마운틴 블라스트, 900ml, 12개",
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5391563659701-787f45d3-a3e9-481a-8244-e8e8cba40c39.jpg",
+   "price": "10,970원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZdMGR0y4",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:47+09:00",
+   "expires_at": "2026-12-25T18:46:47+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "bca69534e7",
+   "shop": "G마켓",
+   "title": "노르웨이 생연어 1kg",
+   "image": "https://gdimg.gmarket.co.kr/4930630992/still/600",
+   "price": "29,980원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930630992",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:48:08+09:00",
+   "expires_at": "2026-12-25T18:48:08+09:00",
+   "price_as_of": "12/24 오후 6:48 기준"
+  },
+  {
+   "id": "c28169c662",
+   "shop": "쿠팡",
+   "title": "이치란 라멘 하카타 가는 면 5개입, 1개",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/f4d6/d664df3e45a1cd45f4a23285fc73cba5abbae019f1a8e823e58892512922.jpg",
+   "price": "18,970원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZdp2VZdY",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:45+09:00",
+   "expires_at": "2026-12-25T18:46:45+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "eb289b0e5c",
+   "shop": "G마켓",
+   "title": "슈바인학센 700g 겉바속촉 독일식 통족발 + 2종 소스",
+   "image": "https://gdimg.gmarket.co.kr/2624863050/still/600",
+   "price": "8,560원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2624863050",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:48:06+09:00",
+   "expires_at": "2026-12-25T18:48:06+09:00",
+   "price_as_of": "12/24 오후 6:48 기준"
+  },
+  {
+   "id": "dff92e20f4",
+   "shop": "쿠팡",
+   "title": "서울우유 오렌지나무 과일맛 주스 팩 150ml 48개",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1236442001144610-22918a30-8b48-4f05-8796-d6522d069411.png",
+   "price": "15,180원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZc3rgKVo",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:43+09:00",
+   "expires_at": "2026-12-25T18:46:43+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "c39f1957f6",
+   "shop": "G마켓",
+   "title": "밀카 타블렛 초콜릿 버블리 90g 6개",
+   "image": "https://gdimg.gmarket.co.kr/4624899720/still/600",
+   "price": "14,140원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4624899720",
+   "heat": 2,
+   "drop": true,
+   "checked": true,
+   "registered": "2026-12-24T18:48:04+09:00",
+   "expires_at": "2026-12-25T18:48:04+09:00",
+   "price_as_of": "12/24 오후 6:48 기준"
+  },
+  {
+   "id": "b4c80e4df2",
+   "shop": "쿠팡",
+   "title": "링티 제로 음료 레몬라임맛, 500ml, 24개",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/cc37/c76e502b99450acf30c5c2206352cb7cdf61f2cb894551b58b8c808fabcb.jpg",
+   "price": "19,800원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZcjSyxhs",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:39+09:00",
+   "expires_at": "2026-12-25T18:46:39+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "3ba65c41cd",
+   "shop": "11번가",
+   "title": "경북 국내산 하우스 샤인머스켓 4kg 7-8수",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9546678742/B.webp",
+   "price": "12,500원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9546678742",
+   "heat": 2,
+   "registered": "2026-12-24T18:40:52+09:00",
+   "expires_at": "2026-12-25T18:40:52+09:00",
+   "price_as_of": "12/24 오후 6:40 기준"
+  },
+  {
+   "id": "426966f753",
+   "shop": "쿠팡",
+   "title": "빼빼로 아몬드, 132g, 1개",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/344467681487377-1a8f49cc-7029-4c54-9535-53ae261704b2.jpg",
+   "price": "5,170원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZbXoahbM",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:38+09:00",
+   "expires_at": "2026-12-25T18:46:38+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "a2c880bd1b",
+   "shop": "토스",
+   "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
+   "price": "22,010원",
+   "note": "",
+   "url": "https://toss.shopping/_m/99H46FCA",
+   "heat": 1,
+   "registered": "2026-12-24T18:20:58+09:00",
+   "expires_at": "2026-12-25T18:20:58+09:00",
+   "price_as_of": "12/24 오후 6:20 기준"
+  },
+  {
+   "id": "ae734f83a5",
+   "shop": "쿠팡",
+   "title": "바릴라 르네상스 링귀니, 500g, 2개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/78f548da-6e61-4a52-bdf5-a7c72316058f7830634112699909903.png",
+   "price": "5,500원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZbAPtGai",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:36+09:00",
+   "expires_at": "2026-12-25T18:46:36+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "a00f70174a",
+   "shop": "토스",
+   "title": "제주 서귀포 감귤 중대과 10kg",
+   "image": "https://shopping.toss.im/live/temp/2026-11-21/ce21b636-eb74-474d-a84c-b6c29ee9516c.png",
+   "price": "8,280원",
+   "note": "",
+   "url": "https://toss.shopping/_m/NSpSUeE6",
+   "heat": 1,
+   "registered": "2026-12-24T18:20:52+09:00",
+   "expires_at": "2026-12-25T18:20:52+09:00",
+   "price_as_of": "12/24 오후 6:20 기준"
+  },
+  {
+   "id": "8f0f4b018f",
+   "shop": "쿠팡",
+   "title": "네파키즈 아동용 베이직 레깅스 2종 세트",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/04/10/10/5/0d6fc407-1b04-49a6-a851-bb2d8d81f5ba.jpg",
+   "price": "2,720원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZbd5I2fs",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:34+09:00",
+   "expires_at": "2026-12-25T18:46:34+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "4c0f99ba51",
+   "shop": "G마켓",
+   "title": "해태 버터링 4개 골라담기",
+   "image": "https://gdimg.gmarket.co.kr/4834034563/still/600",
+   "price": "12,180원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4834034563",
+   "heat": 2,
+   "registered": "2026-12-24T17:55:50+09:00",
+   "expires_at": "2026-12-25T17:55:50+09:00",
+   "price_as_of": "12/24 오후 5:55 기준"
+  },
+  {
+   "id": "fdaa65b849",
+   "shop": "쿠팡",
+   "title": "나랑드사이다 제로 그린애플 245ml 60개",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1ad575fd-8e72-439a-8b9e-9de5fd70aad34329126967242974728.png",
+   "price": "25,200원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZaRB7aLs",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:32+09:00",
+   "expires_at": "2026-12-25T18:46:32+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "99be39ba52",
+   "shop": "토스",
+   "title": "모란카노 GaN PD 3.0 25W C타입 고속 충전기, HY-014-25WC1, 화이트, 3개",
+   "image": "https://shopping.toss.im/live/temp/2026-12-24/9761c53f-5ae2-4168-bf1d-878921f062f0.png",
+   "price": "9,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/FSRBbgvm",
+   "heat": 2,
+   "registered": "2026-12-24T17:55:45+09:00",
+   "expires_at": "2026-12-25T17:55:45+09:00",
+   "price_as_of": "12/24 오후 5:55 기준"
+  },
+  {
+   "id": "5478965a05",
+   "shop": "쿠팡",
+   "title": "데체코 링귀니, 1kg, 2개",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/81528694205795-8754f608-35c6-4a4f-b0d6-e5d760ef305d.jpg",
+   "price": "10,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJZauXmoPQ",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:30+09:00",
+   "expires_at": "2026-12-25T18:46:30+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "95a81f10f1",
+   "shop": "옥션",
+   "title": "펩시제로 210ml 30캔+사이다제로 210ml 30캔",
+   "image": "",
+   "price": "24,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD791521121",
+   "heat": 2,
+   "registered": "2026-12-24T17:35:44+09:00",
+   "expires_at": "2026-12-25T17:35:44+09:00",
+   "price_as_of": "12/24 오후 5:35 기준"
+  },
+  {
+   "id": "d1cb6b6f5b",
+   "shop": "쿠팡",
+   "title": "크라운 고소한 땅콩샌드 279g 4개",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/139304025090337-28022c9b-9e67-4916-991c-ad89d8683115.jpg",
+   "price": "10,420원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY98hGJUG",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:28+09:00",
+   "expires_at": "2026-12-25T18:46:28+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "c00705be9d",
+   "shop": "토스",
+   "title": "THE 가벼운 플랫 EVA 욕실화, 블랙 270 1개 + 블랙 250 1개, 2개",
+   "image": "https://shopping.toss.im/live/temp/2026-09-22/b1666461-9b78-46ff-b136-786ffb6898a4.png",
+   "price": "8,550원",
+   "note": "",
+   "url": "https://toss.shopping/_m/t8aWrjVi",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-24T17:35:39+09:00",
+   "expires_at": "2026-12-25T17:35:39+09:00",
+   "price_as_of": "12/24 오후 5:35 기준"
+  },
+  {
+   "id": "d8676cbe37",
+   "shop": "쿠팡",
+   "title": "오리온 치킨팝 닭강정맛 65g 20개",
+   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/39308482758081-740979d8-19c7-4136-a6be-d76c5c63c7f6.png",
+   "price": "16,500원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY9LBEVum",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:26+09:00",
+   "expires_at": "2026-12-25T18:46:26+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "edf409599f",
+   "shop": "11번가",
+   "title": "삼립호빵 12입 1박스 + 굿즈 1종(랜덤) 외",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9811270561/B.webp",
+   "price": "13,900원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9811270561",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-24T17:25:35+09:00",
+   "expires_at": "2026-12-25T17:25:35+09:00",
+   "price_as_of": "12/24 오후 5:25 기준"
+  },
+  {
+   "id": "9f1dd957d5",
+   "shop": "쿠팡",
+   "title": "스타벅스 크리스마스 트리바움쿠헨 (냉동)",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/rs_quotation_api/6kixd9z7/4f43711e8bba480f93997449a00ae6c9.jpg",
+   "price": "30,700원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY9o075H2",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:24+09:00",
+   "expires_at": "2026-12-25T18:46:24+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "de9dc84d70",
+   "shop": "토스",
+   "title": "브릭홈 프리미엄 골드 롤 화장지, 3겹, 30롤, 30m, 2팩",
+   "image": "https://shopping.toss.im/live/temp/2026-11-24/f2e4929d-450d-407b-99c9-c48d80a6c3dc.jpeg",
+   "price": "19,800원",
+   "note": "",
+   "url": "https://toss.shopping/_m/R1j6W7Qw",
+   "heat": 1,
+   "registered": "2026-12-24T15:26:19+09:00",
+   "expires_at": "2026-12-25T15:26:19+09:00",
+   "price_as_of": "12/24 오후 3:26 기준"
+  },
+  {
+   "id": "22c6c60f86",
+   "shop": "쿠팡",
+   "title": "오뚜기 참깨라면 컵 65g, 6개",
+   "image": "",
+   "price": "6,100원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY82MyX7s",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:22+09:00",
+   "expires_at": "2026-12-25T18:46:22+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "77d41a2d72",
+   "shop": "11번가",
+   "title": "레노버 씽크센터 neo 30t Gen5 i5-13420H 8GB/512GB",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9725875773/B.webp",
+   "price": "1,099,970원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9725875773",
+   "heat": 2,
+   "registered": "2026-12-24T15:26:13+09:00",
+   "expires_at": "2026-12-25T15:26:13+09:00",
+   "price_as_of": "12/24 오후 3:26 기준"
+  },
+  {
+   "id": "6f6e6b3952",
+   "shop": "쿠팡",
+   "title": "꼬북칩 초코츄러스, 80g, 20개",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/62854527014371-1d6c7f50-8840-4bb7-b177-cc5e7996e188.jpg",
+   "price": "24,000원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY8iVXgoC",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:20+09:00",
+   "expires_at": "2026-12-25T18:46:20+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "20da487d69",
+   "shop": "토스",
+   "title": "광천김 3대째 달인 재래 도시락김, 4g, 40봉",
+   "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
+   "price": "24,890원",
+   "note": "",
+   "url": "https://toss.shopping/_m/3vroSZ35",
+   "heat": 1,
+   "registered": "2026-12-24T15:11:19+09:00",
+   "expires_at": "2026-12-25T15:11:19+09:00",
+   "price_as_of": "12/24 오후 3:11 기준"
+  },
+  {
+   "id": "1de2fa192a",
+   "shop": "쿠팡",
+   "title": "말랑카우 밀크 츄잉캔디 79g 6개",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/6864954499435364-7b8b0805-1bac-468f-b56c-36047bd5b468.jpg",
+   "price": "11,700원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY7zLKoea",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:17+09:00",
+   "expires_at": "2026-12-25T18:46:17+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "f4e2b6e1db",
+   "shop": "토스",
+   "title": "베베앙 로얄 물티슈, 70매, 10팩",
+   "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
+   "price": "10,400원",
+   "note": "",
+   "url": "https://toss.shopping/_m/dtloOrY3",
+   "heat": 1,
+   "registered": "2026-12-24T15:11:14+09:00",
+   "expires_at": "2026-12-25T15:11:14+09:00",
+   "price_as_of": "12/24 오후 3:11 기준"
+  },
+  {
+   "id": "f2349a0713",
+   "shop": "쿠팡",
+   "title": "태원식품 스노윙시즈닝 TW, 1kg",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1587246879498328-6ddc4071-c896-4895-9028-b2cea18c04fc.png",
+   "price": "11,310원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY7djEmGq",
+   "heat": 1,
+   "checked": true,
+   "registered": "2026-12-24T18:46:15+09:00",
+   "expires_at": "2026-12-25T18:46:15+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "d013b86c66",
+   "shop": "옥션",
+   "title": "국내산 돈후지(뒷다리살) 제육용 1kg+1kg",
+   "image": "",
+   "price": "14,840원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB802204870",
+   "heat": 2,
+   "registered": "2026-12-24T13:41:04+09:00",
+   "expires_at": "2026-12-25T13:41:04+09:00",
+   "price_as_of": "12/24 오후 1:41 기준"
+  },
+  {
+   "id": "0c519a98db",
+   "shop": "쿠팡",
+   "title": "오리온 무뚝뚝 감자칩 통후추소금맛, 106g, 4개",
+   "image": "https://t4c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/187954619248532-615e5f1b-759b-4e86-ae92-d5f2bb40e762.jpg",
+   "price": "10,180원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY6tWbu4i",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:46:11+09:00",
+   "expires_at": "2026-12-25T18:46:11+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "c2675813dd",
+   "shop": "토스",
+   "title": "코카콜라 오리지널, 190ml, 30개",
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/86d477cd-961c-4b7e-bc3e-4add21687d65.jpeg",
+   "price": "16,580원",
+   "note": "",
+   "url": "https://toss.shopping/_m/D8pX3NNv",
+   "heat": 1,
+   "drop": true,
+   "registered": "2026-12-24T13:36:01+09:00",
+   "expires_at": "2026-12-25T13:36:01+09:00",
+   "price_as_of": "12/24 오후 1:36 기준"
+  },
+  {
+   "id": "ae265eb9e9",
+   "shop": "쿠팡",
+   "title": "오뚜기 참깨라면 용기 110g, 12개",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/71445218227775-87273eb5-ce3b-4b9a-80e7-b20a691f80d9.jpg",
+   "price": "12,110원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY57v0RWK",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:46:09+09:00",
+   "expires_at": "2026-12-25T18:46:09+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "c0da19231c",
+   "shop": "토스",
+   "title": "브라운 전기면도기 시리즈3 300s, 블랙, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-08-21/d8fffba2-a0b9-4b2d-bdd2-e07204a61e90.jpeg",
+   "price": "43,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/pwIKA8Uc",
+   "heat": 1,
+   "registered": "2026-12-24T11:35:37+09:00",
+   "expires_at": "2026-12-25T11:35:37+09:00",
+   "price_as_of": "12/24 오전 11:35 기준"
+  },
+  {
+   "id": "e8016a3620",
+   "shop": "쿠팡",
+   "title": "꽃게랑 오리지널맛, 70g, 6개",
+   "image": "",
+   "price": "5,640원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jJY5KzYjLM",
+   "heat": 2,
+   "checked": true,
+   "registered": "2026-12-24T18:46:07+09:00",
+   "expires_at": "2026-12-25T18:46:07+09:00",
+   "price_as_of": "12/24 오후 6:46 기준"
+  },
+  {
+   "id": "4da432cbcb",
+   "shop": "토스",
+   "title": "사무실 인기 과자 세트, 5종, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
+   "price": "15,900원",
+   "note": "",
+   "url": "https://toss.shopping/_m/HmotR3E6",
+   "heat": 1,
+   "registered": "2026-12-24T11:35:32+09:00",
+   "expires_at": "2026-12-25T11:35:32+09:00",
+   "price_as_of": "12/24 오전 11:35 기준"
+  },
   {
    "id": "9739c81467",
    "shop": "쿠팡",
@@ -26,17 +574,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "3ba65c41cd",
-   "shop": "11번가",
-   "title": "경북 국내산 하우스 샤인머스켓 4kg 7-8수",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9546678742/B.webp",
-   "price": "12,500원",
+   "id": "7dbfddd7e2",
+   "shop": "토스",
+   "title": "코카콜라 제로슈거, 190ml, 30캔",
+   "image": "https://shopping.toss.im/live/temp/2026-12-18/5d8f3fd5-2598-441f-9c2f-f57294de2a20.jpeg",
+   "price": "10,056원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9546678742",
-   "heat": 2,
-   "registered": "2026-12-24T18:40:52+09:00",
-   "expires_at": "2026-12-25T18:40:52+09:00",
-   "price_as_of": "12/24 오후 6:40 기준"
+   "url": "https://toss.shopping/_m/39Y79SZr",
+   "heat": 1,
+   "registered": "2026-12-24T10:40:25+09:00",
+   "expires_at": "2026-12-25T10:40:25+09:00",
+   "price_as_of": "12/24 오전 10:40 기준"
   },
   {
    "id": "80898f4cab",
@@ -54,17 +602,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "a2c880bd1b",
-   "shop": "토스",
-   "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
-   "price": "22,010원",
+   "id": "af9f459b72",
+   "shop": "G마켓",
+   "title": "올리브영 기프트카드 5만원권",
+   "image": "https://gdimg.gmarket.co.kr/4948596645/still/600",
+   "price": "46,500원",
    "note": "",
-   "url": "https://toss.shopping/_m/99H46FCA",
-   "heat": 1,
-   "registered": "2026-12-24T18:20:58+09:00",
-   "expires_at": "2026-12-25T18:20:58+09:00",
-   "price_as_of": "12/24 오후 6:20 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4948596645",
+   "heat": 2,
+   "registered": "2026-12-24T10:40:19+09:00",
+   "expires_at": "2026-12-25T10:40:19+09:00",
+   "price_as_of": "12/24 오전 10:40 기준"
   },
   {
    "id": "d383c33fa0",
@@ -82,17 +630,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "a00f70174a",
+   "id": "0b2024f802",
    "shop": "토스",
-   "title": "제주 서귀포 감귤 중대과 10kg",
-   "image": "https://shopping.toss.im/live/temp/2026-11-21/ce21b636-eb74-474d-a84c-b6c29ee9516c.png",
-   "price": "8,280원",
+   "title": "파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트",
+   "image": "https://shopping.toss.im/live/temp/2026-04-07/020b76ca-3a1a-45e9-ad26-e430ccf4c508.jpeg",
+   "price": "9,600원",
    "note": "",
-   "url": "https://toss.shopping/_m/NSpSUeE6",
+   "url": "https://toss.shopping/_m/DnIpkxmk",
    "heat": 1,
-   "registered": "2026-12-24T18:20:52+09:00",
-   "expires_at": "2026-12-25T18:20:52+09:00",
-   "price_as_of": "12/24 오후 6:20 기준"
+   "registered": "2026-12-24T10:25:14+09:00",
+   "expires_at": "2026-12-25T10:25:14+09:00",
+   "price_as_of": "12/24 오전 10:25 기준"
   },
   {
    "id": "8e5a0774b0",
@@ -110,17 +658,18 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "4c0f99ba51",
-   "shop": "G마켓",
-   "title": "해태 버터링 4개 골라담기",
-   "image": "https://gdimg.gmarket.co.kr/4834034563/still/600",
-   "price": "12,180원",
+   "id": "fd53d6cd6e",
+   "shop": "토스",
+   "title": "유한양행 비컴플 올데이샷 마시는 멀티비타민 30ml 24개 1팩",
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/3761293d-4eec-4790-a695-7127586f44d8.jpeg",
+   "price": "19,520원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4834034563",
+   "url": "https://toss.shopping/_m/vkoFLcJn",
    "heat": 2,
-   "registered": "2026-12-24T17:55:50+09:00",
-   "expires_at": "2026-12-25T17:55:50+09:00",
-   "price_as_of": "12/24 오후 5:55 기준"
+   "drop": true,
+   "registered": "2026-12-24T09:21:15+09:00",
+   "expires_at": "2026-12-25T09:21:15+09:00",
+   "price_as_of": "12/24 오전 9:21 기준"
   },
   {
    "id": "c40ec9b170",
@@ -138,17 +687,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "99be39ba52",
+   "id": "6ae4b5a8fd",
    "shop": "토스",
-   "title": "모란카노 GaN PD 3.0 25W C타입 고속 충전기, HY-014-25WC1, 화이트, 3개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-24/9761c53f-5ae2-4168-bf1d-878921f062f0.png",
+   "title": "퍼기 3중 밀폐 실리콘 지퍼백, 화이트, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2025-05-30/253859c4-f7b7-4544-ab9b-1a4cf95786c5.jpeg",
    "price": "9,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/FSRBbgvm",
-   "heat": 2,
-   "registered": "2026-12-24T17:55:45+09:00",
-   "expires_at": "2026-12-25T17:55:45+09:00",
-   "price_as_of": "12/24 오후 5:55 기준"
+   "url": "https://toss.shopping/_m/lIKZ7bkj",
+   "heat": 1,
+   "registered": "2026-12-24T08:56:13+09:00",
+   "expires_at": "2026-12-25T08:56:13+09:00",
+   "price_as_of": "12/24 오전 8:56 기준"
   },
   {
    "id": "c0cca44eb6",
@@ -166,17 +715,18 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "95a81f10f1",
-   "shop": "옥션",
-   "title": "펩시제로 210ml 30캔+사이다제로 210ml 30캔",
-   "image": "",
-   "price": "24,900원",
+   "id": "d685d72855",
+   "shop": "G마켓",
+   "title": "에디션 센서빌리티 프리미엄 밍크 융기모 풀집업 가디건",
+   "image": "https://gdimg.gmarket.co.kr/4912444716/still/600",
+   "price": "72,620원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD791521121",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4912444716",
    "heat": 2,
-   "registered": "2026-12-24T17:35:44+09:00",
-   "expires_at": "2026-12-25T17:35:44+09:00",
-   "price_as_of": "12/24 오후 5:35 기준"
+   "checked": true,
+   "registered": "2026-12-24T07:42:53+09:00",
+   "expires_at": "2026-12-25T07:42:53+09:00",
+   "price_as_of": "12/24 오전 7:42 기준"
   },
   {
    "id": "dab14d65b4",
@@ -194,18 +744,18 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "c00705be9d",
-   "shop": "토스",
-   "title": "THE 가벼운 플랫 EVA 욕실화, 블랙 270 1개 + 블랙 250 1개, 2개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-22/b1666461-9b78-46ff-b136-786ffb6898a4.png",
-   "price": "8,550원",
+   "id": "11b45a5d8e",
+   "shop": "G마켓",
+   "title": "리벤스 테이프 클리너 15롤",
+   "image": "https://gdimg.gmarket.co.kr/2767151748/still/600",
+   "price": "12,400원",
    "note": "",
-   "url": "https://toss.shopping/_m/t8aWrjVi",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2767151748",
    "heat": 2,
-   "drop": true,
-   "registered": "2026-12-24T17:35:39+09:00",
-   "expires_at": "2026-12-25T17:35:39+09:00",
-   "price_as_of": "12/24 오후 5:35 기준"
+   "checked": true,
+   "registered": "2026-12-24T07:42:51+09:00",
+   "expires_at": "2026-12-25T07:42:51+09:00",
+   "price_as_of": "12/24 오전 7:42 기준"
   },
   {
    "id": "e5216eb665",
@@ -223,18 +773,18 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "edf409599f",
-   "shop": "11번가",
-   "title": "삼립호빵 12입 1박스 + 굿즈 1종(랜덤) 외",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9811270561/B.webp",
-   "price": "13,900원",
+   "id": "3a87930aa6",
+   "shop": "토스",
+   "title": "불스원 불스원샷 7만키로, 디젤/경유, 2개",
+   "image": "https://shopping.toss.im/live/taca/ai/OWE0Njkz/VHZ6OHBmSVBUTXlQdkx4c0QvQ2JlOVFGMG9lOHpQMk5sTXpPN2RaRU4xST0.png",
+   "price": "25,990원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9811270561",
-   "heat": 2,
+   "url": "https://toss.shopping/_m/XGSXipN3",
+   "heat": 1,
    "drop": true,
-   "registered": "2026-12-24T17:25:35+09:00",
-   "expires_at": "2026-12-25T17:25:35+09:00",
-   "price_as_of": "12/24 오후 5:25 기준"
+   "registered": "2026-12-24T07:40:58+09:00",
+   "expires_at": "2026-12-25T07:40:58+09:00",
+   "price_as_of": "12/24 오전 7:40 기준"
   },
   {
    "id": "4247e71de9",
@@ -252,17 +802,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "de9dc84d70",
+   "id": "b87788a2b0",
    "shop": "토스",
-   "title": "브릭홈 프리미엄 골드 롤 화장지, 3겹, 30롤, 30m, 2팩",
-   "image": "https://shopping.toss.im/live/temp/2026-11-24/f2e4929d-450d-407b-99c9-c48d80a6c3dc.jpeg",
-   "price": "19,800원",
+   "title": "클리오 덴티메이트 오리지널 초극세모, 10개입, 3개",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTlkNTg1/Y1F2bllTMGNoR1B5RFNabmQreWNMN09oNWhYQTVMbStVUk5lRkVIV00vbz0.png",
+   "price": "9,100원",
    "note": "",
-   "url": "https://toss.shopping/_m/R1j6W7Qw",
+   "url": "https://toss.shopping/_m/nD3oc9D2",
    "heat": 1,
-   "registered": "2026-12-24T15:26:19+09:00",
-   "expires_at": "2026-12-25T15:26:19+09:00",
-   "price_as_of": "12/24 오후 3:26 기준"
+   "registered": "2026-12-24T06:25:48+09:00",
+   "expires_at": "2026-12-25T06:25:48+09:00",
+   "price_as_of": "12/24 오전 6:25 기준"
   },
   {
    "id": "7c82f71fa8",
@@ -280,17 +830,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "77d41a2d72",
-   "shop": "11번가",
-   "title": "레노버 씽크센터 neo 30t Gen5 i5-13420H 8GB/512GB",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9725875773/B.webp",
-   "price": "1,099,970원",
+   "id": "4e49b2b5cd",
+   "shop": "토스",
+   "title": "괄사 마사지 3종, 전신, 1개 + 문어, 1개 + 하트, 1개, 1세트",
+   "image": "https://shopping.toss.im/live/taca/ai/YmI1NGJk/QUpobU9jOXRzYlNac25uSVpEbW03Wm1lVTF0TXkweFlNekR6VXNubkhLY00.png",
+   "price": "5,490원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9725875773",
-   "heat": 2,
-   "registered": "2026-12-24T15:26:13+09:00",
-   "expires_at": "2026-12-25T15:26:13+09:00",
-   "price_as_of": "12/24 오후 3:26 기준"
+   "url": "https://toss.shopping/_m/N41PONev",
+   "heat": 1,
+   "registered": "2026-12-24T06:25:43+09:00",
+   "expires_at": "2026-12-25T06:25:43+09:00",
+   "price_as_of": "12/24 오전 6:25 기준"
   },
   {
    "id": "89c4e82ce4",
@@ -308,17 +858,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "20da487d69",
+   "id": "9e96464a80",
    "shop": "토스",
-   "title": "광천김 3대째 달인 재래 도시락김, 4g, 40봉",
-   "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
-   "price": "24,890원",
+   "title": "건달마토 스테비아 방울토마토, 500g, 4팩",
+   "image": "https://shopping.toss.im/live/taca/ai/ZWNhY2Nm/SnM0dkE3dXhheDc4azNZb0t6WTM3RS82ckdGQStRMGhtaVNNVlRvRHdEdz0.png",
+   "price": "12,910원",
    "note": "",
-   "url": "https://toss.shopping/_m/3vroSZ35",
+   "url": "https://toss.shopping/_m/5PMvkFQB",
    "heat": 1,
-   "registered": "2026-12-24T15:11:19+09:00",
-   "expires_at": "2026-12-25T15:11:19+09:00",
-   "price_as_of": "12/24 오후 3:11 기준"
+   "registered": "2026-12-24T06:15:41+09:00",
+   "expires_at": "2026-12-25T06:15:41+09:00",
+   "price_as_of": "12/24 오전 6:15 기준"
   },
   {
    "id": "1dfd7ddad8",
@@ -336,17 +886,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "f4e2b6e1db",
+   "id": "e26b7365fb",
    "shop": "토스",
-   "title": "베베앙 로얄 물티슈, 70매, 10팩",
-   "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
-   "price": "10,400원",
+   "title": "네이처바이 비타민 에센스 마스크팩, 100개입, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2026-02-04/cef12b9b-7ec6-41f6-9818-33de476ec5a1.jpeg",
+   "price": "17,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/dtloOrY3",
+   "url": "https://toss.shopping/_m/P9bE9puA",
    "heat": 1,
-   "registered": "2026-12-24T15:11:14+09:00",
-   "expires_at": "2026-12-25T15:11:14+09:00",
-   "price_as_of": "12/24 오후 3:11 기준"
+   "registered": "2026-12-24T06:10:52+09:00",
+   "expires_at": "2026-12-25T06:10:52+09:00",
+   "price_as_of": "12/24 오전 6:10 기준"
   },
   {
    "id": "d4146c7824",
@@ -364,17 +914,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "d013b86c66",
-   "shop": "옥션",
-   "title": "국내산 돈후지(뒷다리살) 제육용 1kg+1kg",
-   "image": "",
-   "price": "14,840원",
+   "id": "d8b9bb635f",
+   "shop": "토스",
+   "title": "이롬 황성주박사의 국산콩 두유, 검은콩 고칼슘, 190ml, 32개",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YzdlNzVk/QU5rLzBodXROTlpvdkMxcHROYlB2Y2ZqY2ZMeDJjRnhpOWlVcHd1bkVRNTI.png",
+   "price": "16,300원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB802204870",
-   "heat": 2,
-   "registered": "2026-12-24T13:41:04+09:00",
-   "expires_at": "2026-12-25T13:41:04+09:00",
-   "price_as_of": "12/24 오후 1:41 기준"
+   "url": "https://toss.shopping/_m/3vDtxGEb",
+   "heat": 1,
+   "registered": "2026-12-24T06:10:47+09:00",
+   "expires_at": "2026-12-25T06:10:47+09:00",
+   "price_as_of": "12/24 오전 6:10 기준"
   },
   {
    "id": "94fe06e970",
@@ -392,18 +942,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "c2675813dd",
+   "id": "b2086377ee",
    "shop": "토스",
-   "title": "코카콜라 오리지널, 190ml, 30개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/86d477cd-961c-4b7e-bc3e-4add21687d65.jpeg",
-   "price": "16,580원",
+   "title": "스파클 생수, 무라벨, 2L, 30개",
+   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
+   "price": "15,980원",
    "note": "",
-   "url": "https://toss.shopping/_m/D8pX3NNv",
+   "url": "https://toss.shopping/_m/jrFxyqg5",
    "heat": 1,
-   "drop": true,
-   "registered": "2026-12-24T13:36:01+09:00",
-   "expires_at": "2026-12-25T13:36:01+09:00",
-   "price_as_of": "12/24 오후 1:36 기준"
+   "registered": "2026-12-24T06:10:36+09:00",
+   "expires_at": "2026-12-25T06:10:36+09:00",
+   "price_as_of": "12/24 오전 6:10 기준"
   },
   {
    "id": "1a694d38a2",
@@ -421,17 +970,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "c0da19231c",
+   "id": "67c454fcb5",
    "shop": "토스",
-   "title": "브라운 전기면도기 시리즈3 300s, 블랙, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-08-21/d8fffba2-a0b9-4b2d-bdd2-e07204a61e90.jpeg",
-   "price": "43,900원",
+   "title": "흙사랑농원 생마, 파지(산마, 장마 혼합), 2kg, 1개",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NTY2Mjk4/TnB4ZzI3Sk1uV3paN2VUYkhObTI1a2xrc21adHNkc2pwenhObTlDd1BQZz0.png",
+   "price": "14,890원",
    "note": "",
-   "url": "https://toss.shopping/_m/pwIKA8Uc",
+   "url": "https://toss.shopping/_m/NjBMu6e5",
    "heat": 1,
-   "registered": "2026-12-24T11:35:37+09:00",
-   "expires_at": "2026-12-25T11:35:37+09:00",
-   "price_as_of": "12/24 오전 11:35 기준"
+   "registered": "2026-12-24T05:55:42+09:00",
+   "expires_at": "2026-12-25T05:55:42+09:00",
+   "price_as_of": "12/24 오전 5:55 기준"
   },
   {
    "id": "f91cd9afc1",
@@ -449,17 +998,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "4da432cbcb",
+   "id": "d42e053551",
    "shop": "토스",
-   "title": "사무실 인기 과자 세트, 5종, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
-   "price": "15,900원",
+   "title": "앙쥬 메모아르 오드퍼퓸, 이터널블리스, 50ml, 1개",
+   "image": "https://shopping.toss.im/live/temp/2025-11-26/b1fffbbb-3b55-4c0d-8daf-76adba252c01.jpeg",
+   "price": "9,490원",
    "note": "",
-   "url": "https://toss.shopping/_m/HmotR3E6",
+   "url": "https://toss.shopping/_m/Zi0TCxu1",
    "heat": 1,
-   "registered": "2026-12-24T11:35:32+09:00",
-   "expires_at": "2026-12-25T11:35:32+09:00",
-   "price_as_of": "12/24 오전 11:35 기준"
+   "registered": "2026-12-24T05:55:37+09:00",
+   "expires_at": "2026-12-25T05:55:37+09:00",
+   "price_as_of": "12/24 오전 5:55 기준"
   },
   {
    "id": "706a6edc3d",
@@ -477,17 +1026,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "7dbfddd7e2",
+   "id": "488be0800b",
    "shop": "토스",
-   "title": "코카콜라 제로슈거, 190ml, 30캔",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/5d8f3fd5-2598-441f-9c2f-f57294de2a20.jpeg",
-   "price": "10,056원",
+   "title": "신통방통 크림, 120ml, 2개",
+   "image": "https://shopping.toss.im/live/temp/2025-05-23/bdfc8892-42f3-4cb5-90fc-413e2d0e06da.jpeg",
+   "price": "18,890원",
    "note": "",
-   "url": "https://toss.shopping/_m/39Y79SZr",
+   "url": "https://toss.shopping/_m/nUq6C2f4",
    "heat": 1,
-   "registered": "2026-12-24T10:40:25+09:00",
-   "expires_at": "2026-12-25T10:40:25+09:00",
-   "price_as_of": "12/24 오전 10:40 기준"
+   "registered": "2026-12-24T05:40:32+09:00",
+   "expires_at": "2026-12-25T05:40:32+09:00",
+   "price_as_of": "12/24 오전 5:40 기준"
   },
   {
    "id": "8a3cf6c2a1",
@@ -505,17 +1054,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "af9f459b72",
-   "shop": "G마켓",
-   "title": "올리브영 기프트카드 5만원권",
-   "image": "https://gdimg.gmarket.co.kr/4948596645/still/600",
-   "price": "46,500원",
+   "id": "779edeb481",
+   "shop": "토스",
+   "title": "라오메뜨 전설의패치 프리미엄 준대형 패치, 40매, 2개",
+   "image": "https://shopping.toss.im/live/taca/ai/NzdiOTgx/QU0vcEEzN1pOdDJzck96TjlLeUZ2NExadXVKNnNqdmV5TjltVVJMb2lXN3Q.png",
+   "price": "16,200원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4948596645",
-   "heat": 2,
-   "registered": "2026-12-24T10:40:19+09:00",
-   "expires_at": "2026-12-25T10:40:19+09:00",
-   "price_as_of": "12/24 오전 10:40 기준"
+   "url": "https://toss.shopping/_m/l8MH3zgz",
+   "heat": 1,
+   "registered": "2026-12-24T05:35:43+09:00",
+   "expires_at": "2026-12-25T05:35:43+09:00",
+   "price_as_of": "12/24 오전 5:35 기준"
   },
   {
    "id": "42dc7daac4",
@@ -533,17 +1082,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "0b2024f802",
+   "id": "20000e3d1f",
    "shop": "토스",
-   "title": "파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트",
-   "image": "https://shopping.toss.im/live/temp/2026-04-07/020b76ca-3a1a-45e9-ad26-e430ccf4c508.jpeg",
-   "price": "9,600원",
+   "title": "유한메디카 바나바 엔 탑 혈당케어, 60정, 3개",
+   "image": "https://shopping.toss.im/live/taca/ai/YmJkZGI3/UENRY2FkdTBQaHZZSmFaUzJoYmsrQnloZXp4ZUpaeW12SHhqaHFIU0hVaz0.png",
+   "price": "13,510원",
    "note": "",
-   "url": "https://toss.shopping/_m/DnIpkxmk",
+   "url": "https://toss.shopping/_m/XL6LTNpu",
    "heat": 1,
-   "registered": "2026-12-24T10:25:14+09:00",
-   "expires_at": "2026-12-25T10:25:14+09:00",
-   "price_as_of": "12/24 오전 10:25 기준"
+   "registered": "2026-12-24T05:35:38+09:00",
+   "expires_at": "2026-12-25T05:35:38+09:00",
+   "price_as_of": "12/24 오전 5:35 기준"
   },
   {
    "id": "8ba89a27c2",
@@ -561,18 +1110,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "fd53d6cd6e",
+   "id": "8af70a2e85",
    "shop": "토스",
-   "title": "유한양행 비컴플 올데이샷 마시는 멀티비타민 30ml 24개 1팩",
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/3761293d-4eec-4790-a695-7127586f44d8.jpeg",
-   "price": "19,520원",
+   "title": "매일야채 고농축 토마토의 힘, 125ml, 24개",
+   "image": "https://shopping.toss.im/live/temp/2026-07-09/4281aa1d-8205-4843-b2ee-2ef8d1520ec9.jpeg",
+   "price": "16,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/vkoFLcJn",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-24T09:21:15+09:00",
-   "expires_at": "2026-12-25T09:21:15+09:00",
-   "price_as_of": "12/24 오전 9:21 기준"
+   "url": "https://toss.shopping/_m/tnIxDoFq",
+   "heat": 1,
+   "registered": "2026-12-24T05:35:32+09:00",
+   "expires_at": "2026-12-25T05:35:32+09:00",
+   "price_as_of": "12/24 오전 5:35 기준"
   },
   {
    "id": "675ed719cb",
@@ -590,17 +1138,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "6ae4b5a8fd",
+   "id": "54de4aae3d",
    "shop": "토스",
-   "title": "퍼기 3중 밀폐 실리콘 지퍼백, 화이트, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2025-05-30/253859c4-f7b7-4544-ab9b-1a4cf95786c5.jpeg",
-   "price": "9,900원",
+   "title": "진성 고춧가루, 보통맛, 1kg, 5개",
+   "image": "https://shopping.toss.im/live/temp/2025-12-05/1d279881-9cb1-483a-9dcf-a590fd763c95.jpeg",
+   "price": "99,000원",
    "note": "",
-   "url": "https://toss.shopping/_m/lIKZ7bkj",
+   "url": "https://toss.shopping/_m/bxzDD5v6",
    "heat": 1,
-   "registered": "2026-12-24T08:56:13+09:00",
-   "expires_at": "2026-12-25T08:56:13+09:00",
-   "price_as_of": "12/24 오전 8:56 기준"
+   "registered": "2026-12-24T05:20:32+09:00",
+   "expires_at": "2026-12-25T05:20:32+09:00",
+   "price_as_of": "12/24 오전 5:20 기준"
   },
   {
    "id": "c27d7e1668",
@@ -618,18 +1166,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "d685d72855",
-   "shop": "G마켓",
-   "title": "에디션 센서빌리티 프리미엄 밍크 융기모 풀집업 가디건",
-   "image": "https://gdimg.gmarket.co.kr/4912444716/still/600",
-   "price": "72,620원",
+   "id": "62fe168716",
+   "shop": "토스",
+   "title": "모나리자 하이엔드, 40m, 30롤, 2팩",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjkyY2Rh/QU1aTG0xNmZpMldrY3VldE9udEwwbU90c2V5bEhGUnRoOVAwMHFGZFZCMWU.png",
+   "price": "37,900원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4912444716",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-24T07:42:53+09:00",
-   "expires_at": "2026-12-25T07:42:53+09:00",
-   "price_as_of": "12/24 오전 7:42 기준"
+   "url": "https://toss.shopping/_m/FiF7PyI2",
+   "heat": 1,
+   "registered": "2026-12-24T05:20:26+09:00",
+   "expires_at": "2026-12-25T05:20:26+09:00",
+   "price_as_of": "12/24 오전 5:20 기준"
   },
   {
    "id": "cd17f62060",
@@ -647,18 +1194,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "11b45a5d8e",
-   "shop": "G마켓",
-   "title": "리벤스 테이프 클리너 15롤",
-   "image": "https://gdimg.gmarket.co.kr/2767151748/still/600",
-   "price": "12,400원",
+   "id": "5346312270",
+   "shop": "토스",
+   "title": "휴스톰 싸이클론 무선 청소기, HV-1000, 블랙, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-08-11/b2b9d74c-b8d7-4edf-954f-16dcc1c5bb77.jpeg",
+   "price": "62,300원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2767151748",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-24T07:42:51+09:00",
-   "expires_at": "2026-12-25T07:42:51+09:00",
-   "price_as_of": "12/24 오전 7:42 기준"
+   "url": "https://toss.shopping/_m/9FR7Q7Dm",
+   "heat": 1,
+   "registered": "2026-12-24T04:50:23+09:00",
+   "expires_at": "2026-12-25T04:50:23+09:00",
+   "price_as_of": "12/24 오전 4:50 기준"
   },
   {
    "id": "c7a9b4789a",
@@ -676,18 +1222,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "3a87930aa6",
+   "id": "4266e9247e",
    "shop": "토스",
-   "title": "불스원 불스원샷 7만키로, 디젤/경유, 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/OWE0Njkz/VHZ6OHBmSVBUTXlQdkx4c0QvQ2JlOVFGMG9lOHpQMk5sTXpPN2RaRU4xST0.png",
-   "price": "25,990원",
+   "title": "맛팜 한방 족발편육, 200g, 5개",
+   "image": "https://shopping.toss.im/live/taca/ai/MDEwMzli/QU8xaVlFN0ZHRlh3aFVqMldLZC9wM2V2R2YyZk1DK3lMSGFzWXFUdXRZWlI.png",
+   "price": "22,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/XGSXipN3",
+   "url": "https://toss.shopping/_m/9gAr0Xrb",
    "heat": 1,
-   "drop": true,
-   "registered": "2026-12-24T07:40:58+09:00",
-   "expires_at": "2026-12-25T07:40:58+09:00",
-   "price_as_of": "12/24 오전 7:40 기준"
+   "registered": "2026-12-24T04:40:23+09:00",
+   "expires_at": "2026-12-25T04:40:23+09:00",
+   "price_as_of": "12/24 오전 4:40 기준"
   },
   {
    "id": "961aff99e2",
@@ -705,17 +1250,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "b87788a2b0",
+   "id": "f52433e36c",
    "shop": "토스",
-   "title": "클리오 덴티메이트 오리지널 초극세모, 10개입, 3개",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTlkNTg1/Y1F2bllTMGNoR1B5RFNabmQreWNMN09oNWhYQTVMbStVUk5lRkVIV00vbz0.png",
-   "price": "9,100원",
+   "title": "말렌카 허니 케이크, 호두클래식, 100g, 2개 + 코코아, 100g, 2개",
+   "image": "https://shopping.toss.im/live/temp/2026-07-23/b0fe7847-0beb-4cb9-ada0-0df03e1a181c.jpeg",
+   "price": "17,500원",
    "note": "",
-   "url": "https://toss.shopping/_m/nD3oc9D2",
+   "url": "https://toss.shopping/_m/H1M9ZSVd",
    "heat": 1,
-   "registered": "2026-12-24T06:25:48+09:00",
-   "expires_at": "2026-12-25T06:25:48+09:00",
-   "price_as_of": "12/24 오전 6:25 기준"
+   "registered": "2026-12-24T04:40:18+09:00",
+   "expires_at": "2026-12-25T04:40:18+09:00",
+   "price_as_of": "12/24 오전 4:40 기준"
   },
   {
    "id": "5e7a50688d",
@@ -733,17 +1278,18 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "4e49b2b5cd",
+   "id": "4a2e4e42fe",
    "shop": "토스",
-   "title": "괄사 마사지 3종, 전신, 1개 + 문어, 1개 + 하트, 1개, 1세트",
-   "image": "https://shopping.toss.im/live/taca/ai/YmI1NGJk/QUpobU9jOXRzYlNac25uSVpEbW03Wm1lVTF0TXkweFlNekR6VXNubkhLY00.png",
-   "price": "5,490원",
+   "title": "핫한일 전자파차단 워셔블 탄소 카본 매트 전기매트, S, 블루, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-09-21/4080a1e3-e1ca-4b64-a70b-2fa994cffbab.jpeg",
+   "price": "34,500원",
    "note": "",
-   "url": "https://toss.shopping/_m/N41PONev",
-   "heat": 1,
-   "registered": "2026-12-24T06:25:43+09:00",
-   "expires_at": "2026-12-25T06:25:43+09:00",
-   "price_as_of": "12/24 오전 6:25 기준"
+   "url": "https://toss.shopping/_m/5YAAvRQr",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-24T04:20:16+09:00",
+   "expires_at": "2026-12-25T04:20:16+09:00",
+   "price_as_of": "12/24 오전 4:20 기준"
   },
   {
    "id": "ee986d4f38",
@@ -761,17 +1307,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "9e96464a80",
+   "id": "dd0722fccc",
    "shop": "토스",
-   "title": "건달마토 스테비아 방울토마토, 500g, 4팩",
-   "image": "https://shopping.toss.im/live/taca/ai/ZWNhY2Nm/SnM0dkE3dXhheDc4azNZb0t6WTM3RS82ckdGQStRMGhtaVNNVlRvRHdEdz0.png",
-   "price": "12,910원",
+   "title": "이뮨코어 글루타치온 콜라겐 퓨어, 120정, 5개",
+   "image": "https://shopping.toss.im/live/temp/2025-04-18/82a6c6f8-369d-41fe-be44-645cee7f70c5.png",
+   "price": "32,250원",
    "note": "",
-   "url": "https://toss.shopping/_m/5PMvkFQB",
+   "url": "https://toss.shopping/_m/3BkdtLrb",
    "heat": 1,
-   "registered": "2026-12-24T06:15:41+09:00",
-   "expires_at": "2026-12-25T06:15:41+09:00",
-   "price_as_of": "12/24 오전 6:15 기준"
+   "registered": "2026-12-24T04:10:20+09:00",
+   "expires_at": "2026-12-25T04:10:20+09:00",
+   "price_as_of": "12/24 오전 4:10 기준"
   },
   {
    "id": "86c7674b9a",
@@ -789,17 +1335,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "e26b7365fb",
+   "id": "e842b4565d",
    "shop": "토스",
-   "title": "네이처바이 비타민 에센스 마스크팩, 100개입, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-02-04/cef12b9b-7ec6-41f6-9818-33de476ec5a1.jpeg",
-   "price": "17,900원",
+   "title": "GnP 호환용 5중날 면도기, 면도날 36개입, 4개입, 9세트",
+   "image": "https://shopping.toss.im/live/temp/2026-10-23/35ec3f57-9728-4075-af0f-ce704d1ab18c.png",
+   "price": "15,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/P9bE9puA",
+   "url": "https://toss.shopping/_m/XjQRo72s",
    "heat": 1,
-   "registered": "2026-12-24T06:10:52+09:00",
-   "expires_at": "2026-12-25T06:10:52+09:00",
-   "price_as_of": "12/24 오전 6:10 기준"
+   "registered": "2026-12-24T03:50:20+09:00",
+   "expires_at": "2026-12-25T03:50:20+09:00",
+   "price_as_of": "12/24 오전 3:50 기준"
   },
   {
    "id": "05044a1df0",
@@ -817,17 +1363,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "d8b9bb635f",
+   "id": "ae08ddfb46",
    "shop": "토스",
-   "title": "이롬 황성주박사의 국산콩 두유, 검은콩 고칼슘, 190ml, 32개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/YzdlNzVk/QU5rLzBodXROTlpvdkMxcHROYlB2Y2ZqY2ZMeDJjRnhpOWlVcHd1bkVRNTI.png",
-   "price": "16,300원",
+   "title": "그린토마토 NMN 포어 리프팅 앰플 산리오 에디션, 40ml, 2개입, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2026-09-18/36cc9601-25c8-4b0a-99b9-8e0d538f76ed.jpeg",
+   "price": "17,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/3vDtxGEb",
+   "url": "https://toss.shopping/_m/zJ3w0Zsp",
    "heat": 1,
-   "registered": "2026-12-24T06:10:47+09:00",
-   "expires_at": "2026-12-25T06:10:47+09:00",
-   "price_as_of": "12/24 오전 6:10 기준"
+   "registered": "2026-12-24T03:50:14+09:00",
+   "expires_at": "2026-12-25T03:50:14+09:00",
+   "price_as_of": "12/24 오전 3:50 기준"
   },
   {
    "id": "89de63965d",
@@ -845,17 +1391,17 @@
    "price_as_of": "12/24 오전 8:00 기준"
   },
   {
-   "id": "b2086377ee",
+   "id": "1be76ae5fa",
    "shop": "토스",
-   "title": "스파클 생수, 무라벨, 2L, 30개",
-   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
-   "price": "15,980원",
+   "title": "소소락 닭다리 순살 닭강정, 양념 500g 2개 + 마늘간장 500g 2개, 1세트",
+   "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
+   "price": "22,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/jrFxyqg5",
+   "url": "https://toss.shopping/_m/fKiMeQpk",
    "heat": 1,
-   "registered": "2026-12-24T06:10:36+09:00",
-   "expires_at": "2026-12-25T06:10:36+09:00",
-   "price_as_of": "12/24 오전 6:10 기준"
+   "registered": "2026-12-24T03:40:14+09:00",
+   "expires_at": "2026-12-25T03:40:14+09:00",
+   "price_as_of": "12/24 오전 3:40 기준"
   },
   {
    "id": "5bafc7f833",
@@ -873,17 +1419,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "67c454fcb5",
+   "id": "9227a91814",
    "shop": "토스",
-   "title": "흙사랑농원 생마, 파지(산마, 장마 혼합), 2kg, 1개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NTY2Mjk4/TnB4ZzI3Sk1uV3paN2VUYkhObTI1a2xrc21adHNkc2pwenhObTlDd1BQZz0.png",
-   "price": "14,890원",
+   "title": "한입 오다리, 70-80미, 300g, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-11-16/7c4fe7ac-de44-4a73-87cc-a8964f1bf216.jpeg",
+   "price": "12,246원",
    "note": "",
-   "url": "https://toss.shopping/_m/NjBMu6e5",
+   "url": "https://toss.shopping/_m/PWIyI2Ap",
    "heat": 1,
-   "registered": "2026-12-24T05:55:42+09:00",
-   "expires_at": "2026-12-25T05:55:42+09:00",
-   "price_as_of": "12/24 오전 5:55 기준"
+   "registered": "2026-12-24T03:20:16+09:00",
+   "expires_at": "2026-12-25T03:20:16+09:00",
+   "price_as_of": "12/24 오전 3:20 기준"
   },
   {
    "id": "c8b3d93d84",
@@ -901,17 +1447,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "d42e053551",
-   "shop": "토스",
-   "title": "앙쥬 메모아르 오드퍼퓸, 이터널블리스, 50ml, 1개",
-   "image": "https://shopping.toss.im/live/temp/2025-11-26/b1fffbbb-3b55-4c0d-8daf-76adba252c01.jpeg",
-   "price": "9,490원",
+   "id": "7cebac2e34",
+   "shop": "G마켓",
+   "title": "MANLI 지포스 RTX 5070 Ti Polar Fox OC D7 16GB 인텍앤컴퍼니",
+   "image": "https://gdimg.gmarket.co.kr/4763586638/still/600",
+   "price": "2,429,960원",
    "note": "",
-   "url": "https://toss.shopping/_m/Zi0TCxu1",
-   "heat": 1,
-   "registered": "2026-12-24T05:55:37+09:00",
-   "expires_at": "2026-12-25T05:55:37+09:00",
-   "price_as_of": "12/24 오전 5:55 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4763586638",
+   "heat": 2,
+   "registered": "2026-12-24T02:25:18+09:00",
+   "expires_at": "2026-12-25T02:25:18+09:00",
+   "price_as_of": "12/24 오전 2:25 기준"
   },
   {
    "id": "f1d2035666",
@@ -929,17 +1475,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "488be0800b",
-   "shop": "토스",
-   "title": "신통방통 크림, 120ml, 2개",
-   "image": "https://shopping.toss.im/live/temp/2025-05-23/bdfc8892-42f3-4cb5-90fc-413e2d0e06da.jpeg",
-   "price": "18,890원",
+   "id": "924dfaea4b",
+   "shop": "G마켓",
+   "title": "MSI 지포스 RTX 5080 뱅가드 SOC D7 16GB 하이퍼프로져 CL",
+   "image": "https://gdimg.gmarket.co.kr/4356738541/still/600",
+   "price": "3,502,000원",
    "note": "",
-   "url": "https://toss.shopping/_m/nUq6C2f4",
-   "heat": 1,
-   "registered": "2026-12-24T05:40:32+09:00",
-   "expires_at": "2026-12-25T05:40:32+09:00",
-   "price_as_of": "12/24 오전 5:40 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4356738541",
+   "heat": 2,
+   "registered": "2026-12-24T01:55:18+09:00",
+   "expires_at": "2026-12-25T01:55:18+09:00",
+   "price_as_of": "12/24 오전 1:55 기준"
   },
   {
    "id": "288937778f",
@@ -957,17 +1503,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "779edeb481",
-   "shop": "토스",
-   "title": "라오메뜨 전설의패치 프리미엄 준대형 패치, 40매, 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/NzdiOTgx/QU0vcEEzN1pOdDJzck96TjlLeUZ2NExadXVKNnNqdmV5TjltVVJMb2lXN3Q.png",
-   "price": "16,200원",
+   "id": "8ee5ee3cbe",
+   "shop": "11번가",
+   "title": "오닐 25년 남성 겨울 기모후드티",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9584436747/B.webp",
+   "price": "25,470원",
    "note": "",
-   "url": "https://toss.shopping/_m/l8MH3zgz",
-   "heat": 1,
-   "registered": "2026-12-24T05:35:43+09:00",
-   "expires_at": "2026-12-25T05:35:43+09:00",
-   "price_as_of": "12/24 오전 5:35 기준"
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9584436747",
+   "heat": 2,
+   "registered": "2026-12-24T00:05:19+09:00",
+   "expires_at": "2026-12-25T00:05:19+09:00",
+   "price_as_of": "12/24 오전 12:05 기준"
   },
   {
    "id": "5d3f69e1a4",
@@ -985,17 +1531,18 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "20000e3d1f",
+   "id": "56c98c4ee4",
    "shop": "토스",
-   "title": "유한메디카 바나바 엔 탑 혈당케어, 60정, 3개",
-   "image": "https://shopping.toss.im/live/taca/ai/YmJkZGI3/UENRY2FkdTBQaHZZSmFaUzJoYmsrQnloZXp4ZUpaeW12SHhqaHFIU0hVaz0.png",
-   "price": "13,510원",
+   "title": "스파클 생수 무라벨, 500ml, 40병",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+   "price": "8,850원",
    "note": "",
-   "url": "https://toss.shopping/_m/XL6LTNpu",
-   "heat": 1,
-   "registered": "2026-12-24T05:35:38+09:00",
-   "expires_at": "2026-12-25T05:35:38+09:00",
-   "price_as_of": "12/24 오전 5:35 기준"
+   "url": "https://toss.shopping/_m/HrMFksMA",
+   "heat": 2,
+   "drop": true,
+   "registered": "2026-12-23T23:36:14+09:00",
+   "expires_at": "2026-12-24T23:36:14+09:00",
+   "price_as_of": "12/23 오후 11:36 기준"
   },
   {
    "id": "49e933d2e8",
@@ -1013,17 +1560,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "8af70a2e85",
-   "shop": "토스",
-   "title": "매일야채 고농축 토마토의 힘, 125ml, 24개",
-   "image": "https://shopping.toss.im/live/temp/2026-07-09/4281aa1d-8205-4843-b2ee-2ef8d1520ec9.jpeg",
-   "price": "16,900원",
+   "id": "2a594eccc0",
+   "shop": "G마켓",
+   "title": "3개세트 오버핏 반목 긴팔티",
+   "image": "https://gdimg.gmarket.co.kr/4858700779/still/600",
+   "price": "18,700원",
    "note": "",
-   "url": "https://toss.shopping/_m/tnIxDoFq",
-   "heat": 1,
-   "registered": "2026-12-24T05:35:32+09:00",
-   "expires_at": "2026-12-25T05:35:32+09:00",
-   "price_as_of": "12/24 오전 5:35 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4858700779",
+   "heat": 2,
+   "registered": "2026-12-23T23:11:14+09:00",
+   "expires_at": "2026-12-24T23:11:14+09:00",
+   "price_as_of": "12/23 오후 11:11 기준"
   },
   {
    "id": "872101720d",
@@ -1041,17 +1588,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "54de4aae3d",
-   "shop": "토스",
-   "title": "진성 고춧가루, 보통맛, 1kg, 5개",
-   "image": "https://shopping.toss.im/live/temp/2025-12-05/1d279881-9cb1-483a-9dcf-a590fd763c95.jpeg",
-   "price": "99,000원",
+   "id": "776e47fc2f",
+   "shop": "11번가",
+   "title": "두툼한 구이용 듀록 삼겹살 500g 2팩 총 1kg",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9850102466/B.webp",
+   "price": "12,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/bxzDD5v6",
-   "heat": 1,
-   "registered": "2026-12-24T05:20:32+09:00",
-   "expires_at": "2026-12-25T05:20:32+09:00",
-   "price_as_of": "12/24 오전 5:20 기준"
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9850102466",
+   "heat": 2,
+   "registered": "2026-12-23T22:51:19+09:00",
+   "expires_at": "2026-12-24T22:51:19+09:00",
+   "price_as_of": "12/23 오후 10:51 기준"
   },
   {
    "id": "8193a6069e",
@@ -1069,17 +1616,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "62fe168716",
-   "shop": "토스",
-   "title": "모나리자 하이엔드, 40m, 30롤, 2팩",
-   "image": "https://shopping.toss.im/live/taca/ai/ZjkyY2Rh/QU1aTG0xNmZpMldrY3VldE9udEwwbU90c2V5bEhGUnRoOVAwMHFGZFZCMWU.png",
-   "price": "37,900원",
+   "id": "ea09461aba",
+   "shop": "11번가",
+   "title": "후아유 스파오 윈터 맨투맨 니트 바지 외 100종",
+   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/5989430558/B.webp",
+   "price": "7,960원",
    "note": "",
-   "url": "https://toss.shopping/_m/FiF7PyI2",
-   "heat": 1,
-   "registered": "2026-12-24T05:20:26+09:00",
-   "expires_at": "2026-12-25T05:20:26+09:00",
-   "price_as_of": "12/24 오전 5:20 기준"
+   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5989430558",
+   "heat": 2,
+   "registered": "2026-12-23T22:51:09+09:00",
+   "expires_at": "2026-12-24T22:51:09+09:00",
+   "price_as_of": "12/23 오후 10:51 기준"
   },
   {
    "id": "df6593523f",
@@ -1097,17 +1644,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "5346312270",
-   "shop": "토스",
-   "title": "휴스톰 싸이클론 무선 청소기, HV-1000, 블랙, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-08-11/b2b9d74c-b8d7-4edf-954f-16dcc1c5bb77.jpeg",
-   "price": "62,300원",
+   "id": "5d26869a04",
+   "shop": "옥션",
+   "title": "탑텐키즈 눈놀이 방수팬츠",
+   "image": "",
+   "price": "29,710원",
    "note": "",
-   "url": "https://toss.shopping/_m/9FR7Q7Dm",
-   "heat": 1,
-   "registered": "2026-12-24T04:50:23+09:00",
-   "expires_at": "2026-12-25T04:50:23+09:00",
-   "price_as_of": "12/24 오전 4:50 기준"
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF747477040",
+   "heat": 2,
+   "registered": "2026-12-23T21:40:53+09:00",
+   "expires_at": "2026-12-24T21:40:53+09:00",
+   "price_as_of": "12/23 오후 9:40 기준"
   },
   {
    "id": "bccb9e99a3",
@@ -1125,17 +1672,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "4266e9247e",
-   "shop": "토스",
-   "title": "맛팜 한방 족발편육, 200g, 5개",
-   "image": "https://shopping.toss.im/live/taca/ai/MDEwMzli/QU8xaVlFN0ZHRlh3aFVqMldLZC9wM2V2R2YyZk1DK3lMSGFzWXFUdXRZWlI.png",
-   "price": "22,900원",
+   "id": "b932d03697",
+   "shop": "G마켓",
+   "title": "당일생산 수제 알탕 1kg 2~3인분 (냉장)",
+   "image": "https://gdimg.gmarket.co.kr/4147428471/still/600",
+   "price": "9,900원",
    "note": "",
-   "url": "https://toss.shopping/_m/9gAr0Xrb",
-   "heat": 1,
-   "registered": "2026-12-24T04:40:23+09:00",
-   "expires_at": "2026-12-25T04:40:23+09:00",
-   "price_as_of": "12/24 오전 4:40 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4147428471",
+   "heat": 2,
+   "registered": "2026-12-23T21:35:50+09:00",
+   "expires_at": "2026-12-24T21:35:50+09:00",
+   "price_as_of": "12/23 오후 9:35 기준"
   },
   {
    "id": "c57bb12a78",
@@ -1153,17 +1700,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "f52433e36c",
-   "shop": "토스",
-   "title": "말렌카 허니 케이크, 호두클래식, 100g, 2개 + 코코아, 100g, 2개",
-   "image": "https://shopping.toss.im/live/temp/2026-07-23/b0fe7847-0beb-4cb9-ada0-0df03e1a181c.jpeg",
-   "price": "17,500원",
+   "id": "af06451605",
+   "shop": "G마켓",
+   "title": "아디다스 런닝화 갤럭시8 4종",
+   "image": "https://gdimg.gmarket.co.kr/4796141474/still/600",
+   "price": "43,950원",
    "note": "",
-   "url": "https://toss.shopping/_m/H1M9ZSVd",
-   "heat": 1,
-   "registered": "2026-12-24T04:40:18+09:00",
-   "expires_at": "2026-12-25T04:40:18+09:00",
-   "price_as_of": "12/24 오전 4:40 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4796141474",
+   "heat": 2,
+   "registered": "2026-12-23T21:30:52+09:00",
+   "expires_at": "2026-12-24T21:30:52+09:00",
+   "price_as_of": "12/23 오후 9:30 기준"
   },
   {
    "id": "ca96c2be85",
@@ -1181,18 +1728,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "4a2e4e42fe",
-   "shop": "토스",
-   "title": "핫한일 전자파차단 워셔블 탄소 카본 매트 전기매트, S, 블루, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-09-21/4080a1e3-e1ca-4b64-a70b-2fa994cffbab.jpeg",
-   "price": "34,500원",
+   "id": "ce9c08cf5a",
+   "shop": "G마켓",
+   "title": "닥터브로너스 캐스틸 솝 950ml+전용펌프 12종 택1",
+   "image": "https://gdimg.gmarket.co.kr/4851613734/still/600",
+   "price": "21,010원",
    "note": "",
-   "url": "https://toss.shopping/_m/5YAAvRQr",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851613734",
    "heat": 2,
-   "drop": true,
-   "registered": "2026-12-24T04:20:16+09:00",
-   "expires_at": "2026-12-25T04:20:16+09:00",
-   "price_as_of": "12/24 오전 4:20 기준"
+   "registered": "2026-12-23T21:15:45+09:00",
+   "expires_at": "2026-12-24T21:15:45+09:00",
+   "price_as_of": "12/23 오후 9:15 기준"
   },
   {
    "id": "d768a63677",
@@ -1210,17 +1756,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "dd0722fccc",
-   "shop": "토스",
-   "title": "이뮨코어 글루타치온 콜라겐 퓨어, 120정, 5개",
-   "image": "https://shopping.toss.im/live/temp/2025-04-18/82a6c6f8-369d-41fe-be44-645cee7f70c5.png",
-   "price": "32,250원",
+   "id": "5dac2d5bbc",
+   "shop": "옥션",
+   "title": "프로젝트엠 F/W 인기아이템 데님/슬랙스/가디건 1만원대",
+   "image": "",
+   "price": "13,790원",
    "note": "",
-   "url": "https://toss.shopping/_m/3BkdtLrb",
-   "heat": 1,
-   "registered": "2026-12-24T04:10:20+09:00",
-   "expires_at": "2026-12-25T04:10:20+09:00",
-   "price_as_of": "12/24 오전 4:10 기준"
+   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF388848783",
+   "heat": 2,
+   "registered": "2026-12-23T21:00:47+09:00",
+   "expires_at": "2026-12-24T21:00:47+09:00",
+   "price_as_of": "12/23 오후 9:00 기준"
   },
   {
    "id": "a071080c16",
@@ -1238,17 +1784,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "e842b4565d",
-   "shop": "토스",
-   "title": "GnP 호환용 5중날 면도기, 면도날 36개입, 4개입, 9세트",
-   "image": "https://shopping.toss.im/live/temp/2026-10-23/35ec3f57-9728-4075-af0f-ce704d1ab18c.png",
-   "price": "15,900원",
+   "id": "9c8498a905",
+   "shop": "G마켓",
+   "title": "스노우피크 26FW신상 남녀공용 헤비플리스 우븐 포켓 자켓",
+   "image": "https://gdimg.gmarket.co.kr/4889304026/still/600",
+   "price": "80,850원",
    "note": "",
-   "url": "https://toss.shopping/_m/XjQRo72s",
-   "heat": 1,
-   "registered": "2026-12-24T03:50:20+09:00",
-   "expires_at": "2026-12-25T03:50:20+09:00",
-   "price_as_of": "12/24 오전 3:50 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4889304026",
+   "heat": 2,
+   "registered": "2026-12-23T20:40:41+09:00",
+   "expires_at": "2026-12-24T20:40:41+09:00",
+   "price_as_of": "12/23 오후 8:40 기준"
   },
   {
    "id": "b04b8d939d",
@@ -1266,17 +1812,17 @@
    "price_as_of": "12/24 오전 7:59 기준"
   },
   {
-   "id": "ae08ddfb46",
+   "id": "1b31d128f6",
    "shop": "토스",
-   "title": "그린토마토 NMN 포어 리프팅 앰플 산리오 에디션, 40ml, 2개입, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-09-18/36cc9601-25c8-4b0a-99b9-8e0d538f76ed.jpeg",
-   "price": "17,900원",
+   "title": "앤커 졸로 22.5W 보조배터리 10000mAh",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/NWM4MmJj/VlF4cFc2cmtmd24xMDdpR2xxM1g5bjZjS3VtaFcvVUtBK3RxdnY5VWgrRT0.png",
+   "price": "24,560원",
    "note": "",
-   "url": "https://toss.shopping/_m/zJ3w0Zsp",
+   "url": "https://toss.shopping/_m/LzeXHktz",
    "heat": 1,
-   "registered": "2026-12-24T03:50:14+09:00",
-   "expires_at": "2026-12-25T03:50:14+09:00",
-   "price_as_of": "12/24 오전 3:50 기준"
+   "registered": "2026-12-23T19:50:41+09:00",
+   "expires_at": "2026-12-24T19:50:41+09:00",
+   "price_as_of": "12/23 오후 7:50 기준"
   },
   {
    "id": "68e479029a",
@@ -1294,17 +1840,17 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "1be76ae5fa",
-   "shop": "토스",
-   "title": "소소락 닭다리 순살 닭강정, 양념 500g 2개 + 마늘간장 500g 2개, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-09-04/a12eb1af-d104-4efb-a32b-75ce5fba8814.jpeg",
-   "price": "22,900원",
+   "id": "be16884565",
+   "shop": "G마켓",
+   "title": "삼성 갤럭시탭A11 64GB 4램 그레이 X135 8.7인치 LTE 관세포함",
+   "image": "https://gdimg.gmarket.co.kr/4589887284/still/600",
+   "price": "184,530원",
    "note": "",
-   "url": "https://toss.shopping/_m/fKiMeQpk",
-   "heat": 1,
-   "registered": "2026-12-24T03:40:14+09:00",
-   "expires_at": "2026-12-25T03:40:14+09:00",
-   "price_as_of": "12/24 오전 3:40 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4589887284",
+   "heat": 2,
+   "registered": "2026-12-23T19:50:36+09:00",
+   "expires_at": "2026-12-24T19:50:36+09:00",
+   "price_as_of": "12/23 오후 7:50 기준"
   },
   {
    "id": "5dd0c80112",
@@ -1322,17 +1868,17 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "9227a91814",
-   "shop": "토스",
-   "title": "한입 오다리, 70-80미, 300g, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-16/7c4fe7ac-de44-4a73-87cc-a8964f1bf216.jpeg",
-   "price": "12,246원",
+   "id": "12c59b654d",
+   "shop": "G마켓",
+   "title": "갤럭시탭 S10 라이트 WiFi 128GB",
+   "image": "https://gdimg.gmarket.co.kr/4519289724/still/600",
+   "price": "419,000원",
    "note": "",
-   "url": "https://toss.shopping/_m/PWIyI2Ap",
-   "heat": 1,
-   "registered": "2026-12-24T03:20:16+09:00",
-   "expires_at": "2026-12-25T03:20:16+09:00",
-   "price_as_of": "12/24 오전 3:20 기준"
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519289724",
+   "heat": 2,
+   "registered": "2026-12-23T19:20:31+09:00",
+   "expires_at": "2026-12-24T19:20:31+09:00",
+   "price_as_of": "12/23 오후 7:20 기준"
   },
   {
    "id": "70b6143ea2",
@@ -1350,17 +1896,17 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "7cebac2e34",
-   "shop": "G마켓",
-   "title": "MANLI 지포스 RTX 5070 Ti Polar Fox OC D7 16GB 인텍앤컴퍼니",
-   "image": "https://gdimg.gmarket.co.kr/4763586638/still/600",
-   "price": "2,429,960원",
+   "id": "3b775606a4",
+   "shop": "토스",
+   "title": "에너자이저 서지보호 과부하차단 납작플러그 통합스위치 고용량 4000W 멀티탭 4구, 화이트, 2m, 1개",
+   "image": "https://shopping.toss.im/live/temp/2026-02-04/0fd96d39-ee59-494a-9f2b-6e8d177c2ef8.jpeg",
+   "price": "26,490원",
    "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4763586638",
-   "heat": 2,
-   "registered": "2026-12-24T02:25:18+09:00",
-   "expires_at": "2026-12-25T02:25:18+09:00",
-   "price_as_of": "12/24 오전 2:25 기준"
+   "url": "https://toss.shopping/_m/3RAjkUmp",
+   "heat": 1,
+   "registered": "2026-12-23T19:05:24+09:00",
+   "expires_at": "2026-12-24T19:05:24+09:00",
+   "price_as_of": "12/23 오후 7:05 기준"
   },
   {
    "id": "a2e221a969",
@@ -1378,19 +1924,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "924dfaea4b",
-   "shop": "G마켓",
-   "title": "MSI 지포스 RTX 5080 뱅가드 SOC D7 16GB 하이퍼프로져 CL",
-   "image": "https://gdimg.gmarket.co.kr/4356738541/still/600",
-   "price": "3,502,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4356738541",
-   "heat": 2,
-   "registered": "2026-12-24T01:55:18+09:00",
-   "expires_at": "2026-12-25T01:55:18+09:00",
-   "price_as_of": "12/24 오전 1:55 기준"
-  },
-  {
    "id": "01a7971e87",
    "shop": "쿠팡",
    "title": "더담은 국내산 여왕의 만찬 우리미 수라쌀 미소진품 백미, 2kg, 1개, 특등급",
@@ -1404,19 +1937,6 @@
    "registered": "2026-12-24T07:58:25+09:00",
    "expires_at": "2026-12-25T07:58:25+09:00",
    "price_as_of": "12/24 오전 7:58 기준"
-  },
-  {
-   "id": "bca69534e7",
-   "shop": "G마켓",
-   "title": "노르웨이 생연어회 딥스킨 몸뱃살+꼬리살 1kg",
-   "image": "https://gdimg.gmarket.co.kr/4930630992/still/600",
-   "price": "29,980원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4930630992",
-   "heat": 2,
-   "registered": "2026-12-24T00:35:16+09:00",
-   "expires_at": "2026-12-25T00:35:16+09:00",
-   "price_as_of": "12/24 오전 12:35 기준"
   },
   {
    "id": "534a61c094",
@@ -1434,19 +1954,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "8ee5ee3cbe",
-   "shop": "11번가",
-   "title": "오닐 25년 남성 겨울 기모후드티",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9584436747/B.webp",
-   "price": "25,470원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9584436747",
-   "heat": 2,
-   "registered": "2026-12-24T00:05:19+09:00",
-   "expires_at": "2026-12-25T00:05:19+09:00",
-   "price_as_of": "12/24 오전 12:05 기준"
-  },
-  {
    "id": "01cf5b3fef",
    "shop": "쿠팡",
    "title": "농장직송 항생제 없는 신선한 계란 대란, 60구, 1개",
@@ -1460,20 +1967,6 @@
    "registered": "2026-12-24T07:58:25+09:00",
    "expires_at": "2026-12-25T07:58:25+09:00",
    "price_as_of": "12/24 오전 7:58 기준"
-  },
-  {
-   "id": "56c98c4ee4",
-   "shop": "토스",
-   "title": "스파클 생수 무라벨, 500ml, 40병",
-   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
-   "price": "8,850원",
-   "note": "",
-   "url": "https://toss.shopping/_m/HrMFksMA",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-23T23:36:14+09:00",
-   "expires_at": "2026-12-24T23:36:14+09:00",
-   "price_as_of": "12/23 오후 11:36 기준"
   },
   {
    "id": "e5715a7837",
@@ -1491,19 +1984,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "2a594eccc0",
-   "shop": "G마켓",
-   "title": "3개세트 오버핏 반목 긴팔티",
-   "image": "https://gdimg.gmarket.co.kr/4858700779/still/600",
-   "price": "18,700원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4858700779",
-   "heat": 2,
-   "registered": "2026-12-23T23:11:14+09:00",
-   "expires_at": "2026-12-24T23:11:14+09:00",
-   "price_as_of": "12/23 오후 11:11 기준"
-  },
-  {
    "id": "0f8b2f487f",
    "shop": "쿠팡",
    "title": "매일두유 99.9 플레인, 190ml, 24개",
@@ -1517,19 +1997,6 @@
    "registered": "2026-12-24T07:58:25+09:00",
    "expires_at": "2026-12-25T07:58:25+09:00",
    "price_as_of": "12/24 오전 7:58 기준"
-  },
-  {
-   "id": "776e47fc2f",
-   "shop": "11번가",
-   "title": "두툼한 구이용 듀록 삼겹살 500g 2팩 총 1kg",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9850102466/B.webp",
-   "price": "12,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9850102466",
-   "heat": 2,
-   "registered": "2026-12-23T22:51:19+09:00",
-   "expires_at": "2026-12-24T22:51:19+09:00",
-   "price_as_of": "12/23 오후 10:51 기준"
   },
   {
    "id": "dae19abdc4",
@@ -1547,19 +2014,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "ea09461aba",
-   "shop": "11번가",
-   "title": "후아유 스파오 윈터 맨투맨 니트 바지 외 100종",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/5989430558/B.webp",
-   "price": "7,960원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5989430558",
-   "heat": 2,
-   "registered": "2026-12-23T22:51:09+09:00",
-   "expires_at": "2026-12-24T22:51:09+09:00",
-   "price_as_of": "12/23 오후 10:51 기준"
-  },
-  {
    "id": "27342856a6",
    "shop": "쿠팡",
    "title": "더건강한 밥싸먹는햄, 60g, 3개",
@@ -1573,19 +2027,6 @@
    "registered": "2026-12-24T07:58:25+09:00",
    "expires_at": "2026-12-25T07:58:25+09:00",
    "price_as_of": "12/24 오전 7:58 기준"
-  },
-  {
-   "id": "5d26869a04",
-   "shop": "옥션",
-   "title": "탑텐키즈 눈놀이 방수팬츠",
-   "image": "",
-   "price": "29,710원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF747477040",
-   "heat": 2,
-   "registered": "2026-12-23T21:40:53+09:00",
-   "expires_at": "2026-12-24T21:40:53+09:00",
-   "price_as_of": "12/23 오후 9:40 기준"
   },
   {
    "id": "1671a1ebf4",
@@ -1603,19 +2044,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "b932d03697",
-   "shop": "G마켓",
-   "title": "당일생산 수제 알탕 1kg 2~3인분 (냉장)",
-   "image": "https://gdimg.gmarket.co.kr/4147428471/still/600",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4147428471",
-   "heat": 2,
-   "registered": "2026-12-23T21:35:50+09:00",
-   "expires_at": "2026-12-24T21:35:50+09:00",
-   "price_as_of": "12/23 오후 9:35 기준"
-  },
-  {
    "id": "ad11cd92dd",
    "shop": "쿠팡",
    "title": "동원참치 라이트 스탠다드, 85g, 12개",
@@ -1631,19 +2059,6 @@
    "price_as_of": "12/24 오전 7:58 기준"
   },
   {
-   "id": "af06451605",
-   "shop": "G마켓",
-   "title": "아디다스 런닝화 갤럭시8 4종",
-   "image": "https://gdimg.gmarket.co.kr/4796141474/still/600",
-   "price": "43,950원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4796141474",
-   "heat": 2,
-   "registered": "2026-12-23T21:30:52+09:00",
-   "expires_at": "2026-12-24T21:30:52+09:00",
-   "price_as_of": "12/23 오후 9:30 기준"
-  },
-  {
    "id": "54f6a3445d",
    "shop": "쿠팡",
    "title": "포그온 일체형 귀마개 방한 마스크 2개",
@@ -1655,19 +2070,6 @@
    "registered": "2026-12-24T07:43:59+09:00",
    "expires_at": "2026-12-25T07:43:59+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "ce9c08cf5a",
-   "shop": "G마켓",
-   "title": "닥터브로너스 캐스틸 솝 950ml+전용펌프 12종 택1",
-   "image": "https://gdimg.gmarket.co.kr/4851613734/still/600",
-   "price": "21,010원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851613734",
-   "heat": 2,
-   "registered": "2026-12-23T21:15:45+09:00",
-   "expires_at": "2026-12-24T21:15:45+09:00",
-   "price_as_of": "12/23 오후 9:15 기준"
   },
   {
    "id": "3afdcbddc4",
@@ -1683,19 +2085,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "5dac2d5bbc",
-   "shop": "옥션",
-   "title": "프로젝트엠 F/W 인기아이템 데님/슬랙스/가디건 1만원대",
-   "image": "",
-   "price": "13,790원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF388848783",
-   "heat": 2,
-   "registered": "2026-12-23T21:00:47+09:00",
-   "expires_at": "2026-12-24T21:00:47+09:00",
-   "price_as_of": "12/23 오후 9:00 기준"
-  },
-  {
    "id": "5e47fb6a18",
    "shop": "쿠팡",
    "title": "비건젤리 파티 프레드, 210g, 1개",
@@ -1707,19 +2096,6 @@
    "registered": "2026-12-24T07:43:55+09:00",
    "expires_at": "2026-12-25T07:43:55+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "9c8498a905",
-   "shop": "G마켓",
-   "title": "스노우피크 26FW신상 남녀공용 헤비플리스 우븐 포켓 자켓",
-   "image": "https://gdimg.gmarket.co.kr/4889304026/still/600",
-   "price": "80,850원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4889304026",
-   "heat": 2,
-   "registered": "2026-12-23T20:40:41+09:00",
-   "expires_at": "2026-12-24T20:40:41+09:00",
-   "price_as_of": "12/23 오후 8:40 기준"
   },
   {
    "id": "f58a6ddaec",
@@ -1735,19 +2111,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "1b31d128f6",
-   "shop": "토스",
-   "title": "앤커 졸로 22.5W 보조배터리 10000mAh",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/NWM4MmJj/VlF4cFc2cmtmd24xMDdpR2xxM1g5bjZjS3VtaFcvVUtBK3RxdnY5VWgrRT0.png",
-   "price": "24,560원",
-   "note": "",
-   "url": "https://toss.shopping/_m/LzeXHktz",
-   "heat": 1,
-   "registered": "2026-12-23T19:50:41+09:00",
-   "expires_at": "2026-12-24T19:50:41+09:00",
-   "price_as_of": "12/23 오후 7:50 기준"
-  },
-  {
    "id": "9a14daa6ee",
    "shop": "쿠팡",
    "title": "스낵번들 번쩍스낵 4종 세트 170g, 3세트",
@@ -1759,19 +2122,6 @@
    "registered": "2026-12-24T07:43:50+09:00",
    "expires_at": "2026-12-25T07:43:50+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "be16884565",
-   "shop": "G마켓",
-   "title": "삼성 갤럭시탭A11 64GB 4램 그레이 X135 8.7인치 LTE 관세포함",
-   "image": "https://gdimg.gmarket.co.kr/4589887284/still/600",
-   "price": "184,530원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4589887284",
-   "heat": 2,
-   "registered": "2026-12-23T19:50:36+09:00",
-   "expires_at": "2026-12-24T19:50:36+09:00",
-   "price_as_of": "12/23 오후 7:50 기준"
   },
   {
    "id": "a14d6b8c37",
@@ -1788,19 +2138,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "12c59b654d",
-   "shop": "G마켓",
-   "title": "갤럭시탭 S10 라이트 WiFi 128GB",
-   "image": "https://gdimg.gmarket.co.kr/4519289724/still/600",
-   "price": "419,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519289724",
-   "heat": 2,
-   "registered": "2026-12-23T19:20:31+09:00",
-   "expires_at": "2026-12-24T19:20:31+09:00",
-   "price_as_of": "12/23 오후 7:20 기준"
-  },
-  {
    "id": "771902fae6",
    "shop": "쿠팡",
    "title": "델라이프 에어 전신 바디드라이어",
@@ -1813,19 +2150,6 @@
    "registered": "2026-12-24T07:43:46+09:00",
    "expires_at": "2026-12-25T07:43:46+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "3b775606a4",
-   "shop": "토스",
-   "title": "에너자이저 서지보호 과부하차단 납작플러그 통합스위치 고용량 4000W 멀티탭 4구, 화이트, 2m, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-02-04/0fd96d39-ee59-494a-9f2b-6e8d177c2ef8.jpeg",
-   "price": "26,490원",
-   "note": "",
-   "url": "https://toss.shopping/_m/3RAjkUmp",
-   "heat": 1,
-   "registered": "2026-12-23T19:05:24+09:00",
-   "expires_at": "2026-12-24T19:05:24+09:00",
-   "price_as_of": "12/23 오후 7:05 기준"
   },
   {
    "id": "ff871beb98",
@@ -1842,22 +2166,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "85068386a7",
-   "shop": "G마켓",
-   "title": "연육80% 부산 다대포 봉어묵 2kg",
-   "image": "https://gdimg.gmarket.co.kr/3546259136/still/600",
-   "price": "12,820원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3546259136",
-   "list_off": 10,
-   "list_price": "14,240원",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:48:20+09:00",
-   "expires_at": "2026-12-24T18:48:20+09:00",
-   "price_as_of": "12/23 오후 6:48 기준"
-  },
-  {
    "id": "bb97f54d74",
    "shop": "쿠팡",
    "title": "스테온 남성 빅사이즈 수면양말 3P",
@@ -1870,20 +2178,6 @@
    "registered": "2026-12-24T07:43:42+09:00",
    "expires_at": "2026-12-25T07:43:42+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "854032659b",
-   "shop": "G마켓",
-   "title": "대건명가 국밥 630g 5개",
-   "image": "https://gdimg.gmarket.co.kr/4492514952/still/600",
-   "price": "21,570원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4492514952",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:48:18+09:00",
-   "expires_at": "2026-12-24T18:48:18+09:00",
-   "price_as_of": "12/23 오후 6:48 기준"
   },
   {
    "id": "7495ab2a0f",
@@ -1900,20 +2194,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "e91b3d09e0",
-   "shop": "G마켓",
-   "title": "GIGABYTE A520M K V2 메인보드",
-   "image": "https://gdimg.gmarket.co.kr/3055290055/still/600",
-   "price": "50,150원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3055290055",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:48:16+09:00",
-   "expires_at": "2026-12-24T18:48:16+09:00",
-   "price_as_of": "12/23 오후 6:48 기준"
-  },
-  {
    "id": "b778872d88",
    "shop": "쿠팡",
    "title": "오뚜기 짜슐랭 145g, 20개",
@@ -1926,20 +2206,6 @@
    "registered": "2026-12-24T07:43:37+09:00",
    "expires_at": "2026-12-25T07:43:37+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "08ad77cf73",
-   "shop": "G마켓",
-   "title": "MSI MAG 272QP QD-OLED X24 WQHD 240 게이밍모니터",
-   "image": "https://gdimg.gmarket.co.kr/4634041433/still/600",
-   "price": "499,590원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4634041433",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:48:14+09:00",
-   "expires_at": "2026-12-24T18:48:14+09:00",
-   "price_as_of": "12/23 오후 6:48 기준"
   },
   {
    "id": "a2bfa2e4e9",
@@ -2334,105 +2600,6 @@
    "registered": "2026-12-23T19:05:20+09:00",
    "expires_at": "2026-12-24T19:05:20+09:00",
    "price_as_of": "12/23 오후 7:05 기준"
-  },
-  {
-   "id": "c453e485e0",
-   "shop": "쿠팡",
-   "title": "가나 초콜렛 드링크 190ml 24개",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/883569564034578-5af7ead2-add7-45ab-bee8-8b681546888d.jpg",
-   "price": "15,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIkrBxmOke",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-23T18:47:03+09:00",
-   "expires_at": "2026-12-24T18:47:03+09:00",
-   "price_as_of": "12/23 오후 6:47 기준"
-  },
-  {
-   "id": "60d8e969df",
-   "shop": "쿠팡",
-   "title": "감자알칩 42g 20개",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2020/11/26/17/5/caafbb3c-a9ec-4dd8-acb7-d7d31493e38b.jpg",
-   "price": "9,030원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIkqEWyEai",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-23T18:47:01+09:00",
-   "expires_at": "2026-12-24T18:47:01+09:00",
-   "price_as_of": "12/23 오후 6:47 기준"
-  },
-  {
-   "id": "cfa61213d5",
-   "shop": "쿠팡",
-   "title": "스파오 남녀공용 베이직 푸퍼 다운 점퍼",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/56163374096797-aeb4c9cd-e5b7-4f20-bf7e-45282e42cb07.png",
-   "price": "62,470원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIkoJenk1k",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-23T18:46:56+09:00",
-   "expires_at": "2026-12-24T18:46:56+09:00",
-   "price_as_of": "12/23 오후 6:46 기준"
-  },
-  {
-   "id": "79994cd0c9",
-   "shop": "쿠팡",
-   "title": "캐나다드라이 진저에일 토닉 250ml 30개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1161460397735646-b8869915-aaf1-45f2-8774-5b6267eef547.jpg",
-   "price": "11,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIknMLU8BM",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-23T18:46:54+09:00",
-   "expires_at": "2026-12-24T18:46:54+09:00",
-   "price_as_of": "12/23 오후 6:46 기준"
-  },
-  {
-   "id": "79d210dd1e",
-   "shop": "쿠팡",
-   "title": "매직캔 호환 반값 리필봉투 280 무향, 27L, 20개",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/3e7a/b9032edc56178dbab070c7e8b9f7907cc202f35ad407875f1578406a4c41.png",
-   "price": "19,800원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIkmQqrjtk",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-23T18:46:52+09:00",
-   "expires_at": "2026-12-24T18:46:52+09:00",
-   "price_as_of": "12/23 오후 6:46 기준"
-  },
-  {
-   "id": "7ad8aae6f1",
-   "shop": "쿠팡",
-   "title": "가뿐한끼 닭가슴살 짜장 130g 3개",
-   "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/9097779844332-e9eb440a-5a01-4662-84ea-249d00a615bc.jpg",
-   "price": "2,850원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIklSGdPvE",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:46:50+09:00",
-   "expires_at": "2026-12-24T18:46:50+09:00",
-   "price_as_of": "12/23 오후 6:46 기준"
-  },
-  {
-   "id": "9477a16613",
-   "shop": "쿠팡",
-   "title": "헤드앤숄더 쿨 멘솔 샴푸 대용량, 1.2L, 2개",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/913695207845593-4d350ee4-f02e-4253-8bb0-cb006787055f.jpg",
-   "price": "26,230원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jIkjmKnZ4m",
-   "list_off": 2,
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-23T18:46:48+09:00",
-   "expires_at": "2026-12-24T18:46:48+09:00",
-   "price_as_of": "12/23 오후 6:46 기준"
   }
  ]
 }
