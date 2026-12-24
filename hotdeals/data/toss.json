@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-24T10:15:01+09:00",
+ "updated_at": "2026-12-24T10:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 40,
  "deals": [
+  {
+   "id": "0b2024f802",
+   "title": "파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트",
+   "price": "9,600원",
+   "image": "https://shopping.toss.im/live/temp/2026-04-07/020b76ca-3a1a-45e9-ad26-e430ccf4c508.jpeg",
+   "url": "https://toss.shopping/_m/DnIpkxmk",
+   "expires_at": "2026-12-25T10:25:14+09:00"
+  },
   {
    "id": "fd53d6cd6e",
    "title": "유한양행 비컴플 올데이샷 마시는 멀티비타민 30ml 24개 1팩",
@@ -314,14 +322,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-02/9d204aa6-560f-43e3-a7b0-df54a2893eda.png",
    "url": "https://toss.shopping/_m/ttl4o7q",
    "expires_at": "2026-12-24T10:36:02+09:00"
-  },
-  {
-   "id": "ddf8a595de",
-   "title": "대한농부들 일품삼겹, 구이용, 1kg, 1팩",
-   "price": "11,725원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/N2FmZWQ1/SkpZaGpqN0NwSER6WFZNT1ljNjRaWVptY3lQVWtlYTNpeG9IRURzL00vQT0.png",
-   "url": "https://toss.shopping/_m/b8kYYczv",
-   "expires_at": "2026-12-24T10:26:05+09:00"
   }
  ]
 }
