@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:15:02+09:00",
+ "updated_at": "2026-12-24T15:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 181,
+ "total": 179,
  "deals": [
   {
    "id": "9739c81467",
@@ -1903,21 +1903,6 @@
    "price_as_of": "12/24 오전 7:43 기준"
   },
   {
-   "id": "65c0652797",
-   "shop": "G마켓",
-   "title": "빅파이 거제유자 324g 3개",
-   "image": "https://gdimg.gmarket.co.kr/4900904696/still/600",
-   "price": "11,390원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4900904696",
-   "list_off": 33,
-   "list_price": "17,000원",
-   "heat": 2,
-   "registered": "2026-12-23T15:21:05+09:00",
-   "expires_at": "2026-12-24T15:21:05+09:00",
-   "price_as_of": "12/23 오후 3:21 기준"
-  },
-  {
    "id": "b778872d88",
    "shop": "쿠팡",
    "title": "오뚜기 짜슐랭 145g, 20개",
@@ -1930,19 +1915,6 @@
    "registered": "2026-12-24T07:43:37+09:00",
    "expires_at": "2026-12-25T07:43:37+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "5add39c2d0",
-   "shop": "G마켓",
-   "title": "키즈 멀티비타민 꾸미 어린이 비타민 영양제 2박스",
-   "image": "https://gdimg.gmarket.co.kr/2772504992/still/600",
-   "price": "20,750원",
-   "note": "카드",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2772504992",
-   "heat": 2,
-   "registered": "2026-12-23T15:16:04+09:00",
-   "expires_at": "2026-12-24T15:16:04+09:00",
-   "price_as_of": "12/23 오후 3:16 기준"
   },
   {
    "id": "a2bfa2e4e9",
