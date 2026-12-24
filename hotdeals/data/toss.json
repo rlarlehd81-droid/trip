@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T18:05:02+09:00",
+ "updated_at": "2026-12-24T18:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 39,
+ "total": 41,
  "deals": [
+  {
+   "id": "a2c880bd1b",
+   "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커",
+   "price": "22,010원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
+   "url": "https://toss.shopping/_m/99H46FCA",
+   "expires_at": "2026-12-25T18:20:58+09:00"
+  },
+  {
+   "id": "a00f70174a",
+   "title": "제주 서귀포 감귤 중대과 10kg",
+   "price": "8,280원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-21/ce21b636-eb74-474d-a84c-b6c29ee9516c.png",
+   "url": "https://toss.shopping/_m/NSpSUeE6",
+   "expires_at": "2026-12-25T18:20:52+09:00"
+  },
   {
    "id": "99be39ba52",
    "title": "모란카노 GaN PD 3.0 25W C타입 고속 충전기, HY-014-25WC1, 화이트, 3개",
