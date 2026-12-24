@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:45:03+09:00",
+ "updated_at": "2026-12-24T17:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "G마켓"
  ],
- "total": 178,
+ "total": 177,
  "deals": [
   {
    "id": "9739c81467",
@@ -1847,19 +1847,6 @@
    "registered": "2026-12-24T07:43:44+09:00",
    "expires_at": "2026-12-25T07:43:44+09:00",
    "price_as_of": "12/24 오전 7:43 기준"
-  },
-  {
-   "id": "0798645503",
-   "shop": "G마켓",
-   "title": "두바이 쫀득쿠키 45g 10개",
-   "image": "https://gdimg.gmarket.co.kr/4778495955/still/600",
-   "price": "17,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4778495955",
-   "heat": 2,
-   "registered": "2026-12-23T17:50:28+09:00",
-   "expires_at": "2026-12-24T17:50:28+09:00",
-   "price_as_of": "12/23 오후 5:50 기준"
   },
   {
    "id": "bb97f54d74",
