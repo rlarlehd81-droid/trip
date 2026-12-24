@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:15:02+09:00",
+ "updated_at": "2026-12-24T19:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 222,
+ "total": 221,
  "deals": [
   {
    "id": "fee14a2923",
@@ -1882,19 +1882,6 @@
    "registered": "2026-12-24T18:46:34+09:00",
    "expires_at": "2026-12-25T18:46:34+09:00",
    "price_as_of": "12/24 오후 6:46 기준"
-  },
-  {
-   "id": "12c59b654d",
-   "shop": "G마켓",
-   "title": "갤럭시탭 S10 라이트 WiFi 128GB",
-   "image": "https://gdimg.gmarket.co.kr/4519289724/still/600",
-   "price": "419,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4519289724",
-   "heat": 2,
-   "registered": "2026-12-23T19:20:31+09:00",
-   "expires_at": "2026-12-24T19:20:31+09:00",
-   "price_as_of": "12/23 오후 7:20 기준"
   },
   {
    "id": "fdaa65b849",
