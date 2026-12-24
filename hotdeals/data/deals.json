@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:15:01+09:00",
+ "updated_at": "2026-12-24T23:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 213,
+ "total": 212,
  "deals": [
   {
    "id": "fee14a2923",
@@ -1637,20 +1637,6 @@
    "registered": "2026-12-24T18:59:18+09:00",
    "expires_at": "2026-12-25T18:59:18+09:00",
    "price_as_of": "12/24 오후 6:59 기준"
-  },
-  {
-   "id": "56c98c4ee4",
-   "shop": "토스",
-   "title": "스파클 생수 무라벨, 500ml, 40병",
-   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
-   "price": "8,850원",
-   "note": "",
-   "url": "https://toss.shopping/_m/HrMFksMA",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-23T23:36:14+09:00",
-   "expires_at": "2026-12-24T23:36:14+09:00",
-   "price_as_of": "12/23 오후 11:36 기준"
   },
   {
    "id": "7806bdac73",
