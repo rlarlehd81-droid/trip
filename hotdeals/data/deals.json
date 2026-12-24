@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:15:02+09:00",
+ "updated_at": "2026-12-24T20:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 221,
+ "total": 220,
  "deals": [
   {
    "id": "fee14a2923",
@@ -1855,19 +1855,6 @@
    "registered": "2026-12-24T18:46:36+09:00",
    "expires_at": "2026-12-25T18:46:36+09:00",
    "price_as_of": "12/24 오후 6:46 기준"
-  },
-  {
-   "id": "9c8498a905",
-   "shop": "G마켓",
-   "title": "스노우피크 26FW신상 남녀공용 헤비플리스 우븐 포켓 자켓",
-   "image": "https://gdimg.gmarket.co.kr/4889304026/still/600",
-   "price": "80,850원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4889304026",
-   "heat": 2,
-   "registered": "2026-12-23T20:40:41+09:00",
-   "expires_at": "2026-12-24T20:40:41+09:00",
-   "price_as_of": "12/23 오후 8:40 기준"
   },
   {
    "id": "8f0f4b018f",
