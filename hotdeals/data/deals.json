@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:12:34+09:00",
+ "updated_at": "2026-12-25T19:13:44+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -1036,6 +1036,7 @@
    "price": "9,670원",
    "note": "",
    "url": "https://link.coupang.com/a/jLD3Gve8FE",
+   "list_off": 45,
    "heat": 1,
    "checked": true,
    "registered": "2026-12-25T18:47:09+09:00",
@@ -1050,6 +1051,7 @@
    "price": "13,380원",
    "note": "",
    "url": "https://link.coupang.com/a/jLD3apDuj6",
+   "list_off": 38,
    "heat": 1,
    "checked": true,
    "registered": "2026-12-25T18:47:03+09:00",
