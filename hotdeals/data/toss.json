@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-25T11:45:01+09:00",
+ "updated_at": "2026-12-25T11:55:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 13,
+ "total": 14,
  "deals": [
+  {
+   "id": "0fa474eb80",
+   "title": "일양약품 알티지오메가3 루테인플러스, 1050mg, 30캡슐, 3개",
+   "price": "17,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/NWVmMTk0/WlBtbWZGbzhqamdxbFBZaktkekdPWHZFakRqT1BGbUhEbmp4eEhxQnJVbz0.png",
+   "url": "https://toss.shopping/_m/RnMe4I1a",
+   "expires_at": "2026-12-26T11:51:12+09:00"
+  },
   {
    "id": "0a6961ad8f",
    "title": "롯데칠성 칠성사이다 제로 유자, 355ml, 24개",
