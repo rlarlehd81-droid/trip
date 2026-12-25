@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-25T15:45:02+09:00",
+ "updated_at": "2026-12-25T17:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 13,
  "deals": [
+  {
+   "id": "278ecf50b4",
+   "title": "더 빅토리아 청포도맛, 500ml, 20개",
+   "price": "8,320원",
+   "image": "https://shopping.toss.im/live/taca/ai/MjIxYjJl/QU1uU3NNTTNPTXNjNk84MGNBT1R6WTkyZkRwd3lhUFZqRFphS252TnBOV1U.png",
+   "url": "https://toss.shopping/_m/FQlF1kma",
+   "expires_at": "2026-12-26T17:35:27+09:00"
+  },
   {
    "id": "2877b19a35",
    "title": "양계장사람들 난각번호2번 프리미엄 유정란, 특대란, 60구, 1개",
@@ -98,14 +106,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-24/9761c53f-5ae2-4168-bf1d-878921f062f0.png",
    "url": "https://toss.shopping/_m/FSRBbgvm",
    "expires_at": "2026-12-25T17:55:45+09:00"
-  },
-  {
-   "id": "c00705be9d",
-   "title": "THE 가벼운 플랫 EVA 욕실화, 블랙 270 1개 + 블랙 250 1개, 2개",
-   "price": "8,550원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-22/b1666461-9b78-46ff-b136-786ffb6898a4.png",
-   "url": "https://toss.shopping/_m/t8aWrjVi",
-   "expires_at": "2026-12-25T17:35:39+09:00"
   }
  ]
 }
