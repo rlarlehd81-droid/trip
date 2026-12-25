@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T07:35:02+09:00",
+ "updated_at": "2026-12-26T08:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 9,
+ "total": 10,
  "deals": [
+  {
+   "id": "21bae9473c",
+   "title": "팬택 25W 2포트 파스텔 충전기 + 45W 2m C to C 케이블 세트, 핑크, 1개",
+   "price": "8,800원",
+   "image": "https://shopping.toss.im/live/temp/2026-01-22/db0d204f-3e2c-412d-aaed-12c997462199.jpeg",
+   "url": "https://toss.shopping/_m/B0CRzqe5",
+   "expires_at": "2026-12-27T08:50:44+09:00"
+  },
   {
    "id": "a711dfee4c",
    "title": "코카콜라 제로슈거, 제로카페인, 190ml, 30개",
