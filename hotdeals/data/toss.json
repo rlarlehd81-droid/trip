@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T13:35:01+09:00",
+ "updated_at": "2026-12-25T13:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 14,
  "deals": [
   {
    "id": "da190bed40",
@@ -114,14 +114,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
    "url": "https://toss.shopping/_m/dtloOrY3",
    "expires_at": "2026-12-25T15:11:14+09:00"
-  },
-  {
-   "id": "c2675813dd",
-   "title": "코카콜라 오리지널, 190ml, 30개",
-   "price": "16,580원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/86d477cd-961c-4b7e-bc3e-4add21687d65.jpeg",
-   "url": "https://toss.shopping/_m/D8pX3NNv",
-   "expires_at": "2026-12-25T13:36:01+09:00"
   }
  ]
 }
