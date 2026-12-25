@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:55:02+09:00",
+ "updated_at": "2026-12-25T18:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 179,
+ "total": 177,
  "deals": [
   {
    "id": "5c3fa2be8c",
@@ -711,19 +711,6 @@
    "price_as_of": "12/25 오전 7:55 기준"
   },
   {
-   "id": "4c0f99ba51",
-   "shop": "G마켓",
-   "title": "해태 버터링 4개 골라담기",
-   "image": "https://gdimg.gmarket.co.kr/4834034563/still/600",
-   "price": "12,180원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4834034563",
-   "heat": 2,
-   "registered": "2026-12-24T17:55:50+09:00",
-   "expires_at": "2026-12-25T17:55:50+09:00",
-   "price_as_of": "12/24 오후 5:55 기준"
-  },
-  {
    "id": "f1c5893bbe",
    "shop": "쿠팡",
    "title": "어반어스 PD 22.5W 고속 3포트 초경량 보조배터리 20000mAh + 빌트인 C to C 케이블 세트, 화이트, UB-PA20ST23W",
@@ -737,19 +724,6 @@
    "registered": "2026-12-25T07:55:53+09:00",
    "expires_at": "2026-12-26T07:55:53+09:00",
    "price_as_of": "12/25 오전 7:55 기준"
-  },
-  {
-   "id": "99be39ba52",
-   "shop": "토스",
-   "title": "모란카노 GaN PD 3.0 25W C타입 고속 충전기, HY-014-25WC1, 화이트, 3개",
-   "image": "https://shopping.toss.im/live/temp/2026-12-24/9761c53f-5ae2-4168-bf1d-878921f062f0.png",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/FSRBbgvm",
-   "heat": 2,
-   "registered": "2026-12-24T17:55:45+09:00",
-   "expires_at": "2026-12-25T17:55:45+09:00",
-   "price_as_of": "12/24 오후 5:55 기준"
   },
   {
    "id": "4ccd86b1d5",
