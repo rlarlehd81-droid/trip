@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T18:05:02+09:00",
+ "updated_at": "2026-12-25T18:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 177,
+ "total": 175,
  "deals": [
   {
    "id": "5c3fa2be8c",
@@ -655,19 +655,6 @@
    "price_as_of": "12/25 오전 7:55 기준"
   },
   {
-   "id": "a2c880bd1b",
-   "shop": "토스",
-   "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MTJhM2M4/QVBvZi9ZMXVEUjJEajBtMnM1cGx5OVBwWitZVGRvWDRXL2hjVmVrTDhDdDA.png",
-   "price": "22,010원",
-   "note": "",
-   "url": "https://toss.shopping/_m/99H46FCA",
-   "heat": 1,
-   "registered": "2026-12-24T18:20:58+09:00",
-   "expires_at": "2026-12-25T18:20:58+09:00",
-   "price_as_of": "12/24 오후 6:20 기준"
-  },
-  {
    "id": "6f87464e54",
    "shop": "쿠팡",
    "title": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
@@ -681,19 +668,6 @@
    "registered": "2026-12-25T07:55:53+09:00",
    "expires_at": "2026-12-26T07:55:53+09:00",
    "price_as_of": "12/25 오전 7:55 기준"
-  },
-  {
-   "id": "a00f70174a",
-   "shop": "토스",
-   "title": "제주 서귀포 감귤 중대과 10kg",
-   "image": "https://shopping.toss.im/live/temp/2026-11-21/ce21b636-eb74-474d-a84c-b6c29ee9516c.png",
-   "price": "8,280원",
-   "note": "",
-   "url": "https://toss.shopping/_m/NSpSUeE6",
-   "heat": 1,
-   "registered": "2026-12-24T18:20:52+09:00",
-   "expires_at": "2026-12-25T18:20:52+09:00",
-   "price_as_of": "12/24 오후 6:20 기준"
   },
   {
    "id": "e32fe77e4e",
