@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T10:35:03+09:00",
+ "updated_at": "2026-12-25T10:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 14,
  "deals": [
   {
    "id": "b3f4b8438f",
@@ -114,14 +114,6 @@
    "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
    "url": "https://toss.shopping/_m/HmotR3E6",
    "expires_at": "2026-12-25T11:35:32+09:00"
-  },
-  {
-   "id": "7dbfddd7e2",
-   "title": "코카콜라 제로슈거, 190ml, 30캔",
-   "price": "10,056원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-18/5d8f3fd5-2598-441f-9c2f-f57294de2a20.jpeg",
-   "url": "https://toss.shopping/_m/39Y79SZr",
-   "expires_at": "2026-12-25T10:40:25+09:00"
   }
  ]
 }
