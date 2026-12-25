@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T11:15:01+09:00",
+ "updated_at": "2026-12-25T11:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 13,
  "deals": [
   {
    "id": "0a6961ad8f",
@@ -106,22 +106,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-18/86d477cd-961c-4b7e-bc3e-4add21687d65.jpeg",
    "url": "https://toss.shopping/_m/D8pX3NNv",
    "expires_at": "2026-12-25T13:36:01+09:00"
-  },
-  {
-   "id": "c0da19231c",
-   "title": "브라운 전기면도기 시리즈3 300s, 블랙, 1개",
-   "price": "43,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-21/d8fffba2-a0b9-4b2d-bdd2-e07204a61e90.jpeg",
-   "url": "https://toss.shopping/_m/pwIKA8Uc",
-   "expires_at": "2026-12-25T11:35:37+09:00"
-  },
-  {
-   "id": "4da432cbcb",
-   "title": "사무실 인기 과자 세트, 5종, 1세트",
-   "price": "15,900원",
-   "image": "https://shopping.toss.im/live/temp/2024-10-02/77e57a54-1837-4765-b928-ec6c035e4479.jpeg",
-   "url": "https://toss.shopping/_m/HmotR3E6",
-   "expires_at": "2026-12-25T11:35:32+09:00"
   }
  ]
 }
