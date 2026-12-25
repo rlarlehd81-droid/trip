@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T15:15:01+09:00",
+ "updated_at": "2026-12-25T15:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "옥션"
  ],
- "total": 180,
+ "total": 178,
  "deals": [
   {
    "id": "5c3fa2be8c",
@@ -742,19 +742,6 @@
    "price_as_of": "12/25 오전 7:55 기준"
   },
   {
-   "id": "de9dc84d70",
-   "shop": "토스",
-   "title": "브릭홈 프리미엄 골드 롤 화장지, 3겹, 30롤, 30m, 2팩",
-   "image": "https://shopping.toss.im/live/temp/2026-11-24/f2e4929d-450d-407b-99c9-c48d80a6c3dc.jpeg",
-   "price": "19,800원",
-   "note": "",
-   "url": "https://toss.shopping/_m/R1j6W7Qw",
-   "heat": 1,
-   "registered": "2026-12-24T15:26:19+09:00",
-   "expires_at": "2026-12-25T15:26:19+09:00",
-   "price_as_of": "12/24 오후 3:26 기준"
-  },
-  {
    "id": "4ccd86b1d5",
    "shop": "쿠팡",
    "title": "브리츠 오픈형 이어링 귀찌형 무선 블루투스 6.0 이어폰, 아이보리, Radius7",
@@ -768,19 +755,6 @@
    "registered": "2026-12-25T07:55:53+09:00",
    "expires_at": "2026-12-26T07:55:53+09:00",
    "price_as_of": "12/25 오전 7:55 기준"
-  },
-  {
-   "id": "77d41a2d72",
-   "shop": "11번가",
-   "title": "레노버 씽크센터 neo 30t Gen5 i5-13420H 8GB/512GB",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9725875773/B.webp",
-   "price": "1,099,970원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9725875773",
-   "heat": 2,
-   "registered": "2026-12-24T15:26:13+09:00",
-   "expires_at": "2026-12-25T15:26:13+09:00",
-   "price_as_of": "12/24 오후 3:26 기준"
   },
   {
    "id": "8fe6bdc2c6",
