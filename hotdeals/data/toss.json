@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-25T13:45:01+09:00",
+ "updated_at": "2026-12-25T15:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 14,
+ "total": 13,
  "deals": [
+  {
+   "id": "fff77e05d3",
+   "title": "포카루 맥세이프 밴딩 마그네틱 실리콘 카드 포켓 지갑, 갤럭시 아이폰 호환, 화이트, 1개",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-24/8b76dff7-eb17-4d35-8a1e-c250c1511e0b.jpeg",
+   "url": "https://toss.shopping/_m/T4NLEXV8",
+   "expires_at": "2026-12-26T15:05:13+09:00"
+  },
   {
    "id": "da190bed40",
    "title": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
@@ -98,22 +106,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-24/f2e4929d-450d-407b-99c9-c48d80a6c3dc.jpeg",
    "url": "https://toss.shopping/_m/R1j6W7Qw",
    "expires_at": "2026-12-25T15:26:19+09:00"
-  },
-  {
-   "id": "20da487d69",
-   "title": "광천김 3대째 달인 재래 도시락김, 4g, 40봉",
-   "price": "24,890원",
-   "image": "https://shopping.toss.im/live/taca/ai/NWU0Yzhh/QUp5dzVOemkxcTlqZXM3Yll6ZTBTMHRtTkhzN2xwUmpQS1BobExSRG9UVEU.png",
-   "url": "https://toss.shopping/_m/3vroSZ35",
-   "expires_at": "2026-12-25T15:11:19+09:00"
-  },
-  {
-   "id": "f4e2b6e1db",
-   "title": "베베앙 로얄 물티슈, 70매, 10팩",
-   "price": "10,400원",
-   "image": "https://shopping.toss.im/live/taca/ai/MGRmNTA2/QU5UbGIyK2RyZTVjMnpCNlcvNmsydFA2eFArWUFIOFFzMjF6dFNlVXpKU2s.png",
-   "url": "https://toss.shopping/_m/dtloOrY3",
-   "expires_at": "2026-12-25T15:11:14+09:00"
   }
  ]
 }
