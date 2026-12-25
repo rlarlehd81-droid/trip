@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:25:09+09:00",
+ "updated_at": "2026-12-26T07:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "11번가",
   "토스"
  ],
- "total": 155,
+ "total": 153,
  "deals": [
   {
    "id": "570a1025af",
@@ -477,19 +477,6 @@
    "price_as_of": "12/25 오후 7:10 기준"
   },
   {
-   "id": "cc36cfd4cf",
-   "shop": "토스",
-   "title": "스파클 생수, 무라벨, 200ml, 60개",
-   "image": "https://shopping.toss.im/live/temp/2026-03-09/2626b663-c0b5-4029-9e78-8d5f7413f030.jpeg",
-   "price": "16,200원",
-   "note": "",
-   "url": "https://toss.shopping/_m/P4Ux3408",
-   "heat": 1,
-   "registered": "2026-12-25T07:25:39+09:00",
-   "expires_at": "2026-12-26T07:25:39+09:00",
-   "price_as_of": "12/25 오전 7:25 기준"
-  },
-  {
    "id": "97d17b0a4d",
    "shop": "쿠팡",
    "title": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필, 1L, 2개",
@@ -503,19 +490,6 @@
    "registered": "2026-12-25T19:10:57+09:00",
    "expires_at": "2026-12-26T19:10:57+09:00",
    "price_as_of": "12/25 오후 7:10 기준"
-  },
-  {
-   "id": "af96eeb952",
-   "shop": "토스",
-   "title": "팬택 L자형 90도 C to C 패브릭 케이블, 2m, 블랙, 2개입",
-   "image": "https://shopping.toss.im/live/temp/2025-09-29/33c4bb7c-2e31-416b-8f3c-5059be6dfb97.jpeg",
-   "price": "6,800원",
-   "note": "",
-   "url": "https://toss.shopping/_m/TOU7k7J1",
-   "heat": 1,
-   "registered": "2026-12-25T07:25:34+09:00",
-   "expires_at": "2026-12-26T07:25:34+09:00",
-   "price_as_of": "12/25 오전 7:25 기준"
   },
   {
    "id": "be9ffafeee",
