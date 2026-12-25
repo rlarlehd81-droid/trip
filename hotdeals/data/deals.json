@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:05:02+09:00",
+ "updated_at": "2026-12-25T17:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 180,
+ "total": 179,
  "deals": [
   {
    "id": "5c3fa2be8c",
@@ -768,20 +768,6 @@
    "registered": "2026-12-25T07:55:53+09:00",
    "expires_at": "2026-12-26T07:55:53+09:00",
    "price_as_of": "12/25 오전 7:55 기준"
-  },
-  {
-   "id": "edf409599f",
-   "shop": "11번가",
-   "title": "삼립호빵 12입 1박스 + 굿즈 1종(랜덤) 외",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9811270561/B.webp",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9811270561",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-24T17:25:35+09:00",
-   "expires_at": "2026-12-25T17:25:35+09:00",
-   "price_as_of": "12/24 오후 5:25 기준"
   },
   {
    "id": "8fe6bdc2c6",
