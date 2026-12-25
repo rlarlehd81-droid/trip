@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-25T11:55:01+09:00",
+ "updated_at": "2026-12-25T13:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 14,
+ "total": 15,
  "deals": [
+  {
+   "id": "da190bed40",
+   "title": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
+   "price": "13,300원",
+   "image": "https://shopping.toss.im/live/temp/2024-10-23/af0ccd09-8226-4b11-8c26-ff28e61f4ebd.jpeg",
+   "url": "https://toss.shopping/_m/7krg3wB6",
+   "expires_at": "2026-12-26T13:25:08+09:00"
+  },
   {
    "id": "0fa474eb80",
    "title": "일양약품 알티지오메가3 루테인플러스, 1050mg, 30캡슐, 3개",
