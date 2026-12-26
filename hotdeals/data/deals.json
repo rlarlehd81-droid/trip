@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T22:45:02+09:00",
+ "updated_at": "2026-12-26T23:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 131,
+ "total": 129,
  "deals": [
   {
    "id": "c492467b90",
@@ -999,19 +999,6 @@
    "price_as_of": "12/26 오후 6:44 기준"
   },
   {
-   "id": "ff2ebc70a8",
-   "shop": "G마켓",
-   "title": "팔도 바지락짬뽕 120g 16봉",
-   "image": "https://gdimg.gmarket.co.kr/4913290888/still/600",
-   "price": "17,640원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913290888",
-   "heat": 2,
-   "registered": "2026-12-25T22:55:40+09:00",
-   "expires_at": "2026-12-26T22:55:40+09:00",
-   "price_as_of": "12/25 오후 10:55 기준"
-  },
-  {
    "id": "4872c2f59e",
    "shop": "쿠팡",
    "title": "해태htb 갈배사이다 제로, 355ml, 24개",
@@ -1025,19 +1012,6 @@
    "registered": "2026-12-26T18:44:09+09:00",
    "expires_at": "2026-12-27T18:44:09+09:00",
    "price_as_of": "12/26 오후 6:44 기준"
-  },
-  {
-   "id": "f1ed7349f0",
-   "shop": "11번가",
-   "title": "저온압착 참기름 350ml 2병",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9691923261/B.webp",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9691923261",
-   "heat": 2,
-   "registered": "2026-12-25T22:55:33+09:00",
-   "expires_at": "2026-12-26T22:55:33+09:00",
-   "price_as_of": "12/25 오후 10:55 기준"
   },
   {
    "id": "53dd396440",
