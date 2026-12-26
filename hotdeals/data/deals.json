@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:35:01+09:00",
+ "updated_at": "2026-12-26T17:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "11번가",
   "G마켓"
  ],
- "total": 160,
+ "total": 159,
  "deals": [
   {
    "id": "53dd396440",
@@ -867,19 +867,6 @@
    "registered": "2026-12-26T08:02:10+09:00",
    "expires_at": "2026-12-27T08:02:10+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "8434e1ea22",
-   "shop": "G마켓",
-   "title": "앱코 K562 교체축 3모드 계산기 유무선 기계식 키보드",
-   "image": "https://gdimg.gmarket.co.kr/4794684679/still/600",
-   "price": "22,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4794684679",
-   "heat": 2,
-   "registered": "2026-12-25T16:55:20+09:00",
-   "expires_at": "2026-12-26T16:55:20+09:00",
-   "price_as_of": "12/25 오후 4:55 기준"
   },
   {
    "id": "8019751503",
