@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:35:02+09:00",
+ "updated_at": "2026-12-26T19:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "11번가"
  ],
- "total": 126,
+ "total": 125,
  "deals": [
   {
    "id": "c492467b90",
@@ -887,19 +887,6 @@
    "registered": "2026-12-26T18:44:17+09:00",
    "expires_at": "2026-12-27T18:44:17+09:00",
    "price_as_of": "12/26 오후 6:44 기준"
-  },
-  {
-   "id": "b73f2ff976",
-   "shop": "G마켓",
-   "title": "NBA 남녀공용 앰블럼 바시티 자켓",
-   "image": "https://gdimg.gmarket.co.kr/4926121868/still/600",
-   "price": "32,650원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926121868",
-   "heat": 2,
-   "registered": "2026-12-25T19:41:36+09:00",
-   "expires_at": "2026-12-26T19:41:36+09:00",
-   "price_as_of": "12/25 오후 7:41 기준"
   },
   {
    "id": "41f502399a",
