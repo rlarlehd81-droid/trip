@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T17:55:01+09:00",
+ "updated_at": "2026-12-26T21:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 13,
+ "total": 14,
  "deals": [
+  {
+   "id": "89f9ec08f0",
+   "title": "팔도 도시락 컵라면, 86g, 12개",
+   "price": "5,395원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
+   "url": "https://toss.shopping/_m/tINrW1Jq",
+   "expires_at": "2026-12-27T21:05:38+09:00"
+  },
   {
    "id": "2a51fd413a",
    "title": "Hy 야쿠르트 1971 제로 유산균음료, 190ml, 24개",
