@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T08:55:02+09:00",
+ "updated_at": "2026-12-26T09:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 147,
+ "total": 146,
  "deals": [
   {
    "id": "53dd396440",
@@ -504,19 +504,6 @@
    "registered": "2026-12-26T08:02:56+09:00",
    "expires_at": "2026-12-27T08:02:56+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "e8cbbe7272",
-   "shop": "토스",
-   "title": "코첼라 UV 살균건조 다용도 살균기, KLEST-1000, 화이트, 1개",
-   "image": "https://shopping.toss.im/live/temp/2025-09-09/12c372a2-215f-4c2a-b90a-5d6cb1ea996e.jpeg",
-   "price": "18,160원",
-   "note": "",
-   "url": "https://toss.shopping/_m/leHzai6d",
-   "heat": 1,
-   "registered": "2026-12-25T09:10:41+09:00",
-   "expires_at": "2026-12-26T09:10:41+09:00",
-   "price_as_of": "12/25 오전 9:10 기준"
   },
   {
    "id": "d5ea9fbb36",
