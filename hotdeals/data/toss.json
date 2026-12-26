@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T12:45:02+09:00",
+ "updated_at": "2026-12-26T13:05:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 11,
+ "total": 12,
  "deals": [
+  {
+   "id": "9b26f339ce",
+   "title": "푸드앳홈 매콤 짜장면, 230g, 5개, 1세트",
+   "price": "6,988원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZWViZGZm/QUppM25KTjB5V1R6NXV5dG01WnM1bE56TVkrWjVUTW5XcVRldVZwVHpCU20.png",
+   "url": "https://toss.shopping/_m/juAWtjg",
+   "expires_at": "2026-12-27T12:55:17+09:00"
+  },
   {
    "id": "ee6c31aa94",
    "title": "애슐리 폭립파스타세트, 고르곤졸라화덕피자 + 바베큐폭립 + 투움바빠네파스타, 1035g, 1개",
