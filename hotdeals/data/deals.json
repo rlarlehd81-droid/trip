@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:15:01+09:00",
+ "updated_at": "2026-12-26T17:45:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "11번가",
   "G마켓"
  ],
- "total": 160,
+ "total": 159,
  "deals": [
   {
    "id": "53dd396440",
@@ -867,19 +867,6 @@
    "registered": "2026-12-26T08:02:10+09:00",
    "expires_at": "2026-12-27T08:02:10+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "278ecf50b4",
-   "shop": "토스",
-   "title": "더 빅토리아 청포도맛, 500ml, 20개",
-   "image": "https://shopping.toss.im/live/taca/ai/MjIxYjJl/QU1uU3NNTTNPTXNjNk84MGNBT1R6WTkyZkRwd3lhUFZqRFphS252TnBOV1U.png",
-   "price": "8,320원",
-   "note": "",
-   "url": "https://toss.shopping/_m/FQlF1kma",
-   "heat": 1,
-   "registered": "2026-12-25T17:35:27+09:00",
-   "expires_at": "2026-12-26T17:35:27+09:00",
-   "price_as_of": "12/25 오후 5:35 기준"
   },
   {
    "id": "8019751503",
