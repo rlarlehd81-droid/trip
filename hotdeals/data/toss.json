@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T11:55:02+09:00",
+ "updated_at": "2026-12-26T12:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 9,
+ "total": 10,
  "deals": [
+  {
+   "id": "0bc463e400",
+   "title": "디베아 하이라이트 히터 오브히터, 1개",
+   "price": "71,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-07/d05db23d-63c1-4170-b482-208592c0a400.png",
+   "url": "https://toss.shopping/_m/hWVahCmk",
+   "expires_at": "2026-12-27T11:55:14+09:00"
+  },
   {
    "id": "2461c9279c",
    "title": "떡대 인생 떡볶이, 230g, 6개",
