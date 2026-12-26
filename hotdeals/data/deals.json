@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:05:02+09:00",
+ "updated_at": "2026-12-26T11:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "11번가",
   "G마켓"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "53dd396440",
@@ -616,19 +616,6 @@
    "registered": "2026-12-26T08:02:56+09:00",
    "expires_at": "2026-12-27T08:02:56+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "0a6961ad8f",
-   "shop": "토스",
-   "title": "롯데칠성 칠성사이다 제로 유자, 355ml, 24개",
-   "image": "https://shopping.toss.im/live/taca/ai/MGI1YzMy/QU5OUDVzWXNzQ1UwVzNuYVc0Zk9KT1k4dVdNWm1uR1l4K2VPWjdnOGNaaEg.png",
-   "price": "15,618원",
-   "note": "",
-   "url": "https://toss.shopping/_m/H93gHwZr",
-   "heat": 1,
-   "registered": "2026-12-25T11:06:07+09:00",
-   "expires_at": "2026-12-26T11:06:07+09:00",
-   "price_as_of": "12/25 오전 11:06 기준"
   },
   {
    "id": "8f18dc6bc6",
