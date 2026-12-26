@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:35:02+09:00",
+ "updated_at": "2026-12-26T11:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "토스",
   "G마켓"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "53dd396440",
@@ -616,19 +616,6 @@
    "registered": "2026-12-26T08:02:56+09:00",
    "expires_at": "2026-12-27T08:02:56+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "0fa474eb80",
-   "shop": "토스",
-   "title": "일양약품 알티지오메가3 루테인플러스, 1050mg, 30캡슐, 3개",
-   "image": "https://shopping.toss.im/live/taca/ai/NWVmMTk0/WlBtbWZGbzhqamdxbFBZaktkekdPWHZFakRqT1BGbUhEbmp4eEhxQnJVbz0.png",
-   "price": "17,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/RnMe4I1a",
-   "heat": 1,
-   "registered": "2026-12-25T11:51:12+09:00",
-   "expires_at": "2026-12-26T11:51:12+09:00",
-   "price_as_of": "12/25 오전 11:51 기준"
   },
   {
    "id": "8f18dc6bc6",
