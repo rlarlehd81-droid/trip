@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T15:45:01+09:00",
+ "updated_at": "2026-12-26T16:35:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 13,
+ "total": 14,
  "deals": [
+  {
+   "id": "27ec2fae10",
+   "title": "풀무원 매일아침 순생나또, 49.5g, 46개",
+   "price": "29,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
+   "url": "https://toss.shopping/_m/7jhwlatz",
+   "expires_at": "2026-12-27T16:26:02+09:00"
+  },
   {
    "id": "b973ea274a",
    "title": "아워홈 잡채말이 어묵, 1kg, 2팩",
