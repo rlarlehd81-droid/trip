@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-26T10:35:02+09:00",
+ "updated_at": "2026-12-26T11:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 10,
+ "total": 11,
  "deals": [
+  {
+   "id": "2461c9279c",
+   "title": "떡대 인생 떡볶이, 230g, 6개",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-18/a144b9b6-ee08-498f-8a93-43ac5ac6ae7d.jpeg",
+   "url": "https://toss.shopping/_m/962fp9Ar",
+   "expires_at": "2026-12-27T10:56:13+09:00"
+  },
   {
    "id": "98b9e5b806",
    "title": "액츠 퍼펙트 대용량 세탁세제 딥클린, 일반드럼겸용, 2.6L, 2개",
