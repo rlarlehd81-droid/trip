@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:05:02+09:00",
+ "updated_at": "2026-12-26T12:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -7,7 +7,7 @@
   "11번가",
   "G마켓"
  ],
- "total": 151,
+ "total": 150,
  "deals": [
   {
    "id": "53dd396440",
@@ -616,19 +616,6 @@
    "registered": "2026-12-26T08:02:56+09:00",
    "expires_at": "2026-12-27T08:02:56+09:00",
    "price_as_of": "12/26 오전 8:02 기준"
-  },
-  {
-   "id": "1b46836145",
-   "shop": "11번가",
-   "title": "오레오 치즈케이크 210g 2개",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8943377414/B.webp",
-   "price": "14,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8943377414",
-   "heat": 2,
-   "registered": "2026-12-25T12:10:16+09:00",
-   "expires_at": "2026-12-26T12:10:16+09:00",
-   "price_as_of": "12/25 오후 12:10 기준"
   },
   {
    "id": "8f18dc6bc6",
