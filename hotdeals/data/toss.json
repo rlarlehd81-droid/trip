@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-27T13:05:02+09:00",
+ "updated_at": "2026-12-27T13:15:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 12,
  "deals": [
+  {
+   "id": "c64c9946e4",
+   "title": "무선 곡선형 다기능 마사지기, CM-026, 그레이, 1개",
+   "price": "14,940원",
+   "image": "https://shopping.toss.im/live/taca/ai/MDY1NmNl/QUpKRDhOQ2xMNFdyMGxqNkZrUHhZTFM4aGcza3JMYitGa1A0SXpzU0Y5NUw.png",
+   "url": "https://toss.shopping/_m/dswEaWke",
+   "expires_at": "2026-12-28T13:11:10+09:00"
+  },
   {
    "id": "fc52ff73c7",
    "title": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
@@ -90,14 +98,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-07/349cb2ea-97b0-4ae6-9cfa-6c47ad67d8a2.jpeg",
    "url": "https://toss.shopping/_m/lypXgMfg",
    "expires_at": "2026-12-27T13:20:25+09:00"
-  },
-  {
-   "id": "2938f327ef",
-   "title": "농심 안성탕면, 10개 + 너구리, 5개 + 짜파게티, 5개, 총 20개",
-   "price": "9,700원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-19/91059e5d-1275-4f08-9e1c-b74ae19b20b9.png",
-   "url": "https://toss.shopping/_m/Tn1WV5a9",
-   "expires_at": "2026-12-27T13:05:19+09:00"
   }
  ]
 }
