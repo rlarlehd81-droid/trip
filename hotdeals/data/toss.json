@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T07:15:03+09:00",
+ "updated_at": "2026-12-28T08:55:01+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 10,
+ "total": 9,
  "deals": [
   {
    "id": "dd283b05cf",
@@ -74,14 +74,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-07/a632e06d-22bc-4d02-a12a-6a532bc5197a.png",
    "url": "https://toss.shopping/_m/LsGz8OBA",
    "expires_at": "2026-12-28T09:55:44+09:00"
-  },
-  {
-   "id": "d8e9fee98d",
-   "title": "팬택 240W 마그네틱 실리콘 C타입 케이블, 블랙, 120cm, 1개",
-   "price": "8,800원",
-   "image": "https://shopping.toss.im/live/temp/2026-01-16/dd85deed-76ac-4338-8cd5-ca13bf141625.jpeg",
-   "url": "https://toss.shopping/_m/tsvxcH2d",
-   "expires_at": "2026-12-28T08:50:09+09:00"
   }
  ]
 }
