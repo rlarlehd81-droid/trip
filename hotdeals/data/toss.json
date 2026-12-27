@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-27T21:45:02+09:00",
+ "updated_at": "2026-12-28T07:15:03+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 9,
+ "total": 10,
  "deals": [
+  {
+   "id": "dd283b05cf",
+   "title": "리벤스 오리지널 플러스 대용량 엠보싱 캡형 물티슈, 100매, 10팩",
+   "price": "9,800원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-29/90012618-46f3-469c-acfa-bb93e3cbd914.jpeg",
+   "url": "https://toss.shopping/_m/7DABTaha",
+   "expires_at": "2026-12-29T07:10:27+09:00"
+  },
   {
    "id": "269871c01a",
    "title": "칼로리버닝 홈트 로프 에어 스텝퍼, 1개",
