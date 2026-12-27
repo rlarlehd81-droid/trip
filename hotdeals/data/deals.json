@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:15:02+09:00",
+ "updated_at": "2026-12-27T16:35:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 136,
+ "total": 135,
  "deals": [
   {
    "id": "e5216eb665",
@@ -789,19 +789,6 @@
    "registered": "2026-12-27T09:05:13+09:00",
    "expires_at": "2026-12-28T09:05:13+09:00",
    "price_as_of": "12/27 오전 9:05 기준"
-  },
-  {
-   "id": "27ec2fae10",
-   "shop": "토스",
-   "title": "풀무원 매일아침 순생나또, 49.5g, 46개",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
-   "price": "29,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/7jhwlatz",
-   "heat": 1,
-   "registered": "2026-12-26T16:26:02+09:00",
-   "expires_at": "2026-12-27T16:26:02+09:00",
-   "price_as_of": "12/26 오후 4:26 기준"
   },
   {
    "id": "fc8b0ea19d",
