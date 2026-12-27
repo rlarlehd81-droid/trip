@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:35:01+09:00",
+ "updated_at": "2026-12-27T09:45:03+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 143,
+ "total": 142,
  "deals": [
   {
    "id": "e5216eb665",
@@ -990,21 +990,6 @@
    "registered": "2026-12-27T09:04:24+09:00",
    "expires_at": "2026-12-28T09:04:24+09:00",
    "price_as_of": "12/27 오전 9:04 기준"
-  },
-  {
-   "id": "e3c2970f53",
-   "shop": "G마켓",
-   "title": "피치업 아르기닌 6000 단백질 에너지 젤리 1+1",
-   "image": "https://gdimg.gmarket.co.kr/4622629757/still/600",
-   "price": "17,550원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4622629757",
-   "list_off": 16,
-   "list_price": "21,000원",
-   "heat": 2,
-   "registered": "2026-12-26T09:35:52+09:00",
-   "expires_at": "2026-12-27T09:35:52+09:00",
-   "price_as_of": "12/26 오전 9:35 기준"
   },
   {
    "id": "dae19abdc4",
