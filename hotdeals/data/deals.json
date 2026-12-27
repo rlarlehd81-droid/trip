@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:45:02+09:00",
+ "updated_at": "2026-12-27T13:05:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "G마켓"
  ],
- "total": 141,
+ "total": 140,
  "deals": [
   {
    "id": "e5216eb665",
@@ -934,19 +934,6 @@
    "registered": "2026-12-27T09:04:24+09:00",
    "expires_at": "2026-12-28T09:04:24+09:00",
    "price_as_of": "12/27 오전 9:04 기준"
-  },
-  {
-   "id": "9b26f339ce",
-   "shop": "토스",
-   "title": "푸드앳홈 매콤 짜장면, 230g, 5개, 1세트",
-   "image": "https://shopping.toss.im/live/taca/ai/ZWViZGZm/QUppM25KTjB5V1R6NXV5dG01WnM1bE56TVkrWjVUTW5XcVRldVZwVHpCU20.png",
-   "price": "6,988원",
-   "note": "",
-   "url": "https://toss.shopping/_m/juAWtjg",
-   "heat": 1,
-   "registered": "2026-12-26T12:55:17+09:00",
-   "expires_at": "2026-12-27T12:55:17+09:00",
-   "price_as_of": "12/26 오후 12:55 기준"
   },
   {
    "id": "ca96c2be85",
