@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:45:02+09:00",
+ "updated_at": "2026-12-28T07:05:08+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 134,
+ "total": 132,
  "deals": [
   {
    "id": "7806bdac73",
@@ -635,19 +635,6 @@
    "price_as_of": "12/27 오후 6:45 기준"
   },
   {
-   "id": "ea3d7a3f6c",
-   "shop": "G마켓",
-   "title": "하기스 매직컴포트 밴드/팬티 3박스",
-   "image": "https://gdimg.gmarket.co.kr/4864900227/still/600",
-   "price": "96,320원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4864900227",
-   "heat": 2,
-   "registered": "2026-12-26T23:10:13+09:00",
-   "expires_at": "2026-12-27T23:10:13+09:00",
-   "price_as_of": "12/26 오후 11:10 기준"
-  },
-  {
    "id": "9e862311b2",
    "shop": "쿠팡",
    "title": "마가렛트 오리지널 8봉입 352g",
@@ -659,19 +646,6 @@
    "registered": "2026-12-27T18:45:24+09:00",
    "expires_at": "2026-12-28T18:45:24+09:00",
    "price_as_of": "12/27 오후 6:45 기준"
-  },
-  {
-   "id": "1cfeae4bdf",
-   "shop": "G마켓",
-   "title": "K2 씬에어 남여공용 기본 롱 패딩 이태리 씬 다운",
-   "image": "https://gdimg.gmarket.co.kr/4819254277/still/600",
-   "price": "161,960원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4819254277",
-   "heat": 2,
-   "registered": "2026-12-26T22:36:03+09:00",
-   "expires_at": "2026-12-27T22:36:03+09:00",
-   "price_as_of": "12/26 오후 10:36 기준"
   },
   {
    "id": "e0d2ce384a",
