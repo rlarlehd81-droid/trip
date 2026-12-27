@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T18:35:02+09:00",
+ "updated_at": "2026-12-27T21:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 11,
+ "total": 10,
  "deals": [
   {
    "id": "269871c01a",
@@ -82,14 +82,6 @@
    "image": "https://shopping.toss.im/288/live/product/416028277/288709fc-c41b-4bd2-972a-590729e7978e.jpg",
    "url": "https://toss.shopping/_m/1bJzEwCl",
    "expires_at": "2026-12-27T21:35:52+09:00"
-  },
-  {
-   "id": "89f9ec08f0",
-   "title": "팔도 도시락 컵라면, 86g, 12개",
-   "price": "5,395원",
-   "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
-   "url": "https://toss.shopping/_m/tINrW1Jq",
-   "expires_at": "2026-12-27T21:05:38+09:00"
   }
  ]
 }
