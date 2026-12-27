@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T08:02:18+09:00",
+ "updated_at": "2026-12-28T08:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 206,
+ "total": 205,
  "deals": [
   {
    "id": "7772203a45",
@@ -645,22 +645,6 @@
    "registered": "2026-12-28T07:59:40+09:00",
    "expires_at": "2026-12-29T07:59:40+09:00",
    "price_as_of": "12/28 오전 7:59 기준"
-  },
-  {
-   "id": "3ef8210880",
-   "shop": "G마켓",
-   "title": "에디션 센서빌리티 겨울 고급소재 워셔블 스웨터 니트",
-   "image": "https://gdimg.gmarket.co.kr/4924227884/still/600",
-   "price": "13,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4924227884",
-   "list_off": 26,
-   "list_price": "18,000원",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-27T08:44:40+09:00",
-   "expires_at": "2026-12-28T08:44:40+09:00",
-   "price_as_of": "12/27 오전 8:44 기준"
   },
   {
    "id": "6f87464e54",
