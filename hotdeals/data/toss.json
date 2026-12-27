@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-27T17:15:02+09:00",
+ "updated_at": "2026-12-27T17:55:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 9,
+ "total": 10,
  "deals": [
+  {
+   "id": "2e349cc369",
+   "title": "꿀돼지 삼겹살, 1kg, 3팩",
+   "price": "24,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
+   "url": "https://toss.shopping/_m/v6p1J8oa",
+   "expires_at": "2026-12-28T17:50:45+09:00"
+  },
   {
    "id": "c68f0832d0",
    "title": "POLIN 휴대용 미니 전기면도기, PN0221, 방수, IPX6, 그레이, 1개",
