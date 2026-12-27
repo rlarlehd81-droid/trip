@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:15:02+09:00",
+ "updated_at": "2026-12-27T21:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 137,
+ "total": 135,
  "deals": [
   {
    "id": "7806bdac73",
@@ -714,21 +714,6 @@
    "price_as_of": "12/27 오후 6:45 기준"
   },
   {
-   "id": "896ad084a0",
-   "shop": "G마켓",
-   "title": "하리보 드럼통 젤리 1kg (골드베렌/스타믹스/해피그레이프/골드베어사우어/골드베렌믹스)",
-   "image": "https://gdimg.gmarket.co.kr/4823233229/still/600",
-   "price": "12,420원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4823233229",
-   "list_off": 40,
-   "list_price": "20,600원",
-   "heat": 2,
-   "registered": "2026-12-26T21:20:43+09:00",
-   "expires_at": "2026-12-27T21:20:43+09:00",
-   "price_as_of": "12/26 오후 9:20 기준"
-  },
-  {
    "id": "2c143cc608",
    "shop": "쿠팡",
    "title": "필립스 보풀제거기",
@@ -740,19 +725,6 @@
    "registered": "2026-12-27T18:45:23+09:00",
    "expires_at": "2026-12-28T18:45:23+09:00",
    "price_as_of": "12/27 오후 6:45 기준"
-  },
-  {
-   "id": "6fa70cb4ae",
-   "shop": "G마켓",
-   "title": "PowerColor 라데온 RX 9070 XT Reaper D6 16GB 대원씨티에스",
-   "image": "https://gdimg.gmarket.co.kr/4846569895/still/600",
-   "price": "1,394,770원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4846569895",
-   "heat": 2,
-   "registered": "2026-12-26T21:20:37+09:00",
-   "expires_at": "2026-12-27T21:20:37+09:00",
-   "price_as_of": "12/26 오후 9:20 기준"
   },
   {
    "id": "2efed6a506",
