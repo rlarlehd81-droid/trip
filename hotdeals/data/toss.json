@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T17:35:02+09:00",
+ "updated_at": "2026-12-28T17:55:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 18,
+ "total": 17,
  "deals": [
   {
    "id": "338db7150e",
@@ -138,14 +138,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-01/1ff41d65-e085-407b-8d8a-237b72105bf3.jpeg",
    "url": "https://toss.shopping/_m/3cXf7Bf",
    "expires_at": "2026-12-28T18:25:41+09:00"
-  },
-  {
-   "id": "2e349cc369",
-   "title": "꿀돼지 삼겹살, 1kg, 3팩",
-   "price": "24,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
-   "url": "https://toss.shopping/_m/v6p1J8oa",
-   "expires_at": "2026-12-28T17:50:45+09:00"
   }
  ]
 }
