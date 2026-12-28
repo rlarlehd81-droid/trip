@@ -1,14 +1,13 @@
 {
- "updated_at": "2026-12-28T11:05:02+09:00",
+ "updated_at": "2026-12-28T11:45:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
   "토스",
   "G마켓",
-  "11번가",
-  "옥션"
+  "11번가"
  ],
- "total": 132,
+ "total": 131,
  "deals": [
   {
    "id": "7772203a45",
@@ -561,19 +560,6 @@
    "registered": "2026-12-28T07:59:40+09:00",
    "expires_at": "2026-12-29T07:59:40+09:00",
    "price_as_of": "12/28 오전 7:59 기준"
-  },
-  {
-   "id": "2684d605f0",
-   "shop": "옥션",
-   "title": "옥구촌 한우 곱창전골 800g x 2팩",
-   "image": "",
-   "price": "12,860원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF619166016",
-   "heat": 2,
-   "registered": "2026-12-27T11:35:59+09:00",
-   "expires_at": "2026-12-28T11:35:59+09:00",
-   "price_as_of": "12/27 오전 11:35 기준"
   },
   {
    "id": "e2fb52fb05",
