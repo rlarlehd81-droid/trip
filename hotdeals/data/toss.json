@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-28T13:45:02+09:00",
+ "updated_at": "2026-12-28T15:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 10,
+ "total": 12,
  "deals": [
+  {
+   "id": "1fe9835bcb",
+   "title": "롯데칠성 펩시콜라 제로슈거 라임, 355ml, 24캔",
+   "price": "10,870원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ODUxYjZm/SEhsNEJlUCtDSHM5anVmNi9qRWNwUUhld0JYOWVwL3E4Ym5zTzBxRms4UT0.png",
+   "url": "https://toss.shopping/_m/LN3Ikvz5",
+   "expires_at": "2026-12-29T14:55:52+09:00"
+  },
+  {
+   "id": "c125672e6a",
+   "title": "펩시 제로 슈거 라임향, 355ml, 24개",
+   "price": "19,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
+   "url": "https://toss.shopping/_m/zmRxCMMr",
+   "expires_at": "2026-12-29T14:55:46+09:00"
+  },
   {
    "id": "076d64b4aa",
    "title": "숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
