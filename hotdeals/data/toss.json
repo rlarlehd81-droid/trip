@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T13:01:15+09:00",
+ "updated_at": "2026-12-28T13:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 11,
+ "total": 10,
  "deals": [
   {
    "id": "547ca9c547",
@@ -82,14 +82,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-06/56ad6878-a66f-418a-84cd-1106a9bc7ecc.png",
    "url": "https://toss.shopping/_m/rKv18wk9",
    "expires_at": "2026-12-28T13:41:11+09:00"
-  },
-  {
-   "id": "c64c9946e4",
-   "title": "무선 곡선형 다기능 마사지기, CM-026, 그레이, 1개",
-   "price": "14,940원",
-   "image": "https://shopping.toss.im/live/taca/ai/MDY1NmNl/QUpKRDhOQ2xMNFdyMGxqNkZrUHhZTFM4aGcza3JMYitGa1A0SXpzU0Y5NUw.png",
-   "url": "https://toss.shopping/_m/dswEaWke",
-   "expires_at": "2026-12-28T13:11:10+09:00"
   }
  ]
 }
