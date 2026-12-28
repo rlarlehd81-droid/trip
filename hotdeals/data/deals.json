@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T15:35:02+09:00",
+ "updated_at": "2026-12-28T15:45:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 138,
+ "total": 137,
  "deals": [
   {
    "id": "7772203a45",
@@ -730,19 +730,6 @@
    "registered": "2026-12-28T07:59:40+09:00",
    "expires_at": "2026-12-29T07:59:40+09:00",
    "price_as_of": "12/28 오전 7:59 기준"
-  },
-  {
-   "id": "c68f0832d0",
-   "shop": "토스",
-   "title": "POLIN 휴대용 미니 전기면도기, PN0221, 방수, IPX6, 그레이, 1개",
-   "image": "https://shopping.toss.im/live/taca/ai/NWRjNTQw/UFBaem1YTmoxem5uTnN4NGt6ZGVacnlaTTJiR1RNR1czU3dxMG1hVW16az0.png",
-   "price": "22,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/H8wepuN3",
-   "heat": 1,
-   "registered": "2026-12-27T15:40:26+09:00",
-   "expires_at": "2026-12-28T15:40:26+09:00",
-   "price_as_of": "12/27 오후 3:40 기준"
   },
   {
    "id": "e87c64468f",

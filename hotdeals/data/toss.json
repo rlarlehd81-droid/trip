@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T15:15:02+09:00",
+ "updated_at": "2026-12-28T15:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 13,
+ "total": 12,
  "deals": [
   {
    "id": "728636e25f",
@@ -98,14 +98,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-25/9551523e-c8c6-4a43-b8fc-788f5dd2f9f2.jpeg",
    "url": "https://toss.shopping/_m/v6p1J8oa",
    "expires_at": "2026-12-28T17:50:45+09:00"
-  },
-  {
-   "id": "c68f0832d0",
-   "title": "POLIN 휴대용 미니 전기면도기, PN0221, 방수, IPX6, 그레이, 1개",
-   "price": "22,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/NWRjNTQw/UFBaem1YTmoxem5uTnN4NGt6ZGVacnlaTTJiR1RNR1czU3dxMG1hVW16az0.png",
-   "url": "https://toss.shopping/_m/H8wepuN3",
-   "expires_at": "2026-12-28T15:40:26+09:00"
   }
  ]
 }
