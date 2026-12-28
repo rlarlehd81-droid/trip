@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:05:02+09:00",
+ "updated_at": "2026-12-28T10:15:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 134,
+ "total": 133,
  "deals": [
   {
    "id": "7772203a45",
@@ -617,19 +617,6 @@
    "registered": "2026-12-28T07:59:40+09:00",
    "expires_at": "2026-12-29T07:59:40+09:00",
    "price_as_of": "12/28 오전 7:59 기준"
-  },
-  {
-   "id": "82be7b88f1",
-   "shop": "11번가",
-   "title": "10분러시 메가MGC커피 (HOT)카페라떼",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9785235502/B.webp",
-   "price": "2,170원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785235502",
-   "heat": 2,
-   "registered": "2026-12-27T10:10:37+09:00",
-   "expires_at": "2026-12-28T10:10:37+09:00",
-   "price_as_of": "12/27 오전 10:10 기준"
   },
   {
    "id": "8fe6bdc2c6",
