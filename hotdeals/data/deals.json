@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:15:02+09:00",
+ "updated_at": "2026-12-28T10:25:02+09:00",
  "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 133,
+ "total": 132,
  "deals": [
   {
    "id": "7772203a45",
@@ -589,19 +589,6 @@
    "registered": "2026-12-28T07:59:40+09:00",
    "expires_at": "2026-12-29T07:59:40+09:00",
    "price_as_of": "12/28 오전 7:59 기준"
-  },
-  {
-   "id": "6a276eda17",
-   "shop": "토스",
-   "title": "가쯔 쿡스 전자레인지 찜기, 다크그레이, 1L, 2개",
-   "image": "https://shopping.toss.im/live/taca/ai/NzA5ZTg4/RTIydFFxelpHYVNUWm5KYk1tbXBKcG1Na25sTFZwenZiM2hVTDVld2FGMD0.png",
-   "price": "6,600원",
-   "note": "",
-   "url": "https://toss.shopping/_m/dJayIzap",
-   "heat": 1,
-   "registered": "2026-12-27T10:20:42+09:00",
-   "expires_at": "2026-12-28T10:20:42+09:00",
-   "price_as_of": "12/27 오전 10:20 기준"
   },
   {
    "id": "8e1d876168",
