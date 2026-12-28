@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-28T20:55:02+09:00",
+ "updated_at": "2026-12-29T07:05:05+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 17,
+ "total": 19,
  "deals": [
+  {
+   "id": "570d633cf3",
+   "title": "프로덕트랩 웨어리스 고무장갑, 다크그린, 중(M), 10개",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-04/258d018e-5eb2-4831-b3f2-bb92f3568742.jpeg",
+   "url": "https://toss.shopping/_m/Pk8iO0ub",
+   "expires_at": "2026-12-30T06:55:37+09:00"
+  },
+  {
+   "id": "74d02d8d21",
+   "title": "산과들에 원데이발란스 그린라벨, 20g, 50봉",
+   "price": "16,370원",
+   "image": "https://shopping.toss.im/live/taca/ai/MmNlNjFi/QUszS3g4YldOeXgvK2x4K0ZsOFlzbm1CSEsxclpHUlhvVld4TXBXNkJQVk8.png",
+   "url": "https://toss.shopping/_m/1r4pitwq",
+   "expires_at": "2026-12-30T06:55:31+09:00"
+  },
   {
    "id": "c24fc54d13",
    "title": "랩앤툴스 악력 손목 강화 무소음 자이로볼, 1개",
