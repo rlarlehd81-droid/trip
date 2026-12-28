@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:15:02+09:00",
+ "updated_at": "2026-12-28T20:25:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 189,
+ "total": 188,
  "deals": [
   {
    "id": "605f481464",
@@ -986,19 +986,6 @@
    "registered": "2026-12-28T18:51:55+09:00",
    "expires_at": "2026-12-29T18:51:55+09:00",
    "price_as_of": "12/28 오후 6:51 기준"
-  },
-  {
-   "id": "ab7b15afb7",
-   "shop": "11번가",
-   "title": "겨울 남성 브리 원포켓 맨투맨",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9584435521/B.webp",
-   "price": "26,410원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9584435521",
-   "heat": 2,
-   "registered": "2026-12-27T20:21:08+09:00",
-   "expires_at": "2026-12-28T20:21:08+09:00",
-   "price_as_of": "12/27 오후 8:21 기준"
   },
   {
    "id": "fc489b1b6d",
