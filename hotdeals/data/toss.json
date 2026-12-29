@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T11:55:01+09:00",
+ "updated_at": "2026-12-29T12:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 22,
  "deals": [
+  {
+   "id": "46ac2bbad4",
+   "title": "웅진 하늘보리, 325ml, 20개",
+   "price": "11,900원",
+   "image": "https://shopping.toss.im/live/temp/2025-03-20/a7d648ae-4ee9-4cca-a705-747eaa847994.jpeg",
+   "url": "https://toss.shopping/_m/NvBvtNpg",
+   "expires_at": "2026-12-30T12:25:17+09:00"
+  },
   {
    "id": "e4d6e2d2ae",
    "title": "밥클럽 즉석밥 210g 36개",
@@ -170,14 +178,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-20/17c1e08b-0bf1-4968-9ced-3af603af59c8.jpeg",
    "url": "https://toss.shopping/_m/Lqf9lE89",
    "expires_at": "2026-12-29T12:55:22+09:00"
-  },
-  {
-   "id": "cfb94ab0ba",
-   "title": "스파클 생수 무라벨, 1L, 36개",
-   "price": "9,800원",
-   "image": "https://shopping.toss.im/live/temp/2026-03-09/ea1e9597-f8e7-4ba2-8811-35b1e338fafa.jpeg",
-   "url": "https://toss.shopping/_m/dnfB02eq",
-   "expires_at": "2026-12-29T12:30:26+09:00"
   }
  ]
 }
