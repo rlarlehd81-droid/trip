@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T16:05:02+09:00",
+ "updated_at": "2026-12-29T16:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 18,
  "deals": [
+  {
+   "id": "2193f68e72",
+   "title": "피죤 초고농축 향 4배 강화 섬유유연제 써니가든, 1L, 4개",
+   "price": "7,950원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-11/f9ee0a1e-8b77-49c3-ab10-b98e43a5487b.jpeg",
+   "url": "https://toss.shopping/_m/fhw6TVZn",
+   "expires_at": "2026-12-30T16:10:27+09:00"
+  },
   {
    "id": "f2ee7d165c",
    "title": "에브리워터 무라벨, 2L, 18개",
@@ -138,22 +146,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-01-02/e134424f-fab1-46fe-a253-589c4b51decd.jpeg",
    "url": "https://toss.shopping/_m/7InPX7w2",
    "expires_at": "2026-12-29T16:41:16+09:00"
-  },
-  {
-   "id": "0561f16033",
-   "title": "미소 간장 돼지불고기 1kg",
-   "price": "11,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-15/165fab20-1708-4f7e-9015-7b729174a4af.jpeg",
-   "url": "https://toss.shopping/_m/pdcIV8sg",
-   "expires_at": "2026-12-29T16:11:17+09:00"
-  },
-  {
-   "id": "cd4f24dbde",
-   "title": "프로쉬 주방세제, 500ml, 5종, 1세트",
-   "price": "23,225원",
-   "image": "https://shopping.toss.im/live/taca/ai/ZTgyZDFm/WTR4bE9kT08yT2JTek5PR1RIR3VNVHpFNDJRc2JTWHQyaFJZbE5xVTJtcz0.png",
-   "url": "https://toss.shopping/_m/7zofpVqA",
-   "expires_at": "2026-12-29T16:11:11+09:00"
   }
  ]
 }
