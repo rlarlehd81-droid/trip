@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T14:45:01+09:00",
+ "updated_at": "2026-12-29T15:05:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 21,
  "deals": [
+  {
+   "id": "f2ee7d165c",
+   "title": "에브리워터 무라벨, 2L, 18개",
+   "price": "8,245원",
+   "image": "https://shopping.toss.im/live/taca/ai/MTQyNjE0/T3YzNUQ3WWNMb1JROGFGOFQ0dStoK2xVMUxvcTdNbXd0bHpxMUZLcTlXND0.png",
+   "url": "https://toss.shopping/_m/dBSFImMr",
+   "expires_at": "2026-12-30T14:55:13+09:00"
+  },
   {
    "id": "0f75d965d3",
    "title": "허만두 잎새만두, 알찬고기 1.4kg 1봉 + 알찬김치 1.4kg 1봉, 1세트",
@@ -162,22 +170,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-09-13/c5515028-dee6-4397-98ee-41240dbd3a83.png",
    "url": "https://toss.shopping/_m/BOeA2Qb5",
    "expires_at": "2026-12-29T15:11:01+09:00"
-  },
-  {
-   "id": "1fe9835bcb",
-   "title": "롯데칠성 펩시콜라 제로슈거 라임, 355ml, 24캔",
-   "price": "10,870원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/ODUxYjZm/SEhsNEJlUCtDSHM5anVmNi9qRWNwUUhld0JYOWVwL3E4Ym5zTzBxRms4UT0.png",
-   "url": "https://toss.shopping/_m/LN3Ikvz5",
-   "expires_at": "2026-12-29T14:55:52+09:00"
-  },
-  {
-   "id": "c125672e6a",
-   "title": "펩시 제로 슈거 라임향, 355ml, 24개",
-   "price": "19,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
-   "url": "https://toss.shopping/_m/zmRxCMMr",
-   "expires_at": "2026-12-29T14:55:46+09:00"
   }
  ]
 }
