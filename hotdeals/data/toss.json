@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T15:05:01+09:00",
+ "updated_at": "2026-12-29T15:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 21,
+ "total": 20,
  "deals": [
   {
    "id": "f2ee7d165c",
@@ -162,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-04-02/34413a82-063e-413a-9b5b-0009191ae519.jpeg",
    "url": "https://toss.shopping/_m/htNH4Axu",
    "expires_at": "2026-12-29T15:55:58+09:00"
-  },
-  {
-   "id": "728636e25f",
-   "title": "수뜰리에 고농축 주방세제, 레몬버베너향, 2.5L, 4개",
-   "price": "5,450원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-13/c5515028-dee6-4397-98ee-41240dbd3a83.png",
-   "url": "https://toss.shopping/_m/BOeA2Qb5",
-   "expires_at": "2026-12-29T15:11:01+09:00"
   }
  ]
 }
