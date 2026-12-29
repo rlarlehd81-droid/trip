@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T17:15:01+09:00",
+ "updated_at": "2026-12-29T17:35:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 20,
+ "total": 19,
  "deals": [
   {
    "id": "7ca969c209",
@@ -154,14 +154,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/YzI4YmY5/TXpHdGkwek10bUYyWnR5TTJ3bHB0aTJaM2hJbTVqcEx5emFsTFZyNFdwWT0.png",
    "url": "https://toss.shopping/_m/5g6yeHSr",
    "expires_at": "2026-12-29T20:50:46+09:00"
-  },
-  {
-   "id": "338db7150e",
-   "title": "수제 영웅도넛, 6종, 66g, 15개입, 1박스",
-   "price": "11,200원",
-   "image": "https://shopping.toss.im/live/taca/ai/ZWU4ZjY2/SlNZSmRteVpOMnpacHMyTEkyU1RXYzBrc2svYkVyU1d0TWswa0hiVXVscz0.png",
-   "url": "https://toss.shopping/_m/bFKsdSng",
-   "expires_at": "2026-12-29T17:25:31+09:00"
   }
  ]
 }
