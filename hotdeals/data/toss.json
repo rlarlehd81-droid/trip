@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-29T21:25:02+09:00",
+ "updated_at": "2026-12-30T06:35:55+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 28,
  "deals": [
+  {
+   "id": "7349c4c4ee",
+   "title": "농심 육개장 사발면, 86g, 12개",
+   "price": "13,900원",
+   "image": "https://shopping.toss.im/live/temp/2025-08-11/79a78b6a-6789-4e26-8ed3-ce6d7b5debeb.jpeg",
+   "url": "https://toss.shopping/_m/TMgfBOi1",
+   "expires_at": "2026-12-31T06:30:59+09:00"
+  },
+  {
+   "id": "a813539faf",
+   "title": "유한락스 욕실청소용, 900ml, 4개",
+   "price": "13,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-11/8f6e06b7-b390-46d9-b174-e3289f831235.jpeg",
+   "url": "https://toss.shopping/_m/jMNgVuZn",
+   "expires_at": "2026-12-31T06:30:53+09:00"
+  },
   {
    "id": "143bd4d0a5",
    "title": "목우촌 주부9단 프랑크 소시지, 500g, 5개",
