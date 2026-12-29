@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T12:35:02+09:00",
+ "updated_at": "2026-12-29T13:05:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 21,
  "deals": [
   {
    "id": "46ac2bbad4",
@@ -170,14 +170,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-06-24/4c45d0f5-23b0-4243-8e41-43f3d41c2d9b.jpeg",
    "url": "https://toss.shopping/_m/H5RHWoLn",
    "expires_at": "2026-12-29T13:40:43+09:00"
-  },
-  {
-   "id": "547ca9c547",
-   "title": "연세우유 멸균 흰우유, 190ml, 24개",
-   "price": "15,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-20/17c1e08b-0bf1-4968-9ced-3af603af59c8.jpeg",
-   "url": "https://toss.shopping/_m/Lqf9lE89",
-   "expires_at": "2026-12-29T12:55:22+09:00"
   }
  ]
 }
