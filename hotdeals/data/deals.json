@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:05:02+09:00",
+ "updated_at": "2026-12-29T22:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "11번가"
  ],
- "total": 212,
+ "total": 211,
  "deals": [
   {
    "id": "c7a9b4789a",
@@ -1848,19 +1848,6 @@
    "registered": "2026-12-29T18:41:57+09:00",
    "expires_at": "2026-12-30T18:41:57+09:00",
    "price_as_of": "12/29 오후 6:41 기준"
-  },
-  {
-   "id": "6f288796ab",
-   "shop": "11번가",
-   "title": "비마켓 핫로스트치킨 900g 1+1 (총 2팩)",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9743258686/B.webp",
-   "price": "11,760원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9743258686",
-   "heat": 2,
-   "registered": "2026-12-28T22:06:14+09:00",
-   "expires_at": "2026-12-29T22:06:14+09:00",
-   "price_as_of": "12/28 오후 10:06 기준"
   },
   {
    "id": "5530fccde8",
