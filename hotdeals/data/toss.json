@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T16:35:01+09:00",
+ "updated_at": "2026-12-29T16:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 20,
  "deals": [
+  {
+   "id": "2bf2109bd6",
+   "title": "오아시스 무농약 설향딸기, 특, 500g, 2개",
+   "price": "31,200원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-20/81394bed-9217-43f9-84af-f1e0d366022c.jpeg",
+   "url": "https://toss.shopping/_m/nQItRGh6",
+   "expires_at": "2026-12-30T16:40:21+09:00"
+  },
   {
    "id": "a10cf77e5e",
    "title": "동아 얼박사 제로슈거, 355ml, 24개",
@@ -154,14 +162,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-15/d7c3f90d-a7f0-4cbb-b1da-5173658bbd7c.jpeg",
    "url": "https://toss.shopping/_m/nP6rk2Eq",
    "expires_at": "2026-12-29T17:11:36+09:00"
-  },
-  {
-   "id": "6e635feed8",
-   "title": "깨끗한나라 순수 소프트, 3겹, 27m, 12롤, 1팩",
-   "price": "3,950원",
-   "image": "https://shopping.toss.im/live/temp/2026-01-02/e134424f-fab1-46fe-a253-589c4b51decd.jpeg",
-   "url": "https://toss.shopping/_m/7InPX7w2",
-   "expires_at": "2026-12-29T16:41:16+09:00"
   }
  ]
 }
