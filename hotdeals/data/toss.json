@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T07:05:02+09:00",
+ "updated_at": "2026-12-30T07:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 27,
+ "total": 28,
  "deals": [
+  {
+   "id": "730dcf89f5",
+   "title": "하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트",
+   "price": "7,890원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-19/a0e3560b-b750-497b-9de7-9e67771981fa.jpeg",
+   "url": "https://toss.shopping/_m/FfVqT7Ls",
+   "expires_at": "2026-12-31T07:11:09+09:00"
+  },
   {
    "id": "d3bd2d13b4",
    "title": "농심 신라면, 120g, 40개",
