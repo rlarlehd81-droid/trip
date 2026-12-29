@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T09:35:02+09:00",
+ "updated_at": "2026-12-29T09:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 18,
  "deals": [
   {
    "id": "e9dc83bcb0",
@@ -146,14 +146,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-19/9f94d2d3-7b30-4b23-b782-4e7ea0581345.jpeg",
    "url": "https://toss.shopping/_m/vvlQz53d",
    "expires_at": "2026-12-29T09:51:03+09:00"
-  },
-  {
-   "id": "75158e9622",
-   "title": "쟈니베어 군인 핫팩, 특대형, 군용, 혹한기, 180g, 30개",
-   "price": "7,950원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-15/fd9df274-1c43-45ba-af7f-c457f8b0d157.png",
-   "url": "https://toss.shopping/_m/FvpKGgOw",
-   "expires_at": "2026-12-29T09:36:03+09:00"
   }
  ]
 }
