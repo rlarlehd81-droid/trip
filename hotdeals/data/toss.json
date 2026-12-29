@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T07:15:02+09:00",
+ "updated_at": "2026-12-29T09:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 18,
+ "total": 19,
  "deals": [
+  {
+   "id": "e9dc83bcb0",
+   "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩, 1박스",
+   "price": "4,295원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-07/be8b0c00-e279-4ee3-9860-66dfd269c3d1.jpeg",
+   "url": "https://toss.shopping/_m/FnSEh96f",
+   "expires_at": "2026-12-30T09:25:54+09:00"
+  },
   {
    "id": "570d633cf3",
    "title": "프로덕트랩 웨어리스 고무장갑, 다크그린, 중(M), 10개",
