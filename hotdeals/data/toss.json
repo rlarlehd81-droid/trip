@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T19:25:02+09:00",
+ "updated_at": "2026-12-29T20:55:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "d0ffb9e21f",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MmNlNjFi/QUszS3g4YldOeXgvK2x4K0ZsOFlzbm1CSEsxclpHUlhvVld4TXBXNkJQVk8.png",
    "url": "https://toss.shopping/_m/1r4pitwq",
    "expires_at": "2026-12-30T06:55:31+09:00"
-  },
-  {
-   "id": "c24fc54d13",
-   "title": "랩앤툴스 악력 손목 강화 무소음 자이로볼, 1개",
-   "price": "5,500원",
-   "image": "https://shopping.toss.im/live/taca/ai/YzI4YmY5/TXpHdGkwek10bUYyWnR5TTJ3bHB0aTJaM2hJbTVqcEx5emFsTFZyNFdwWT0.png",
-   "url": "https://toss.shopping/_m/5g6yeHSr",
-   "expires_at": "2026-12-29T20:50:46+09:00"
   }
  ]
 }
