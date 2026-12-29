@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T09:45:02+09:00",
+ "updated_at": "2026-12-29T09:55:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 18,
+ "total": 17,
  "deals": [
   {
    "id": "e9dc83bcb0",
@@ -138,14 +138,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/M2YwODY3/Y205eDQ5bVRwekcvRS9qM0p4ZGY5OVpaMnl1QlVmeGVvQVNMMmVSR2Zjdz0.png",
    "url": "https://toss.shopping/_m/BEjloslp",
    "expires_at": "2026-12-29T10:55:13+09:00"
-  },
-  {
-   "id": "d0912c1075",
-   "title": "풀무원 샘물 에코, 2L, 24개",
-   "price": "7,450원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-19/9f94d2d3-7b30-4b23-b782-4e7ea0581345.jpeg",
-   "url": "https://toss.shopping/_m/vvlQz53d",
-   "expires_at": "2026-12-29T09:51:03+09:00"
   }
  ]
 }
