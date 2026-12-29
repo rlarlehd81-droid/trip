@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-29T16:15:01+09:00",
+ "updated_at": "2026-12-29T16:35:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 18,
+ "total": 20,
  "deals": [
+  {
+   "id": "a10cf77e5e",
+   "title": "동아 얼박사 제로슈거, 355ml, 24개",
+   "price": "23,500원",
+   "image": "https://shopping.toss.im/live/taca/ai/OGE1NmI2/UHZRc0FmTURSc09Idk9lMGF0YVp0OW5Ca3MvZmxYZVlNSDY2MTkyQWRhQT0.png",
+   "url": "https://toss.shopping/_m/vbf07p2i",
+   "expires_at": "2026-12-30T16:25:19+09:00"
+  },
+  {
+   "id": "fbb36a28b1",
+   "title": "디엔 휴히트 전기 스토브, DN-02ST, 진그레이, 1개",
+   "price": "12,900원",
+   "image": "https://shopping.toss.im/c15/live/product/863741341/c150928f-c819-47cc-8ad8-dcb255e6c94d.jpeg",
+   "url": "https://toss.shopping/_m/7bh4tb1C",
+   "expires_at": "2026-12-30T16:25:14+09:00"
+  },
   {
    "id": "2193f68e72",
    "title": "피죤 초고농축 향 4배 강화 섬유유연제 써니가든, 1L, 4개",
