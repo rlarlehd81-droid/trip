@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T13:35:01+09:00",
+ "updated_at": "2026-12-29T13:45:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 21,
  "deals": [
   {
    "id": "bb2bc1b6e1",
@@ -170,14 +170,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/YTM1NDcy/TkQva3k4cHhXMkVkbnMyMDQ4dDJTeDQwbVpIRHcydzBiQXVUeTVMMGJEUT0.png",
    "url": "https://toss.shopping/_m/zmRxCMMr",
    "expires_at": "2026-12-29T14:55:46+09:00"
-  },
-  {
-   "id": "076d64b4aa",
-   "title": "숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
-   "price": "13,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-06-24/4c45d0f5-23b0-4243-8e41-43f3d41c2d9b.jpeg",
-   "url": "https://toss.shopping/_m/H5RHWoLn",
-   "expires_at": "2026-12-29T13:40:43+09:00"
   }
  ]
 }
