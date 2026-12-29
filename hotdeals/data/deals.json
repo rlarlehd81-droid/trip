@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:25:01+09:00",
+ "updated_at": "2026-12-29T14:35:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 197,
+ "total": 196,
  "deals": [
   {
    "id": "a16eea7198",
@@ -1437,19 +1437,6 @@
    "registered": "2026-12-29T07:47:21+09:00",
    "expires_at": "2026-12-30T07:47:21+09:00",
    "price_as_of": "12/29 오전 7:47 기준"
-  },
-  {
-   "id": "8246ec07cf",
-   "shop": "옥션",
-   "title": "국내산 다진마늘 1kg 2팩",
-   "image": "",
-   "price": "10,860원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD471417672",
-   "heat": 2,
-   "registered": "2026-12-28T14:25:39+09:00",
-   "expires_at": "2026-12-29T14:25:39+09:00",
-   "price_as_of": "12/28 오후 2:25 기준"
   },
   {
    "id": "211fbcc8a4",
