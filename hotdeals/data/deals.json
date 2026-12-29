@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:45:01+09:00",
+ "updated_at": "2026-12-29T13:55:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 196,
+ "total": 194,
  "deals": [
   {
    "id": "a16eea7198",
@@ -1385,19 +1385,6 @@
    "price_as_of": "12/29 오전 7:47 기준"
   },
   {
-   "id": "63527b65de",
-   "shop": "G마켓",
-   "title": "대패 삼겹살 1kg + 1kg 총 2kg",
-   "image": "https://gdimg.gmarket.co.kr/4076825953/still/600",
-   "price": "15,770원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4076825953",
-   "heat": 2,
-   "registered": "2026-12-28T13:50:45+09:00",
-   "expires_at": "2026-12-29T13:50:45+09:00",
-   "price_as_of": "12/28 오후 1:50 기준"
-  },
-  {
    "id": "e92b0abb0c",
    "shop": "쿠팡",
    "title": "벡셀 알카라인 D형 건전지 LR20, 2개입, 1개",
@@ -1411,19 +1398,6 @@
    "registered": "2026-12-29T07:47:21+09:00",
    "expires_at": "2026-12-30T07:47:21+09:00",
    "price_as_of": "12/29 오전 7:47 기준"
-  },
-  {
-   "id": "3ae11354d9",
-   "shop": "G마켓",
-   "title": "가평 더스테이 힐링파크 커피트리 1박",
-   "image": "https://gdimg.gmarket.co.kr/3474154658/still/600",
-   "price": "133,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3474154658",
-   "heat": 2,
-   "registered": "2026-12-28T13:50:40+09:00",
-   "expires_at": "2026-12-29T13:50:40+09:00",
-   "price_as_of": "12/28 오후 1:50 기준"
   },
   {
    "id": "c25d857de3",
