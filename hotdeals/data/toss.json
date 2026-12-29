@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T06:35:55+09:00",
+ "updated_at": "2026-12-30T07:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 28,
+ "total": 27,
  "deals": [
+  {
+   "id": "d3bd2d13b4",
+   "title": "농심 신라면, 120g, 40개",
+   "price": "32,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/OTlkY2Jj/R1p1WkxHVGtERzI3YVcvTHpIU1NPUnowTm9TMk5NTU51R2ZaWTJlTWJKTT0.png",
+   "url": "https://toss.shopping/_m/Jb3C71WB",
+   "expires_at": "2026-12-31T06:55:20+09:00"
+  },
   {
    "id": "7349c4c4ee",
    "title": "농심 육개장 사발면, 86g, 12개",
@@ -210,22 +218,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-07/be8b0c00-e279-4ee3-9860-66dfd269c3d1.jpeg",
    "url": "https://toss.shopping/_m/FnSEh96f",
    "expires_at": "2026-12-30T09:25:54+09:00"
-  },
-  {
-   "id": "570d633cf3",
-   "title": "프로덕트랩 웨어리스 고무장갑, 다크그린, 중(M), 10개",
-   "price": "9,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-04/258d018e-5eb2-4831-b3f2-bb92f3568742.jpeg",
-   "url": "https://toss.shopping/_m/Pk8iO0ub",
-   "expires_at": "2026-12-30T06:55:37+09:00"
-  },
-  {
-   "id": "74d02d8d21",
-   "title": "산과들에 원데이발란스 그린라벨, 20g, 50봉",
-   "price": "16,370원",
-   "image": "https://shopping.toss.im/live/taca/ai/MmNlNjFi/QUszS3g4YldOeXgvK2x4K0ZsOFlzbm1CSEsxclpHUlhvVld4TXBXNkJQVk8.png",
-   "url": "https://toss.shopping/_m/1r4pitwq",
-   "expires_at": "2026-12-30T06:55:31+09:00"
   }
  ]
 }
