@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-29T18:15:02+09:00",
+ "updated_at": "2026-12-29T18:25:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 25,
  "deals": [
+  {
+   "id": "dc1ac61f5f",
+   "title": "유한메디카 징코 플러스엔탑 혈행 기억력 케어, 60정, 2개",
+   "price": "11,440원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ZTQwZmI1/V2VtRmE0NldZMXNoMnlqZWY1MmM0ZEgwMXk0ZkpCNm44Zkh2aDZmUzRIZz0.png",
+   "url": "https://toss.shopping/_m/376OXT4f",
+   "expires_at": "2026-12-30T18:20:38+09:00"
+  },
   {
    "id": "a3ddb90358",
    "title": "나우그린 레모라인 4중 고농축 고체레몬즙, 600mg, 60정, 6개",
