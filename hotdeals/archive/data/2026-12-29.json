@@ -1,7 +1,15 @@
 {
  "date": "2026-12-29",
- "total": 87,
+ "total": 88,
  "deals": [
+  {
+   "id": "c1bc489c5c",
+   "shop": "G마켓",
+   "title": "ASUS TUF A14 FA401EA-RG050W 라이젠 AI MAX+ 392 32GB 512GB WIN11",
+   "price": "2,799,000원",
+   "registered": "2026-12-29T13:55:13+09:00",
+   "expires_at": "2026-12-30T13:55:13+09:00"
+  },
   {
    "id": "bb2bc1b6e1",
    "shop": "토스",
