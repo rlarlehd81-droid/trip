@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T14:45:02+09:00",
+ "updated_at": "2026-12-30T15:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 26,
  "deals": [
+  {
+   "id": "2a9091b472",
+   "title": "프리디 30W USB PD 고속 충전기, EA1710, C타입, 블랙, 1개",
+   "price": "4,900원",
+   "image": "https://shopping.toss.im/ebb/live/product/911498015/ebb58ea7-b4ca-491d-b8d1-1a7aad667166.jpg",
+   "url": "https://toss.shopping/_m/z4TIfk2t",
+   "expires_at": "2026-12-31T14:55:45+09:00"
+  },
   {
    "id": "08bc7247e1",
    "title": "롯데 칸쵸 초코호빵 4입 x 2봉",
@@ -202,14 +210,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-11/f9ee0a1e-8b77-49c3-ab10-b98e43a5487b.jpeg",
    "url": "https://toss.shopping/_m/fhw6TVZn",
    "expires_at": "2026-12-30T16:10:27+09:00"
-  },
-  {
-   "id": "f2ee7d165c",
-   "title": "에브리워터 무라벨, 2L, 18개",
-   "price": "8,245원",
-   "image": "https://shopping.toss.im/live/taca/ai/MTQyNjE0/T3YzNUQ3WWNMb1JROGFGOFQ0dStoK2xVMUxvcTdNbXd0bHpxMUZLcTlXND0.png",
-   "url": "https://toss.shopping/_m/dBSFImMr",
-   "expires_at": "2026-12-30T14:55:13+09:00"
   }
  ]
 }
