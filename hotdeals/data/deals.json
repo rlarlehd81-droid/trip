@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:05:01+09:00",
+ "updated_at": "2026-12-31T06:55:03+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 157,
+ "total": 153,
  "deals": [
   {
    "id": "9625b5ef65",
@@ -1598,20 +1598,6 @@
    "price_as_of": "12/30 오전 7:51 기준"
   },
   {
-   "id": "7349c4c4ee",
-   "shop": "토스",
-   "title": "농심 육개장 사발면, 86g, 12개",
-   "image": "https://shopping.toss.im/live/temp/2025-08-11/79a78b6a-6789-4e26-8ed3-ce6d7b5debeb.jpeg",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/TMgfBOi1",
-   "heat": 1,
-   "drop": true,
-   "registered": "2026-12-30T06:30:59+09:00",
-   "expires_at": "2026-12-31T06:30:59+09:00",
-   "price_as_of": "12/30 오전 6:30 기준"
-  },
-  {
    "id": "886d19b25c",
    "shop": "쿠팡",
    "title": "서연농장 [난각번호 1번]프리미엄 동물복지 방목유정란 40구, 1개",
@@ -1625,20 +1611,6 @@
    "registered": "2026-12-30T07:51:52+09:00",
    "expires_at": "2026-12-31T07:51:52+09:00",
    "price_as_of": "12/30 오전 7:51 기준"
-  },
-  {
-   "id": "a813539faf",
-   "shop": "토스",
-   "title": "유한락스 욕실청소용, 900ml, 4개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-11/8f6e06b7-b390-46d9-b174-e3289f831235.jpeg",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/jMNgVuZn",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-30T06:30:53+09:00",
-   "expires_at": "2026-12-31T06:30:53+09:00",
-   "price_as_of": "12/30 오전 6:30 기준"
   },
   {
    "id": "5d3f69e1a4",
@@ -1656,19 +1628,6 @@
    "price_as_of": "12/30 오전 7:51 기준"
   },
   {
-   "id": "60fa06f84b",
-   "shop": "G마켓",
-   "title": "2장세트 겨울 기모 트레이닝팬츠",
-   "image": "https://gdimg.gmarket.co.kr/4913423652/still/600",
-   "price": "17,440원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913423652",
-   "heat": 2,
-   "registered": "2026-12-29T23:15:21+09:00",
-   "expires_at": "2026-12-30T23:15:21+09:00",
-   "price_as_of": "12/29 오후 11:15 기준"
-  },
-  {
    "id": "e8704fcdb1",
    "shop": "쿠팡",
    "title": "육공육 더 얇은 슬라이스 씬, 250g, 2개",
@@ -1682,19 +1641,6 @@
    "registered": "2026-12-30T07:51:52+09:00",
    "expires_at": "2026-12-31T07:51:52+09:00",
    "price_as_of": "12/30 오전 7:51 기준"
-  },
-  {
-   "id": "a998af4f52",
-   "shop": "G마켓",
-   "title": "AULA 독거미 F87S 기계식키보드 8K 10000mAh 오레오 세이야축",
-   "image": "https://gdimg.gmarket.co.kr/4950028367/still/600",
-   "price": "46,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4950028367",
-   "heat": 2,
-   "registered": "2026-12-29T22:45:16+09:00",
-   "expires_at": "2026-12-30T22:45:16+09:00",
-   "price_as_of": "12/29 오후 10:45 기준"
   },
   {
    "id": "baebdfb57f",
