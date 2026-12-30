@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:45:02+09:00",
+ "updated_at": "2026-12-30T11:55:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 174,
+ "total": 171,
  "deals": [
   {
    "id": "d383c33fa0",
@@ -1743,19 +1743,6 @@
    "price_as_of": "12/30 오전 7:36 기준"
   },
   {
-   "id": "e4d6e2d2ae",
-   "shop": "토스",
-   "title": "밥클럽 즉석밥 210g 36개",
-   "image": "https://shopping.toss.im/live/temp/2026-01-15/7b08bd0f-5f6f-4116-94be-d1d91bea0075.jpeg",
-   "price": "24,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/325U4609",
-   "heat": 1,
-   "registered": "2026-12-29T11:51:28+09:00",
-   "expires_at": "2026-12-30T11:51:28+09:00",
-   "price_as_of": "12/29 오전 11:51 기준"
-  },
-  {
    "id": "ee986d4f38",
    "shop": "쿠팡",
    "title": "유별난 얇은피 고기왕만두 수제만두 만두 손만두 1.4kg 20알, 2개",
@@ -1771,21 +1758,6 @@
    "price_as_of": "12/29 오후 7:02 기준"
   },
   {
-   "id": "c271291eb2",
-   "shop": "G마켓",
-   "title": "세타필 로션 473ml 3개 118ml로션 2개+50g크림+샤워글러브 증정",
-   "image": "https://gdimg.gmarket.co.kr/3108637509/still/600",
-   "price": "25,410원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3108637509",
-   "list_off": 49,
-   "list_price": "49,900원",
-   "heat": 3,
-   "registered": "2026-12-29T11:51:22+09:00",
-   "expires_at": "2026-12-30T11:51:22+09:00",
-   "price_as_of": "12/29 오전 11:51 기준"
-  },
-  {
    "id": "457f4c08d0",
    "shop": "쿠팡",
    "title": "루비랑 국산 딸기청 수제 냉동 카페 딸기라떼 과일청, 3개, 1kg",
@@ -1799,20 +1771,6 @@
    "registered": "2026-12-29T19:02:03+09:00",
    "expires_at": "2026-12-30T19:02:03+09:00",
    "price_as_of": "12/29 오후 7:02 기준"
-  },
-  {
-   "id": "db6c4779de",
-   "shop": "토스",
-   "title": "로로보아 IH 듀오 스티머 2단 찜솥, 실버, 28cm, 1세트",
-   "image": "https://shopping.toss.im/live/temp/2026-11-24/b8c21c2e-58a7-43db-af8e-74fd91c6e04a.jpeg",
-   "price": "9,990원",
-   "note": "",
-   "url": "https://toss.shopping/_m/tH820Etv",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-29T11:51:17+09:00",
-   "expires_at": "2026-12-30T11:51:17+09:00",
-   "price_as_of": "12/29 오전 11:51 기준"
   },
   {
    "id": "a06ee3418b",
