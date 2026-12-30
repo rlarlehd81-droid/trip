@@ -1,7 +1,15 @@
 {
  "date": "2026-12-29",
- "total": 113,
+ "total": 114,
  "deals": [
+  {
+   "id": "4358e3e5d3",
+   "shop": "옥션",
+   "title": "RASTAR BMW 3.0 CSL 1:24 무선조종 RC카",
+   "price": "19,870원",
+   "registered": "2026-12-29T18:30:40+09:00",
+   "expires_at": "2026-12-30T18:30:40+09:00"
+  },
   {
    "id": "dc1ac61f5f",
    "shop": "토스",
