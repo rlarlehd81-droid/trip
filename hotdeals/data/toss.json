@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T07:15:02+09:00",
+ "updated_at": "2026-12-30T09:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 28,
+ "total": 27,
  "deals": [
   {
    "id": "730dcf89f5",
@@ -218,14 +218,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-09-28/24f3a059-d302-4026-a43b-817ff2342ca0.jpeg",
    "url": "https://toss.shopping/_m/RuLblWwz",
    "expires_at": "2026-12-30T10:51:00+09:00"
-  },
-  {
-   "id": "e9dc83bcb0",
-   "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량, 100매, 10팩, 1박스",
-   "price": "4,295원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-07/be8b0c00-e279-4ee3-9860-66dfd269c3d1.jpeg",
-   "url": "https://toss.shopping/_m/FnSEh96f",
-   "expires_at": "2026-12-30T09:25:54+09:00"
   }
  ]
 }
