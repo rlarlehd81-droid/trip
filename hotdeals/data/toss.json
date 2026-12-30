@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T08:15:01+09:00",
+ "updated_at": "2026-12-31T08:25:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 25,
  "deals": [
+  {
+   "id": "e71e3c5950",
+   "title": "차칸 라벤더향 실내건조 세탁세제, 2.5L, 4개",
+   "price": "7,890원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-03/ed4257f8-104f-44b6-81da-80b5df95e9ac.jpeg",
+   "url": "https://toss.shopping/_m/HdNMRP9",
+   "expires_at": "2027-01-01T08:21:00+09:00"
+  },
   {
    "id": "c7b09ab73f",
    "title": "펩시 제로슈거 라임향, 제로카페인, 500ml, 18개",
