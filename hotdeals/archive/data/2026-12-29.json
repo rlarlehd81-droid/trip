@@ -1,7 +1,15 @@
 {
  "date": "2026-12-29",
- "total": 97,
+ "total": 98,
  "deals": [
+  {
+   "id": "1ad212a4a0",
+   "shop": "G마켓",
+   "title": "컴퓨존 ASRock 라데온 RX 9070 Challenger D6 16GB 대원씨티에스",
+   "price": "1,097,150원",
+   "registered": "2026-12-29T15:55:17+09:00",
+   "expires_at": "2026-12-30T15:55:17+09:00"
+  },
   {
    "id": "3701e28d9d",
    "shop": "G마켓",
