@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T16:35:04+09:00",
+ "updated_at": "2026-12-30T16:45:03+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "ab21d3af54",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-12-20/29eefc33-b43d-43c0-97cd-4dcdcf2a76e6.jpeg",
    "url": "https://toss.shopping/_m/7LJ78t3k",
    "expires_at": "2026-12-30T17:10:25+09:00"
-  },
-  {
-   "id": "2bf2109bd6",
-   "title": "오아시스 무농약 설향딸기, 특, 500g, 2개",
-   "price": "31,200원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-20/81394bed-9217-43f9-84af-f1e0d366022c.jpeg",
-   "url": "https://toss.shopping/_m/nQItRGh6",
-   "expires_at": "2026-12-30T16:40:21+09:00"
   }
  ]
 }
