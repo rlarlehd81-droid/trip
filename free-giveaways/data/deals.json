@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-30T06:38:56+09:00",
+ "updated_at": "2026-12-31T06:59:11+09:00",
  "total": 2,
  "deals": [
   {
-   "id": "event-20261230-001",
+   "id": "event-20261231-001",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "NH농협카드",
@@ -22,7 +22,7 @@
    "image": "https://nhpay-action.kr/images/sec01_title.png"
   },
   {
-   "id": "event-20261230-002",
+   "id": "event-20261231-002",
    "deadline_label": "12월 31일 마감",
    "ends_at": "2027-01-01T00:00:00+09:00",
    "organizer": "인천광역시 × Daum 공익캠페인",
