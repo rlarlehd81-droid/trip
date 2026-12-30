@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-30T16:15:02+09:00",
+ "updated_at": "2026-12-30T16:35:04+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 26,
  "deals": [
+  {
+   "id": "ab21d3af54",
+   "title": "카프 휴대용 무선 핸디 롤링 스포츠 마사지건 KF-RL01, 화이트, 1개",
+   "price": "16,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-08/d35278a8-925e-4409-9b30-ec2d6d84fa1d.png",
+   "url": "https://toss.shopping/_m/Hxa3VcGr",
+   "expires_at": "2026-12-31T16:26:15+09:00"
+  },
+  {
+   "id": "cc354db3f0",
+   "title": "메이지 얀얀 초콜릿맛, 50g, 10개입",
+   "price": "6,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-18/5c1a6eb7-fde9-4752-814d-5542fe603d4f.jpeg",
+   "url": "https://toss.shopping/_m/t2qOgJIC",
+   "expires_at": "2026-12-31T16:26:05+09:00"
+  },
+  {
+   "id": "6cdfcd9e41",
+   "title": "소소락 오색 수라상 떡국떡, 600g, 3개",
+   "price": "8,500원",
+   "image": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png",
+   "url": "https://toss.shopping/_m/neZi6uko",
+   "expires_at": "2026-12-31T16:25:59+09:00"
+  },
   {
    "id": "2a9091b472",
    "title": "프리디 30W USB PD 고속 충전기, EA1710, C타입, 블랙, 1개",
@@ -186,22 +210,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-20/81394bed-9217-43f9-84af-f1e0d366022c.jpeg",
    "url": "https://toss.shopping/_m/nQItRGh6",
    "expires_at": "2026-12-30T16:40:21+09:00"
-  },
-  {
-   "id": "a10cf77e5e",
-   "title": "동아 얼박사 제로슈거, 355ml, 24개",
-   "price": "23,500원",
-   "image": "https://shopping.toss.im/live/taca/ai/OGE1NmI2/UHZRc0FmTURSc09Idk9lMGF0YVp0OW5Ca3MvZmxYZVlNSDY2MTkyQWRhQT0.png",
-   "url": "https://toss.shopping/_m/vbf07p2i",
-   "expires_at": "2026-12-30T16:25:19+09:00"
-  },
-  {
-   "id": "fbb36a28b1",
-   "title": "디엔 휴히트 전기 스토브, DN-02ST, 진그레이, 1개",
-   "price": "12,900원",
-   "image": "https://shopping.toss.im/c15/live/product/863741341/c150928f-c819-47cc-8ad8-dcb255e6c94d.jpeg",
-   "url": "https://toss.shopping/_m/7bh4tb1C",
-   "expires_at": "2026-12-30T16:25:14+09:00"
   }
  ]
 }
