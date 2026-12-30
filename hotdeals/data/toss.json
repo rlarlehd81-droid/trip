@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T06:55:03+09:00",
+ "updated_at": "2026-12-31T07:05:05+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 24,
  "deals": [
+  {
+   "id": "30f0ba7c06",
+   "title": "스위칠랜드아미 IH 저압 냄비, 블루, 7L, 1개",
+   "price": "23,183원",
+   "image": "https://shopping.toss.im/live/taca/ai/MGI0NTEy/UkpLWTZabk0xekYwdVUyWU5ua3ljOXpNT2JGNnMyellNeGxpcDVORXBtUT0.png",
+   "url": "https://toss.shopping/_m/xBAaafzz",
+   "expires_at": "2027-01-01T06:56:57+09:00"
+  },
   {
    "id": "885a7e1abc",
    "title": "널담 고단백 저당 배꼽 베이글, 크랜베리호두 5개 + 플레인 5개, 1세트",
@@ -186,14 +194,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-19/a0e3560b-b750-497b-9de7-9e67771981fa.jpeg",
    "url": "https://toss.shopping/_m/FfVqT7Ls",
    "expires_at": "2026-12-31T07:11:09+09:00"
-  },
-  {
-   "id": "d3bd2d13b4",
-   "title": "농심 신라면, 120g, 40개",
-   "price": "32,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/OTlkY2Jj/R1p1WkxHVGtERzI3YVcvTHpIU1NPUnowTm9TMk5NTU51R2ZaWTJlTWJKTT0.png",
-   "url": "https://toss.shopping/_m/Jb3C71WB",
-   "expires_at": "2026-12-31T06:55:20+09:00"
   }
  ]
 }
