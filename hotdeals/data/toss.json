@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T11:55:02+09:00",
+ "updated_at": "2026-12-30T12:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 24,
  "deals": [
+  {
+   "id": "862f7189fa",
+   "title": "동아제약 템포 레귤러 오리지널 탐폰, 중형, 40개, 1박스 + 슈퍼6P 증정",
+   "price": "14,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-17/60b73839-18ce-4d3b-bde1-8054e556aae3.jpeg",
+   "url": "https://toss.shopping/_m/rWsq9ioa",
+   "expires_at": "2026-12-31T12:25:33+09:00"
+  },
   {
    "id": "ac6f08695d",
    "title": "맛꾼 구운란, 대란, 30구, 1개",
@@ -186,14 +194,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
    "url": "https://toss.shopping/_m/BR9vYecj",
    "expires_at": "2026-12-30T13:25:18+09:00"
-  },
-  {
-   "id": "46ac2bbad4",
-   "title": "웅진 하늘보리, 325ml, 20개",
-   "price": "11,900원",
-   "image": "https://shopping.toss.im/live/temp/2025-03-20/a7d648ae-4ee9-4cca-a705-747eaa847994.jpeg",
-   "url": "https://toss.shopping/_m/NvBvtNpg",
-   "expires_at": "2026-12-30T12:25:17+09:00"
   }
  ]
 }
