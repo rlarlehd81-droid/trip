@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T07:15:04+09:00",
+ "updated_at": "2026-12-31T08:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 23,
+ "total": 24,
  "deals": [
+  {
+   "id": "c7b09ab73f",
+   "title": "펩시 제로슈거 라임향, 제로카페인, 500ml, 18개",
+   "price": "7,950원",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTJmZjYz/QUtWdVhwOWVpNkZrNFhoT0d4K0h1T1JvZU1jVGhVUTQ3RnF2NXhPbFVIanQ.png",
+   "url": "https://toss.shopping/_m/bc9rhsB",
+   "expires_at": "2027-01-01T08:06:30+09:00"
+  },
   {
    "id": "30f0ba7c06",
    "title": "스위칠랜드아미 IH 저압 냄비, 블루, 7L, 1개",
