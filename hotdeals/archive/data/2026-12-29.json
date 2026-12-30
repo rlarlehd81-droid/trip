@@ -1,7 +1,15 @@
 {
  "date": "2026-12-29",
- "total": 166,
+ "total": 167,
  "deals": [
+  {
+   "id": "2fad8798a7",
+   "shop": "G마켓",
+   "title": "GIGABYTE B850 AORUS ELITE-P ICE 피씨디렉트",
+   "price": "305,380원",
+   "registered": "2026-12-29T19:05:48+09:00",
+   "expires_at": "2026-12-30T19:05:48+09:00"
+  },
   {
    "id": "ee986d4f38",
    "shop": "쿠팡",

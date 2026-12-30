@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T18:45:01+09:00",
+ "updated_at": "2026-12-30T19:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 26,
  "deals": [
+  {
+   "id": "90e6994f8c",
+   "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
+   "price": "10,450원",
+   "image": "https://shopping.toss.im/live/taca/ai/MDAyOTEz/Y2h0MjNQSndtV3NOanZHMDlNdUdTdzQwT1R1YnpzYUVaUXM1ZTVwMDVwUT0.png",
+   "url": "https://toss.shopping/_m/nTafwRlv",
+   "expires_at": "2026-12-31T19:10:31+09:00"
+  },
   {
    "id": "06a5926eb3",
    "title": "콕스타 2in1 솔트 페퍼 전동 그라인더, 0.2L, 1개",
