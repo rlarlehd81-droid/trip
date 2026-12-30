@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:45:01+09:00",
+ "updated_at": "2026-12-30T17:55:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 174,
+ "total": 173,
  "deals": [
   {
    "id": "d383c33fa0",
@@ -1793,21 +1793,6 @@
    "registered": "2026-12-29T19:02:03+09:00",
    "expires_at": "2026-12-30T19:02:03+09:00",
    "price_as_of": "12/29 오후 7:02 기준"
-  },
-  {
-   "id": "10b1fa137f",
-   "shop": "G마켓",
-   "title": "블랙야크키즈 후드 헤비 푸퍼 다운자켓",
-   "image": "https://gdimg.gmarket.co.kr/4872648429/still/600",
-   "price": "98,190원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4872648429",
-   "list_off": 24,
-   "list_price": "129,000원",
-   "heat": 2,
-   "registered": "2026-12-29T17:50:32+09:00",
-   "expires_at": "2026-12-30T17:50:32+09:00",
-   "price_as_of": "12/29 오후 5:50 기준"
   },
   {
    "id": "a06ee3418b",
