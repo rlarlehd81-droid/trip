@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:55:01+09:00",
+ "updated_at": "2026-12-30T18:05:04+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 173,
+ "total": 171,
  "deals": [
   {
    "id": "d383c33fa0",
@@ -1738,19 +1738,6 @@
    "price_as_of": "12/30 오전 7:36 기준"
   },
   {
-   "id": "07b47c096e",
-   "shop": "토스",
-   "title": "마이핫 보온대 핫팩, 160g, 100개, 1세트",
-   "image": "https://shopping.toss.im/d1c/live/product/813484109/d1c89eb6-ccf1-42f0-a25d-cd8a26c042ad.jpg",
-   "price": "66,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/DhgNhful",
-   "heat": 1,
-   "registered": "2026-12-29T17:55:40+09:00",
-   "expires_at": "2026-12-30T17:55:40+09:00",
-   "price_as_of": "12/29 오후 5:55 기준"
-  },
-  {
    "id": "ee986d4f38",
    "shop": "쿠팡",
    "title": "유별난 얇은피 고기왕만두 수제만두 만두 손만두 1.4kg 20알, 2개",
@@ -1764,20 +1751,6 @@
    "registered": "2026-12-29T19:02:03+09:00",
    "expires_at": "2026-12-30T19:02:03+09:00",
    "price_as_of": "12/29 오후 7:02 기준"
-  },
-  {
-   "id": "72f15646d5",
-   "shop": "토스",
-   "title": "셰프초이스 한입 너비아니, 2kg, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
-   "price": "16,610원",
-   "note": "",
-   "url": "https://toss.shopping/_m/vBJY7U9u",
-   "heat": 2,
-   "drop": true,
-   "registered": "2026-12-29T17:55:30+09:00",
-   "expires_at": "2026-12-30T17:55:30+09:00",
-   "price_as_of": "12/29 오후 5:55 기준"
   },
   {
    "id": "457f4c08d0",

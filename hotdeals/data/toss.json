@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T17:45:01+09:00",
+ "updated_at": "2026-12-30T18:05:04+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 27,
+ "total": 25,
  "deals": [
   {
    "id": "681f8f1c9b",
@@ -202,22 +202,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/NDk3MzA1/QU5tYzNabTVtVTJiSVJrd3M1TXltYktidHVtYmVmT2RIYzh5a25raklrTnc.png",
    "url": "https://toss.shopping/_m/5MjEX1Xr",
    "expires_at": "2026-12-30T18:10:43+09:00"
-  },
-  {
-   "id": "07b47c096e",
-   "title": "마이핫 보온대 핫팩, 160g, 100개, 1세트",
-   "price": "66,000원",
-   "image": "https://shopping.toss.im/d1c/live/product/813484109/d1c89eb6-ccf1-42f0-a25d-cd8a26c042ad.jpg",
-   "url": "https://toss.shopping/_m/DhgNhful",
-   "expires_at": "2026-12-30T17:55:40+09:00"
-  },
-  {
-   "id": "72f15646d5",
-   "title": "셰프초이스 한입 너비아니, 2kg, 1개",
-   "price": "16,610원",
-   "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
-   "url": "https://toss.shopping/_m/vBJY7U9u",
-   "expires_at": "2026-12-30T17:55:30+09:00"
   }
  ]
 }
