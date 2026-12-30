@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T09:35:02+09:00",
+ "updated_at": "2026-12-30T09:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 27,
+ "total": 28,
  "deals": [
+  {
+   "id": "dd942b5b57",
+   "title": "하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개",
+   "price": "16,900원",
+   "image": "https://shopping.toss.im/live/temp/2025-07-28/0c4bf6fe-c2e8-40ee-aeb6-ce062de0c2ce.jpeg",
+   "url": "https://toss.shopping/_m/ppMzzUMA",
+   "expires_at": "2026-12-31T09:41:07+09:00"
+  },
   {
    "id": "730dcf89f5",
    "title": "하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트",
