@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T16:45:03+09:00",
+ "updated_at": "2026-12-30T17:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 25,
  "deals": [
+  {
+   "id": "4f0e081851",
+   "title": "캐리어 결합 보스턴백, 블랙, 1개",
+   "price": "6,100원",
+   "image": "https://shopping.toss.im/live/taca/ai/MTUxOWY1/TWMxaCtjWXZUdzZjZWZqcE01T09IbU16dVBHTzFqV2FaTVJGR3IzVXFMRT0.png",
+   "url": "https://toss.shopping/_m/zy8J6ENi",
+   "expires_at": "2026-12-31T17:06:19+09:00"
+  },
   {
    "id": "ab21d3af54",
    "title": "카프 휴대용 무선 핸디 롤링 스포츠 마사지건 KF-RL01, 화이트, 1개",
@@ -194,14 +202,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-01/2b36eac4-436d-472b-b21f-661ed0ccc36e.png",
    "url": "https://toss.shopping/_m/vBJY7U9u",
    "expires_at": "2026-12-30T17:55:30+09:00"
-  },
-  {
-   "id": "7ca969c209",
-   "title": "제주 노지 감귤, 최대16brix, 10kg, 1개",
-   "price": "4,950원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-20/29eefc33-b43d-43c0-97cd-4dcdcf2a76e6.jpeg",
-   "url": "https://toss.shopping/_m/7LJ78t3k",
-   "expires_at": "2026-12-30T17:10:25+09:00"
   }
  ]
 }
