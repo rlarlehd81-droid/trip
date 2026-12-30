@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T18:05:04+09:00",
+ "updated_at": "2026-12-30T18:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 23,
  "deals": [
+  {
+   "id": "f749a0e4e9",
+   "title": "브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩",
+   "price": "6,640원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-30/71b93be4-037e-44f5-9831-86026be62f63.jpeg",
+   "url": "https://toss.shopping/_m/FQxh7Zay",
+   "expires_at": "2026-12-31T18:05:51+09:00"
+  },
   {
    "id": "681f8f1c9b",
    "title": "시골두부 부침 찌개 겸용 번들, 300g, 2개",
@@ -178,30 +186,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/ZTQwZmI1/V2VtRmE0NldZMXNoMnlqZWY1MmM0ZEgwMXk0ZkpCNm44Zkh2aDZmUzRIZz0.png",
    "url": "https://toss.shopping/_m/376OXT4f",
    "expires_at": "2026-12-30T18:20:38+09:00"
-  },
-  {
-   "id": "a3ddb90358",
-   "title": "나우그린 레모라인 4중 고농축 고체레몬즙, 600mg, 60정, 6개",
-   "price": "22,400원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-03/3a55d1ff-46bb-4503-89a5-f806dc1f2d2d.png",
-   "url": "https://toss.shopping/_m/9VBBMDzb",
-   "expires_at": "2026-12-30T18:10:55+09:00"
-  },
-  {
-   "id": "0d09a96781",
-   "title": "유한메디카 식물성 대마종자유 엔 탑 1000 맥스, 60캡슐, 4개",
-   "price": "24,770원",
-   "image": "https://shopping.toss.im/live/taca/ai/MmVmOTFk/QU9ROGc1TjF6UW5KL1l0MHVWMkpRZUUrajU0R29mT3I4L0p3ZzVhaTFueHA.png",
-   "url": "https://toss.shopping/_m/TkZnpgPB",
-   "expires_at": "2026-12-30T18:10:48+09:00"
-  },
-  {
-   "id": "78838a6ae1",
-   "title": "허만두 알찬고기 고기잎새만두, 1.4kg, 2봉",
-   "price": "12,740원",
-   "image": "https://shopping.toss.im/live/taca/ai/NDk3MzA1/QU5tYzNabTVtVTJiSVJrd3M1TXltYktidHVtYmVmT2RIYzh5a25raklrTnc.png",
-   "url": "https://toss.shopping/_m/5MjEX1Xr",
-   "expires_at": "2026-12-30T18:10:43+09:00"
   }
  ]
 }
