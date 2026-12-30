@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T14:15:02+09:00",
+ "updated_at": "2026-12-30T14:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 26,
  "deals": [
+  {
+   "id": "08bc7247e1",
+   "title": "롯데 칸쵸 초코호빵 4입 x 2봉",
+   "price": "5,750원",
+   "image": "https://shopping.toss.im/live/temp/2026-12-29/b4561d4a-52a4-4c7c-8be2-47fb0a47a41f.jpeg",
+   "url": "https://toss.shopping/_m/zTJ2JVym",
+   "expires_at": "2026-12-31T14:40:40+09:00"
+  },
   {
    "id": "99a1677af6",
    "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
@@ -202,14 +210,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MTQyNjE0/T3YzNUQ3WWNMb1JROGFGOFQ0dStoK2xVMUxvcTdNbXd0bHpxMUZLcTlXND0.png",
    "url": "https://toss.shopping/_m/dBSFImMr",
    "expires_at": "2026-12-30T14:55:13+09:00"
-  },
-  {
-   "id": "0f75d965d3",
-   "title": "허만두 잎새만두, 알찬고기 1.4kg 1봉 + 알찬김치 1.4kg 1봉, 1세트",
-   "price": "13,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/MThmNTll/QUxOaHNZd1p6Snl4NUxFalBQV2d5MFZTa3FXc3lsRjhVeDJ5MnZRdElWR1Q.png",
-   "url": "https://toss.shopping/_m/5ITcRPJ6",
-   "expires_at": "2026-12-30T14:40:27+09:00"
   }
  ]
 }
