@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T07:05:05+09:00",
+ "updated_at": "2026-12-31T07:15:04+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 23,
  "deals": [
   {
    "id": "30f0ba7c06",
@@ -186,14 +186,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-07-28/0c4bf6fe-c2e8-40ee-aeb6-ce062de0c2ce.jpeg",
    "url": "https://toss.shopping/_m/ppMzzUMA",
    "expires_at": "2026-12-31T09:41:07+09:00"
-  },
-  {
-   "id": "730dcf89f5",
-   "title": "하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트",
-   "price": "7,890원",
-   "image": "https://shopping.toss.im/live/temp/2026-08-19/a0e3560b-b750-497b-9de7-9e67771981fa.jpeg",
-   "url": "https://toss.shopping/_m/FfVqT7Ls",
-   "expires_at": "2026-12-31T07:11:09+09:00"
   }
  ]
 }
