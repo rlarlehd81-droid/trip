@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T19:25:01+09:00",
+ "updated_at": "2026-12-30T20:55:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 26,
  "deals": [
+  {
+   "id": "daba19ec13",
+   "title": "경남제약 프리미엄 황금 유산균, 2g, 30포, 6박스",
+   "price": "19,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-16/968bd1ad-2c4f-41c4-a40a-699f3c314727.jpeg",
+   "url": "https://toss.shopping/_m/fQdYB7nv",
+   "expires_at": "2026-12-31T20:51:07+09:00"
+  },
   {
    "id": "90e6994f8c",
    "title": "펩시 제로슈거 라임향, 제로카페인, 355ml, 24개",
