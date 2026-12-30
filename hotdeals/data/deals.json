@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:05:02+09:00",
+ "updated_at": "2026-12-30T16:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 174,
+ "total": 172,
  "deals": [
   {
    "id": "d383c33fa0",
@@ -1768,19 +1768,6 @@
    "price_as_of": "12/29 오후 7:02 기준"
   },
   {
-   "id": "2193f68e72",
-   "shop": "토스",
-   "title": "피죤 초고농축 향 4배 강화 섬유유연제 써니가든, 1L, 4개",
-   "image": "https://shopping.toss.im/live/temp/2026-11-11/f9ee0a1e-8b77-49c3-ab10-b98e43a5487b.jpeg",
-   "price": "7,950원",
-   "note": "",
-   "url": "https://toss.shopping/_m/fhw6TVZn",
-   "heat": 1,
-   "registered": "2026-12-29T16:10:27+09:00",
-   "expires_at": "2026-12-30T16:10:27+09:00",
-   "price_as_of": "12/29 오후 4:10 기준"
-  },
-  {
    "id": "457f4c08d0",
    "shop": "쿠팡",
    "title": "루비랑 국산 딸기청 수제 냉동 카페 딸기라떼 과일청, 3개, 1kg",
@@ -1794,21 +1781,6 @@
    "registered": "2026-12-29T19:02:03+09:00",
    "expires_at": "2026-12-30T19:02:03+09:00",
    "price_as_of": "12/29 오후 7:02 기준"
-  },
-  {
-   "id": "204393044c",
-   "shop": "G마켓",
-   "title": "에어셀 워셔블 무자계 전기요 킹사이즈+가방",
-   "image": "https://gdimg.gmarket.co.kr/2206144776/still/600",
-   "price": "49,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2206144776",
-   "list_off": 62,
-   "list_price": "128,000원",
-   "heat": 2,
-   "registered": "2026-12-29T16:10:21+09:00",
-   "expires_at": "2026-12-30T16:10:21+09:00",
-   "price_as_of": "12/29 오후 4:10 기준"
   },
   {
    "id": "a06ee3418b",

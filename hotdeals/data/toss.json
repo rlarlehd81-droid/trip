@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T15:05:02+09:00",
+ "updated_at": "2026-12-30T16:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "2a9091b472",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/c15/live/product/863741341/c150928f-c819-47cc-8ad8-dcb255e6c94d.jpeg",
    "url": "https://toss.shopping/_m/7bh4tb1C",
    "expires_at": "2026-12-30T16:25:14+09:00"
-  },
-  {
-   "id": "2193f68e72",
-   "title": "피죤 초고농축 향 4배 강화 섬유유연제 써니가든, 1L, 4개",
-   "price": "7,950원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-11/f9ee0a1e-8b77-49c3-ab10-b98e43a5487b.jpeg",
-   "url": "https://toss.shopping/_m/fhw6TVZn",
-   "expires_at": "2026-12-30T16:10:27+09:00"
   }
  ]
 }
