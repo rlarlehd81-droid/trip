@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:15:01+09:00",
+ "updated_at": "2026-12-30T19:25:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 158,
+ "total": 157,
  "deals": [
   {
    "id": "9625b5ef65",
@@ -1710,19 +1710,6 @@
    "registered": "2026-12-30T07:51:52+09:00",
    "expires_at": "2026-12-31T07:51:52+09:00",
    "price_as_of": "12/30 오전 7:51 기준"
-  },
-  {
-   "id": "d0ffb9e21f",
-   "shop": "토스",
-   "title": "삼성전자 UV-C 1구 무선 건조 휴대용 칫솔살균기 ATS-800, 단일상품",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/OTI5NmMz/QU9rODFiT0tFM0pOVlc2SnRyU1JOSTZTNWF0cFhWaXUwNmx6cWl4dXFkTmw.png",
-   "price": "24,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/ZQRWcLfp",
-   "heat": 1,
-   "registered": "2026-12-29T19:20:51+09:00",
-   "expires_at": "2026-12-30T19:20:51+09:00",
-   "price_as_of": "12/29 오후 7:20 기준"
   },
   {
    "id": "e53deb5ae2",

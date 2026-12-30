@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T19:15:01+09:00",
+ "updated_at": "2026-12-30T19:25:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "90e6994f8c",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
    "url": "https://toss.shopping/_m/vuePh2s5",
    "expires_at": "2026-12-30T21:21:18+09:00"
-  },
-  {
-   "id": "d0ffb9e21f",
-   "title": "삼성전자 UV-C 1구 무선 건조 휴대용 칫솔살균기 ATS-800, 단일상품",
-   "price": "24,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/OTI5NmMz/QU9rODFiT0tFM0pOVlc2SnRyU1JOSTZTNWF0cFhWaXUwNmx6cWl4dXFkTmw.png",
-   "url": "https://toss.shopping/_m/ZQRWcLfp",
-   "expires_at": "2026-12-30T19:20:51+09:00"
   }
  ]
 }
