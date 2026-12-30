@@ -1,6 +1,6 @@
 # 오늘의 핫딜 (등록 24시간 안 딜)
 페이지: https://rlarlehd81-droid.github.io/trip/hotdeals/
-딜 수: 170건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
+딜 수: 169건 · 시각은 모두 한국 시간(KST) · 가격·재고·할인 조건은 바뀔 수 있으니 판매 페이지에서 다시 확인하세요.
 링크 안내: '제휴 링크'는 구매 시 운영자가 수수료를 받는 광고 링크입니다. '제휴 없음'은 원글 주소입니다.
 이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.
 더 자세한 항목(JSON): https://rlarlehd81-droid.github.io/trip/hotdeals/data/deals.json
@@ -13,12 +13,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbGcBbaLI
 
-2. [토스] 브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩
-   가격: 6,640원
-   등록: 2026-12-30 18:05
-   마감: 2026-12-31 18:05
+2. [토스] 초록매실 스파클링 제로, 350ml, 24캔
+   가격: 6,950원
+   등록: 2026-12-30 18:20
+   마감: 2026-12-31 18:20
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/FQxh7Zay
+   제휴 링크: https://toss.shopping/_m/byNa4mqv
 
 3. [쿠팡] 풀무원 얄피꽉찬 쌀 물만두 (냉동), 1kg, 1개
    가격: 8,810원
@@ -28,12 +28,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbGGVlIEC
 
-4. [G마켓] 한성 PNY GeForce RTX 5070 Ti OC D7 16GB Triple Fan
-   가격: 2,348,000원
+4. [토스] 브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩
+   가격: 6,640원
    등록: 2026-12-30 18:05
    마감: 2026-12-31 18:05
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4781798883
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/FQxh7Zay
 
 5. [쿠팡] 사조참치 살코기 안심따개, 150g, 12개
    가격: 23,000원
@@ -43,12 +43,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbHejyFZA
 
-6. [토스] 시골두부 부침 찌개 겸용 번들, 300g, 2개
-   가격: 2,800원
-   등록: 2026-12-30 17:41
-   마감: 2026-12-31 17:41
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/JaB3ysWx
+6. [G마켓] 한성 PNY GeForce RTX 5070 Ti OC D7 16GB Triple Fan
+   가격: 2,348,000원
+   등록: 2026-12-30 18:05
+   마감: 2026-12-31 18:05
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4781798883
 
 7. [쿠팡] HACCP인증 에그트리농장 특란 생계란(XL), 60구, 1개
    가격: 19,700원
@@ -58,12 +58,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbHOR3hUi
 
-8. [토스] 스파클 스파클링 탄산수 플레인, 500ml, 20병
-   가격: 4,450원
-   등록: 2026-12-30 17:26
-   마감: 2026-12-31 17:26
+8. [토스] 시골두부 부침 찌개 겸용 번들, 300g, 2개
+   가격: 2,800원
+   등록: 2026-12-30 17:41
+   마감: 2026-12-31 17:41
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/Dxcrpb6y
+   제휴 링크: https://toss.shopping/_m/JaB3ysWx
 
 9. [쿠팡] 스팸 클래식 노캡, 120g, 15개
    가격: 30,450원
@@ -73,12 +73,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbIgTAmNE
 
-10. [토스] 캐리어 결합 보스턴백, 블랙, 1개
-   가격: 6,100원
-   등록: 2026-12-30 17:06
-   마감: 2026-12-31 17:06
+10. [토스] 스파클 스파클링 탄산수 플레인, 500ml, 20병
+   가격: 4,450원
+   등록: 2026-12-30 17:26
+   마감: 2026-12-31 17:26
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/zy8J6ENi
+   제휴 링크: https://toss.shopping/_m/Dxcrpb6y
 
 11. [쿠팡] 블렌디 포션 커피 블랙, 18g, 24개입, 1개
    가격: 12,000원
@@ -88,12 +88,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbJdr3WqO
 
-12. [G마켓] 폴햄 기모 트레이닝 팬츠 스트레이트/와이드
-   가격: 16,290원
+12. [토스] 캐리어 결합 보스턴백, 블랙, 1개
+   가격: 6,100원
    등록: 2026-12-30 17:06
    마감: 2026-12-31 17:06
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4627846467
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/zy8J6ENi
 
 13. [쿠팡] 크라운 콘초 초코가나슈, 66g, 1개
    가격: 990원
@@ -103,12 +103,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbJELaPBc
 
-14. [토스] 카프 휴대용 무선 핸디 롤링 스포츠 마사지건 KF-RL01, 화이트, 1개
-   가격: 16,900원
-   등록: 2026-12-30 16:26
-   마감: 2026-12-31 16:26
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/Hxa3VcGr
+14. [G마켓] 폴햄 기모 트레이닝 팬츠 스트레이트/와이드
+   가격: 16,290원
+   등록: 2026-12-30 17:06
+   마감: 2026-12-31 17:06
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4627846467
 
 15. [쿠팡] 팔도 밥알없는 비락식혜, 175ml, 30개
    가격: 9,600원
@@ -118,12 +118,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbJ601d7s
 
-16. [토스] 메이지 얀얀 초콜릿맛, 50g, 10개입
-   가격: 6,900원
+16. [토스] 카프 휴대용 무선 핸디 롤링 스포츠 마사지건 KF-RL01, 화이트, 1개
+   가격: 16,900원
    등록: 2026-12-30 16:26
    마감: 2026-12-31 16:26
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/t2qOgJIC
+   제휴 링크: https://toss.shopping/_m/Hxa3VcGr
 
 17. [쿠팡] 연세두유 뼈를 생각한 고칼슘 두유 검은콩, 190ml, 24개
    가격: 11,400원
@@ -133,12 +133,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbKFMDnJ6
 
-18. [토스] 소소락 오색 수라상 떡국떡, 600g, 3개
-   가격: 8,500원
-   등록: 2026-12-30 16:25
-   마감: 2026-12-31 16:25
+18. [토스] 메이지 얀얀 초콜릿맛, 50g, 10개입
+   가격: 6,900원
+   등록: 2026-12-30 16:26
+   마감: 2026-12-31 16:26
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/neZi6uko
+   제휴 링크: https://toss.shopping/_m/t2qOgJIC
 
 19. [쿠팡] 비비고 얇은피 진한 김치만두 (냉동), 1.12kg, 2개
    가격: 23,120원
@@ -148,12 +148,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbK8mMFd6
 
-20. [G마켓] 더바디샵 화이트 머스크 샤워젤 400ml 1+1
-   가격: 27,020원
-   등록: 2026-12-30 15:55
-   마감: 2026-12-31 15:55
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2450912875
+20. [토스] 소소락 오색 수라상 떡국떡, 600g, 3개
+   가격: 8,500원
+   등록: 2026-12-30 16:25
+   마감: 2026-12-31 16:25
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/neZi6uko
 
 21. [쿠팡] 사조참치 담백한 안심따개 살코기 참치, 85g, 8개
    가격: 11,950원
@@ -163,12 +163,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbLCYYHJY
 
-22. [G마켓] ASUS ROG 제피러스 G16 GU606AX-TB090W 체감가 865만 U9-386H RTX5090 Laptop
-   가격: 8,899,000원
+22. [G마켓] 더바디샵 화이트 머스크 샤워젤 400ml 1+1
+   가격: 27,020원
    등록: 2026-12-30 15:55
    마감: 2026-12-31 15:55
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4710693204
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2450912875
 
 23. [쿠팡] 가농 금계란 갓 낳은 신선한 1+등급 무항생제 초란 M(중란), 30구, 1개
    가격: 12,900원
@@ -178,12 +178,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbL4GMHdY
 
-24. [G마켓] BYC 남성 순면 민소매 런닝 3매입
-   가격: 6,980원
-   등록: 2026-12-30 15:05
-   마감: 2026-12-31 15:05
+24. [G마켓] ASUS ROG 제피러스 G16 GU606AX-TB090W 체감가 865만 U9-386H RTX5090 Laptop
+   가격: 8,899,000원
+   등록: 2026-12-30 15:55
+   마감: 2026-12-31 15:55
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4735786982
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4710693204
 
 25. [쿠팡] 백설 구이한판 그릴스모크맛 햄, 60g, 1개
    가격: 1,370원
@@ -193,12 +193,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbMAtRgrY
 
-26. [토스] 프리디 30W USB PD 고속 충전기, EA1710, C타입, 블랙, 1개
-   가격: 4,900원
-   등록: 2026-12-30 14:55
-   마감: 2026-12-31 14:55
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/z4TIfk2t
+26. [G마켓] BYC 남성 순면 민소매 런닝 3매입
+   가격: 6,980원
+   등록: 2026-12-30 15:05
+   마감: 2026-12-31 15:05
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4735786982
 
 27. [쿠팡] 비비고 도톰 해물완자 (냉동), 340g, 1개
    가격: 5,980원
@@ -208,12 +208,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbNa70oou
 
-28. [토스] 롯데 칸쵸 초코호빵 4입 x 2봉
-   가격: 5,750원
-   등록: 2026-12-30 14:40
-   마감: 2026-12-31 14:40
+28. [토스] 프리디 30W USB PD 고속 충전기, EA1710, C타입, 블랙, 1개
+   가격: 4,900원
+   등록: 2026-12-30 14:55
+   마감: 2026-12-31 14:55
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/zTJ2JVym
+   제휴 링크: https://toss.shopping/_m/z4TIfk2t
 
 29. [쿠팡] 스팸 클래식, 200g, 6개
    가격: 16,800원
@@ -223,12 +223,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTby3daNJA
 
-30. [옥션] 탑텐키즈 코튼 조거팬츠
-   가격: 11,390원
-   등록: 2026-12-30 14:35
-   마감: 2026-12-31 14:35
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF699989991
+30. [토스] 롯데 칸쵸 초코호빵 4입 x 2봉
+   가격: 5,750원
+   등록: 2026-12-30 14:40
+   마감: 2026-12-31 14:40
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/zTJ2JVym
 
 31. [쿠팡] 비비고 김말이 (냉동), 500g, 1개
    가격: 4,980원
@@ -238,12 +238,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbzusAUc8
 
-32. [토스] 롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개
-   가격: 8,970원
-   등록: 2026-12-30 14:10
-   마감: 2026-12-31 14:10
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/39UVd77j
+32. [옥션] 탑텐키즈 코튼 조거팬츠
+   가격: 11,390원
+   등록: 2026-12-30 14:35
+   마감: 2026-12-31 14:35
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF699989991
 
 33. [쿠팡] 맥널티커피 아이브루 아메리카노 블랙커피 무라벨, 400ml, 20개
    가격: 15,750원
@@ -253,12 +253,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbzVYuBvE
 
-34. [토스] 스마트워치 밴드용 스톤헨지 스트랩 링 액세서리 세트, 스마트워치/일반워치 호환, 로즈골드, 1개
-   가격: 4,800원
-   등록: 2026-12-30 14:00
-   마감: 2026-12-31 14:00
+34. [토스] 롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개
+   가격: 8,970원
+   등록: 2026-12-30 14:10
+   마감: 2026-12-31 14:10
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/FnGT2rJB
+   제휴 링크: https://toss.shopping/_m/39UVd77j
 
 35. [쿠팡] 못말리는신짱, 120g, 1개
    가격: 990원
@@ -268,12 +268,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbAozy36i
 
-36. [G마켓] 골드앤 14K 컷팅엠보 플라워 목걸이 대
-   가격: 165,500원
-   등록: 2026-12-30 13:55
-   마감: 2026-12-31 13:55
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4599180263
+36. [토스] 스마트워치 밴드용 스톤헨지 스트랩 링 액세서리 세트, 스마트워치/일반워치 호환, 로즈골드, 1개
+   가격: 4,800원
+   등록: 2026-12-30 14:00
+   마감: 2026-12-31 14:00
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/FnGT2rJB
 
 37. [쿠팡] 파워에이드 마운틴블라스트, 240ml, 30개
    가격: 13,500원
@@ -283,12 +283,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbAPTqUmW
 
-38. [옥션] 아디다스 키즈 슈퍼스타 퀵온
-   가격: 43,460원
+38. [G마켓] 골드앤 14K 컷팅엠보 플라워 목걸이 대
+   가격: 165,500원
    등록: 2026-12-30 13:55
    마감: 2026-12-31 13:55
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF752717991
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4599180263
 
 39. [쿠팡] 국산 서리태 통째로 갈아넣은 무가당 콩물두유, 45개, 180ml
    가격: 59,800원
@@ -298,12 +298,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbBg4tELQ
 
-40. [G마켓] 오리온 초코파이 망고라씨맛 408g x 4개
-   가격: 14,900원
+40. [옥션] 아디다스 키즈 슈퍼스타 퀵온
+   가격: 43,460원
    등록: 2026-12-30 13:55
    마감: 2026-12-31 13:55
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4756673113
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF752717991
 
 41. [쿠팡] 곰곰 얇은피 김치 만두(냉동), 1kg, 1개
    가격: 7,850원
@@ -313,12 +313,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbBIt5Rme
 
-42. [G마켓] 인덕션 가스레인지 겸용 자동 회전냄비 롤팬
-   가격: 64,600원
-   등록: 2026-12-30 13:35
-   마감: 2026-12-31 13:35
+42. [G마켓] 오리온 초코파이 망고라씨맛 408g x 4개
+   가격: 14,900원
+   등록: 2026-12-30 13:55
+   마감: 2026-12-31 13:55
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4679872307
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4756673113
 
 43. [쿠팡] 사조 살코기참치 선물세트 C4호, 1세트
    가격: 29,980원
@@ -328,12 +328,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbCar1ZQG
 
-44. [G마켓] 발스낵 그랜드 감자칩 4개
-   가격: 9,900원
-   등록: 2026-12-30 13:05
-   마감: 2026-12-31 13:05
+44. [G마켓] 인덕션 가스레인지 겸용 자동 회전냄비 롤팬
+   가격: 64,600원
+   등록: 2026-12-30 13:35
+   마감: 2026-12-31 13:35
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913591221
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4679872307
 
 45. [쿠팡] 서연농장 [난각번호 1번]프리미엄 동물복지 방목유정란 40구, 1개
    가격: 25,030원
@@ -343,12 +343,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbC4EBKCG
 
-46. [옥션] 아쿠아 휩 세안 비누 100g 16개
-   가격: 13,550원
+46. [G마켓] 발스낵 그랜드 감자칩 4개
+   가격: 9,900원
    등록: 2026-12-30 13:05
    마감: 2026-12-31 13:05
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD752313781
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913591221
 
 47. [쿠팡] 100%풀먹은 동물복지목초유기농(유리병)우유', 750ml, 4개
    가격: 39,600원
@@ -358,12 +358,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbDvHtYWb
 
-48. [G마켓] BYC 겨울 내복 상하세트 모음
-   가격: 9,060원
-   등록: 2026-12-30 12:45
-   마감: 2026-12-31 12:45
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D170442804
+48. [옥션] 아쿠아 휩 세안 비누 100g 16개
+   가격: 13,550원
+   등록: 2026-12-30 13:05
+   마감: 2026-12-31 13:05
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD752313781
 
 49. [쿠팡] 육공육 더 얇은 슬라이스 씬, 250g, 2개
    가격: 12,560원
@@ -373,12 +373,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbDXolRL2
 
-50. [토스] 빙그레 바나나맛우유, 240ml, 12개
-   가격: 10,770원
-   등록: 2026-12-30 12:40
-   마감: 2026-12-31 12:40
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/HsUa9W0a
+50. [G마켓] BYC 겨울 내복 상하세트 모음
+   가격: 9,060원
+   등록: 2026-12-30 12:45
+   마감: 2026-12-31 12:45
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D170442804
 
 51. [쿠팡] CJ제일제당 꼬마 돈까스 (냉동), 400g, 1개
    가격: 5,820원
@@ -388,12 +388,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbEoK9xDg
 
-52. [토스] 동아제약 템포 레귤러 오리지널 탐폰, 중형, 40개, 1박스 + 슈퍼6P 증정
-   가격: 14,900원
-   등록: 2026-12-30 12:25
-   마감: 2026-12-31 12:25
+52. [토스] 빙그레 바나나맛우유, 240ml, 12개
+   가격: 10,770원
+   등록: 2026-12-30 12:40
+   마감: 2026-12-31 12:40
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/rWsq9ioa
+   제휴 링크: https://toss.shopping/_m/HsUa9W0a
 
 53. [쿠팡] 아카페라 사이즈업 벤티 아메리카노, 600ml, 24개
    가격: 23,160원
@@ -403,12 +403,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbEQOjPAy
 
-54. [G마켓] 스페인산 참삼겹살 500g X 6팩 총 3kg
-   가격: 26,980원
+54. [토스] 동아제약 템포 레귤러 오리지널 탐폰, 중형, 40개, 1박스 + 슈퍼6P 증정
+   가격: 14,900원
    등록: 2026-12-30 12:25
    마감: 2026-12-31 12:25
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4920726046
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/rWsq9ioa
 
 55. [쿠팡] 크라운 콘치 크림치즈 과자, 66g, 1개
    가격: 990원
@@ -418,12 +418,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbFhMIRxs
 
-56. [토스] 맛꾼 구운란, 대란, 30구, 1개
-   가격: 10,500원
-   등록: 2026-12-30 11:40
-   마감: 2026-12-31 11:40
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/FnUvjgkA
+56. [G마켓] 스페인산 참삼겹살 500g X 6팩 총 3kg
+   가격: 26,980원
+   등록: 2026-12-30 12:25
+   마감: 2026-12-31 12:25
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4920726046
 
 57. [쿠팡] 대용량 탄산세트 4종 혼합 ( 코카콜라 업소용 + 칠성사이다 업소용 + 환타 파인애플 + 웰치스 포도 ) 사무실음료 가정용 업소 당구장 노래방 식자재, 4개, 1.2L
    가격: 9,450원
@@ -433,12 +433,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbFJJcGwS
 
-58. [토스] 웅진식품 더 빅토리아 탄산음료 망고스틴+패션후르츠, 500ml, 40개
-   가격: 9,900원
+58. [토스] 맛꾼 구운란, 대란, 30구, 1개
+   가격: 10,500원
    등록: 2026-12-30 11:40
    마감: 2026-12-31 11:40
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/Vpd9U27p
+   제휴 링크: https://toss.shopping/_m/FnUvjgkA
 
 59. [쿠팡] 매일두유 99.9 플레인, 190ml, 24개
    가격: 14,970원
@@ -448,12 +448,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbsaIZeVg
 
-60. [옥션] 춘천양념닭갈비 닭다리살 600g x 4팩
-   가격: 17,760원
-   등록: 2026-12-30 11:25
-   마감: 2026-12-31 11:25
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD558280599
+60. [토스] 웅진식품 더 빅토리아 탄산음료 망고스틴+패션후르츠, 500ml, 40개
+   가격: 9,900원
+   등록: 2026-12-30 11:40
+   마감: 2026-12-31 11:40
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/Vpd9U27p
 
 61. [쿠팡] 비비고 찰보리 감자만두 (냉동), 300g, 2개
    가격: 6,980원
@@ -463,12 +463,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbsBX0m84
 
-62. [옥션] 국산콩 100% 시골집 청국장 180g x 6개
-   가격: 12,590원
-   등록: 2026-12-30 11:15
-   마감: 2026-12-31 11:15
+62. [옥션] 춘천양념닭갈비 닭다리살 600g x 4팩
+   가격: 17,760원
+   등록: 2026-12-30 11:25
+   마감: 2026-12-31 11:25
    출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DE895386955
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DD558280599
 
 63. [쿠팡] 동원 살코기참치 100g 6+고추참치 100g 6, 1세트, 1.2kg
    가격: 29,980원
@@ -478,12 +478,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbs3ghkcu
 
-64. [G마켓] TSA 금고형 여행용 캐리어
-   가격: 36,910원
-   등록: 2026-12-30 11:01
-   마감: 2026-12-31 11:01
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4421835733
+64. [옥션] 국산콩 100% 시골집 청국장 180g x 6개
+   가격: 12,590원
+   등록: 2026-12-30 11:15
+   마감: 2026-12-31 11:15
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DE895386955
 
 65. [쿠팡] 농장직송 항생제 없는 신선한 계란 대란, 60구, 1개
    가격: 19,850원
@@ -493,12 +493,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbtunxrCD
 
-66. [G마켓] 한샘 스타일랙 대형 이동식 빨래건조대
-   가격: 47,980원
+66. [G마켓] TSA 금고형 여행용 캐리어
+   가격: 36,910원
    등록: 2026-12-30 11:01
    마감: 2026-12-31 11:01
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2134793937
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4421835733
 
 67. [쿠팡] 동원목장 유기농목초우유 1000ml 3병, 3개, 1L
    가격: 19,630원
@@ -508,12 +508,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbtWBCoF2
 
-68. [11번가] 10분러시 메가MGC커피 (ICE)딸기라떼
-   가격: 2,770원
-   등록: 2026-12-30 10:21
-   마감: 2026-12-31 10:21
-   출처: 11번가
-   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785253743
+68. [G마켓] 한샘 스타일랙 대형 이동식 빨래건조대
+   가격: 47,980원
+   등록: 2026-12-30 11:01
+   마감: 2026-12-31 11:01
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2134793937
 
 69. [쿠팡] 더건강한 밥싸먹는햄, 60g, 3개
    가격: 4,360원
@@ -523,12 +523,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbunDS6SG
 
-70. [11번가] 몽키핸즈 알카라인 고성능 건전지 AA AAA 48개입
-   가격: 13,010원
-   등록: 2026-12-30 09:55
-   마감: 2026-12-31 09:55
+70. [11번가] 10분러시 메가MGC커피 (ICE)딸기라떼
+   가격: 2,770원
+   등록: 2026-12-30 10:21
+   마감: 2026-12-31 10:21
    출처: 11번가
-   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9639556484
+   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785253743
 
 71. [쿠팡] 할머니 손맛 그대로 두부청국장찌개, 3개, 500g
    가격: 18,550원
@@ -538,12 +538,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbuORopae
 
-72. [토스] 하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개
-   가격: 16,900원
-   등록: 2026-12-30 09:41
-   마감: 2026-12-31 09:41
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/ppMzzUMA
+72. [11번가] 몽키핸즈 알카라인 고성능 건전지 AA AAA 48개입
+   가격: 13,010원
+   등록: 2026-12-30 09:55
+   마감: 2026-12-31 09:55
+   출처: 11번가
+   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9639556484
 
 73. [쿠팡] CONA 마일드로스트 원두커피스틱, 900mg, 150개입, 2개
    가격: 29,200원
@@ -553,12 +553,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbvfXkndY
 
-74. [G마켓] 오곡으로 만든 첵스초코 5종 1+1+1 총 3팩 골라담기(초코/딸기크런치/스노우초코볼/마시멜로/쿠키앤크림) + 120g
-   가격: 13,970원
-   등록: 2026-12-30 07:40  (판매가 확인)
-   마감: 2026-12-31 07:40
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4232476287
+74. [토스] 하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개
+   가격: 16,900원
+   등록: 2026-12-30 09:41
+   마감: 2026-12-31 09:41
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/ppMzzUMA
 
 75. [쿠팡] 롯데웰푸드 칙촉 오리지널, 168g, 2개
    가격: 5,840원
@@ -568,12 +568,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbvHasd5w
 
-76. [토스] 하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트
-   가격: 7,890원
-   등록: 2026-12-30 07:11
-   마감: 2026-12-31 07:11
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/FfVqT7Ls
+76. [G마켓] 오곡으로 만든 첵스초코 5종 1+1+1 총 3팩 골라담기(초코/딸기크런치/스노우초코볼/마시멜로/쿠키앤크림) + 120g
+   가격: 13,970원
+   등록: 2026-12-30 07:40  (판매가 확인)
+   마감: 2026-12-31 07:40
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4232476287
 
 77. [쿠팡] 소이비랩 검은콩 저당두유, 72개, 190ml
    가격: 33,150원
@@ -583,12 +583,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbwfXPuVM
 
-78. [토스] 농심 신라면, 120g, 40개
-   가격: 32,900원
-   등록: 2026-12-30 06:55
-   마감: 2026-12-31 06:55
+78. [토스] 하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트
+   가격: 7,890원
+   등록: 2026-12-30 07:11
+   마감: 2026-12-31 07:11
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/Jb3C71WB
+   제휴 링크: https://toss.shopping/_m/FfVqT7Ls
 
 79. [쿠팡] 맛있는두유GT 달콤한 맛, 190ml, 24개
    가격: 10,120원
@@ -598,12 +598,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbwQCDFqm
 
-80. [토스] 농심 육개장 사발면, 86g, 12개
-   가격: 13,900원
-   등록: 2026-12-30 06:30
-   마감: 2026-12-31 06:30
+80. [토스] 농심 신라면, 120g, 40개
+   가격: 32,900원
+   등록: 2026-12-30 06:55
+   마감: 2026-12-31 06:55
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/TMgfBOi1
+   제휴 링크: https://toss.shopping/_m/Jb3C71WB
 
 81. [쿠팡] 동원참치 라이트 스탠다드, 85g, 8개
    가격: 13,060원
@@ -613,12 +613,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbxI2iD3A
 
-82. [토스] 유한락스 욕실청소용, 900ml, 4개
+82. [토스] 농심 육개장 사발면, 86g, 12개
    가격: 13,900원
    등록: 2026-12-30 06:30
    마감: 2026-12-31 06:30
    출처: 토스
-   제휴 링크: https://toss.shopping/_m/jMNgVuZn
+   제휴 링크: https://toss.shopping/_m/TMgfBOi1
 
 83. [쿠팡] 가농 농장직송 1+등급 무항생제 금계란 XL(특란), 25구, 1개
    가격: 10,990원
@@ -628,12 +628,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbyaiVwLQ
 
-84. [G마켓] 2장세트 겨울 기모 트레이닝팬츠
-   가격: 17,440원
-   등록: 2026-12-29 23:15
-   마감: 2026-12-30 23:15
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913423652
+84. [토스] 유한락스 욕실청소용, 900ml, 4개
+   가격: 13,900원
+   등록: 2026-12-30 06:30
+   마감: 2026-12-31 06:30
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/jMNgVuZn
 
 85. [쿠팡] 건국유업 착한목장 무항생제 멸균우유, 190ml, 24개
    가격: 19,490원
@@ -643,12 +643,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbyBmZF2O
 
-86. [G마켓] AULA 독거미 F87S 기계식키보드 8K 10000mAh 오레오 세이야축
-   가격: 46,900원
-   등록: 2026-12-29 22:45
-   마감: 2026-12-30 22:45
+86. [G마켓] 2장세트 겨울 기모 트레이닝팬츠
+   가격: 17,440원
+   등록: 2026-12-29 23:15
+   마감: 2026-12-30 23:15
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4950028367
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913423652
 
 87. [쿠팡] 쟌슨빌 클래식 햄통조림, 200g, 12개
    가격: 24,470원
@@ -658,12 +658,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTblyNnqsC
 
-88. [옥션] 폴햄 플러피 후리스 집업
-   가격: 15,180원
-   등록: 2026-12-29 21:55
-   마감: 2026-12-30 21:55
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF753987355
+88. [G마켓] AULA 독거미 F87S 기계식키보드 8K 10000mAh 오레오 세이야축
+   가격: 46,900원
+   등록: 2026-12-29 22:45
+   마감: 2026-12-30 22:45
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4950028367
 
 89. [쿠팡] 온식구 육개장, 5개, 500g
    가격: 29,950원
@@ -673,12 +673,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTblZWIz48
 
-90. [G마켓] 닥터스베스트 코큐텐 100mg 바이오페린 120정 2통
-   가격: 39,980원
-   등록: 2026-12-29 21:21
-   마감: 2026-12-30 21:21
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3041010492
+90. [옥션] 폴햄 플러피 후리스 집업
+   가격: 15,180원
+   등록: 2026-12-29 21:55
+   마감: 2026-12-30 21:55
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF753987355
 
 91. [쿠팡] 조지아 크래프트 아메리카노, 470ml, 24개
    가격: 21,010원
@@ -688,12 +688,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbmq7Fub6
 
-92. [토스] 목우촌 주부9단 프랑크 소시지, 500g, 5개
-   가격: 20,000원
+92. [G마켓] 닥터스베스트 코큐텐 100mg 바이오페린 120정 2통
+   가격: 39,980원
    등록: 2026-12-29 21:21
    마감: 2026-12-30 21:21
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/vuePh2s5
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3041010492
 
 93. [쿠팡] 김영숙명인 우리밀 찹쌀 약과, 1개, 1kg
    가격: 16,200원
@@ -703,12 +703,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbmSmAL7Y
 
-94. [G마켓] 폴햄 기모 맨투맨 트레이닝팬츠
-   가격: 17,130원
-   등록: 2026-12-29 21:11
-   마감: 2026-12-30 21:11
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4655124012
+94. [토스] 목우촌 주부9단 프랑크 소시지, 500g, 5개
+   가격: 20,000원
+   등록: 2026-12-29 21:21
+   마감: 2026-12-30 21:21
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/vuePh2s5
 
 95. [쿠팡] 남양과수원 제로 사과, 190ml, 24개
    가격: 6,900원
@@ -718,12 +718,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbnjV1y8W
 
-96. [G마켓] AMD 7800X3D RX9060XT 16GB+24GB +1TB 조립PC 게이밍컴퓨터 데스크탑
-   가격: 2,021,580원
-   등록: 2026-12-29 21:06
-   마감: 2026-12-30 21:06
+96. [G마켓] 폴햄 기모 맨투맨 트레이닝팬츠
+   가격: 17,130원
+   등록: 2026-12-29 21:11
+   마감: 2026-12-30 21:11
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4805393215
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4655124012
 
 97. [쿠팡] 곰곰 아몬드와 호두 두유, 190ml, 24개
    가격: 10,450원
@@ -733,12 +733,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbnKPfq2e
 
-98. [G마켓] 제철 숭어회 필렛 250g 내외+소스증정
-   가격: 12,990원
-   등록: 2026-12-29 20:51
-   마감: 2026-12-30 20:51
+98. [G마켓] AMD 7800X3D RX9060XT 16GB+24GB +1TB 조립PC 게이밍컴퓨터 데스크탑
+   가격: 2,021,580원
+   등록: 2026-12-29 21:06
+   마감: 2026-12-30 21:06
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4901181109
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4805393215
 
 99. [쿠팡] 칼보 스페인산 올리브오일 참치캔 3p, 195g, 2개
    가격: 15,960원
@@ -748,12 +748,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTboDrh3O8
 
-100. [옥션] BHC 뿌링 치킨 피자200g X 5팩
-   가격: 18,650원
+100. [G마켓] 제철 숭어회 필렛 250g 내외+소스증정
+   가격: 12,990원
    등록: 2026-12-29 20:51
    마감: 2026-12-30 20:51
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF652499615
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4901181109
 
 101. [쿠팡] 지리산진사골 난각번호1번 계란 자연방사 프리미엄 유정란 달걀 40구 80구 [원산지:국산(경상남도 하동군)], 1개
    가격: 26,400원
@@ -763,12 +763,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbo49xSrA
 
-102. [11번가] 브라운 전기면도기 72-G7000 그레이+레디백 증정
-   가격: 132,300원
-   등록: 2026-12-29 19:55
-   마감: 2026-12-30 19:55
-   출처: 11번가
-   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6986253845
+102. [옥션] BHC 뿌링 치킨 피자200g X 5팩
+   가격: 18,650원
+   등록: 2026-12-29 20:51
+   마감: 2026-12-30 20:51
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF652499615
 
 103. [쿠팡] 멸균우유 200ml 48입, 48개
    가격: 27,670원
@@ -778,12 +778,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbpwvtik8
 
-104. [토스] 삼성전자 UV-C 1구 무선 건조 휴대용 칫솔살균기 ATS-800, 단일상품
-   가격: 24,900원
-   등록: 2026-12-29 19:20
-   마감: 2026-12-30 19:20
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/ZQRWcLfp
+104. [11번가] 브라운 전기면도기 72-G7000 그레이+레디백 증정
+   가격: 132,300원
+   등록: 2026-12-29 19:55
+   마감: 2026-12-30 19:55
+   출처: 11번가
+   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6986253845
 
 105. [쿠팡] 쟌슨빌 클래식 햄통조림, 200g, 9개
    가격: 19,480원
@@ -793,12 +793,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbpXIh1eS
 
-106. [G마켓] GIGABYTE B850 AORUS ELITE-P ICE 피씨디렉트
-   가격: 305,380원
-   등록: 2026-12-29 19:05
-   마감: 2026-12-30 19:05
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4852489782
+106. [토스] 삼성전자 UV-C 1구 무선 건조 휴대용 칫솔살균기 ATS-800, 단일상품
+   가격: 24,900원
+   등록: 2026-12-29 19:20
+   마감: 2026-12-30 19:20
+   출처: 토스
+   제휴 링크: https://toss.shopping/_m/ZQRWcLfp
 
 107. [쿠팡] 온식구 사골우거지국, 500g, 5개
    가격: 29,950원
@@ -808,12 +808,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbqoMVmLY
 
-108. [G마켓] 노브랜드버거 모바일금액권 2만원권
-   가격: 16,000원
-   등록: 2026-12-29 18:55
-   마감: 2026-12-30 18:55
+108. [G마켓] GIGABYTE B850 AORUS ELITE-P ICE 피씨디렉트
+   가격: 305,380원
+   등록: 2026-12-29 19:05
+   마감: 2026-12-30 19:05
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921451526
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4852489782
 
 109. [쿠팡] 곰곰 아메리카노 다크로스트, 1g, 100개입, 1개
    가격: 10,570원
@@ -823,13 +823,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbqQpLllI
 
-110. [G마켓] 붕어싸만코 /빵또아 20개 + 부라보콘/요맘때콘 10개 골라담기
-   가격: 26,290원
-   판매처 정가: 30,930원 대비 15%↓
-   등록: 2026-12-29 18:43  (판매가 확인)
-   마감: 2026-12-30 18:43
+110. [G마켓] 노브랜드버거 모바일금액권 2만원권
+   가격: 16,000원
+   등록: 2026-12-29 18:55
+   마감: 2026-12-30 18:55
    출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2004388173
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921451526
 
 111. [쿠팡] 다파니 보리과자 간식 개별포장, 2개, 600g
    가격: 13,170원
@@ -839,12 +838,13 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbrhM8ds4
 
-112. [옥션] 폴햄키즈 사방스판 기모 데님 8종 택1
-   가격: 12,160원
+112. [G마켓] 붕어싸만코 /빵또아 20개 + 부라보콘/요맘때콘 10개 골라담기
+   가격: 26,290원
+   판매처 정가: 30,930원 대비 15%↓
    등록: 2026-12-29 18:43  (판매가 확인)
    마감: 2026-12-30 18:43
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF681412663
+   출처: G마켓
+   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2004388173
 
 113. [쿠팡] 남양과수원 사과주스, 190ml, 24개
    가격: 7,400원
@@ -854,12 +854,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTbrI2pufs
 
-114. [11번가] 오리온 알맹이 과일 젤리 상자, 1개
-   가격: 12,260원
-   등록: 2026-12-29 18:35
-   마감: 2026-12-30 18:35
-   출처: 11번가
-   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8859548515
+114. [옥션] 폴햄키즈 사방스판 기모 데님 8종 택1
+   가격: 12,160원
+   등록: 2026-12-29 18:43  (판매가 확인)
+   마감: 2026-12-30 18:43
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF681412663
 
 115. [쿠팡] 바닥지키미 깔끔한 소음방지 원형 의자 발커버 16개
    가격: 9,900원
@@ -868,12 +868,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTa5Ootpfg
 
-116. [옥션] RASTAR BMW 3.0 CSL 1:24 무선조종 RC카
-   가격: 19,870원
-   등록: 2026-12-29 18:30
-   마감: 2026-12-30 18:30
-   출처: 옥션
-   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF750354004
+116. [11번가] 오리온 알맹이 과일 젤리 상자, 1개
+   가격: 12,260원
+   등록: 2026-12-29 18:35
+   마감: 2026-12-30 18:35
+   출처: 11번가
+   제휴 링크: https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8859548515
 
 117. [쿠팡] 레트로 감성 드럼 마운틴 캠핑컵 머그 등산 휴대용, 1개, 그레이500
    가격: 9,300원
@@ -882,12 +882,12 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTa3LgJwvQ
 
-118. [토스] 유한메디카 징코 플러스엔탑 혈행 기억력 케어, 60정, 2개
-   가격: 11,440원
-   등록: 2026-12-29 18:20
-   마감: 2026-12-30 18:20
-   출처: 토스
-   제휴 링크: https://toss.shopping/_m/376OXT4f
+118. [옥션] RASTAR BMW 3.0 CSL 1:24 무선조종 RC카
+   가격: 19,870원
+   등록: 2026-12-29 18:30
+   마감: 2026-12-30 18:30
+   출처: 옥션
+   제휴 링크: https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF750354004
 
 119. [쿠팡] 하인즈 핫도그 렐리쉬 375ml
    가격: 3,230원
@@ -896,29 +896,21 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTaZXC1kvk
 
-120. [G마켓] 2026년산 햅쌀 푸드앤픽 새청무 특등급 단일품종 10kg 쌀 백미
-   가격: 29,960원
-   판매처 정가: 33,100원 대비 9%↓
-   등록: 2026-12-29 18:15
-   마감: 2026-12-30 18:15
-   출처: G마켓
-   제휴 링크: https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4765694616
-
-121. [쿠팡] 팔도 비락식혜 제로 238ml, 36캔
+120. [쿠팡] 팔도 비락식혜 제로 238ml, 36캔
    가격: 17,940원
    등록: 2026-12-30 07:37  (판매가 확인)
    마감: 2026-12-31 07:37
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTaX4XciBw
 
-122. [쿠팡] 꼬깔콘 롯데제과 군옥수수맛, 67g, 15개
+121. [쿠팡] 꼬깔콘 롯데제과 군옥수수맛, 67g, 15개
    가격: 12,090원
    등록: 2026-12-30 07:36  (판매가 확인)
    마감: 2026-12-31 07:36
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jTaOuVaJuS
 
-123. [쿠팡] 유별난 얇은피 고기왕만두 수제만두 만두 손만두 1.4kg 20알, 2개
+122. [쿠팡] 유별난 얇은피 고기왕만두 수제만두 만두 손만두 1.4kg 20알, 2개
    가격: 23,600원
    판매처 정가: 36,000원 대비 34%↓
    등록: 2026-12-29 19:02  (판매가 확인)
@@ -926,7 +918,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiTbCwzbU
 
-124. [쿠팡] 루비랑 국산 딸기청 수제 냉동 카페 딸기라떼 과일청, 3개, 1kg
+123. [쿠팡] 루비랑 국산 딸기청 수제 냉동 카페 딸기라떼 과일청, 3개, 1kg
    가격: 22,800원
    판매처 정가: 43,550원 대비 48%↓
    등록: 2026-12-29 19:02  (판매가 확인)
@@ -934,7 +926,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiVaUGb3k
 
-125. [쿠팡] 더건강한 샌드위치햄, 90g, 1개
+124. [쿠팡] 더건강한 샌드위치햄, 90g, 1개
    가격: 2,670원
    판매처 정가: 3,480원 대비 23%↓
    등록: 2026-12-29 19:02  (판매가 확인)
@@ -942,7 +934,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiVCs0N0m
 
-126. [쿠팡] 사무실 과자 세트 10종(+1) 탕비실 간식 ( 오예스미니 초코하임 화이트하임 쿠크다스 촉촉한초코칩 빈츠 엄마손 마가렛트 오뜨치즈 후렌치파이 소라과자 ) 세트, 1개, 192g
+125. [쿠팡] 사무실 과자 세트 10종(+1) 탕비실 간식 ( 오예스미니 초코하임 화이트하임 쿠크다스 촉촉한초코칩 빈츠 엄마손 마가렛트 오뜨치즈 후렌치파이 소라과자 ) 세트, 1개, 192g
    가격: 27,800원
    판매처 정가: 40,000원 대비 31%↓
    등록: 2026-12-29 19:02  (판매가 확인)
@@ -950,7 +942,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiWAaau1A
 
-127. [쿠팡] 사조 살코기참치 85g 6입 + 고추참치 85g 6입 + 마일드참치 85g 6입, 18개
+126. [쿠팡] 사조 살코기참치 85g 6입 + 고추참치 85g 6입 + 마일드참치 85g 6입, 18개
    가격: 27,090원
    판매처 정가: 45,000원 대비 40%↓
    등록: 2026-12-29 19:02  (판매가 확인)
@@ -958,7 +950,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiX8ijRsa
 
-128. [쿠팡] 뺀닭 블랙페퍼 닭가슴살, 50개, 100g
+127. [쿠팡] 뺀닭 블랙페퍼 닭가슴살, 50개, 100g
    가격: 57,500원
    판매처 정가: 115,000원 대비 50%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -966,7 +958,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSioUp4CcK
 
-129. [쿠팡] 구수한 1L 에디오피아 베트남원두 콜드브루 커피 벌크 더치커피 병 원액 콜드브루 원액 콜드브루 커피 홈카페, 1개, 1개입
+128. [쿠팡] 구수한 1L 에디오피아 베트남원두 콜드브루 커피 벌크 더치커피 병 원액 콜드브루 원액 콜드브루 커피 홈카페, 1개, 1개입
    가격: 8,630원
    판매처 정가: 14,900원 대비 42%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -974,7 +966,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiB8fAElE
 
-130. [쿠팡] gomgom 고소한 검은콩 두유, 190ml, 24개
+129. [쿠팡] gomgom 고소한 검은콩 두유, 190ml, 24개
    가격: 10,670원
    판매처 정가: 22,050원 대비 52%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -982,7 +974,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiNTlUGaG
 
-131. [쿠팡] 유별난 얇은피 김치 수제만두 만두 손만두 1.25kg 33알, 2개
+130. [쿠팡] 유별난 얇은피 김치 수제만두 만두 손만두 1.25kg 33알, 2개
    가격: 23,430원
    판매처 정가: 36,000원 대비 35%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -990,7 +982,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiOLvydmC
 
-132. [쿠팡] 농장직송 항생제 없는 신선한 계란 대란, 30구, 1개
+131. [쿠팡] 농장직송 항생제 없는 신선한 계란 대란, 30구, 1개
    가격: 11,950원
    판매처 정가: 15,900원 대비 25%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -998,7 +990,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiPMTgww0
 
-133. [쿠팡] 100% NFC 착즙 보넬드 아이엠 당근 주스 즙, 1L, 9개
+132. [쿠팡] 100% NFC 착즙 보넬드 아이엠 당근 주스 즙, 1L, 9개
    가격: 67,410원
    판매처 정가: 139,900원 대비 52%↓
    등록: 2026-12-29 19:01  (판매가 확인)
@@ -1006,7 +998,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSiQi5M9aS
 
-134. [쿠팡] 보넬드 아이엠 토마토주스 100% NFC 착즙주스, 3개, 1L
+133. [쿠팡] 보넬드 아이엠 토마토주스 100% NFC 착즙주스, 3개, 1L
    가격: 16,830원
    판매처 정가: 36,900원 대비 54%↓
    등록: 2026-12-29 19:00  (판매가 확인)
@@ -1014,7 +1006,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSifYsjBxQ
 
-135. [쿠팡] CONA 마일드로스트 원두커피스틱, 900mg, 150개입, 1개
+134. [쿠팡] CONA 마일드로스트 원두커피스틱, 900mg, 150개입, 1개
    가격: 14,600원
    판매처 정가: 27,100원 대비 46%↓
    등록: 2026-12-29 19:00  (판매가 확인)
@@ -1022,7 +1014,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSikLr72u4
 
-136. [쿠팡] 세브란스에이투 전용목장 단백우유, 180ml, 24개
+135. [쿠팡] 세브란스에이투 전용목장 단백우유, 180ml, 24개
    가격: 21,900원
    판매처 정가: 24,900원 대비 12%↓
    등록: 2026-12-29 19:00  (판매가 확인)
@@ -1030,7 +1022,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSimkkSr4S
 
-137. [쿠팡] 오뚜기 X.O.교자 (냉동), 1.008kg, 2개
+136. [쿠팡] 오뚜기 X.O.교자 (냉동), 1.008kg, 2개
    가격: 15,420원
    판매처 정가: 23,960원 대비 36%↓
    등록: 2026-12-29 19:00  (판매가 확인)
@@ -1038,7 +1030,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSimQlGmIK
 
-138. [쿠팡] 동원참치 90g 6종 세트 (스탠다드+고추+야채+짜장+마요+카레)x2, 12개
+137. [쿠팡] 동원참치 90g 6종 세트 (스탠다드+고추+야채+짜장+마요+카레)x2, 12개
    가격: 33,300원
    판매처 정가: 58,000원 대비 43%↓
    등록: 2026-12-29 19:00  (판매가 확인)
@@ -1046,7 +1038,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSinmkukzk
 
-139. [쿠팡] 동원보성홍차 제로 복숭아 아이스티, 500ml, 6개
+138. [쿠팡] 동원보성홍차 제로 복숭아 아이스티, 500ml, 6개
    가격: 5,980원
    판매처 정가: 15,000원 대비 60%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1054,7 +1046,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShK7vMWei
 
-140. [쿠팡] 더건강한 밥싸먹는햄, 60g, 12개
+139. [쿠팡] 더건강한 밥싸먹는햄, 60g, 12개
    가격: 15,410원
    판매처 정가: 37,920원 대비 59%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1062,7 +1054,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShLZC6BEa
 
-141. [쿠팡] GR 유러피언 멸균우유, 12개, 1L
+140. [쿠팡] GR 유러피언 멸균우유, 12개, 1L
    가격: 18,130원
    판매처 정가: 36,000원 대비 50%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1070,7 +1062,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShNKxozOS
 
-142. [쿠팡] 동원 참치 90g A세트 (살코기+고추+아채) x4, 1박스
+141. [쿠팡] 동원 참치 90g A세트 (살코기+고추+아채) x4, 1박스
    가격: 33,000원
    판매처 정가: 62,000원 대비 47%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1078,7 +1070,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShOCTYbtI
 
-143. [쿠팡] HACCP 난각번호 1번 자연방사 유정란, 1개, 60구
+142. [쿠팡] HACCP 난각번호 1번 자연방사 유정란, 1개, 60구
    가격: 30,900원
    판매처 정가: 43,900원 대비 30%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1086,7 +1078,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShO4iPqXQ
 
-144. [쿠팡] 잇더핏 제로팝 납작복숭아맛 애사비소다 제로 탄산음료, 24개, 250ml
+143. [쿠팡] 잇더핏 제로팝 납작복숭아맛 애사비소다 제로 탄산음료, 24개, 250ml
    가격: 17,900원
    판매처 정가: 43,200원 대비 59%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1094,7 +1086,7 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShPvqgylg
 
-145. [쿠팡] 스팸 동그란 스팸, 320g, 1개
+144. [쿠팡] 스팸 동그란 스팸, 320g, 1개
    가격: 4,970원
    판매처 정가: 10,760원 대비 54%↓
    등록: 2026-12-29 18:59  (판매가 확인)
@@ -1102,175 +1094,175 @@
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShQzKAkJo
 
-146. [쿠팡] 해태제과 오예스 BIG 위시케이크
+145. [쿠팡] 해태제과 오예스 BIG 위시케이크
    가격: 4,580원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShtVSjiLs
 
-147. [쿠팡] 벡셀 베이직 알카라인 AA건전지 48개입
+146. [쿠팡] 벡셀 베이직 알카라인 AA건전지 48개입
    가격: 18,490원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShs2ZZHgW
 
-148. [쿠팡] 레노버 샤오신 프로 13 태블릿 pc 13인치 8gb
+147. [쿠팡] 레노버 샤오신 프로 13 태블릿 pc 13인치 8gb
    가격: 353,300원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShtt182lU
 
-149. [쿠팡] 조공용 내꺼용?) 김정문알로에 라 센스 로에 큐어 피토 그린 앰플S 2개
+148. [쿠팡] 조공용 내꺼용?) 김정문알로에 라 센스 로에 큐어 피토 그린 앰플S 2개
    가격: 17,900원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShsaFmXFQ
 
-150. [쿠팡] 벨킨 울트라차지 45W 고속 충전 보조배터리 10000mAh
+149. [쿠팡] 벨킨 울트라차지 45W 고속 충전 보조배터리 10000mAh
    가격: 59,900원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShsBQZFdI
 
-151. [쿠팡] 히말라야 립케어 립밤 10g 3개
+150. [쿠팡] 히말라야 립케어 립밤 10g 3개
    가격: 5,850원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShrJpjhdI
 
-152. [쿠팡] 대천김 재래김, 22g, 10개
+151. [쿠팡] 대천김 재래김, 22g, 10개
    가격: 13,900원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShrh20pUa
 
-153. [쿠팡] 암바사 제로 밀크소다 345ml 24캔
+152. [쿠팡] 암바사 제로 밀크소다 345ml 24캔
    가격: 13,050원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShqRTDEVE
 
-154. [쿠팡] 코카콜라 환타 오렌지, 300ml, 24개
+153. [쿠팡] 코카콜라 환타 오렌지, 300ml, 24개
    가격: 13,440원
    등록: 2026-12-29 18:42  (판매가 확인)
    마감: 2026-12-30 18:42
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShqpKkNhI
 
-155. [쿠팡] 씨그램 플레인 무라벨, 350ml, 24개
+154. [쿠팡] 씨그램 플레인 무라벨, 350ml, 24개
    가격: 10,230원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShpYna8zY
 
-156. [쿠팡] 순샘 베이킹소다 피톤치드향 주방세제 리필 1.4L 3개
+155. [쿠팡] 순샘 베이킹소다 피톤치드향 주방세제 리필 1.4L 3개
    가격: 6,280원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShpxeARNs
 
-157. [쿠팡] Artwon 높이형 3단 이동 세탁바구니
+156. [쿠팡] Artwon 높이형 3단 이동 세탁바구니
    가격: 33,990원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jSho6ilz0C
 
-158. [쿠팡] 카레여왕 망고 앤 바나나 달콤한맛 108g 4개
+157. [쿠팡] 카레여왕 망고 앤 바나나 달콤한맛 108g 4개
    가격: 11,900원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShoEM04Ye
 
-159. [쿠팡] 스탠리 퀜처 H2.0 플로우스테이트 텀블러
+158. [쿠팡] 스탠리 퀜처 H2.0 플로우스테이트 텀블러
    가격: 29,550원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShodUSQ6S
 
-160. [쿠팡] 평창수 무라벨 생수, 2L, 30개
+159. [쿠팡] 평창수 무라벨 생수, 2L, 30개
    가격: 17,050원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShnMFdmXA
 
-161. [쿠팡] 카시오 MTP 1183E 7A 입문용 시계 품절주의
+160. [쿠팡] 카시오 MTP 1183E 7A 입문용 시계 품절주의
    가격: 34,530원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShnlypQCO
 
-162. [쿠팡] 케이스티파이 Red 미러 맥세이프 갤럭시&아이폰 휴대폰 케이스
+161. [쿠팡] 케이스티파이 Red 미러 맥세이프 갤럭시&아이폰 휴대폰 케이스
    가격: 67,370원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShmUf0dsO
 
-163. [쿠팡] 이니스프리 비자 트러블 토너 170ml + 25ml + 로션 100ml + 25ml 세트, 1세트
+162. [쿠팡] 이니스프리 비자 트러블 토너 170ml + 25ml + 로션 100ml + 25ml 세트, 1세트
    가격: 12,860원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShmtjIBPg
 
-164. [쿠팡] 이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개
+163. [쿠팡] 이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개
    가격: 12,920원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShl1KfBlY
 
-165. [쿠팡] 에뛰드하우스 립 앤 아이 리무버, 250ml, 1개
+164. [쿠팡] 에뛰드하우스 립 앤 아이 리무버, 250ml, 1개
    가격: 4,310원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShlAvOl0S
 
-166. [쿠팡] 바세린 립 테라피 립밤, 코코아버터, 7g, 3개
+165. [쿠팡] 바세린 립 테라피 립밤, 코코아버터, 7g, 3개
    가격: 7,600원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShk9nBAUC
 
-167. [쿠팡] 에자키글리코 쵸콧토풋친푸린 커스터드 미니푸딩 120gx[2개묶음]
+166. [쿠팡] 에자키글리코 쵸콧토풋친푸린 커스터드 미니푸딩 120gx[2개묶음]
    가격: 5,590원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShkH9hO5A
 
-168. [쿠팡] 바프 미니 파티박스 그린 5종 x 5p 세트
+167. [쿠팡] 바프 미니 파티박스 그린 5종 x 5p 세트
    가격: 15,400원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShkhktC7E
 
-169. [쿠팡] Toocki GaN PPS 3포트 2C1A 초고속 충전 4구 4000W 고용량 큐브 멀티탭
+168. [쿠팡] Toocki GaN PPS 3포트 2C1A 초고속 충전 4구 4000W 고용량 큐브 멀티탭
    가격: 23,900원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41
    출처: 쿠팡
    제휴 링크: https://link.coupang.com/a/jShjP7GdcO
 
-170. [쿠팡] 브리츠 블루투스 스테레오 헤드폰 BT4000 ANC Plus
+169. [쿠팡] 브리츠 블루투스 스테레오 헤드폰 BT4000 ANC Plus
    가격: 69,900원
    등록: 2026-12-29 18:41  (판매가 확인)
    마감: 2026-12-30 18:41

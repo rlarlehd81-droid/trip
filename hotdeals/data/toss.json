@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-30T18:15:01+09:00",
+ "updated_at": "2026-12-30T18:25:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 23,
  "deals": [
+  {
+   "id": "044d2eb0ed",
+   "title": "초록매실 스파클링 제로, 350ml, 24캔",
+   "price": "6,950원",
+   "image": "https://shopping.toss.im/live/taca/ai/Yzk2N2Ix/QUkzbmNtYTJEYVVweU5OS2xqbncvU0dMR0FVZG5INGJTOFcvNERZYU5GOFo.png",
+   "url": "https://toss.shopping/_m/byNa4mqv",
+   "expires_at": "2026-12-31T18:20:27+09:00"
+  },
   {
    "id": "f749a0e4e9",
    "title": "브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩",
@@ -178,14 +186,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/OTI5NmMz/QU9rODFiT0tFM0pOVlc2SnRyU1JOSTZTNWF0cFhWaXUwNmx6cWl4dXFkTmw.png",
    "url": "https://toss.shopping/_m/ZQRWcLfp",
    "expires_at": "2026-12-30T19:20:51+09:00"
-  },
-  {
-   "id": "dc1ac61f5f",
-   "title": "유한메디카 징코 플러스엔탑 혈행 기억력 케어, 60정, 2개",
-   "price": "11,440원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/ZTQwZmI1/V2VtRmE0NldZMXNoMnlqZWY1MmM0ZEgwMXk0ZkpCNm44Zkh2aDZmUzRIZz0.png",
-   "url": "https://toss.shopping/_m/376OXT4f",
-   "expires_at": "2026-12-30T18:20:38+09:00"
   }
  ]
 }
