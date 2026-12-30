@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T11:15:02+09:00",
+ "updated_at": "2026-12-30T11:25:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "dd942b5b57",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
    "url": "https://toss.shopping/_m/H8C2XZco",
    "expires_at": "2026-12-30T11:36:23+09:00"
-  },
-  {
-   "id": "e67731bbb6",
-   "title": "롯데칠성음료 펩시콜라 제로슈거 라임향, 190ml, 30개",
-   "price": "7,725원",
-   "image": "https://shopping.toss.im/live/taca/ai/ZDUxM2U5/QVBtcklJOGtYWmh2SFJ4bkhUcURtZWNQQk9ZeGs0ZTV4c2FqN25pQlZQLzQ.png",
-   "url": "https://toss.shopping/_m/BfQIz854",
-   "expires_at": "2026-12-30T11:21:07+09:00"
   }
  ]
 }
