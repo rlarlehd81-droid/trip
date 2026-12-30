@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-30T11:25:02+09:00",
+ "updated_at": "2026-12-30T11:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 26,
  "deals": [
+  {
+   "id": "ac6f08695d",
+   "title": "맛꾼 구운란, 대란, 30구, 1개",
+   "price": "10,500원",
+   "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
+   "url": "https://toss.shopping/_m/FnUvjgkA",
+   "expires_at": "2026-12-31T11:40:35+09:00"
+  },
+  {
+   "id": "a0727e9855",
+   "title": "웅진식품 더 빅토리아 탄산음료 망고스틴+패션후르츠, 500ml, 40개",
+   "price": "9,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/ODgxODA0/RW54cEZPVHNzMlRKdEJQelhSdmtqTFpNNUl5U3Mwc1FiU3l6Ykcxc1pJTT0.png",
+   "url": "https://toss.shopping/_m/Vpd9U27p",
+   "expires_at": "2026-12-31T11:40:29+09:00"
+  },
   {
    "id": "dd942b5b57",
    "title": "하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개",
@@ -194,14 +210,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-24/b8c21c2e-58a7-43db-af8e-74fd91c6e04a.jpeg",
    "url": "https://toss.shopping/_m/tH820Etv",
    "expires_at": "2026-12-30T11:51:17+09:00"
-  },
-  {
-   "id": "2129618ff4",
-   "title": "스파클 생수, 무라벨, 2L, 24개",
-   "price": "11,990원",
-   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
-   "url": "https://toss.shopping/_m/H8C2XZco",
-   "expires_at": "2026-12-30T11:36:23+09:00"
   }
  ]
 }
