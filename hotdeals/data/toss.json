@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T12:45:02+09:00",
+ "updated_at": "2026-12-30T13:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 24,
  "deals": [
   {
    "id": "633c9aae3f",
@@ -194,14 +194,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MThmNTll/QUxOaHNZd1p6Snl4NUxFalBQV2d5MFZTa3FXc3lsRjhVeDJ5MnZRdElWR1Q.png",
    "url": "https://toss.shopping/_m/5ITcRPJ6",
    "expires_at": "2026-12-30T14:40:27+09:00"
-  },
-  {
-   "id": "bb2bc1b6e1",
-   "title": "농심 신라면, 120g, 5개입, 2봉 + 안성탕면, 125g, 5개입, 1봉 + 너구리, 120g, 5개입, 1봉",
-   "price": "8,820원",
-   "image": "https://shopping.toss.im/live/taca/ai/MDk3YzY0/QU16UDhGeGVxMWU3L2VaZSt6dXdWNnV6RkdqUk94QzFKT2hVa0FHbFJHLys.png",
-   "url": "https://toss.shopping/_m/BR9vYecj",
-   "expires_at": "2026-12-30T13:25:18+09:00"
   }
  ]
 }
