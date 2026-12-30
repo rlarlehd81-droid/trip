@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:15:02+09:00",
+ "updated_at": "2026-12-30T16:25:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 172,
+ "total": 171,
  "deals": [
   {
    "id": "d383c33fa0",
@@ -1738,19 +1738,6 @@
    "registered": "2026-12-30T07:36:36+09:00",
    "expires_at": "2026-12-31T07:36:36+09:00",
    "price_as_of": "12/30 오전 7:36 기준"
-  },
-  {
-   "id": "70bd4dfa1e",
-   "shop": "11번가",
-   "title": "브라운 전기면도기 9 pro plus 울트라씬+휴대용면도기+레디백+질레트+올영2만",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9712963918/B.webp",
-   "price": "269,000원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9712963918",
-   "heat": 2,
-   "registered": "2026-12-29T16:20:17+09:00",
-   "expires_at": "2026-12-30T16:20:17+09:00",
-   "price_as_of": "12/29 오후 4:20 기준"
   },
   {
    "id": "ee986d4f38",
