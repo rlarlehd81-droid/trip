@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T18:35:02+09:00",
+ "updated_at": "2026-12-31T18:42:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 16,
  "deals": [
+  {
+   "id": "fe3573629d",
+   "title": "햇반 흑미밥 3입 + 발아현미밥 3입, 130g, 6개",
+   "price": "4,490원",
+   "image": "https://shopping.toss.im/live/temp/2026-11-30/68b2c36c-1f3e-4c2b-a9d1-0259f3b627d6.png",
+   "url": "https://toss.shopping/_m/5DdGda0i",
+   "expires_at": "2027-01-01T18:35:26+09:00"
+  },
   {
    "id": "39f9f8dba8",
    "title": "예진원 ABC주스, 80ml, 100개",
@@ -122,14 +130,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MDAyOTEz/Y2h0MjNQSndtV3NOanZHMDlNdUdTdzQwT1R1YnpzYUVaUXM1ZTVwMDVwUT0.png",
    "url": "https://toss.shopping/_m/nTafwRlv",
    "expires_at": "2026-12-31T19:10:31+09:00"
-  },
-  {
-   "id": "06a5926eb3",
-   "title": "콕스타 2in1 솔트 페퍼 전동 그라인더, 0.2L, 1개",
-   "price": "24,590원",
-   "image": "https://shopping.toss.im/live/taca/ai/Y2ZkMGMx/QUwrbTdueUlXV2EzVmFTNXlhdnJablpVVzltQlZhUy8vcXZiUmhGVUJMLys.png",
-   "url": "https://toss.shopping/_m/rQDrECyv",
-   "expires_at": "2026-12-31T18:35:24+09:00"
   }
  ]
 }
