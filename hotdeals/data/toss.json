@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T16:15:02+09:00",
+ "updated_at": "2026-12-31T16:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 21,
  "deals": [
   {
    "id": "dacb1ae076",
@@ -170,30 +170,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/MTUxOWY1/TWMxaCtjWXZUdzZjZWZqcE01T09IbU16dVBHTzFqV2FaTVJGR3IzVXFMRT0.png",
    "url": "https://toss.shopping/_m/zy8J6ENi",
    "expires_at": "2026-12-31T17:06:19+09:00"
-  },
-  {
-   "id": "ab21d3af54",
-   "title": "카프 휴대용 무선 핸디 롤링 스포츠 마사지건 KF-RL01, 화이트, 1개",
-   "price": "16,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-08/d35278a8-925e-4409-9b30-ec2d6d84fa1d.png",
-   "url": "https://toss.shopping/_m/Hxa3VcGr",
-   "expires_at": "2026-12-31T16:26:15+09:00"
-  },
-  {
-   "id": "cc354db3f0",
-   "title": "메이지 얀얀 초콜릿맛, 50g, 10개입",
-   "price": "6,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-18/5c1a6eb7-fde9-4752-814d-5542fe603d4f.jpeg",
-   "url": "https://toss.shopping/_m/t2qOgJIC",
-   "expires_at": "2026-12-31T16:26:05+09:00"
-  },
-  {
-   "id": "6cdfcd9e41",
-   "title": "소소락 오색 수라상 떡국떡, 600g, 3개",
-   "price": "8,500원",
-   "image": "https://shopping.toss.im/live/taca/ai/N2ZlNzUz/UFljclMrM0pubVB6bE5qS0U0K2hiajhkUjhkc0hHSWV3SEdnSHJkdzJmZz0.png",
-   "url": "https://toss.shopping/_m/neZi6uko",
-   "expires_at": "2026-12-31T16:25:59+09:00"
   }
  ]
 }
