@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T14:15:02+09:00",
+ "updated_at": "2026-12-31T14:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 23,
+ "total": 22,
  "deals": [
   {
    "id": "8990322bf0",
@@ -178,14 +178,6 @@
    "image": "https://shopping.toss.im/ebb/live/product/911498015/ebb58ea7-b4ca-491d-b8d1-1a7aad667166.jpg",
    "url": "https://toss.shopping/_m/z4TIfk2t",
    "expires_at": "2026-12-31T14:55:45+09:00"
-  },
-  {
-   "id": "08bc7247e1",
-   "title": "롯데 칸쵸 초코호빵 4입 x 2봉",
-   "price": "5,750원",
-   "image": "https://shopping.toss.im/live/temp/2026-12-29/b4561d4a-52a4-4c7c-8be2-47fb0a47a41f.jpeg",
-   "url": "https://toss.shopping/_m/zTJ2JVym",
-   "expires_at": "2026-12-31T14:40:40+09:00"
   }
  ]
 }
