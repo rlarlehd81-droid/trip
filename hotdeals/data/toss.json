@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T18:25:02+09:00",
+ "updated_at": "2026-12-31T18:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 17,
+ "total": 16,
  "deals": [
   {
    "id": "39f9f8dba8",
@@ -130,14 +130,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/Y2ZkMGMx/QUwrbTdueUlXV2EzVmFTNXlhdnJablpVVzltQlZhUy8vcXZiUmhGVUJMLys.png",
    "url": "https://toss.shopping/_m/rQDrECyv",
    "expires_at": "2026-12-31T18:35:24+09:00"
-  },
-  {
-   "id": "8dc1b89254",
-   "title": "동아오츠카 나랑드사이다 제로, 오리지널, 345ml, 24개",
-   "price": "16,500원",
-   "image": "https://shopping.toss.im/live/temp/2025-08-16/583742ce-0d94-4d21-b53f-341a22dc0bc6.jpeg",
-   "url": "https://toss.shopping/_m/3MtzC3Pw",
-   "expires_at": "2026-12-31T18:25:19+09:00"
   }
  ]
 }
