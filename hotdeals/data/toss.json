@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T15:45:02+09:00",
+ "updated_at": "2026-12-31T16:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 23,
+ "total": 24,
  "deals": [
+  {
+   "id": "dacb1ae076",
+   "title": "동원 고추참치, 85g, 6캔",
+   "price": "5,399원",
+   "image": "https://shopping.toss.im/live/temp/2026-05-21/c25fbd51-aa72-45ae-9d4c-f84f6ceaf692.jpeg",
+   "url": "https://toss.shopping/_m/difyV17f",
+   "expires_at": "2027-01-01T16:10:59+09:00"
+  },
   {
    "id": "d53b24b333",
    "title": "퍼실 딥클린 라벤더젤 세탁세제, 일반드럼겸용, 리필, 1.5L, 2개",
