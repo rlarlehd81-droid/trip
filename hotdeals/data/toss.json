@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T11:45:02+09:00",
+ "updated_at": "2026-12-31T12:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 26,
  "deals": [
+  {
+   "id": "2c0c6de7b7",
+   "title": "프렌치카페 카페믹스 오리진 11g 160개",
+   "price": "16,000원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MGMzM2Qy/QU9hZXd4MUpxNXgrZmtGMTI2K1d6MFNNOC9nZFUyMEg0dTJiK0FlNlZJZjQ.png",
+   "url": "https://toss.shopping/_m/vHs79iz1",
+   "expires_at": "2027-01-01T12:10:23+09:00"
+  },
   {
    "id": "1a59079aff",
    "title": "칠성사이다 제로, 210ml, 30캔",
