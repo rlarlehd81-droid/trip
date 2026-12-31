@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-31T11:35:02+09:00",
+ "updated_at": "2026-12-31T11:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 25,
  "deals": [
+  {
+   "id": "1a59079aff",
+   "title": "칠성사이다 제로, 210ml, 30캔",
+   "price": "7,675원",
+   "image": "https://shopping.toss.im/live/taca/ai/NjJhMzA2/S1dkN2VkZXpwYXhLWEZLVHRhZXRiY3RKVXBZOHRJbHBvMHYybGx5MHFXaz0.png",
+   "url": "https://toss.shopping/_m/zXs6n6B7",
+   "expires_at": "2027-01-01T11:41:16+09:00"
+  },
+  {
+   "id": "f7640fcfbd",
+   "title": "비비드키친 저칼로리 양념치킨소스, 290g, 1개 + 저칼로리 스위트칠리소스, 280g, 1개 + 저칼로리 숯불매콤소스, 290g, 1개, 1세트",
+   "price": "7,500원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MzkzYTdm/QUphMGFUeUlTOWhtUzJtV2MwdWNrMDB0UzJTUzByU05hOWEwcld2VXRGTFU.png",
+   "url": "https://toss.shopping/_m/lzQkJVa9",
+   "expires_at": "2027-01-01T11:36:25+09:00"
+  },
   {
    "id": "f892df5f73",
    "title": "오엘라 유리창 진공 청소기, OA-WC01, 블랙, 1개",
@@ -186,22 +202,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-17/60b73839-18ce-4d3b-bde1-8054e556aae3.jpeg",
    "url": "https://toss.shopping/_m/rWsq9ioa",
    "expires_at": "2026-12-31T12:25:33+09:00"
-  },
-  {
-   "id": "ac6f08695d",
-   "title": "맛꾼 구운란, 대란, 30구, 1개",
-   "price": "10,500원",
-   "image": "https://shopping.toss.im/live/temp/2026-01-27/1bf55bed-c772-4d55-9035-2a657f24e3b3.jpeg",
-   "url": "https://toss.shopping/_m/FnUvjgkA",
-   "expires_at": "2026-12-31T11:40:35+09:00"
-  },
-  {
-   "id": "a0727e9855",
-   "title": "웅진식품 더 빅토리아 탄산음료 망고스틴+패션후르츠, 500ml, 40개",
-   "price": "9,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/ODgxODA0/RW54cEZPVHNzMlRKdEJQelhSdmtqTFpNNUl5U3Mwc1FiU3l6Ykcxc1pJTT0.png",
-   "url": "https://toss.shopping/_m/Vpd9U27p",
-   "expires_at": "2026-12-31T11:40:29+09:00"
   }
  ]
 }
