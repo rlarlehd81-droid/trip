@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:45:02+09:00",
+ "updated_at": "2026-12-31T10:05:03+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "11번가",
   "옥션"
  ],
- "total": 158,
+ "total": 157,
  "deals": [
   {
    "id": "d44963e44d",
@@ -1585,19 +1585,6 @@
    "registered": "2026-12-31T08:02:34+09:00",
    "expires_at": "2027-01-01T08:02:34+09:00",
    "price_as_of": "12/31 오전 8:02 기준"
-  },
-  {
-   "id": "f822d6751a",
-   "shop": "11번가",
-   "title": "몽키핸즈 알카라인 고성능 건전지 AA AAA 48개입",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9639556484/B.webp",
-   "price": "13,010원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9639556484",
-   "heat": 2,
-   "registered": "2026-12-30T09:55:59+09:00",
-   "expires_at": "2026-12-31T09:55:59+09:00",
-   "price_as_of": "12/30 오전 9:55 기준"
   },
   {
    "id": "5ce9d0509e",
