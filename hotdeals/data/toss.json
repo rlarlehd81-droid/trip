@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T09:45:02+09:00",
+ "updated_at": "2026-12-31T11:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 24,
+ "total": 25,
  "deals": [
+  {
+   "id": "f892df5f73",
+   "title": "오엘라 유리창 진공 청소기, OA-WC01, 블랙, 1개",
+   "price": "15,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YjE1MWU0/UExtR1R1ZG1ZN0o5bVp6WmpzWThiTHdrUTdaaG02TWJSa1ZPYmZuNHZXST0.png",
+   "url": "https://toss.shopping/_m/zCsMFChg",
+   "expires_at": "2027-01-01T11:26:20+09:00"
+  },
   {
    "id": "e71e3c5950",
    "title": "차칸 라벤더향 실내건조 세탁세제, 2.5L, 4개",
