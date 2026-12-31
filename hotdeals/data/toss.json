@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T21:45:01+09:00",
+ "updated_at": "2027-01-01T01:45:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 16,
  "deals": [
+  {
+   "id": "03f45ddb63",
+   "title": "김치한상 전라도 포기김치, 10kg, 1개",
+   "price": "28,600원",
+   "image": "https://shopping.toss.im/live/temp/2026-07-01/cf17ce4f-2ce8-4e4d-b48f-36132d56b3bd.jpeg",
+   "url": "https://toss.shopping/_m/Dyi0PuAv",
+   "expires_at": "2027-01-02T01:35:19+09:00"
+  },
   {
    "id": "d5ccd9b962",
    "title": "대천김 들기름 캔김 30g x 5캔",
