@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T17:35:02+09:00",
+ "updated_at": "2026-12-31T17:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 20,
+ "total": 19,
  "deals": [
   {
    "id": "39f9f8dba8",
@@ -154,14 +154,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-11-30/71b93be4-037e-44f5-9831-86026be62f63.jpeg",
    "url": "https://toss.shopping/_m/FQxh7Zay",
    "expires_at": "2026-12-31T18:05:51+09:00"
-  },
-  {
-   "id": "681f8f1c9b",
-   "title": "시골두부 부침 찌개 겸용 번들, 300g, 2개",
-   "price": "2,800원",
-   "image": "https://shopping.toss.im/live/temp/2026-09-03/149cad72-6876-4c78-b7b4-1493aee70bf7.jpg",
-   "url": "https://toss.shopping/_m/JaB3ysWx",
-   "expires_at": "2026-12-31T17:41:11+09:00"
   }
  ]
 }
