@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T17:45:02+09:00",
+ "updated_at": "2026-12-31T18:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 19,
+ "total": 18,
  "deals": [
   {
    "id": "39f9f8dba8",
@@ -146,14 +146,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/Yzk2N2Ix/QUkzbmNtYTJEYVVweU5OS2xqbncvU0dMR0FVZG5INGJTOFcvNERZYU5GOFo.png",
    "url": "https://toss.shopping/_m/byNa4mqv",
    "expires_at": "2026-12-31T18:20:27+09:00"
-  },
-  {
-   "id": "f749a0e4e9",
-   "title": "브릭홈 더퓨어 3겹 천연펄프 뽑아쓰는 키친타올, 100매, 10팩",
-   "price": "6,640원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-30/71b93be4-037e-44f5-9831-86026be62f63.jpeg",
-   "url": "https://toss.shopping/_m/FQxh7Zay",
-   "expires_at": "2026-12-31T18:05:51+09:00"
   }
  ]
 }
