@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:35:02+09:00",
+ "updated_at": "2026-12-31T12:45:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "G마켓"
  ],
- "total": 156,
+ "total": 155,
  "deals": [
   {
    "id": "d44963e44d",
@@ -1529,19 +1529,6 @@
    "registered": "2026-12-31T08:02:34+09:00",
    "expires_at": "2027-01-01T08:02:34+09:00",
    "price_as_of": "12/31 오전 8:02 기준"
-  },
-  {
-   "id": "633c9aae3f",
-   "shop": "토스",
-   "title": "빙그레 바나나맛우유, 240ml, 12개",
-   "image": "https://shopping.toss.im/live/taca/ai/ODFhMDc0/TWZxRHZPVEx6SE5lRFhZRGcvQVp6UDBENWpST3p4M0Q0UHl3dXg4QnprUT0.png",
-   "price": "10,770원",
-   "note": "",
-   "url": "https://toss.shopping/_m/HsUa9W0a",
-   "heat": 1,
-   "registered": "2026-12-30T12:40:19+09:00",
-   "expires_at": "2026-12-31T12:40:19+09:00",
-   "price_as_of": "12/30 오후 12:40 기준"
   },
   {
    "id": "50d761487b",
