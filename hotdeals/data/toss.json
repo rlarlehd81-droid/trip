@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T08:25:02+09:00",
+ "updated_at": "2026-12-31T09:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 25,
+ "total": 24,
  "deals": [
   {
    "id": "e71e3c5950",
@@ -194,14 +194,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/ODgxODA0/RW54cEZPVHNzMlRKdEJQelhSdmtqTFpNNUl5U3Mwc1FiU3l6Ykcxc1pJTT0.png",
    "url": "https://toss.shopping/_m/Vpd9U27p",
    "expires_at": "2026-12-31T11:40:29+09:00"
-  },
-  {
-   "id": "dd942b5b57",
-   "title": "하이뮨 프로틴 밸런스 액티브 제로, 밤티라미수, 250ml, 18개",
-   "price": "16,900원",
-   "image": "https://shopping.toss.im/live/temp/2025-07-28/0c4bf6fe-c2e8-40ee-aeb6-ce062de0c2ce.jpeg",
-   "url": "https://toss.shopping/_m/ppMzzUMA",
-   "expires_at": "2026-12-31T09:41:07+09:00"
   }
  ]
 }
