@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:25:02+09:00",
+ "updated_at": "2026-12-31T12:35:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "G마켓"
  ],
- "total": 158,
+ "total": 156,
  "deals": [
   {
    "id": "d44963e44d",
@@ -1559,19 +1559,6 @@
    "price_as_of": "12/31 오전 8:02 기준"
   },
   {
-   "id": "862f7189fa",
-   "shop": "토스",
-   "title": "동아제약 템포 레귤러 오리지널 탐폰, 중형, 40개, 1박스 + 슈퍼6P 증정",
-   "image": "https://shopping.toss.im/live/temp/2026-11-17/60b73839-18ce-4d3b-bde1-8054e556aae3.jpeg",
-   "price": "14,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/rWsq9ioa",
-   "heat": 1,
-   "registered": "2026-12-30T12:25:33+09:00",
-   "expires_at": "2026-12-31T12:25:33+09:00",
-   "price_as_of": "12/30 오후 12:25 기준"
-  },
-  {
    "id": "0df45e250a",
    "shop": "쿠팡",
    "title": "아이리버 노이즈캔슬링 갤럭시 컴퓨터 알루미늄 유선 이어폰 3.5mm, ICP-G510, 블랙",
@@ -1585,19 +1572,6 @@
    "registered": "2026-12-31T08:02:34+09:00",
    "expires_at": "2027-01-01T08:02:34+09:00",
    "price_as_of": "12/31 오전 8:02 기준"
-  },
-  {
-   "id": "7c49977499",
-   "shop": "G마켓",
-   "title": "스페인산 참삼겹살 500g X 6팩 총 3kg",
-   "image": "https://gdimg.gmarket.co.kr/4920726046/still/600",
-   "price": "26,980원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4920726046",
-   "heat": 2,
-   "registered": "2026-12-30T12:25:27+09:00",
-   "expires_at": "2026-12-31T12:25:27+09:00",
-   "price_as_of": "12/30 오후 12:25 기준"
   },
   {
    "id": "5ce9d0509e",

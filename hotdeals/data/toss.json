@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T12:15:02+09:00",
+ "updated_at": "2026-12-31T12:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 26,
+ "total": 25,
  "deals": [
   {
    "id": "2c0c6de7b7",
@@ -202,14 +202,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/ODFhMDc0/TWZxRHZPVEx6SE5lRFhZRGcvQVp6UDBENWpST3p4M0Q0UHl3dXg4QnprUT0.png",
    "url": "https://toss.shopping/_m/HsUa9W0a",
    "expires_at": "2026-12-31T12:40:19+09:00"
-  },
-  {
-   "id": "862f7189fa",
-   "title": "동아제약 템포 레귤러 오리지널 탐폰, 중형, 40개, 1박스 + 슈퍼6P 증정",
-   "price": "14,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-11-17/60b73839-18ce-4d3b-bde1-8054e556aae3.jpeg",
-   "url": "https://toss.shopping/_m/rWsq9ioa",
-   "expires_at": "2026-12-31T12:25:33+09:00"
   }
  ]
 }
