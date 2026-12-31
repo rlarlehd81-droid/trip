@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:56:39+09:00",
+ "updated_at": "2026-12-31T18:57:12+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -118,6 +118,8 @@
    "price": "10,050원",
    "note": "",
    "url": "https://bestmore.net/click.php?m=auction&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF716971281",
+   "list_off": 33,
+   "list_price": "15,000원",
    "heat": 2,
    "registered": "2026-12-31T18:35:20+09:00",
    "expires_at": "2027-01-01T18:35:20+09:00",
@@ -1205,6 +1207,7 @@
    "price": "7,660원",
    "note": "",
    "url": "https://link.coupang.com/a/jVA8qgEWKy",
+   "list_off": 22,
    "heat": 1,
    "checked": true,
    "registered": "2026-12-31T18:38:56+09:00",
@@ -1219,6 +1222,7 @@
    "price": "15,670원",
    "note": "",
    "url": "https://link.coupang.com/a/jVA62Vl0Gy",
+   "list_off": 36,
    "heat": 1,
    "checked": true,
    "registered": "2026-12-31T18:38:37+09:00",
