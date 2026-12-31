@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T15:05:02+09:00",
+ "updated_at": "2026-12-31T15:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 22,
+ "total": 23,
  "deals": [
+  {
+   "id": "d53b24b333",
+   "title": "퍼실 딥클린 라벤더젤 세탁세제, 일반드럼겸용, 리필, 1.5L, 2개",
+   "price": "7,900원",
+   "image": "https://shopping.toss.im/live/temp/2026-05-27/cdd011db-12c7-48bf-b1ac-e5748b4f5396.jpeg",
+   "url": "https://toss.shopping/_m/dDW1SVYy",
+   "expires_at": "2027-01-01T15:40:54+09:00"
+  },
   {
    "id": "266ec8a8ef",
    "title": "오뚜기밥 가뿐한끼현미밥, 150g, 30개",
