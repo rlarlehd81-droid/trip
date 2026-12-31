@@ -1,44 +1,5 @@
 {
- "updated_at": "2026-12-31T06:59:11+09:00",
- "total": 2,
- "deals": [
-  {
-   "id": "event-20261231-001",
-   "deadline_label": "12월 31일 마감",
-   "ends_at": "2027-01-01T00:00:00+09:00",
-   "organizer": "NH농협카드",
-   "benefit": "NH pay 광고 퀴즈 · 1천만원 상당 경품 추첨",
-   "entry": "direct",
-   "entry_label": "홈페이지",
-   "entry_icon": "🖱️",
-   "deadline": "2026-12-31",
-   "steps": [
-    "응모하기 누르기",
-    "퀴즈 풀고 연락처 입력"
-   ],
-   "eligibility": "1인 1회 · 휴대전화 번호 입력 필요",
-   "url": "https://nhpay-action.kr/",
-   "tags": [],
-   "image": "https://nhpay-action.kr/images/sec01_title.png"
-  },
-  {
-   "id": "event-20261231-002",
-   "deadline_label": "12월 31일 마감",
-   "ends_at": "2027-01-01T00:00:00+09:00",
-   "organizer": "인천광역시 × Daum 공익캠페인",
-   "benefit": "신세계·이마트 상품권 3만원권(20명) · 메가커피(200명)",
-   "entry": "direct",
-   "entry_label": "홈페이지",
-   "entry_icon": "🖱️",
-   "deadline": "2026-12-31",
-   "steps": [
-    "캠페인 페이지 열기",
-    "응원 메시지 작성하고 서명"
-   ],
-   "eligibility": "당첨 발표 2027년 1월 8일",
-   "url": "https://campaign.daum-kg.net/2028g20incheon/index_new.html",
-   "tags": [],
-   "image": "https://campaign.daum-kg.net/2028g20incheon/img/og-image.jpg"
-  }
- ]
+ "updated_at": "2027-01-01T08:19:20+09:00",
+ "total": 0,
+ "deals": []
 }
