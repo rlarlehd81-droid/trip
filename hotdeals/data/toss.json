@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T18:37:37+09:00",
+ "updated_at": "2027-01-01T20:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 9,
+ "total": 8,
  "deals": [
   {
    "id": "d2271c9d57",
@@ -66,14 +66,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-10-07/79f529e7-dd6c-4786-b390-e65624e61e5a.jpeg",
    "url": "https://toss.shopping/_m/JUH8LL0s",
    "expires_at": "2027-01-01T20:56:01+09:00"
-  },
-  {
-   "id": "fc47a22912",
-   "title": "푸주 한돈 고추장 돼지불고기, 300g, 4개",
-   "price": "4,990원",
-   "image": "https://shopping.toss.im/live/temp/2026-07-20/fcf09a1c-3d4e-4e2a-93fb-23b126be49b1.png",
-   "url": "https://toss.shopping/_m/9XFepxzl",
-   "expires_at": "2027-01-01T20:40:47+09:00"
   }
  ]
 }
