@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-01T10:45:02+09:00",
+ "updated_at": "2027-01-01T11:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 16,
  "deals": [
+  {
+   "id": "be5647e82f",
+   "title": "국내산 전라도식 배추김치 10kg",
+   "price": "28,650원",
+   "image": "https://shopping.toss.im/live/temp/2026-04-27/9634fa2a-9b31-4557-b74d-5d0cd4a80ad7.jpeg",
+   "url": "https://toss.shopping/_m/hwjmRUEw",
+   "expires_at": "2027-01-02T11:10:51+09:00"
+  },
   {
    "id": "b9156779ac",
    "title": "보넬드 아이엠 당근 주스, 1L, 3병",
