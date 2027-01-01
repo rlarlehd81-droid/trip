@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:38:15+09:00",
+ "updated_at": "2027-01-01T18:45:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 116,
+ "total": 107,
  "deals": [
   {
    "id": "90f53cea79",
@@ -978,20 +978,6 @@
    "price_as_of": "12/31 오후 6:56 기준"
   },
   {
-   "id": "b748bb915d",
-   "shop": "G마켓",
-   "title": "오리온 초코파이 1872g(1박스)",
-   "image": "https://gdimg.gmarket.co.kr/2242561796/still/600",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2242561796",
-   "heat": 2,
-   "checked": true,
-   "registered": "2026-12-31T18:41:34+09:00",
-   "expires_at": "2027-01-01T18:41:34+09:00",
-   "price_as_of": "12/31 오후 6:41 기준"
-  },
-  {
    "id": "943c315419",
    "shop": "쿠팡",
    "title": "뷰카 베이킹소다 주방세제 레몬버베나향, 1.05L, 2개",
@@ -1560,115 +1546,6 @@
    "registered": "2026-12-31T18:48:07+09:00",
    "expires_at": "2027-01-01T18:48:07+09:00",
    "price_as_of": "12/31 오후 6:48 기준"
-  },
-  {
-   "id": "735d95b1fa",
-   "shop": "쿠팡",
-   "title": "백설 찹쌀호떡믹스 400g 2박스",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/481afd58-e852-452e-bf6a-6872c1b4bddc8057746059000714559.png",
-   "price": "5,880원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVBhLDE1cW",
-   "checked": true,
-   "registered": "2026-12-31T18:41:03+09:00",
-   "expires_at": "2027-01-01T18:41:03+09:00",
-   "price_as_of": "12/31 오후 6:41 기준"
-  },
-  {
-   "id": "665a6f473d",
-   "shop": "쿠팡",
-   "title": "새우깡, 90g, 6개",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/268741121939875-99b4745b-5715-4bf6-94ae-0878c76bcb13.jpg",
-   "price": "6,940원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVBguh2tVs",
-   "checked": true,
-   "registered": "2026-12-31T18:40:45+09:00",
-   "expires_at": "2027-01-01T18:40:45+09:00",
-   "price_as_of": "12/31 오후 6:40 기준"
-  },
-  {
-   "id": "5ed04c845b",
-   "shop": "쿠팡",
-   "title": "오뚜기 토마토 케찹 800g",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/413541920536117-3647f42a-9d0b-4d0f-9831-9b9276c0d2d3.jpg",
-   "price": "4,460원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVBfcTUyWG",
-   "checked": true,
-   "registered": "2026-12-31T18:40:27+09:00",
-   "expires_at": "2027-01-01T18:40:27+09:00",
-   "price_as_of": "12/31 오후 6:40 기준"
-  },
-  {
-   "id": "28c9fb64c5",
-   "shop": "쿠팡",
-   "title": "르샤트라섬유유연제 피오니부케향 리필, 2L, 2개",
-   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/634635959411553-3d0b19cf-3236-4081-95ce-10eb3b12aa37.png",
-   "price": "10,650원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVBdKdWVW0",
-   "checked": true,
-   "registered": "2026-12-31T18:40:10+09:00",
-   "expires_at": "2027-01-01T18:40:10+09:00",
-   "price_as_of": "12/31 오후 6:40 기준"
-  },
-  {
-   "id": "2bca872812",
-   "shop": "쿠팡",
-   "title": "태양의식후비법W차 500ml x 24개",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/32392355917862-7d938b0f-6d89-4776-bd76-b29efe6c4cee.jpg",
-   "price": "13,200원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVBaKAPNam",
-   "checked": true,
-   "registered": "2026-12-31T18:39:28+09:00",
-   "expires_at": "2027-01-01T18:39:28+09:00",
-   "price_as_of": "12/31 오후 6:39 기준"
-  },
-  {
-   "id": "d055590c91",
-   "shop": "쿠팡",
-   "title": "청정원 직화짜장 분말, 80g, 4개",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/85336777932672-3ca64f13-112e-4a15-848a-189e67831f3b.png",
-   "price": "7,660원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVA8qgEWKy",
-   "list_off": 22,
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-31T18:38:56+09:00",
-   "expires_at": "2027-01-01T18:38:56+09:00",
-   "price_as_of": "12/31 오후 6:38 기준"
-  },
-  {
-   "id": "e3df134c70",
-   "shop": "쿠팡",
-   "title": "조지아 블랙 무라벨 커피 370ml 20개",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/129299413373747-329dd76d-4db8-417c-b8ac-4b62ff55c1d1.jpg",
-   "price": "15,670원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVA62Vl0Gy",
-   "list_off": 36,
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-31T18:38:37+09:00",
-   "expires_at": "2027-01-01T18:38:37+09:00",
-   "price_as_of": "12/31 오후 6:38 기준"
-  },
-  {
-   "id": "8262e56f93",
-   "shop": "쿠팡",
-   "title": "바리스타룰스 로어슈거 에스프레소 라떼, 250ml, 3개",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/324031396282110-9f120db9-cf7d-4e89-8da3-eb1d946ff014.jpg",
-   "price": "6,510원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jVA5EMWPuK",
-   "heat": 1,
-   "checked": true,
-   "registered": "2026-12-31T18:38:19+09:00",
-   "expires_at": "2027-01-01T18:38:19+09:00",
-   "price_as_of": "12/31 오후 6:38 기준"
   }
  ]
 }
