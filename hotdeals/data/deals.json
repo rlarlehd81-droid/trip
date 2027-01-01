@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T08:35:04+09:00",
+ "updated_at": "2027-01-02T08:45:19+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,22 +8,51 @@
   "토스",
   "옥션"
  ],
- "total": 56,
+ "total": 46,
  "deals": [
   {
-   "id": "90f53cea79",
+   "id": "f7d690701f",
    "shop": "쿠팡",
-   "title": "2080 퓨어치약 핑크마일드민트향, 150g, 6개",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1842737200743764-732d396e-3133-4196-b15d-063b78dfbf57.jpg",
-   "price": "8,310원",
+   "title": "쟌슨빌 클래식 햄통조림, 200g, 12개",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/167916378601469-bb8297d3-e7d6-48f1-ba15-4a11deb1edfe.jpg",
+   "price": "23,200원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyGv8oCl2",
-   "list_off": 54,
-   "list_price": "18,000원",
+   "url": "https://link.coupang.com/a/jYd188zBIG",
+   "list_off": 65,
+   "list_price": "65,920원",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:45:14+09:00",
+   "expires_at": "2027-01-03T08:45:14+09:00",
+   "price_as_of": "1/2 오전 8:45 기준"
+  },
+  {
+   "id": "17777d40a5",
+   "shop": "G마켓",
+   "title": "크라운 연양갱 8번들(밤양갱+팥양갱) 4팩(총32개)",
+   "image": "https://gdimg.gmarket.co.kr/2512693532/still/600",
+   "price": "11,660원",
+   "note": "",
+   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2512693532",
+   "heat": 2,
+   "checked": true,
+   "registered": "2027-01-02T08:37:16+09:00",
+   "expires_at": "2027-01-03T08:37:16+09:00",
+   "price_as_of": "1/2 오전 8:37 기준"
+  },
+  {
+   "id": "462481fed8",
+   "shop": "쿠팡",
+   "title": "100% 국산 돌산갓김치, 5kg, 1개",
+   "image": "https://t5a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/stage/manual/038ace329ff30c7777d3ae2b2ac724798d5d2d8c3487851bfc224fde6f3c_1754992382834.jpg",
+   "price": "19,500원",
+   "note": "",
+   "url": "https://link.coupang.com/a/jYd2AklFZI",
+   "list_off": 62,
+   "list_price": "51,900원",
+   "checked": true,
+   "registered": "2027-01-02T08:45:14+09:00",
+   "expires_at": "2027-01-03T08:45:14+09:00",
+   "price_as_of": "1/2 오전 8:45 기준"
   },
   {
    "id": "895273ea76",
@@ -39,19 +68,19 @@
    "price_as_of": "1/1 오후 10:40 기준"
   },
   {
-   "id": "211fbcc8a4",
+   "id": "f42cc514ed",
    "shop": "쿠팡",
-   "title": "크린랩 이중 지퍼백, 중(M), 20개입, 3개",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/94572168958826-f52ae98f-42ca-4dfd-ab5e-2501821919b5.jpg",
-   "price": "6,870원",
+   "title": "동원보성홍차 제로 복숭아 아이스티, 500ml, 6개",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/01/21/15/3/3706b2e2-294e-4695-90b4-e3df9e71745a.png",
+   "price": "5,980원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyGW4bfRk",
-   "list_off": 51,
-   "list_price": "14,100원",
+   "url": "https://link.coupang.com/a/jYd21uee3E",
+   "list_off": 60,
+   "list_price": "15,000원",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:45:14+09:00",
+   "expires_at": "2027-01-03T08:45:14+09:00",
+   "price_as_of": "1/2 오전 8:45 기준"
   },
   {
    "id": "cbbbb00c99",
@@ -67,19 +96,17 @@
    "price_as_of": "1/1 오후 10:20 기준"
   },
   {
-   "id": "ca96c2be85",
+   "id": "81e8aa8416",
    "shop": "쿠팡",
-   "title": "대왕님표 여주쌀 진상미 [백화점 납품용 프리미엄쌀], 10kg, 1개, 상등급",
-   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/7275/6b0aed6092ccd21e550ec0fcbf1fab737a9e35f4e49233de5378af2a5e46.png",
-   "price": "59,900원",
+   "title": "코카콜라 오리지널, 190ml, 30개",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg",
+   "price": "15,790원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyHqvK74u",
-   "list_off": 39,
-   "list_price": "99,000원",
+   "url": "https://link.coupang.com/a/jYdOkWYVFs",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:31+09:00",
+   "expires_at": "2027-01-03T08:36:31+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "b75808f4cc",
@@ -95,19 +122,17 @@
    "price_as_of": "1/1 오후 10:10 기준"
   },
   {
-   "id": "1ef5332e02",
+   "id": "ad053d8fa3",
    "shop": "쿠팡",
-   "title": "지리산진사골 난각번호1번 계란 자연방사 프리미엄 유정란 달걀 40구 80구 [원산지:국산(경상남도 하동군)], 1개",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/768f/58103c4c2eb5e8ba5f98bf85918dd2b95ed6a52dab04c3c0ea1778f007ce.png",
-   "price": "26,130원",
+   "title": "LG전자 FHD 모니터 24MS500",
+   "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/8464297742539-dff47724-4b12-4567-86f5-8e9156f0a7d8.jpg",
+   "price": "152,280원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyHUv78zk",
-   "list_off": 44,
-   "list_price": "47,000원",
+   "url": "https://link.coupang.com/a/jYdNTEUp4K",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:30+09:00",
+   "expires_at": "2027-01-03T08:36:30+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "a9420fc7cf",
@@ -123,19 +148,17 @@
    "price_as_of": "1/1 오후 10:10 기준"
   },
   {
-   "id": "4ee895302d",
+   "id": "9fcf4e570f",
    "shop": "쿠팡",
-   "title": "폴메디슨 시그니처 바디워시 베이비파우더향, 1.077L, 2개",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2240282048202053-edbe493f-6865-4039-a59b-5f2f34906ae3.jpg",
-   "price": "16,470원",
+   "title": "LG 울트라기어 27G414B 27인치 FHD IPS 144Hz 게이밍 모니터",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/379075745850345-5d31580e-857d-4a33-a62f-ac3209e77610.jpg",
+   "price": "205,860원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyIqMIZj2",
-   "list_off": 58,
-   "list_price": "39,100원",
+   "url": "https://link.coupang.com/a/jYdNshMoA8",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:29+09:00",
+   "expires_at": "2027-01-03T08:36:29+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "4ad5c37203",
@@ -151,19 +174,17 @@
    "price_as_of": "1/1 오후 9:06 기준"
   },
   {
-   "id": "36d122198e",
+   "id": "140a293ea1",
    "shop": "쿠팡",
-   "title": "2080 오리지날 미세모 칫솔, 10개입, 1개",
-   "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/21844595980575-90d7661a-4321-4ef9-a19b-81a3e39229e0.jpg",
-   "price": "4,120원",
+   "title": "신제품LG 32GS75Q 32인치 QHD 180Hz 등 모니터 4종 한가위…",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/09/16/15/9/358c9070-e325-48fc-ae19-9f54ae3bf43d.jpg",
+   "price": "422,060원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyIXtdonQ",
-   "list_off": 62,
-   "list_price": "10,900원",
+   "url": "https://link.coupang.com/a/jYdM0Kpbc4",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:27+09:00",
+   "expires_at": "2027-01-03T08:36:27+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "4e4cc71fdc",
@@ -179,19 +200,17 @@
    "price_as_of": "1/1 오후 9:06 기준"
   },
   {
-   "id": "2a8d89d624",
+   "id": "232ff31a08",
    "shop": "쿠팡",
-   "title": "코멧 검정 손잡이 비닐봉투, 200개, 5L",
-   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/93835757340366-b8b00927-7111-4e10-894e-c7210e606ddb.jpg",
-   "price": "3,790원",
+   "title": "LG전자 2026 그램북 AI 14 코어5 코어 시리즈3타이탄 실버",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/92975287061287-037182da-23c5-4b93-8183-8e256a998bd5.jpg",
+   "price": "1,221,060원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyJsUVZnM",
-   "list_off": 49,
-   "list_price": "7,500원",
+   "url": "https://link.coupang.com/a/jYdMzn6jTw",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:24+09:00",
+   "expires_at": "2027-01-03T08:36:24+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "1c00c3c32b",
@@ -207,19 +226,17 @@
    "price_as_of": "1/1 오후 8:10 기준"
   },
   {
-   "id": "04d286ec1a",
+   "id": "a019be2cc0",
    "shop": "쿠팡",
-   "title": "에너자이저 맥스 AA 건전지, 8개입, 1개",
-   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/409207085753684-1ee13958-11c5-4ea0-83dc-a31fd803ba5b.jpg",
-   "price": "5,590원",
+   "title": "토레타 이온음료, 900ml, 12개",
+   "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/34568603645917-8510feeb-71b9-4288-8931-4e44f6c30727.jpg",
+   "price": "13,770원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyJYLLoLQ",
-   "list_off": 57,
-   "list_price": "12,900원",
+   "url": "https://link.coupang.com/a/jYdL8jq0S4",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:21+09:00",
+   "expires_at": "2027-01-03T08:36:21+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "373de74ea3",
@@ -235,19 +252,17 @@
    "price_as_of": "1/1 오후 7:40 기준"
   },
   {
-   "id": "02dcadacbb",
+   "id": "106c1a5cc3",
    "shop": "쿠팡",
-   "title": "2080 퓨어 치약 크리스탈솔트 화이트프레쉬민트향, 150g, 6개",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/3469625236325790-58511acb-6631-4d41-8241-8d5f2e2a475f.jpg",
-   "price": "8,460원",
+   "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 그레이",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/311842535806587-16613cc6-7376-4fb9-82cf-0791a12f08b1.jpg",
+   "price": "109,800원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyKuAu8w8",
-   "list_off": 53,
-   "list_price": "18,000원",
+   "url": "https://link.coupang.com/a/jYdLG7Jkku",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:18+09:00",
+   "expires_at": "2027-01-03T08:36:18+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "70b8c65a33",
@@ -264,19 +279,17 @@
    "price_as_of": "1/1 오후 6:37 기준"
   },
   {
-   "id": "9b2fc49804",
+   "id": "625fb9b1c6",
    "shop": "쿠팡",
-   "title": "EZn이지엔 스탠다드 더블지퍼백 소형 60매 + 중형 100매 + 대형 40매 세트, 혼합, 200개입, 1개",
-   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/982406084211637-d17fb573-3d48-4dc1-8d64-4e876653c8e6.jpg",
-   "price": "20,310원",
+   "title": "일본 롯데 SASHA 사샤 초콜릿 69g 10개",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/9d37/bab18e38868f521c70d1af9c80a9c8288a06a7404b26fccc4bebcea153a1.jpg",
+   "price": "26,760원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWyTWGwnjo",
-   "list_off": 50,
-   "list_price": "40,480원",
+   "url": "https://link.coupang.com/a/jYdLggei0i",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:15+09:00",
+   "expires_at": "2027-01-03T08:36:15+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "85068386a7",
@@ -293,19 +306,17 @@
    "price_as_of": "1/1 오후 6:37 기준"
   },
   {
-   "id": "675ed719cb",
+   "id": "74cd4761ed",
    "shop": "쿠팡",
-   "title": "2026년 햅쌀 김포 아주 고시히카리_ 고객신뢰도 1위 (5성급호텔 납품중)-백미, 특등급, 1개, 10kg",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/a66b/240fc30f986ce521be80f7e5e8594e548d8f23f0c2206f465b4b678f25b7.jpg",
-   "price": "63,000원",
+   "title": "하늘처럼 초코틴인틴 200g 2개",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/b1389973-594f-4433-b193-8a7f8c3381707629032946077931508.png",
+   "price": "5,920원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWy7eJH88G",
-   "list_off": 36,
-   "list_price": "99,000원",
+   "url": "https://link.coupang.com/a/jYdKJBM9ka",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:12+09:00",
+   "expires_at": "2027-01-03T08:36:12+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "4348d27840",
@@ -322,19 +333,17 @@
    "price_as_of": "1/1 오후 6:36 기준"
   },
   {
-   "id": "01cf5b3fef",
+   "id": "7601dcbafd",
    "shop": "쿠팡",
-   "title": "농장직송 항생제 없는 신선한 계란 대란, 60구, 1개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/f71c/268c939525d52ff078c6ba1c89187cfcfdf4a132b7416e8d1c33eef423b9.jpg",
-   "price": "19,850원",
+   "title": "Apple 2026 아이패드 mini(A20 Pro 모델)",
+   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/56704011309912-6f4eab20-70f7-4fe5-8167-9ce301cd77d3.jpg",
+   "price": "1,091,550원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWzbQ6J1rg",
-   "list_off": 28,
-   "list_price": "27,600원",
+   "url": "https://link.coupang.com/a/jYdJ5Yb69A",
    "checked": true,
-   "registered": "2027-01-01T08:40:18+09:00",
-   "expires_at": "2027-01-02T08:40:18+09:00",
-   "price_as_of": "1/1 오전 8:40 기준"
+   "registered": "2027-01-02T08:36:05+09:00",
+   "expires_at": "2027-01-03T08:36:05+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "d500c79cc7",
@@ -352,19 +361,18 @@
    "price_as_of": "1/1 오후 5:50 기준"
   },
   {
-   "id": "8e2c2c8ebf",
+   "id": "6a711988ec",
    "shop": "쿠팡",
-   "title": "샤워메이트 블루밍 바디워시 로즈 앤 체리블러썸, 900g, 2개",
-   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/177276253501721-5594e5b1-f464-4cde-9600-ea177eb76b50.jpg",
-   "price": "9,280원",
+   "title": "LG전자 통돌이 세탁기 21kg T21MX9A 방문설치",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/3410036054911914-6323140c-16d2-4089-8b12-6561ef642a00.jpg",
+   "price": "718,160원",
    "note": "",
-   "url": "https://link.coupang.com/a/jWytmulAke",
-   "list_off": 70,
-   "list_price": "30,600원",
+   "url": "https://link.coupang.com/a/jYdJEIaQWy",
+   "heat": 1,
    "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
+   "registered": "2027-01-02T08:36:00+09:00",
+   "expires_at": "2027-01-03T08:36:00+09:00",
+   "price_as_of": "1/2 오전 8:36 기준"
   },
   {
    "id": "a1c833924c",
@@ -380,21 +388,6 @@
    "price_as_of": "1/1 오후 5:40 기준"
   },
   {
-   "id": "342e43ea64",
-   "shop": "쿠팡",
-   "title": "2080 오리지날 탄력모 칫솔 세트, 10개입, 3개",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5521108209524-af037235-140d-4012-85d0-05f3cbd984ab.jpg",
-   "price": "11,080원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyxmh98Ee",
-   "list_off": 63,
-   "list_price": "29,700원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "41f7a30ebf",
    "shop": "G마켓",
    "title": "ASRock 라데온 RX 9070 Challenger D6 16GB",
@@ -406,21 +399,6 @@
    "registered": "2027-01-01T17:15:23+09:00",
    "expires_at": "2027-01-02T17:15:23+09:00",
    "price_as_of": "1/1 오후 5:15 기준"
-  },
-  {
-   "id": "65d5b72351",
-   "shop": "쿠팡",
-   "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 200개, 60L",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/238316875927424-443cd088-79c8-43ff-85f2-a0d4e321fa66.jpg",
-   "price": "9,780원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyxNHhl2i",
-   "list_off": 63,
-   "list_price": "26,560원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "d2271c9d57",
@@ -436,21 +414,6 @@
    "price_as_of": "1/1 오후 4:45 기준"
   },
   {
-   "id": "e92b0abb0c",
-   "shop": "쿠팡",
-   "title": "벡셀 알카라인 D형 건전지 LR20, 2개입, 1개",
-   "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/05/08/13/3/b27e6e64-1d26-4ad1-8242-71020d17d801.jpg",
-   "price": "3,650원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyye2bQVE",
-   "list_off": 62,
-   "list_price": "9,500원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "630a5b35f6",
    "shop": "G마켓",
    "title": "신세계푸드 치아바타 3입 3팩(총9개) 골라담기",
@@ -462,21 +425,6 @@
    "registered": "2027-01-01T16:41:18+09:00",
    "expires_at": "2027-01-02T16:41:18+09:00",
    "price_as_of": "1/1 오후 4:41 기준"
-  },
-  {
-   "id": "696a5ba5ba",
-   "shop": "쿠팡",
-   "title": "덴티본조르노 허브민트향 구취치약, 100g, 3개",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/214769729390749-d56a4b15-0bd4-42ea-a2f6-900b8c4eb3b9.jpg",
-   "price": "7,790원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyyP8dSGi",
-   "list_off": 56,
-   "list_price": "17,900원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "211f28e929",
@@ -492,21 +440,6 @@
    "price_as_of": "1/1 오후 4:05 기준"
   },
   {
-   "id": "cb381567fb",
-   "shop": "쿠팡",
-   "title": "EZn이지엔 슬라이더 지퍼백 4종 세트, 혼합, 67개입, 1개",
-   "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/64614910646334-d1bb09b5-3598-4f6e-af34-3f500e1159fa.jpg",
-   "price": "15,290원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyzlsG1e0",
-   "list_off": 51,
-   "list_price": "31,260원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "4871a0c082",
    "shop": "G마켓",
    "title": "뿌셔뿌셔 바베큐맛 90G 24개",
@@ -518,21 +451,6 @@
    "registered": "2027-01-01T15:55:46+09:00",
    "expires_at": "2027-01-02T15:55:46+09:00",
    "price_as_of": "1/1 오후 3:55 기준"
-  },
-  {
-   "id": "01a7971e87",
-   "shop": "쿠팡",
-   "title": "더담은 국내산 여왕의 만찬 우리미 수라쌀 미소진품 백미, 2kg, 1개, 특등급",
-   "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/06/25/15/7/1473991a-7ec8-46de-ace9-e0b54d38a399.png",
-   "price": "7,480원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyzRpHx1g",
-   "list_off": 46,
-   "list_price": "13,900원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "5b86aae651",
@@ -548,21 +466,6 @@
    "price_as_of": "1/1 오후 3:40 기준"
   },
   {
-   "id": "2b3d2856c6",
-   "shop": "쿠팡",
-   "title": "프리미엄 동물복지 무항생제 난각번호 2번 계란 유정란 ( 20구 / 40구 / 60구 ), 1개",
-   "image": "https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/d678/d470068ad15a04f7461593bf3f0d12587cada8544f643f3c1655e3cf7f82.png",
-   "price": "24,960원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyAoDz8Im",
-   "list_off": 45,
-   "list_price": "45,000원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "27ed0d89db",
    "shop": "토스",
    "title": "아크릴 마카롱 수세미, 10매입, 1세트",
@@ -574,21 +477,6 @@
    "registered": "2027-01-01T15:20:41+09:00",
    "expires_at": "2027-01-02T15:20:41+09:00",
    "price_as_of": "1/1 오후 3:20 기준"
-  },
-  {
-   "id": "e5e6ba9d81",
-   "shop": "쿠팡",
-   "title": "동원목장 유기농목초우유 1000ml 3병, 3개, 1L",
-   "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/3c21/59e15612b963a6f29cb6ca3d7c0e76b4902717bd1b02e6a45f9f798dbf81.jpg",
-   "price": "19,630원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyATrFndA",
-   "list_off": 15,
-   "list_price": "23,100원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "1d72c0c7ec",
@@ -604,21 +492,6 @@
    "price_as_of": "1/1 오후 2:55 기준"
   },
   {
-   "id": "f8b6423a89",
-   "shop": "쿠팡",
-   "title": "2+1 메르헨트 퍼퓸 대용량 바디워시 1.5L 플로럴머스크향 약산성 향기좋은 향좋은 바디클렌져 바디샤워 향수 샤워젤 남자 여자 남성 여성 군인 추천 1위, 3개",
-   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/89fc/b2771f0d536eb19f0c30b06d079deaf20a5217dae7b6c6ea1b37f26aad0b.jpg",
-   "price": "23,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyBpF5rSm",
-   "list_off": 60,
-   "list_price": "60,000원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "51376e7330",
    "shop": "토스",
    "title": "LG전자 그램+뷰 16MR70 포터블 노트북 모니터, 40.6cm, 1개",
@@ -630,21 +503,6 @@
    "registered": "2027-01-01T14:10:28+09:00",
    "expires_at": "2027-01-02T14:10:28+09:00",
    "price_as_of": "1/1 오후 2:10 기준"
-  },
-  {
-   "id": "8bbde4c617",
-   "shop": "쿠팡",
-   "title": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/0d2c/68db8b0e163c1edc4f65ee43d2ec1f9056b91483540893bb40ce6e2d543d.jpg",
-   "price": "5,270원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyBVHlXBA",
-   "list_off": 62,
-   "list_price": "13,900원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "34c1681b3a",
@@ -660,21 +518,6 @@
    "price_as_of": "1/1 오후 1:50 기준"
   },
   {
-   "id": "6b21092364",
-   "shop": "쿠팡",
-   "title": "에버크린팩 배접 뽑자 분리수거 쓰레기봉투 검정, 150개, 60L",
-   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/331757128666079-44853003-0a85-4787-bdf5-fef475a2b18b.jpg",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyCrmSS16",
-   "list_off": 52,
-   "list_price": "20,800원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
-  },
-  {
    "id": "0a2bd28563",
    "shop": "G마켓",
    "title": "마니커 케이준치킨텐더 1kg + 1kg",
@@ -688,21 +531,6 @@
    "registered": "2027-01-01T13:25:20+09:00",
    "expires_at": "2027-01-02T13:25:20+09:00",
    "price_as_of": "1/1 오후 1:25 기준"
-  },
-  {
-   "id": "c492467b90",
-   "shop": "쿠팡",
-   "title": "에너자이저 맥스 AAA건전지, 16개입, 1개",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/07/16/17/1/667260f8-4d0c-48ae-a1b5-a63c9eac04f8.jpg",
-   "price": "9,420원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWyCXCEzCK",
-   "list_off": 59,
-   "list_price": "22,900원",
-   "checked": true,
-   "registered": "2027-01-01T08:39:43+09:00",
-   "expires_at": "2027-01-02T08:39:43+09:00",
-   "price_as_of": "1/1 오전 8:39 기준"
   },
   {
    "id": "851136a6a9",
