@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T12:05:02+09:00",
+ "updated_at": "2027-01-01T12:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 121,
+ "total": 120,
  "deals": [
   {
    "id": "90f53cea79",
@@ -950,19 +950,6 @@
    "registered": "2026-12-31T18:56:09+09:00",
    "expires_at": "2027-01-01T18:56:09+09:00",
    "price_as_of": "12/31 오후 6:56 기준"
-  },
-  {
-   "id": "2c0c6de7b7",
-   "shop": "토스",
-   "title": "프렌치카페 카페믹스 오리진 11g 160개",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MGMzM2Qy/QU9hZXd4MUpxNXgrZmtGMTI2K1d6MFNNOC9nZFUyMEg0dTJiK0FlNlZJZjQ.png",
-   "price": "16,000원",
-   "note": "",
-   "url": "https://toss.shopping/_m/vHs79iz1",
-   "heat": 1,
-   "registered": "2026-12-31T12:10:23+09:00",
-   "expires_at": "2027-01-01T12:10:23+09:00",
-   "price_as_of": "12/31 오후 12:10 기준"
   },
   {
    "id": "b1facdb0fa",
