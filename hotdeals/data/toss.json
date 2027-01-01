@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-01T13:15:02+09:00",
+ "updated_at": "2027-01-01T14:15:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 11,
+ "total": 12,
  "deals": [
+  {
+   "id": "51376e7330",
+   "title": "LG전자 그램+뷰 16MR70 포터블 노트북 모니터, 40.6cm, 1개",
+   "price": "221,000원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/N2U1YzYw/TjJacGNaYkdTeXhwZVphR1RUeHMwN2FXWWZFV1c3YWsyMmxMVG0ya3BMRT0.png",
+   "url": "https://toss.shopping/_m/N6yEJOx7",
+   "expires_at": "2027-01-02T14:10:28+09:00"
+  },
   {
    "id": "be5647e82f",
    "title": "국내산 전라도식 배추김치 10kg",
