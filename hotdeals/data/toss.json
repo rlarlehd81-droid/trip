@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-01T15:05:02+09:00",
+ "updated_at": "2027-01-01T15:25:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 11,
+ "total": 12,
  "deals": [
+  {
+   "id": "27ed0d89db",
+   "title": "아크릴 마카롱 수세미, 10매입, 1세트",
+   "price": "10,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MjU3ZmRi/QU44amtBWVNGeTkvbk5zSUNRdzBsN3pibG1NTDZSdG02Ujdvcm1UMFlsemk.png",
+   "url": "https://toss.shopping/_m/vsij9ANi",
+   "expires_at": "2027-01-02T15:20:41+09:00"
+  },
   {
    "id": "51376e7330",
    "title": "LG전자 그램+뷰 16MR70 포터블 노트북 모니터, 40.6cm, 1개",
