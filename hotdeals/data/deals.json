@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:55:01+09:00",
+ "updated_at": "2027-01-01T18:15:01+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 122,
+ "total": 121,
  "deals": [
   {
    "id": "90f53cea79",
@@ -972,19 +972,6 @@
    "registered": "2026-12-31T18:56:09+09:00",
    "expires_at": "2027-01-01T18:56:09+09:00",
    "price_as_of": "12/31 오후 6:56 기준"
-  },
-  {
-   "id": "d78ffb8a52",
-   "shop": "G마켓",
-   "title": "닥터스베스트 옵티MSM 1500mg 120정 3통",
-   "image": "https://gdimg.gmarket.co.kr/2904299207/still/600",
-   "price": "33,080원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2904299207",
-   "heat": 2,
-   "registered": "2026-12-31T18:10:17+09:00",
-   "expires_at": "2027-01-01T18:10:17+09:00",
-   "price_as_of": "12/31 오후 6:10 기준"
   },
   {
    "id": "943c315419",
