@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:05:02+09:00",
+ "updated_at": "2027-01-01T15:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 118,
+ "total": 117,
  "deals": [
   {
    "id": "90f53cea79",
@@ -860,21 +860,6 @@
    "registered": "2027-01-01T08:23:05+09:00",
    "expires_at": "2027-01-02T08:23:05+09:00",
    "price_as_of": "1/1 오전 8:23 기준"
-  },
-  {
-   "id": "daa65a235a",
-   "shop": "G마켓",
-   "title": "삼립호빵 개별포장 호빵25입+말랑이 증정",
-   "image": "https://gdimg.gmarket.co.kr/3267983596/still/600",
-   "price": "19,720원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3267983596",
-   "list_off": 10,
-   "list_price": "21,900원",
-   "heat": 2,
-   "registered": "2026-12-31T15:10:48+09:00",
-   "expires_at": "2027-01-01T15:10:48+09:00",
-   "price_as_of": "12/31 오후 3:10 기준"
   },
   {
    "id": "b471209473",
