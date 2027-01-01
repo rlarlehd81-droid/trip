@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-01T16:15:02+09:00",
+ "updated_at": "2027-01-01T16:55:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 10,
+ "total": 11,
  "deals": [
+  {
+   "id": "d2271c9d57",
+   "title": "맥스컷 다이어트 허리업, 7g, 10포, 1박스",
+   "price": "14,900원",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/N2FiYTI5/QUljMFl4UmJXNVR3aWV2bkM3YTBlOU41UzRRMHd0eWpwTFVyV2t0YWxLVzA.png",
+   "url": "https://toss.shopping/_m/zzxG4Vdz",
+   "expires_at": "2027-01-02T16:45:14+09:00"
+  },
   {
    "id": "27ed0d89db",
    "title": "아크릴 마카롱 수세미, 10매입, 1세트",
