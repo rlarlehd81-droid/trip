@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:45:02+09:00",
+ "updated_at": "2027-01-02T08:35:04+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 67,
+ "total": 56,
  "deals": [
   {
    "id": "90f53cea79",
@@ -718,20 +718,6 @@
    "price_as_of": "1/1 오후 12:56 기준"
   },
   {
-   "id": "72e114bf4f",
-   "shop": "쿠팡",
-   "title": "아빠새)미엘꾸숑 쁘띠레브 엘로아 내의 상하세트",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/85669241018434-f3da0f85-5a47-4144-b437-2c80be2eeb12.jpg",
-   "price": "7,500원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWxXNxrfm8",
-   "list_off": 60,
-   "checked": true,
-   "registered": "2027-01-01T08:23:51+09:00",
-   "expires_at": "2027-01-02T08:23:51+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
-  },
-  {
    "id": "bb6c1ea7a5",
    "shop": "옥션",
    "title": "매콤 돼지갈비찜 1kg+1kg(총2kg)",
@@ -743,20 +729,6 @@
    "registered": "2027-01-01T11:56:03+09:00",
    "expires_at": "2027-01-02T11:56:03+09:00",
    "price_as_of": "1/1 오전 11:56 기준"
-  },
-  {
-   "id": "f151611c2c",
-   "shop": "쿠팡",
-   "title": "남녀공용 루즈핏 점퍼 야구자켓 캐주얼 데일리 외투 아우터",
-   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/stage/manual/1eaf23e3b2515597de658a57c80c20780ab3e896bb4b1415b7e2f516188b_1797236505286.jpg",
-   "price": "20,300원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWx0GhGs9c",
-   "list_off": 30,
-   "checked": true,
-   "registered": "2027-01-01T08:23:48+09:00",
-   "expires_at": "2027-01-02T08:23:48+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
   },
   {
    "id": "be5647e82f",
@@ -772,19 +744,6 @@
    "price_as_of": "1/1 오전 11:10 기준"
   },
   {
-   "id": "825982490e",
-   "shop": "쿠팡",
-   "title": "오뚜기 찹쌀 미니도나스 믹스 250g 2개",
-   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2e5d1638-8e42-4bff-9849-d5f1fd37a5d03969315092946262989.png",
-   "price": "7,820원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWxYOrmcUK",
-   "checked": true,
-   "registered": "2027-01-01T08:23:41+09:00",
-   "expires_at": "2027-01-02T08:23:41+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
-  },
-  {
    "id": "b9156779ac",
    "shop": "토스",
    "title": "보넬드 아이엠 당근 주스, 1L, 3병",
@@ -796,20 +755,6 @@
    "registered": "2027-01-01T10:40:55+09:00",
    "expires_at": "2027-01-02T10:40:55+09:00",
    "price_as_of": "1/1 오전 10:40 기준"
-  },
-  {
-   "id": "79daaad96c",
-   "shop": "쿠팡",
-   "title": "오뚜기 딸기쨈, 500g, 2개",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/220231132209610-cf4ddac2-55cb-4ef6-86d6-5d3b33a49996.jpg",
-   "price": "11,750원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWxQW9RRGD",
-   "heat": 1,
-   "checked": true,
-   "registered": "2027-01-01T08:23:37+09:00",
-   "expires_at": "2027-01-02T08:23:37+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
   },
   {
    "id": "45c20419c2",
@@ -825,19 +770,6 @@
    "price_as_of": "1/1 오전 10:26 기준"
   },
   {
-   "id": "944e7c7b7f",
-   "shop": "쿠팡",
-   "title": "에스앤비골든 카레 중간매운맛 220g 2개",
-   "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/331925526575736-fc43d3a1-c889-4007-873d-023e563f3a49.jpg",
-   "price": "6,930원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWxXbd2mc0",
-   "checked": true,
-   "registered": "2027-01-01T08:23:22+09:00",
-   "expires_at": "2027-01-02T08:23:22+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
-  },
-  {
    "id": "9d2156b88b",
    "shop": "G마켓",
    "title": "허글리 KF94 컬러 새부리형 마스크 100매",
@@ -851,20 +783,6 @@
    "price_as_of": "1/1 오전 10:00 기준"
   },
   {
-   "id": "a53d665c11",
-   "shop": "쿠팡",
-   "title": "데체코 푸질리 룽기 부가티, 500g, 2개",
-   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/339638728507620-383ff8aa-e41d-42db-ad5e-2a3c93965342.jpg",
-   "price": "10,640원",
-   "note": "",
-   "url": "https://link.coupang.com/a/jWxR7LBUd2",
-   "heat": 1,
-   "checked": true,
-   "registered": "2027-01-01T08:23:05+09:00",
-   "expires_at": "2027-01-02T08:23:05+09:00",
-   "price_as_of": "1/1 오전 8:23 기준"
-  },
-  {
    "id": "1991e6546b",
    "shop": "G마켓",
    "title": "바세린 모이스처 바디로션 1078ml 2개 + 핸드크림 60ml",
@@ -876,72 +794,6 @@
    "registered": "2027-01-01T09:55:47+09:00",
    "expires_at": "2027-01-02T09:55:47+09:00",
    "price_as_of": "1/1 오전 9:55 기준"
-  },
-  {
-   "id": "490160d094",
-   "shop": "G마켓",
-   "title": "삼양 사또밥 67g 20개(1박스)",
-   "image": "https://gdimg.gmarket.co.kr/3481297434/still/600",
-   "price": "12,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3481297434",
-   "heat": 2,
-   "registered": "2027-01-01T08:24:33+09:00",
-   "expires_at": "2027-01-02T08:24:33+09:00",
-   "price_as_of": "1/1 오전 8:24 기준"
-  },
-  {
-   "id": "c7f6825044",
-   "shop": "G마켓",
-   "title": "이클립스 스트롱 믹스팩(페퍼민트4 + 인텐스 민트4)",
-   "image": "https://gdimg.gmarket.co.kr/4684792226/still/600",
-   "price": "11,960원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4684792226",
-   "heat": 2,
-   "checked": true,
-   "registered": "2027-01-01T08:24:30+09:00",
-   "expires_at": "2027-01-02T08:24:30+09:00",
-   "price_as_of": "1/1 오전 8:24 기준"
-  },
-  {
-   "id": "03f45ddb63",
-   "shop": "토스",
-   "title": "김치한상 전라도 포기김치, 10kg, 1개",
-   "image": "https://shopping.toss.im/live/temp/2026-07-01/cf17ce4f-2ce8-4e4d-b48f-36132d56b3bd.jpeg",
-   "price": "28,600원",
-   "note": "",
-   "url": "https://toss.shopping/_m/Dyi0PuAv",
-   "heat": 1,
-   "registered": "2027-01-01T01:35:19+09:00",
-   "expires_at": "2027-01-02T01:35:19+09:00",
-   "price_as_of": "1/1 오전 1:35 기준"
-  },
-  {
-   "id": "86fdff61a2",
-   "shop": "G마켓",
-   "title": "AULA 독거미 F108pro 세이야축 기계식키보드",
-   "image": "https://gdimg.gmarket.co.kr/4871773313/still/600",
-   "price": "48,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4871773313",
-   "heat": 2,
-   "registered": "2027-01-01T01:15:22+09:00",
-   "expires_at": "2027-01-02T01:15:22+09:00",
-   "price_as_of": "1/1 오전 1:15 기준"
-  },
-  {
-   "id": "0d85bdff22",
-   "shop": "11번가",
-   "title": "오리온 통크 초코 45g 12개",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/4018336872/B.webp",
-   "price": "8,380원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018336872",
-   "heat": 2,
-   "registered": "2027-01-01T00:30:12+09:00",
-   "expires_at": "2027-01-02T00:30:12+09:00",
-   "price_as_of": "1/1 오전 12:30 기준"
   }
  ]
 }
