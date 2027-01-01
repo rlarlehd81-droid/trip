@@ -1,7 +1,15 @@
 {
  "date": "2026-12-31",
- "total": 154,
+ "total": 155,
  "deals": [
+  {
+   "id": "42db737427",
+   "shop": "G마켓",
+   "title": "PALIT 지포스 RTX 5080 INFINITY 3 D7 16GB 이엠텍 /정품/오늘출발/안심포장/HIT",
+   "price": "3,497,620원",
+   "registered": "2026-12-31T22:11:01+09:00",
+   "expires_at": "2027-01-01T22:11:01+09:00"
+  },
   {
    "id": "d5ccd9b962",
    "shop": "토스",
