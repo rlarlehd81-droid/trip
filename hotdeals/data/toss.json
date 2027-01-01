@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T11:35:02+09:00",
+ "updated_at": "2027-01-01T11:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 15,
+ "total": 13,
  "deals": [
   {
    "id": "be5647e82f",
@@ -106,22 +106,6 @@
    "image": "https://shopping.toss.im/live/taca/ai/v2/MGMzM2Qy/QU9hZXd4MUpxNXgrZmtGMTI2K1d6MFNNOC9nZFUyMEg0dTJiK0FlNlZJZjQ.png",
    "url": "https://toss.shopping/_m/vHs79iz1",
    "expires_at": "2027-01-01T12:10:23+09:00"
-  },
-  {
-   "id": "1a59079aff",
-   "title": "칠성사이다 제로, 210ml, 30캔",
-   "price": "7,675원",
-   "image": "https://shopping.toss.im/live/taca/ai/NjJhMzA2/S1dkN2VkZXpwYXhLWEZLVHRhZXRiY3RKVXBZOHRJbHBvMHYybGx5MHFXaz0.png",
-   "url": "https://toss.shopping/_m/zXs6n6B7",
-   "expires_at": "2027-01-01T11:41:16+09:00"
-  },
-  {
-   "id": "f7640fcfbd",
-   "title": "비비드키친 저칼로리 양념치킨소스, 290g, 1개 + 저칼로리 스위트칠리소스, 280g, 1개 + 저칼로리 숯불매콤소스, 290g, 1개, 1세트",
-   "price": "7,500원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/MzkzYTdm/QUphMGFUeUlTOWhtUzJtV2MwdWNrMDB0UzJTUzByU05hOWEwcld2VXRGTFU.png",
-   "url": "https://toss.shopping/_m/lzQkJVa9",
-   "expires_at": "2027-01-01T11:36:25+09:00"
   }
  ]
 }
