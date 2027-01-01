@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:15:02+09:00",
+ "updated_at": "2027-01-01T14:55:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 121,
+ "total": 118,
  "deals": [
   {
    "id": "90f53cea79",
@@ -892,19 +892,6 @@
    "price_as_of": "12/31 오후 6:56 기준"
   },
   {
-   "id": "806c8642cb",
-   "shop": "G마켓",
-   "title": "센소다인 오리지날 플러스+후레쉬 플러스+멀티케어 EX",
-   "image": "https://gdimg.gmarket.co.kr/4948624213/still/600",
-   "price": "11,400원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4948624213",
-   "heat": 2,
-   "registered": "2026-12-31T14:50:54+09:00",
-   "expires_at": "2027-01-01T14:50:54+09:00",
-   "price_as_of": "12/31 오후 2:50 기준"
-  },
-  {
    "id": "a3b10cc121",
    "shop": "쿠팡",
    "title": "스파크 시그니처 분말세제 바스켓 본품, 6kg, 1개",
@@ -920,21 +907,6 @@
    "price_as_of": "12/31 오후 6:56 기준"
   },
   {
-   "id": "c2ac0387e0",
-   "shop": "G마켓",
-   "title": "애슐리 크리스피 핫도그 3팩 골라담기 (소시지탱글 모짜탱글 포테이토 통모짜)",
-   "image": "https://gdimg.gmarket.co.kr/4443140981/still/600",
-   "price": "20,230원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4443140981",
-   "list_off": 15,
-   "list_price": "23,800원",
-   "heat": 2,
-   "registered": "2026-12-31T14:50:48+09:00",
-   "expires_at": "2027-01-01T14:50:48+09:00",
-   "price_as_of": "12/31 오후 2:50 기준"
-  },
-  {
    "id": "408b8e3040",
    "shop": "쿠팡",
    "title": "생활공작소 뽑아쓰는 천연펄프 키친타올, 1개입, 15개",
@@ -948,19 +920,6 @@
    "registered": "2026-12-31T18:56:09+09:00",
    "expires_at": "2027-01-01T18:56:09+09:00",
    "price_as_of": "12/31 오후 6:56 기준"
-  },
-  {
-   "id": "8904804d2e",
-   "shop": "G마켓",
-   "title": "밀카 초코 무 200g 1개+그레인 168g 1개+슈프림 180g 1개",
-   "image": "https://gdimg.gmarket.co.kr/4425786400/still/600",
-   "price": "11,020원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4425786400",
-   "heat": 2,
-   "registered": "2026-12-31T14:50:43+09:00",
-   "expires_at": "2027-01-01T14:50:43+09:00",
-   "price_as_of": "12/31 오후 2:50 기준"
   },
   {
    "id": "b1facdb0fa",
