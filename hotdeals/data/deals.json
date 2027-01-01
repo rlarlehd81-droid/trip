@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:45:02+09:00",
+ "updated_at": "2027-01-01T21:05:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "토스",
   "옥션"
  ],
- "total": 65,
+ "total": 63,
  "deals": [
   {
    "id": "90f53cea79",
@@ -890,32 +890,6 @@
    "registered": "2026-12-31T22:11:01+09:00",
    "expires_at": "2027-01-01T22:11:01+09:00",
    "price_as_of": "12/31 오후 10:11 기준"
-  },
-  {
-   "id": "d5ccd9b962",
-   "shop": "토스",
-   "title": "대천김 들기름 캔김 30g x 5캔",
-   "image": "https://shopping.toss.im/live/temp/2026-10-07/79f529e7-dd6c-4786-b390-e65624e61e5a.jpeg",
-   "price": "9,900원",
-   "note": "",
-   "url": "https://toss.shopping/_m/JUH8LL0s",
-   "heat": 1,
-   "registered": "2026-12-31T20:56:01+09:00",
-   "expires_at": "2027-01-01T20:56:01+09:00",
-   "price_as_of": "12/31 오후 8:56 기준"
-  },
-  {
-   "id": "cd1a94ede5",
-   "shop": "G마켓",
-   "title": "핫앤핫 대용량 슈퍼곰도리 핫팩 160g+ 군용 군인 대형 손난로 프리미엄 부직포",
-   "image": "https://gdimg.gmarket.co.kr/4907733389/still/600",
-   "price": "25,500원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907733389",
-   "heat": 2,
-   "registered": "2026-12-31T20:55:55+09:00",
-   "expires_at": "2027-01-01T20:55:55+09:00",
-   "price_as_of": "12/31 오후 8:55 기준"
   }
  ]
 }

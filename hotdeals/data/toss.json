@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T20:45:02+09:00",
+ "updated_at": "2027-01-01T21:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 8,
+ "total": 7,
  "deals": [
   {
    "id": "d2271c9d57",
@@ -58,14 +58,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-07-01/cf17ce4f-2ce8-4e4d-b48f-36132d56b3bd.jpeg",
    "url": "https://toss.shopping/_m/Dyi0PuAv",
    "expires_at": "2027-01-02T01:35:19+09:00"
-  },
-  {
-   "id": "d5ccd9b962",
-   "title": "대천김 들기름 캔김 30g x 5캔",
-   "price": "9,900원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-07/79f529e7-dd6c-4786-b390-e65624e61e5a.jpeg",
-   "url": "https://toss.shopping/_m/JUH8LL0s",
-   "expires_at": "2027-01-01T20:56:01+09:00"
   }
  ]
 }
