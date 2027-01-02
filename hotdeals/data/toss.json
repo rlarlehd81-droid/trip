@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T08:35:04+09:00",
+ "updated_at": "2027-01-02T10:05:04+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 6,
+ "total": 7,
  "deals": [
+  {
+   "id": "1a2115ae8e",
+   "title": "농심 신라면 15개 + 짜파게티 5개, 1박스",
+   "price": "9,600원",
+   "image": "https://shopping.toss.im/live/temp/2026-09-30/573c31d1-819e-4d19-8917-6602ff6097e2.jpeg",
+   "url": "https://toss.shopping/_m/hZBA6emu",
+   "expires_at": "2027-01-03T09:55:52+09:00"
+  },
   {
    "id": "d2271c9d57",
    "title": "맥스컷 다이어트 허리업, 7g, 10포, 1박스",
