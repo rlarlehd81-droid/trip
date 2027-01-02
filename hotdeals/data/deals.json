@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T21:05:02+09:00",
+ "updated_at": "2027-01-02T21:15:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "G마켓",
   "11번가"
  ],
- "total": 146,
+ "total": 144,
  "deals": [
   {
    "id": "bbd4db5c05",
@@ -973,19 +973,6 @@
    "price_as_of": "1/2 오후 6:38 기준"
   },
   {
-   "id": "4ad5c37203",
-   "shop": "G마켓",
-   "title": "레노마 기모 남방/셔츠 20종 택1",
-   "image": "https://gdimg.gmarket.co.kr/2488875204/still/600",
-   "price": "29,100원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2488875204",
-   "heat": 2,
-   "registered": "2027-01-01T21:06:12+09:00",
-   "expires_at": "2027-01-02T21:06:12+09:00",
-   "price_as_of": "1/1 오후 9:06 기준"
-  },
-  {
    "id": "cac5db03ae",
    "shop": "쿠팡",
    "title": "클룹 애사비소다 신비복숭아 제로 탄산음료, 500ml, 24개",
@@ -999,19 +986,6 @@
    "registered": "2027-01-02T18:38:36+09:00",
    "expires_at": "2027-01-03T18:38:36+09:00",
    "price_as_of": "1/2 오후 6:38 기준"
-  },
-  {
-   "id": "4e4cc71fdc",
-   "shop": "11번가",
-   "title": "물에 녹는 휴지 3겹 롤 화장지 엠보싱 100% 천연펄프 30m 30롤 2팩 총 60롤",
-   "image": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9869612472/B.webp",
-   "price": "13,900원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=11st&a=A100710795&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9869612472",
-   "heat": 3,
-   "registered": "2027-01-01T21:06:07+09:00",
-   "expires_at": "2027-01-02T21:06:07+09:00",
-   "price_as_of": "1/1 오후 9:06 기준"
   },
   {
    "id": "dfb80f9921",
