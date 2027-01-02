@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T11:35:02+09:00",
+ "updated_at": "2027-01-02T13:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 6,
+ "total": 7,
  "deals": [
+  {
+   "id": "c936e22b54",
+   "title": "동원샘물 무라벨, 2L, 12개",
+   "price": "3,480원",
+   "image": "https://shopping.toss.im/live/temp/2026-06-17/9e1b89f9-164e-48f4-bd91-5714d1c31014.jpeg",
+   "url": "https://toss.shopping/_m/dhwC5ByA",
+   "expires_at": "2027-01-03T13:40:19+09:00"
+  },
   {
    "id": "31aa374597",
    "title": "맥스컷 프로 크롬, 27g, 60캡슐, 1박스",
