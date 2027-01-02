@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T13:45:02+09:00",
+ "updated_at": "2027-01-02T13:55:02+09:00",
  "notice": "이 페이지에는 쿠팡 파트너스·토스쇼핑 쉐어링크·링크프라이스·알리익스프레스 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "shops": [
   "쿠팡",
@@ -8,7 +8,7 @@
   "옥션",
   "11번가"
  ],
- "total": 106,
+ "total": 105,
  "deals": [
   {
    "id": "c57bb12a78",
@@ -985,19 +985,6 @@
    "registered": "2027-01-02T08:45:58+09:00",
    "expires_at": "2027-01-03T08:45:58+09:00",
    "price_as_of": "1/2 오전 8:45 기준"
-  },
-  {
-   "id": "34c1681b3a",
-   "shop": "G마켓",
-   "title": "CJ 비비고 얇은피 큰채소가득 만두 고기양배추 1KG 2개 + 고기꽈리고추1개",
-   "image": "https://gdimg.gmarket.co.kr/4801052706/still/600",
-   "price": "21,300원",
-   "note": "",
-   "url": "https://bestmore.net/click.php?m=gmarket&a=A100711659&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4801052706",
-   "heat": 2,
-   "registered": "2027-01-01T13:50:30+09:00",
-   "expires_at": "2027-01-02T13:50:30+09:00",
-   "price_as_of": "1/1 오후 1:50 기준"
   },
   {
    "id": "e53deb5ae2",
