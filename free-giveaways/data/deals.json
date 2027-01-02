@@ -1,5 +1,249 @@
 {
- "updated_at": "2027-01-02T08:36:51+09:00",
- "total": 0,
- "deals": []
+ "updated_at": "2027-01-02T11:57:56+09:00",
+ "total": 13,
+ "deals": [
+  {
+   "id": "event-20270102-001",
+   "deadline_label": "1월 8일 마감",
+   "ends_at": "2027-01-09T00:00:00+09:00",
+   "organizer": "보건복지부·한국건강증진개발원",
+   "benefit": "금연구독 PLUS 테스트 · LG 스탠바이미2(1명)·CGV 2인 패키지(10명)·GS25 상품권(30명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-08",
+   "steps": [
+    "공식 페이지 열기",
+    "테스트 6문항에 답하고 응모"
+   ],
+   "eligibility": "",
+   "url": "https://nodam.kr/plus/",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-002",
+   "deadline_label": "1월 8일 마감",
+   "ends_at": "2027-01-09T00:00:00+09:00",
+   "organizer": "주택도시보증공사(HUG)",
+   "benefit": "비전·전략 설문 · 스타벅스 아메리카노 2잔(50명)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2027-01-08",
+   "steps": [
+    "공식 페이지 열기",
+    "설문 응답 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScgSVZiAuQOa5H44zxdcx5tj3K1AKP8kQZYl67k1FlW9zwoCQ/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20270102-003",
+   "deadline_label": "1월 10일 마감",
+   "ends_at": "2027-01-11T00:00:00+09:00",
+   "organizer": "국립현대미술관",
+   "benefit": "2026 전시 어워즈 투표 · 다이소 금액권 3천원(100명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-10",
+   "steps": [
+    "공식 페이지 열기",
+    "안내에 따라 전시를 고르고 응모"
+   ],
+   "eligibility": "",
+   "url": "https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-004",
+   "deadline_label": "1월 10일 마감",
+   "ends_at": "2027-01-11T00:00:00+09:00",
+   "organizer": "대구광역시 동구",
+   "benefit": "팔공메아리 1월호 퀴즈 · 소정의 선물(추첨)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-10",
+   "steps": [
+    "공식 페이지 열기",
+    "소식지를 보고 정답 응모"
+   ],
+   "eligibility": "",
+   "url": "https://dong.daegu.kr/portal/quiz/quizView.do?mid=0201041000",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-005",
+   "deadline_label": "1월 10일 마감",
+   "ends_at": "2027-01-11T00:00:00+09:00",
+   "organizer": "한국벤처투자",
+   "benefit": "기관 만족도 설문 · 네이버페이 3천원(추첨)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2027-01-10",
+   "steps": [
+    "공식 페이지 열기",
+    "설문 응답 후 제출"
+   ],
+   "eligibility": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20270102-006",
+   "deadline_label": "1월 12일 마감",
+   "ends_at": "2027-01-13T00:00:00+09:00",
+   "organizer": "서울 용산구",
+   "benefit": "용산구소식 다른 그림 찾기 · 기프티콘(10명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-12",
+   "steps": [
+    "공식 페이지 열기",
+    "정답을 찾아 응모 서식 제출"
+   ],
+   "eligibility": "",
+   "url": "https://www.yongsannews.com/vol603/sub16.html",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-007",
+   "deadline_label": "1월 14일 마감",
+   "ends_at": "2027-01-15T00:00:00+09:00",
+   "organizer": "부산 동래구",
+   "benefit": "동래고을 366호 퀴즈 · 소정의 상품(추첨)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-14",
+   "steps": [
+    "공식 페이지 열기",
+    "정답을 골라 응모"
+   ],
+   "eligibility": "",
+   "url": "https://www.dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-008",
+   "deadline_label": "1월 15일 마감",
+   "ends_at": "2027-01-16T00:00:00+09:00",
+   "organizer": "브라보 마이 라이프",
+   "benefit": "요즘말 능력고사 · 커피 쿠폰(추첨)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2027-01-15",
+   "steps": [
+    "공식 페이지 열기",
+    "문제를 풀고 제출"
+   ],
+   "eligibility": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform",
+   "tags": [
+    "form"
+   ]
+  },
+  {
+   "id": "event-20270102-009",
+   "deadline_label": "1월 24일 마감",
+   "ends_at": "2027-01-25T00:00:00+09:00",
+   "organizer": "서울특별시의회",
+   "benefit": "월간 서울의회 가로세로 퀴즈 · 투썸 아박+아메리카노(10명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-24",
+   "steps": [
+    "공식 페이지 열기",
+    "웹진을 보고 퍼즐 정답 응모"
+   ],
+   "eligibility": "",
+   "url": "https://webzine.smc.seoul.kr/2027/01/event.html",
+   "tags": [],
+   "image": "https://webzine.smc.seoul.kr/2027/01/images/sub_event01.jpg"
+  },
+  {
+   "id": "event-20270102-010",
+   "deadline_label": "1월 30일 마감",
+   "ends_at": "2027-01-31T00:00:00+09:00",
+   "organizer": "인천광역시의회",
+   "benefit": "인천의정소식 독자 설문 · 후기가 실리면 커피 기프티콘",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-30",
+   "steps": [
+    "공식 페이지 열기",
+    "설문 전체 문항 응답"
+   ],
+   "eligibility": "",
+   "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?pgno=1&vote_seq=100",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-011",
+   "deadline_label": "1월 30일 마감",
+   "ends_at": "2027-01-31T00:00:00+09:00",
+   "organizer": "인천광역시의회",
+   "benefit": "올해 기억에 남는 순간 남기기 · 소정의 상품(8명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-30",
+   "steps": [
+    "공식 페이지 열기",
+    "안내대로 작성해 신청"
+   ],
+   "eligibility": "",
+   "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-012",
+   "deadline_label": "1월 30일 마감",
+   "ends_at": "2027-01-31T00:00:00+09:00",
+   "organizer": "인천광역시의회",
+   "benefit": "의회 속 숨은 공간 퀴즈 · 소정의 상품(6명)",
+   "entry": "direct",
+   "entry_label": "홈페이지",
+   "entry_icon": "🖱️",
+   "deadline": "2027-01-30",
+   "steps": [
+    "공식 페이지 열기",
+    "인천의정소식을 읽고 정답 신청"
+   ],
+   "eligibility": "",
+   "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+   "tags": []
+  },
+  {
+   "id": "event-20270102-013",
+   "deadline_label": "7월 31일 마감",
+   "ends_at": "2027-08-01T00:00:00+09:00",
+   "organizer": "인천광역시",
+   "benefit": "2045 도시기본계획 시민의견 설문 · 5천원 상당 기프티콘(추첨)",
+   "entry": "direct",
+   "entry_label": "설문·웹폼",
+   "entry_icon": "📝",
+   "deadline": "2027-07-31",
+   "steps": [
+    "공식 페이지 열기",
+    "설문 응답 후 제출"
+   ],
+   "eligibility": "인천시민 대상",
+   "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
+   "tags": [
+    "form"
+   ]
+  }
+ ]
 }
