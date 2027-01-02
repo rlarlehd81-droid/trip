@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T10:35:02+09:00",
+ "updated_at": "2027-01-02T10:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 6,
+ "total": 5,
  "deals": [
   {
    "id": "1a2115ae8e",
@@ -42,14 +42,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-04-27/9634fa2a-9b31-4557-b74d-5d0cd4a80ad7.jpeg",
    "url": "https://toss.shopping/_m/hwjmRUEw",
    "expires_at": "2027-01-02T11:10:51+09:00"
-  },
-  {
-   "id": "b9156779ac",
-   "title": "보넬드 아이엠 당근 주스, 1L, 3병",
-   "price": "13,365원",
-   "image": "https://shopping.toss.im/live/temp/2026-05-20/01656d23-3044-4b7b-babd-6261841cb342.jpeg",
-   "url": "https://toss.shopping/_m/B8jmpt24",
-   "expires_at": "2027-01-02T10:40:55+09:00"
   }
  ]
 }
