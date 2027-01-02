@@ -1,8 +1,24 @@
 {
- "updated_at": "2027-01-02T11:15:02+09:00",
+ "updated_at": "2027-01-02T11:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 4,
+ "total": 6,
  "deals": [
+  {
+   "id": "31aa374597",
+   "title": "맥스컷 프로 크롬, 27g, 60캡슐, 1박스",
+   "price": "13,500원",
+   "image": "https://shopping.toss.im/live/temp/2026-01-26/61d40329-dc38-4f11-a41f-34b53ae8c683.jpeg",
+   "url": "https://toss.shopping/_m/t5HTSPwr",
+   "expires_at": "2027-01-03T11:26:23+09:00"
+  },
+  {
+   "id": "f34a9e2e15",
+   "title": "미니 무선 진동 마사지건, 핸디형, 휴대용, 6단조절, 충전식, 블랙, KF-G120, 1개",
+   "price": "10,080원",
+   "image": "https://shopping.toss.im/live/temp/2025-11-28/41ee0642-a092-4946-adc3-76f84f46edd1.jpeg",
+   "url": "https://toss.shopping/_m/BbzliVeb",
+   "expires_at": "2027-01-03T11:26:17+09:00"
+  },
   {
    "id": "1a2115ae8e",
    "title": "농심 신라면 15개 + 짜파게티 5개, 1박스",
