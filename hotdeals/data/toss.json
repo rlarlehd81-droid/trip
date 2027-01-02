@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T14:15:02+09:00",
+ "updated_at": "2027-01-02T15:15:01+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 7,
+ "total": 8,
  "deals": [
+  {
+   "id": "1dbee1729a",
+   "title": "롯데정밀화학 유록스 요소수, 호스O, 10L, 1개",
+   "price": "13,610원",
+   "image": "https://shopping.toss.im/live/taca/ai/NWUyOWIx/TmJISmU1YVZaeDRZOFcwTERoUjhYanJVeDQvZ1F6RHg2VTdDOFdrK0g0RT0.png",
+   "url": "https://toss.shopping/_m/3cPF40Oi",
+   "expires_at": "2027-01-03T15:10:27+09:00"
+  },
   {
    "id": "a4194a895d",
    "title": "임성근의 특 토종순대국, 600g, 7팩",
