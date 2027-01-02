@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T13:45:02+09:00",
+ "updated_at": "2027-01-02T14:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 7,
+ "total": 8,
  "deals": [
+  {
+   "id": "a4194a895d",
+   "title": "임성근의 특 토종순대국, 600g, 7팩",
+   "price": "8,900원",
+   "image": "https://shopping.toss.im/3b9/live/product/622923719/3b9c53e5-a2d6-44b3-9045-6d9755f87bb8.png",
+   "url": "https://toss.shopping/_m/nG2S90Qb",
+   "expires_at": "2027-01-03T13:55:16+09:00"
+  },
   {
    "id": "c936e22b54",
    "title": "동원샘물 무라벨, 2L, 12개",
