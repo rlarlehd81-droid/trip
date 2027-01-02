@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-02T10:05:04+09:00",
+ "updated_at": "2027-01-02T10:35:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 7,
+ "total": 6,
  "deals": [
   {
    "id": "1a2115ae8e",
@@ -50,14 +50,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-05-20/01656d23-3044-4b7b-babd-6261841cb342.jpeg",
    "url": "https://toss.shopping/_m/B8jmpt24",
    "expires_at": "2027-01-02T10:40:55+09:00"
-  },
-  {
-   "id": "45c20419c2",
-   "title": "올리 탄산 워싱소다, 3kg, 2개 + 베이킹소다, 3kg, 1개",
-   "price": "11,000원",
-   "image": "https://shopping.toss.im/live/temp/2026-10-21/fa0166af-b38b-4e42-8f1a-32a5777292b6.jpeg",
-   "url": "https://toss.shopping/_m/9QBAQV4i",
-   "expires_at": "2027-01-02T10:26:01+09:00"
   }
  ]
 }
