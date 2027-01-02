@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T15:25:01+09:00",
+ "updated_at": "2027-01-02T16:45:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 7,
+ "total": 8,
  "deals": [
+  {
+   "id": "5ef8b30a02",
+   "title": "6년근 장홍삼 에브리데이 스틱, 실속형, 10g, 110포, 1팩",
+   "price": "13,510원",
+   "image": "https://shopping.toss.im/live/product/232787/307103b4-12aa-43f2-ac84-01c0e4324298.jpeg",
+   "url": "https://toss.shopping/_m/NSMaiyig",
+   "expires_at": "2027-01-03T16:35:54+09:00"
+  },
   {
    "id": "1dbee1729a",
    "title": "롯데정밀화학 유록스 요소수, 호스O, 10L, 1개",
