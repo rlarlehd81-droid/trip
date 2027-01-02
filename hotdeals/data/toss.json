@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T16:55:02+09:00",
+ "updated_at": "2027-01-02T21:05:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
- "total": 8,
+ "total": 9,
  "deals": [
+  {
+   "id": "f92c7a6e4c",
+   "title": "타겟?) 불도깨비 칠리 치즈스틱, 500g, 1개",
+   "price": "6,450원",
+   "image": "https://shopping.toss.im/live/temp/2026-08-24/eb34e696-dad0-4ba7-af96-0fc35170de17.png",
+   "url": "https://toss.shopping/_m/hKGno2Ph",
+   "expires_at": "2027-01-03T20:55:24+09:00"
+  },
   {
    "id": "dfa13cf607",
    "title": "참프레 허브치즈스틱 400g 2봉",
