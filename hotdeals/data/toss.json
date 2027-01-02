@@ -1,8 +1,16 @@
 {
- "updated_at": "2027-01-02T16:45:02+09:00",
+ "updated_at": "2027-01-02T16:55:02+09:00",
  "notice": "이 페이지에는 토스쇼핑 쉐어링크 제휴 링크가 포함돼 있으며, 이에 따른 일정액의 수수료를 제공받습니다.",
  "total": 8,
  "deals": [
+  {
+   "id": "dfa13cf607",
+   "title": "참프레 허브치즈스틱 400g 2봉",
+   "price": "10,200원",
+   "image": "https://shopping.toss.im/live/temp/2026-10-21/d9873429-0143-44f3-88cb-1227b83d8dd2.jpeg",
+   "url": "https://toss.shopping/_m/tQLcRbwp",
+   "expires_at": "2027-01-03T16:50:45+09:00"
+  },
   {
    "id": "5ef8b30a02",
    "title": "6년근 장홍삼 에브리데이 스틱, 실속형, 10g, 110포, 1팩",
@@ -58,14 +66,6 @@
    "image": "https://shopping.toss.im/live/temp/2026-09-30/573c31d1-819e-4d19-8917-6602ff6097e2.jpeg",
    "url": "https://toss.shopping/_m/hZBA6emu",
    "expires_at": "2027-01-03T09:55:52+09:00"
-  },
-  {
-   "id": "d2271c9d57",
-   "title": "맥스컷 다이어트 허리업, 7g, 10포, 1박스",
-   "price": "14,900원",
-   "image": "https://shopping.toss.im/live/taca/ai/v2/N2FiYTI5/QUljMFl4UmJXNVR3aWV2bkM3YTBlOU41UzRRMHd0eWpwTFVyV2t0YWxLVzA.png",
-   "url": "https://toss.shopping/_m/zzxG4Vdz",
-   "expires_at": "2027-01-02T16:45:14+09:00"
   }
  ]
 }
